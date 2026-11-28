@@ -1,0 +1,55 @@
+{
+  "name": "slideforge-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SlideForge API — file ingestion, document parsing and presentation generation.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "dev:db": "node scripts/dev-db.mjs",
+    "start": "node src/server.js",
+    "fixtures": "node scripts/make-fixtures.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "verify:pptx": "node scripts/manual-verify-pptx.mjs",
+    "db:indexes": "node scripts/db-indexes.mjs",
+    "storage:cleanup": "node scripts/storage-cleanup.mjs",
+    "test:phase6": "node --test test/phase6-*.test.mjs",
+    "test:ai:integration": "node scripts/ai-integration.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "3.1179.0",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "fast-xml-parser": "^5.12.1",
+    "helmet": "^8.3.0",
+    "image-size": "2.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "jszip": "^3.10.2",
+    "mammoth": "^1.13.0",
+    "mongoose": "^9.12.3",
+    "multer": "^2.5.0",
+    "node-html-parser": "^9.0.7",
+    "pptxgenjs": "^4.0.1",
+    "tesseract.js": "^7.0.0",
+    "unpdf": "^1.9.1",
+    "yauzl": "3.4.0",
+    "zod": "^4.6.7"
+  },
+  "overrides": {
+    "pptxgenjs": {
+      "image-size": "$image-size"
+    }
+  },
+  "devDependencies": {
+    "docx": "^9.16.0",
+    "mongodb-memory-server": "^11.3.0",
+    "pdf-lib": "^1.17.1",
+    "pngjs": "^7.0.0"
+  }
+}

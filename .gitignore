@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Builds
+dist/
+build/
+.vite/
+
+# Environment files (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Runtime data (uploaded files, staging, processed output, generated decks)
+server/storage/
+# Local mongod binary extracted for offline smoke/dev runs
+server/.mongodb/
+# Note: no blanket *.pptx rule — test fixtures must stay committable.
+# Generated decks live in server/generated/, which is ignored above.
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Coverage
+coverage/
+.nyc_output/

@@ -1,0 +1,53 @@
+{
+  "lavender": {
+    "body": 13.25,
+    "footer": 5.97,
+    "outline": 5.82,
+    "labels": 5.61,
+    "firstBar": 5.89,
+    "secondBar": 3.12
+  },
+  "peach": {
+    "body": 11.58,
+    "footer": 5.21,
+    "outline": 5.08,
+    "labels": 4.91,
+    "firstBar": 4.92,
+    "secondBar": 3.1
+  },
+  "mint": {
+    "body": 11.15,
+    "footer": 5.01,
+    "outline": 8.89,
+    "tableText": 8.23,
+    "tableMarks": 4.24
+  },
+  "blue": {
+    "body": 11.03,
+    "footer": 5.05,
+    "outline": 7.78
+  },
+  "ink": {
+    "body": 14.49,
+    "footer": 8.11,
+    "outline": 8.85
+  },
+  "pink": {
+    "body": 11.64,
+    "footer": 5.34,
+    "outline": 5.03,
+    "labels": 5.05,
+    "firstBar": 5.9,
+    "secondBar": 3.14
+  },
+  "sand": {
+    "body": 11.71,
+    "footer": 5.18,
+    "outline": 8.24
+  },
+  "slate": {
+    "body": 10.95,
+    "footer": 4.98,
+    "outline": 8.41
+  }
+}

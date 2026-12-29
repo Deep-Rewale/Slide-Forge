@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900">
+  <defs>
+    <radialGradient id="room" cx=".66" cy=".53" r=".56">
+      <stop stop-color="#493527"/>
+      <stop offset=".47" stop-color="#211A16"/>
+      <stop offset="1" stop-color="#100F0E"/>
+    </radialGradient>
+    <radialGradient id="pool">
+      <stop stop-color="#D9894B" stop-opacity=".78"/>
+      <stop offset=".39" stop-color="#A7552C" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#4D2919" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bench" x2="0" y2="1">
+      <stop stop-color="#473025"/>
+      <stop offset="1" stop-color="#161312"/>
+    </linearGradient>
+    <linearGradient id="housing" x1="0" y1="0" x2=".76" y2="1">
+      <stop stop-color="#E3AA79"/>
+      <stop offset=".14" stop-color="#81523D"/>
+      <stop offset=".49" stop-color="#412D25"/>
+      <stop offset="1" stop-color="#181514"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2=".68" y2="1">
+      <stop stop-color="#FFE4A5" stop-opacity=".39"/>
+      <stop offset="1" stop-color="#FFAC57" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="900" fill="url(#room)"/>
+  <path d="M0 596 1280 568V900H0Z" fill="url(#bench)"/>
+  <path d="M0 597 1280 569M0 773 1280 705M0 864 1280 790" stroke="#89604B" opacity=".28" fill="none"/>
+  <ellipse cx="586" cy="673" rx="514" ry="167" fill="url(#pool)"/>
+  <path d="M744 451 904 493 933 695 148 660Z" fill="url(#beam)"/>
+  <ellipse cx="864" cy="650" rx="199" ry="28" fill="#211611" opacity=".66"/>
+  <path d="M789 645q29-25 152-29l80 10-14 22-109 17Z" fill="url(#housing)" stroke="#995C41" stroke-width="2"/>
+  <path d="m889 633 52-146-29-75" fill="none" stroke="#211916" stroke-width="25" stroke-linejoin="round"/>
+  <path d="m884 627 50-139-27-70" fill="none" stroke="#8E5F48" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M731 451 771 375q13-21 43-17l118 25q28 6 25 32l-30 75q-6 17-24 15l-157-36q-16-4-15-18Z" fill="url(#housing)" stroke="#C58961" stroke-width="3"/>
+  <path d="M735 448 898 483q18 4 13 15-4 11-21 8L743 471q-15-4-8-23Z" fill="#F1A258"/>
+  <path d="m746 456 158 36-9 7-152-36Z" fill="#FFE1A3"/>
+  <path d="m782 383 119 26m-123-17 119 26m-123-17 119 26m-123-17 119 26" stroke="#281C18" stroke-width="3" opacity=".63"/>
+  <circle cx="931" cy="486" r="12" fill="#382821" stroke="#A67053" stroke-width="2"/>
+  <circle cx="931" cy="486" r="4" fill="#CF915D"/>
+  <path d="m905 628 19-3 12 3-19 4Z" fill="#EB9954"/>
+  <path d="M974 647c55 5 94-7 149-2 37 3 65 17 157 7" fill="none" stroke="#211713" stroke-width="5"/>
+</svg>

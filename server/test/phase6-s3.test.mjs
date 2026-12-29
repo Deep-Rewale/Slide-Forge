@@ -23,6 +23,10 @@ test('S3 protocol: signed writes, bounded reads, staging cleanup, and service fa
     } else if (req.method === 'GET' && objects.has(key)) {
       const object = objects.get(key);
       res.writeHead(200, { 'Content-Length': object.length }).end(object);
+    } else if (req.method === 'HEAD' && key.startsWith('/private-fixture/visuals/')) {
+      const object = objects.get(key);
+      if (object) res.writeHead(200, { 'Content-Length': object.length }).end();
+      else res.writeHead(404).end();
     } else if (req.method === 'DELETE') {
       objects.delete(key);
       res.writeHead(204).end();
@@ -54,6 +58,13 @@ test('S3 protocol: signed writes, bounded reads, staging cleanup, and service fa
   await assert.rejects(storage.withLocalFile(source, 4, () => assert.fail('oversize source reached the parser')));
   assert.deepEqual(await fs.readdir(storage.stagingDir()), []);
   assert.equal((await storage.read(generated, 8)).toString(), 'deck');
+  const visual = await storage.writeVisual(`${'a'.repeat(24)}-${'b'.repeat(64)}.png`, Buffer.from('raster'));
+  assert.equal(await storage.hasSize(visual, 6), true);
+  assert.equal(await storage.hasSize(visual, 5), false);
+  await assert.rejects(storage.read(visual, 5));
+  assert.equal((await storage.read(visual, 6)).toString(), 'raster');
+  await storage.remove(visual, { strict: true });
+  assert.equal(await storage.hasSize(visual, 6), false);
   await storage.remove(generated, { strict: true });
   assert.equal(objects.size, 1);
   await storage.checkStorage();

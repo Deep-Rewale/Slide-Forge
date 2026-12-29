@@ -13,7 +13,7 @@ function ReferenceChip({ reference }) {
         <circle cx="12" cy="12" r="9" />
       </svg>
       <span className="truncate">{reference.label || reference.refKey}</span>
-      {reference.fileName ? <span className="shrink-0 text-ink-400">· {reference.fileName}</span> : null}
+      {reference.fileName ? <span className="min-w-0 truncate text-ink-400">· {reference.fileName}</span> : null}
     </span>
   );
 }
@@ -23,8 +23,8 @@ function OutlineSlide({ slide }) {
   const uncertain = /\[Uncertain:[^\]]*\]/.test(slide.speakerNotes || '');
 
   return (
-    <li className="flex gap-3 px-4 py-3.5">
-      <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-ink-950 text-[11px] font-bold text-white">
+    <li className="studio-outline-slide flex gap-3 px-4 py-3.5">
+      <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-sm bg-raised text-[11px] font-bold text-brand">
         {slide.slideNumber}
       </span>
 
@@ -93,8 +93,9 @@ export default function PlanOutline({ plan }) {
   if (!plan?.slides?.length) return null;
 
   return (
-    <div className="rounded-xl border border-ink-100 bg-white">
-      <div className="border-b border-ink-100 px-4 py-3.5">
+    <section className="studio-outline" aria-label="Slide outline">
+      <div className="studio-outline-header">
+        <p className="studio-label mb-1.5">Slide outline</p>
         <div className="flex flex-wrap items-center gap-2">
           <h3 className="text-sm font-semibold text-ink-950">{plan.title}</h3>
           <Badge tone="neutral">{plan.slides.length} slides</Badge>
@@ -120,11 +121,11 @@ export default function PlanOutline({ plan }) {
         ) : null}
       </div>
 
-      <ol className="divide-y divide-ink-100">
+      <ol className="studio-outline-list">
         {plan.slides.map((slide) => (
           <OutlineSlide key={slide.slideNumber} slide={slide} />
         ))}
       </ol>
-    </div>
+    </section>
   );
 }

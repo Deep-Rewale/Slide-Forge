@@ -1,0 +1,4 @@
+Atlas Field Hub gives dispatchers and field managers one queue for open, in-progress, and completed service visits.
+A dispatcher assigns an owner and time window. The technician records a checklist and a handoff note.
+Field managers can read the shift board without opening each job. Customers receive only the approved handoff summary.
+The supplied shift-board mock illustrates status categories; it does not show live customer records.

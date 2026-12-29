@@ -1,0 +1,90 @@
+[
+  {
+    "theme": "fallback-proof",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "cinematic-reading",
+        "diagnostics": [
+          {
+            "code": "MISSING_ASSET",
+            "message": "No approved image was pinned. A text composition is used.",
+            "slot": "hero"
+          }
+        ]
+      },
+      {
+        "type": "chart",
+        "layout": "cinematic-evidence-reading",
+        "diagnostics": [
+          {
+            "code": "MIXED_UNITS",
+            "message": "Unlike units are kept separate in a ledger.",
+            "slot": "title"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "layout": "cinematic-reading",
+        "diagnostics": [
+          {
+            "code": "CONTENT_DENSITY",
+            "message": "The original copy exceeds this composition’s word budget.",
+            "slot": "title"
+          },
+          {
+            "code": "TEXT_OVERFLOW",
+            "message": "Content exceeds the readable area. See the complete text in notes.",
+            "slot": "bodyContent"
+          },
+          {
+            "code": "TEXT_OVERFLOW",
+            "message": "Further content is retained in notes.",
+            "slot": "keyPoints"
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "layout": "cinematic-section",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 103551,
+    "charts": 0,
+    "workbooks": 0,
+    "warnings": [
+      {
+        "code": "MISSING_ASSET",
+        "slideNumber": 1,
+        "message": "No approved image was pinned. A text composition is used."
+      },
+      {
+        "code": "MIXED_UNITS",
+        "slideNumber": 2,
+        "message": "Unlike units are kept separate in a ledger."
+      },
+      {
+        "code": "CONTENT_DENSITY",
+        "slideNumber": 3,
+        "message": "The original copy exceeds this composition’s word budget."
+      },
+      {
+        "code": "TEXT_OVERFLOW",
+        "slideNumber": 3,
+        "message": "Content exceeds the readable area. See the complete text in notes."
+      },
+      {
+        "code": "TEXT_OVERFLOW",
+        "slideNumber": 3,
+        "message": "Further content is retained in notes."
+      }
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "cinematic",
+      "version": 3
+    }
+  }
+]

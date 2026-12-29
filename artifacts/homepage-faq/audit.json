@@ -1,0 +1,3821 @@
+{
+  "layouts": [
+    {
+      "id": "light-1440",
+      "top": 87.96875,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 76,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-390",
+      "top": 78.375,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 64,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-768",
+      "top": 77.984375,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 65.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-1440",
+      "top": 87.96875,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 76,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-390",
+      "top": 78.375,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 64,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-768",
+      "top": 77.984375,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 65.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-375",
+      "top": 78.171875,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 64,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-320",
+      "top": 78.078125,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 64,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-360",
+      "top": 78.28125,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 64,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-375",
+      "top": 78.171875,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 64,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-320",
+      "top": 78.078125,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 64,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-360",
+      "top": 78.28125,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 64,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-480",
+      "top": 77.90625,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 64,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-412",
+      "top": 77.859375,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 64,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-481",
+      "top": 78.359375,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 65.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-480",
+      "top": 77.90625,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 64,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-412",
+      "top": 77.859375,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 64,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-481",
+      "top": 78.359375,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 65.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-568",
+      "top": 77.625,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 65.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-681",
+      "top": 78.0625,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 65.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-680",
+      "top": 77.5625,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 65.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-568",
+      "top": 77.625,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 65.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-681",
+      "top": 78.0625,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 65.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-680",
+      "top": 77.5625,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 65.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-820",
+      "top": 77.640625,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 65.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-860",
+      "top": 78.375,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 65.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-820",
+      "top": 77.640625,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 65.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-861",
+      "top": 77.5,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 73.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-860",
+      "top": 78.375,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 65.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-861",
+      "top": 77.5,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 73.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-1120",
+      "top": 88.09375,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 73.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-940",
+      "top": 78.375,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 73.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-1024",
+      "top": 87.8125,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 73.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-1120",
+      "top": 88.09375,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 73.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-940",
+      "top": 78.375,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 73.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-1024",
+      "top": 87.8125,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 73.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-1280",
+      "top": 88.15625,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 73.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-1121",
+      "top": 87.875,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 73.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-1366",
+      "top": 87.625,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 74.765625,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-1280",
+      "top": 88.15625,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 73.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-1121",
+      "top": 87.875,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 73.1875,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-1366",
+      "top": 87.625,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 74.765625,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "light-1920",
+      "top": 88.234375,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 76,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    },
+    {
+      "id": "dark-1920",
+      "top": 88.234375,
+      "sameHeading": true,
+      "fonts": [
+        "Bricolage Grotesque",
+        "Geist",
+        "Geist"
+      ],
+      "smallestTarget": 76,
+      "aligned": true,
+      "questions": 6,
+      "overlap": false,
+      "overflow": false,
+      "motion": 0
+    }
+  ],
+  "scans": [
+    {
+      "id": "light-390",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-1440",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-1440",
+      "state": "last open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-768",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-1440",
+      "state": "all closed",
+      "violations": [],
+      "incomplete": [],
+      "passes": 11
+    },
+    {
+      "id": "light-390",
+      "state": "last open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-1440",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-390",
+      "state": "all closed",
+      "violations": [],
+      "incomplete": [],
+      "passes": 11
+    },
+    {
+      "id": "light-768",
+      "state": "last open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-1440",
+      "state": "last open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-768",
+      "state": "all closed",
+      "violations": [],
+      "incomplete": [],
+      "passes": 11
+    },
+    {
+      "id": "dark-1440",
+      "state": "all closed",
+      "violations": [],
+      "incomplete": [],
+      "passes": 11
+    },
+    {
+      "id": "dark-390",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-768",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-390",
+      "state": "last open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-390",
+      "state": "all closed",
+      "violations": [],
+      "incomplete": [],
+      "passes": 11
+    },
+    {
+      "id": "dark-768",
+      "state": "last open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-768",
+      "state": "all closed",
+      "violations": [],
+      "incomplete": [],
+      "passes": 11
+    },
+    {
+      "id": "light-375",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-320",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-360",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-375",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-320",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-360",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-480",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-412",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-481",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-480",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-412",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-481",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-568",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-681",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-680",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-568",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-681",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-680",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-820",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-860",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-820",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-860",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-861",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-861",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-1120",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-940",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-1024",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-1120",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-940",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-1024",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-1280",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-1121",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-1366",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-1280",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-1121",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-1366",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "light-1920",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    },
+    {
+      "id": "dark-1920",
+      "state": "first open",
+      "violations": [],
+      "incomplete": [],
+      "passes": 14
+    }
+  ],
+  "checks": [
+    {
+      "id": "light-1440",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1440",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1440",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-390",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1440",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1440",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-390",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-390",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1440",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-390",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-768",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-390",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-768",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-768",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-768",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-390",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-768",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1440",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1440",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1440",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1440",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1440",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-768",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1440",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-390",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-390",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-390",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-390",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-390",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-768",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-768",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-768",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-390",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-768",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-768",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-768",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-375",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-375",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-375",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-320",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-375",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-320",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-360",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-360",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-320",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-375",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-375",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-360",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-320",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-320",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-360",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-360",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-320",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-360",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-375",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-375",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-375",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-320",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-360",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-375",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-320",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-375",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-360",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-320",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-375",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-360",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-320",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-320",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-360",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-360",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-320",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-360",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-480",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-480",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-412",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-480",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-481",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-412",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-480",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-481",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-412",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-480",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-481",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-412",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-412",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-481",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-480",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-412",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-481",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-481",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-480",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-412",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-480",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-412",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-480",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-481",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-412",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-480",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-481",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-412",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-480",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-481",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-412",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-480",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-481",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-412",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-481",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-481",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-568",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-681",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-568",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-681",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-568",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-680",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-681",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-568",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-680",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-681",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-568",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-680",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-681",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-568",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-680",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-681",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-680",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-680",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-681",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-568",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-568",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-681",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-680",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-568",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-681",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-680",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-681",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-568",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-680",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-681",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-568",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-680",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-681",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-568",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-680",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-680",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-820",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-820",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-860",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-820",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-820",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-860",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-860",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-820",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-860",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-820",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-860",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-860",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-820",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-820",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-860",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-820",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-861",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-820",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-860",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-861",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-860",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-820",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-861",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-860",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-820",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-861",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-860",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-861",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-860",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-861",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-861",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-861",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-861",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-861",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-861",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-861",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1120",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1120",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1120",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1120",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-940",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1120",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-940",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1120",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-940",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-940",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-940",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-940",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1024",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1024",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1024",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1024",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1024",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1120",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1024",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1120",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1120",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1120",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-940",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1120",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-940",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1120",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-940",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-940",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-940",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-940",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1024",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1024",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1024",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1024",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1024",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1024",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1280",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1280",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1280",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1280",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1280",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1280",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1121",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1121",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1121",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1121",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1366",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1121",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1366",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1121",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1366",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1366",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1366",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1366",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1280",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1280",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1280",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1280",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1280",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1280",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1121",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1121",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1121",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1366",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1121",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1366",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1121",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1366",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1121",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1366",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1366",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1366",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1920",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1920",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1920",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1920",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1920",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "light-1920",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1920",
+      "i": 1,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1920",
+      "i": 2,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1920",
+      "i": 3,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1920",
+      "i": 4,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1920",
+      "i": 5,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    },
+    {
+      "id": "dark-1920",
+      "i": 0,
+      "complete": true,
+      "linked": true,
+      "focus": true,
+      "animation": 0,
+      "minus": "1 0",
+      "visible": true
+    }
+  ],
+  "motion": [
+    {
+      "width": 1440,
+      "duration": 240,
+      "fields": [
+        "rotate",
+        "scale",
+        "grid-template-rows",
+        "opacity",
+        "translate",
+        "color"
+      ],
+      "intermediate": 57.5,
+      "expanded": 75.1875,
+      "rotation": "137.676deg",
+      "rapidReversal": true
+    },
+    {
+      "width": 390,
+      "duration": 240,
+      "fields": [
+        "rotate",
+        "scale",
+        "grid-template-rows",
+        "opacity",
+        "translate",
+        "color"
+      ],
+      "intermediate": 77.078125,
+      "expanded": 100.78125,
+      "rotation": "137.676deg",
+      "rapidReversal": true
+    },
+    {
+      "width": 768,
+      "duration": 240,
+      "fields": [
+        "rotate",
+        "scale",
+        "grid-template-rows",
+        "opacity",
+        "translate",
+        "color"
+      ],
+      "intermediate": 57.5,
+      "expanded": 75.1875,
+      "rotation": "137.676deg",
+      "rapidReversal": true
+    }
+  ],
+  "errors": [],
+  "taste": [
+    {
+      "id": "light-390",
+      "findings": []
+    },
+    {
+      "id": "light-1440",
+      "findings": []
+    },
+    {
+      "id": "light-768",
+      "findings": []
+    },
+    {
+      "id": "dark-1440",
+      "findings": []
+    },
+    {
+      "id": "dark-390",
+      "findings": []
+    },
+    {
+      "id": "dark-768",
+      "findings": []
+    }
+  ]
+}

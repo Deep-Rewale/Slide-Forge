@@ -7,7 +7,7 @@ export default {
 
   create({ apiKey, model, timeoutMs }) {
     return {
-      async complete({ system, user, signal, retry }) {
+      async complete({ system, user, signal, retry, maxOutputTokens = MAX_OUTPUT_TOKENS }) {
         checkPrompt(system, user);
         const data = await postCompletion({
           provider: 'gemini',
@@ -16,7 +16,7 @@ export default {
           body: {
             systemInstruction: { parts: [{ text: system }] },
             contents: [{ role: 'user', parts: [{ text: user }] }],
-            generationConfig: { responseMimeType: 'application/json', maxOutputTokens: MAX_OUTPUT_TOKENS },
+            generationConfig: { responseMimeType: 'application/json', maxOutputTokens: Math.min(maxOutputTokens, MAX_OUTPUT_TOKENS) },
           },
           timeoutMs,
           signal,

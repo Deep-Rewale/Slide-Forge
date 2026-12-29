@@ -26,7 +26,8 @@ import { GENERATION_WARNING_CODES } from '../src/config/constants.js';
 import * as fixtures from '../test/phase4-fixtures.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const outputDir = path.join(here, '..', 'test', 'output');
+const outputDir = process.env.SLIDEFORGE_PPTX_OUTPUT_DIR
+  ? path.resolve(process.env.SLIDEFORGE_PPTX_OUTPUT_DIR) : path.join(here, '..', 'test', 'output');
 const fixtureDir = path.join(here, '..', 'test', 'fixtures');
 
 const parser = new XMLParser({ ignoreAttributes: false, allowBooleanAttributes: true });

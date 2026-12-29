@@ -1,0 +1,254 @@
+[
+  {
+    "theme": "studio-pop",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "studio-pop-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "studio-pop-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "studio-pop-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "studio-pop-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "studio-pop-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "studio-pop-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "studio-pop-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "studio-pop-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "studio-pop-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "studio-pop-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "studio-pop-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "studio-pop-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "studio-pop-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "studio-pop-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "studio-pop-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 1492458,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": []
+  },
+  {
+    "theme": "atelier",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "atelier-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "atelier-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "atelier-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "atelier-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "atelier-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "atelier-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "atelier-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "atelier-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "atelier-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "atelier-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "atelier-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "atelier-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "atelier-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "atelier-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "atelier-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 1894853,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": []
+  },
+  {
+    "theme": "campaign-signal",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "campaign-signal-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "campaign-signal-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "campaign-signal-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "campaign-signal-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "campaign-signal-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "campaign-signal-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "campaign-signal-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "campaign-signal-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "campaign-signal-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "campaign-signal-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "campaign-signal-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "campaign-signal-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "campaign-signal-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "campaign-signal-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "campaign-signal-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 1086191,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": []
+  }
+]

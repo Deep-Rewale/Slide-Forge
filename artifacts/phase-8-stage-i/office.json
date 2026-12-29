@@ -1,0 +1,98 @@
+﻿{
+    "application":  "16.0",
+    "build":  "16.0.20326.20468",
+    "width":  960,
+    "decks":  [
+                  {
+                      "name":  "standard-dark",
+                      "count":  5,
+                      "charts":  0,
+                      "tables":  0,
+                      "pictures":  0,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  "title"
+                  },
+                  {
+                      "name":  "preferred-research",
+                      "count":  4,
+                      "charts":  0,
+                      "tables":  0,
+                      "pictures":  0,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title"
+                                        ]
+                  },
+                  {
+                      "name":  "automatic-premium",
+                      "count":  4,
+                      "charts":  0,
+                      "tables":  0,
+                      "pictures":  2,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "native-before",
+                      "count":  5,
+                      "charts":  1,
+                      "tables":  1,
+                      "pictures":  1,
+                      "connectors":  2,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart-column",
+                                            "table",
+                                            "connector",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "native-customized",
+                      "count":  5,
+                      "charts":  1,
+                      "tables":  1,
+                      "pictures":  1,
+                      "connectors":  2,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart-column",
+                                            "table",
+                                            "connector",
+                                            "image"
+                                        ]
+                  }
+              ]
+}

@@ -1,0 +1,359 @@
+{
+  "id": "05-research",
+  "title": "Shift timing and sleep — pilot results",
+  "theme": "professional",
+  "mode": "mock-planned",
+  "presentationId": "6b1143911cbe195cc604ebec",
+  "planVersion": 0,
+  "sourceFormats": [
+    "docx",
+    "csv"
+  ],
+  "planningMs": 21,
+  "exportMs": 441,
+  "planBytes": 7795,
+  "bytes": 173772,
+  "slides": 8,
+  "charts": 1,
+  "workbooks": 1,
+  "pictures": 0,
+  "notes": 8,
+  "tables": 1,
+  "duplicateObjectIds": [
+    {
+      "slideNumber": 5,
+      "ids": [
+        "6"
+      ]
+    }
+  ],
+  "warnings": [],
+  "types": [
+    "title",
+    "agenda",
+    "executive-summary",
+    "chart",
+    "table",
+    "metric",
+    "text",
+    "conclusion"
+  ],
+  "slideTitles": [
+    "Shift timing and sleep — pilot results",
+    "Agenda",
+    "Executive summary",
+    "Observed figures",
+    "Table",
+    "Observed figure 5",
+    "Early 16 7.1 94",
+    "Conclusion"
+  ],
+  "plan": {
+    "title": "Shift timing and sleep — pilot results",
+    "subtitle": "For Research methods seminar",
+    "objective": "Present the study design, descriptive results, and limits on causal inference.",
+    "audience": "Research methods seminar",
+    "estimatedSlideCount": 8,
+    "themeHints": [
+      "source-cited claims",
+      "clear structure"
+    ],
+    "slides": [
+      {
+        "slideNumber": 1,
+        "type": "title",
+        "title": "Shift timing and sleep — pilot results",
+        "subtitle": "For Research methods seminar",
+        "keyPoints": [],
+        "bodyContent": "",
+        "visualRecommendation": "Clean opening slide with the presentation title and objective.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Open the deck for Research methods seminar and state the objective: Present the study design, descriptive results, and limits on causal inference."
+      },
+      {
+        "slideNumber": 2,
+        "type": "agenda",
+        "title": "Agenda",
+        "subtitle": "",
+        "keyPoints": [
+          "This observational pilot followed 48 volunteers across early, late, and rotating work schedules over four weeks.",
+          "Participants recorded nightly sleep duration and time awake in a diary. Group assignment was not randomized.",
+          "Rotating-shift participants averaged 6.3 hours of recorded sleep; differences may reflect workload, household schedule, or reporting bias."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Numbered agenda list of the sections to come.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143901cbe195cc604ebea",
+            "fileName": "05-research-brief.docx",
+            "refKey": "docx:p0",
+            "format": "docx",
+            "label": "Paragraph 1",
+            "paragraphIndex": 0
+          },
+          {
+            "fileId": "6b1143901cbe195cc604ebea",
+            "fileName": "05-research-brief.docx",
+            "refKey": "docx:p1",
+            "format": "docx",
+            "label": "Paragraph 2",
+            "paragraphIndex": 1
+          },
+          {
+            "fileId": "6b1143901cbe195cc604ebea",
+            "fileName": "05-research-brief.docx",
+            "refKey": "docx:p2",
+            "format": "docx",
+            "label": "Paragraph 3",
+            "paragraphIndex": 2
+          }
+        ],
+        "speakerNotes": "Talk through: This observational pilot followed 48 volunteers across early, late, and rotating work schedules over four weeks.; Participants recorded nightly sleep duration and time awake in a diary. Group assignment was not randomized."
+      },
+      {
+        "slideNumber": 3,
+        "type": "executive-summary",
+        "title": "Executive summary",
+        "subtitle": "",
+        "keyPoints": [
+          "row 2: Late | 16 | 6.8 | 91",
+          "row 3: Rotating | 16 | 6.3 | 86"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Summary slide with the most important takeaways.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143901cbe195cc604ebeb",
+            "fileName": "05-research-figures.csv",
+            "refKey": "csv:r1",
+            "format": "csv",
+            "label": "Row 1",
+            "row": 1
+          }
+        ],
+        "speakerNotes": "Talk through: row 2: Late | 16 | 6.8 | 91; row 3: Rotating | 16 | 6.3 | 86"
+      },
+      {
+        "slideNumber": 4,
+        "type": "chart",
+        "title": "Observed figures",
+        "subtitle": "",
+        "keyPoints": [
+          "This observational pilot followed 48 volunteers across early, late, and rotating work schedules over four weeks.",
+          "Participants recorded nightly sleep duration and time awake in a diary. Group assignment was not randomized.",
+          "Rotating-shift participants averaged 6.3 hours of recorded sleep; differences may reflect workload, household schedule, or reporting bias."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Chart slide (bar) driven by the cited figures.",
+        "chartRecommendation": {
+          "chartType": "bar",
+          "description": "Compare the numeric values recorded in the source material."
+        },
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143901cbe195cc604ebea",
+            "fileName": "05-research-brief.docx",
+            "refKey": "docx:p0",
+            "format": "docx",
+            "label": "Paragraph 1",
+            "paragraphIndex": 0
+          },
+          {
+            "fileId": "6b1143901cbe195cc604ebea",
+            "fileName": "05-research-brief.docx",
+            "refKey": "docx:p1",
+            "format": "docx",
+            "label": "Paragraph 2",
+            "paragraphIndex": 1
+          },
+          {
+            "fileId": "6b1143901cbe195cc604ebea",
+            "fileName": "05-research-brief.docx",
+            "refKey": "docx:p2",
+            "format": "docx",
+            "label": "Paragraph 3",
+            "paragraphIndex": 2
+          }
+        ],
+        "speakerNotes": "Talk through: This observational pilot followed 48 volunteers across early, late, and rotating work schedules over four weeks.; Participants recorded nightly sleep duration and time awake in a diary. Group assignment was not randomized."
+      },
+      {
+        "slideNumber": 5,
+        "type": "table",
+        "title": "Table",
+        "subtitle": "",
+        "keyPoints": [
+          "Early 16 7.1 94",
+          "Late 16 6.8 91",
+          "Rotating 16 6.3 86"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Table slide rendering the cited tabular data.",
+        "chartRecommendation": null,
+        "tableRecommendation": {
+          "description": "Tabular data extracted from the source document.",
+          "columns": []
+        },
+        "sourceReferences": [
+          {
+            "fileId": "6b1143901cbe195cc604ebeb",
+            "fileName": "05-research-figures.csv",
+            "refKey": "csv:r2",
+            "format": "csv",
+            "label": "Row 2",
+            "row": 2
+          },
+          {
+            "fileId": "6b1143901cbe195cc604ebeb",
+            "fileName": "05-research-figures.csv",
+            "refKey": "csv:r3",
+            "format": "csv",
+            "label": "Row 3",
+            "row": 3
+          },
+          {
+            "fileId": "6b1143901cbe195cc604ebeb",
+            "fileName": "05-research-figures.csv",
+            "refKey": "csv:r4",
+            "format": "csv",
+            "label": "Row 4",
+            "row": 4
+          },
+          {
+            "fileId": "6b1143901cbe195cc604ebeb",
+            "fileName": "05-research-figures.csv",
+            "refKey": "csv:r1",
+            "format": "csv",
+            "label": "Row 1",
+            "row": 1
+          }
+        ],
+        "speakerNotes": "Talk through: Early 16 7.1 94; Late 16 6.8 91"
+      },
+      {
+        "slideNumber": 6,
+        "type": "metric",
+        "title": "Observed figure 5",
+        "subtitle": "",
+        "keyPoints": [
+          "This observational pilot followed 48 volunteers across early, late, and rotating work schedules over four weeks.",
+          "Participants recorded nightly sleep duration and time awake in a diary. Group assignment was not randomized.",
+          "Rotating-shift participants averaged 6.3 hours of recorded sleep; differences may reflect workload, household schedule, or reporting bias."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Large-number metric slide with the cited value.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143901cbe195cc604ebea",
+            "fileName": "05-research-brief.docx",
+            "refKey": "docx:p0",
+            "format": "docx",
+            "label": "Paragraph 1",
+            "paragraphIndex": 0
+          },
+          {
+            "fileId": "6b1143901cbe195cc604ebea",
+            "fileName": "05-research-brief.docx",
+            "refKey": "docx:p1",
+            "format": "docx",
+            "label": "Paragraph 2",
+            "paragraphIndex": 1
+          },
+          {
+            "fileId": "6b1143901cbe195cc604ebea",
+            "fileName": "05-research-brief.docx",
+            "refKey": "docx:p2",
+            "format": "docx",
+            "label": "Paragraph 3",
+            "paragraphIndex": 2
+          },
+          {
+            "fileId": "6b1143901cbe195cc604ebeb",
+            "fileName": "05-research-figures.csv",
+            "refKey": "csv:r4",
+            "format": "csv",
+            "label": "Row 4",
+            "row": 4
+          }
+        ],
+        "speakerNotes": "Talk through: This observational pilot followed 48 volunteers across early, late, and rotating work schedules over four weeks.; Participants recorded nightly sleep duration and time awake in a diary. Group assignment was not randomized."
+      },
+      {
+        "slideNumber": 7,
+        "type": "text",
+        "title": "Early 16 7.1 94",
+        "subtitle": "",
+        "keyPoints": [
+          "Early 16 7.1 94",
+          "Late 16 6.8 91",
+          "Rotating 16 6.3 86"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Content slide with cited bullet points.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143901cbe195cc604ebeb",
+            "fileName": "05-research-figures.csv",
+            "refKey": "csv:r2",
+            "format": "csv",
+            "label": "Row 2",
+            "row": 2
+          },
+          {
+            "fileId": "6b1143901cbe195cc604ebeb",
+            "fileName": "05-research-figures.csv",
+            "refKey": "csv:r3",
+            "format": "csv",
+            "label": "Row 3",
+            "row": 3
+          },
+          {
+            "fileId": "6b1143901cbe195cc604ebeb",
+            "fileName": "05-research-figures.csv",
+            "refKey": "csv:r4",
+            "format": "csv",
+            "label": "Row 4",
+            "row": 4
+          }
+        ],
+        "speakerNotes": "Talk through: Early 16 7.1 94; Late 16 6.8 91"
+      },
+      {
+        "slideNumber": 8,
+        "type": "conclusion",
+        "title": "Conclusion",
+        "subtitle": "",
+        "keyPoints": [
+          "row 2: Late | 16 | 6.8 | 91",
+          "row 3: Rotating | 16 | 6.3 | 86"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Closing slide restating the conclusion and next steps.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143901cbe195cc604ebeb",
+            "fileName": "05-research-figures.csv",
+            "refKey": "csv:r1",
+            "format": "csv",
+            "label": "Row 1",
+            "row": 1
+          }
+        ],
+        "speakerNotes": "Wrap up with the conclusion and open the floor for questions."
+      }
+    ]
+  }
+}

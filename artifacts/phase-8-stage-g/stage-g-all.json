@@ -1,0 +1,785 @@
+[
+  {
+    "theme": "product-catalogue",
+    "slides": [
+      {
+        "type": "image",
+        "layout": "e-venture-product",
+        "diagnostics": [],
+        "requested": "e-venture-product",
+        "family": "product",
+        "native": [
+          {
+            "name": "sf:eb20a9d8-3b8b-4e0d-b889-658659389a7d/hero",
+            "kind": "image",
+            "asset": "6b1fa20611f48f14b2224a3c/bfb4e5c302b7d5416075eb15c91ca83e/1",
+            "box": {
+              "x": 1.3361333333333334,
+              "y": 2.05,
+              "w": 1.813333333333333,
+              "h": 2.38
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 1.813333333333333,
+              "h": 2.38
+            },
+            "alt": "Brass workbench lamp.",
+            "ref": {
+              "fileId": "6b1fa20611f48f14b2224a3c",
+              "id": "bfb4e5c302b7d5416075eb15c91ca83e",
+              "revision": 1
+            },
+            "checksum": "35c9a11e0a54e6207637f39e09c34b24a661dca7a694a98a198c7b6e2164e4e6"
+          },
+          {
+            "name": "sf:eb20a9d8-3b8b-4e0d-b889-658659389a7d/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Item",
+                "Configuration"
+              ],
+              [
+                "Series",
+                "Workbench"
+              ],
+              [
+                "Finish",
+                "Brass"
+              ],
+              [
+                "Status",
+                "Prototype"
+              ]
+            ]
+          }
+        ],
+        "title": "Workbench Series / 01",
+        "themePin": {
+          "id": "venture",
+          "version": 2
+        },
+        "previewWaitMs": 181,
+        "credits": [
+          {
+            "name": "sf:eb20a9d8-3b8b-4e0d-b889-658659389a7d/credit",
+            "text": "Prototype lamp · lamp-prototype.png"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "layout": "e-atelier-portrait",
+        "diagnostics": [],
+        "requested": "e-atelier-portrait",
+        "family": "portrait",
+        "native": [
+          {
+            "name": "sf:bd9139ea-f0f5-4dda-8b2e-72bc94756d72/hero",
+            "kind": "image",
+            "asset": "6b1fa20611f48f14b2224a3c/bfb4e5c302b7d5416075eb15c91ca83e/1",
+            "box": {
+              "x": 0.9486,
+              "y": 0.58,
+              "w": 2.586,
+              "h": 4.06
+            },
+            "crop": {
+              "x": 0.507333333333333,
+              "y": 0,
+              "w": 3.093333333333333,
+              "h": 4.06
+            },
+            "alt": "Brass lamp.",
+            "ref": {
+              "fileId": "6b1fa20611f48f14b2224a3c",
+              "id": "bfb4e5c302b7d5416075eb15c91ca83e",
+              "revision": 1
+            },
+            "checksum": "35c9a11e0a54e6207637f39e09c34b24a661dca7a694a98a198c7b6e2164e4e6"
+          }
+        ],
+        "title": "A study in brass",
+        "themePin": {
+          "id": "atelier",
+          "version": 2
+        },
+        "previewWaitMs": 137,
+        "credits": [
+          {
+            "name": "sf:bd9139ea-f0f5-4dda-8b2e-72bc94756d72/credit",
+            "text": "Portrait plate · lamp-prototype.png"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "layout": "g-studio-pop-diptych",
+        "diagnostics": [],
+        "requested": "g-studio-pop-diptych",
+        "family": "picture-diptych",
+        "native": [
+          {
+            "name": "sf:5ec6f91a-8877-46cc-85b7-7e9981450138/hero",
+            "kind": "image",
+            "asset": "6b1fa20611f48f14b2224a3e/c7784e7bd595924189dd74ade04c7a5e/1",
+            "box": {
+              "x": 1.0425687499999996,
+              "y": 1.97,
+              "w": 3.2140625,
+              "h": 2.42
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 3.2140625,
+              "h": 2.42
+            },
+            "alt": "Transparent enclosure artwork.",
+            "ref": {
+              "fileId": "6b1fa20611f48f14b2224a3e",
+              "id": "c7784e7bd595924189dd74ade04c7a5e",
+              "revision": 1
+            },
+            "checksum": "dafb496d55fc2e522e7a8cd990cec47986a54a54e2113b85631fe70a7c399f09"
+          },
+          {
+            "name": "sf:5ec6f91a-8877-46cc-85b7-7e9981450138/hero-secondary",
+            "kind": "image",
+            "asset": "6b1fa20611f48f14b2224a40/825d9df089a35217799aa20892dae70b/1",
+            "box": {
+              "x": 5.743368749999999,
+              "y": 1.97,
+              "w": 3.2140625,
+              "h": 2.42
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 3.2140625,
+              "h": 2.42
+            },
+            "alt": "Enclosure drawing with transparent edges.",
+            "ref": {
+              "fileId": "6b1fa20611f48f14b2224a40",
+              "id": "825d9df089a35217799aa20892dae70b",
+              "revision": 1
+            },
+            "checksum": "c67e4cf0ae95ea2d6ba228b3b0bffc2bd1585ac642c9e708bde698d302343d39"
+          }
+        ],
+        "title": "Two enclosure studies",
+        "themePin": {
+          "id": "studio-pop",
+          "version": 2
+        },
+        "previewWaitMs": 141,
+        "credits": [
+          {
+            "name": "sf:5ec6f91a-8877-46cc-85b7-7e9981450138/credit",
+            "text": "Original enclosure · enclosure-study.webp"
+          },
+          {
+            "name": "sf:5ec6f91a-8877-46cc-85b7-7e9981450138/credit-secondary",
+            "text": "Document specimen · specimen-record.docx · paragraph 4"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "layout": "g-campaign-signal-diptych",
+        "diagnostics": [],
+        "requested": "g-campaign-signal-diptych",
+        "family": "picture-diptych",
+        "native": [
+          {
+            "name": "sf:fed90b52-89b8-4f64-91a5-4e57b442c3bb/hero",
+            "kind": "image",
+            "asset": "6b1fa20611f48f14b2224a3c/bfb4e5c302b7d5416075eb15c91ca83e/1",
+            "box": {
+              "x": 1.7536952380952382,
+              "y": 1.97,
+              "w": 1.8438095238095236,
+              "h": 2.42
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 1.8438095238095236,
+              "h": 2.42
+            },
+            "alt": "Brass lamp.",
+            "ref": {
+              "fileId": "6b1fa20611f48f14b2224a3c",
+              "id": "bfb4e5c302b7d5416075eb15c91ca83e",
+              "revision": 1
+            },
+            "checksum": "35c9a11e0a54e6207637f39e09c34b24a661dca7a694a98a198c7b6e2164e4e6"
+          },
+          {
+            "name": "sf:fed90b52-89b8-4f64-91a5-4e57b442c3bb/hero-secondary",
+            "kind": "image",
+            "asset": "6b1fa20611f48f14b2224a3e/c7784e7bd595924189dd74ade04c7a5e/1",
+            "box": {
+              "x": 5.71736875,
+              "y": 1.97,
+              "w": 3.2140625,
+              "h": 2.42
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 3.2140625,
+              "h": 2.42
+            },
+            "alt": "Enclosure artwork.",
+            "ref": {
+              "fileId": "6b1fa20611f48f14b2224a3e",
+              "id": "c7784e7bd595924189dd74ade04c7a5e",
+              "revision": 1
+            },
+            "checksum": "dafb496d55fc2e522e7a8cd990cec47986a54a54e2113b85631fe70a7c399f09"
+          }
+        ],
+        "title": "Campaign creative options",
+        "themePin": {
+          "id": "campaign-signal",
+          "version": 2
+        },
+        "previewWaitMs": 144,
+        "credits": [
+          {
+            "name": "sf:fed90b52-89b8-4f64-91a5-4e57b442c3bb/credit",
+            "text": "Option A · lamp-prototype.png"
+          },
+          {
+            "name": "sf:fed90b52-89b8-4f64-91a5-4e57b442c3bb/credit-secondary",
+            "text": "Option B · enclosure-study.webp"
+          }
+        ]
+      }
+    ],
+    "bytes": 177319,
+    "charts": 0,
+    "workbooks": 0,
+    "warnings": [],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "venture",
+      "version": 2
+    }
+  },
+  {
+    "theme": "document-figures-and-technical",
+    "slides": [
+      {
+        "type": "image",
+        "layout": "e-research-folio-figure",
+        "diagnostics": [
+          {
+            "code": "CROP_FALLBACK",
+            "message": "Crop was replaced with whole-image fit to preserve the source figure or evidence.",
+            "slot": "hero"
+          }
+        ],
+        "requested": "e-research-folio-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:886fc641-7b4b-4288-90f7-d7a85743d620/hero",
+            "kind": "image",
+            "asset": "6b1fa20611f48f14b2224a3f/047680e968945ae7b756260ba61bd9c9/1",
+            "box": {
+              "x": 0.55,
+              "y": 0.8338789473684212,
+              "w": 5.607,
+              "h": 3.482242105263158
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 5.607,
+              "h": 3.482242105263158
+            },
+            "alt": "Station line figure with axes.",
+            "ref": {
+              "fileId": "6b1fa20611f48f14b2224a3f",
+              "id": "047680e968945ae7b756260ba61bd9c9",
+              "revision": 1
+            },
+            "checksum": "a50748602788b4988db35e03416cba3fa050738575c79c7c58b3c81277697301"
+          }
+        ],
+        "title": "Stations in the field",
+        "themePin": {
+          "id": "research-folio",
+          "version": 2
+        },
+        "previewWaitMs": 63,
+        "credits": [
+          {
+            "name": "sf:886fc641-7b4b-4288-90f7-d7a85743d620/credit",
+            "text": "Full source figure · field-survey.pdf · page 2"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "layout": "g-boardroom-exhibit",
+        "diagnostics": [],
+        "requested": "g-boardroom-exhibit",
+        "family": "picture-exhibit",
+        "native": [
+          {
+            "name": "sf:8ec3c0e9-3906-4ca9-9661-b0c1d788f686/hero",
+            "kind": "image",
+            "asset": "6b1fa20611f48f14b2224a40/146f81082239cd1a6e95cf67b1ef2fb9/1",
+            "box": {
+              "x": 6.837881904761905,
+              "y": 2.05,
+              "w": 1.7904761904761906,
+              "h": 2.35
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 1.7904761904761906,
+              "h": 2.35
+            },
+            "alt": "Brass lamp on a blue board.",
+            "ref": {
+              "fileId": "6b1fa20611f48f14b2224a40",
+              "id": "146f81082239cd1a6e95cf67b1ef2fb9",
+              "revision": 1
+            },
+            "checksum": "35c9a11e0a54e6207637f39e09c34b24a661dca7a694a98a198c7b6e2164e4e6"
+          }
+        ],
+        "title": "Prototype inspection",
+        "themePin": {
+          "id": "boardroom",
+          "version": 2
+        },
+        "previewWaitMs": 117,
+        "credits": [
+          {
+            "name": "sf:8ec3c0e9-3906-4ca9-9661-b0c1d788f686/credit",
+            "text": "Figure 1. Prototype lamp on the workbench. · specimen-record.docx · paragraph 2"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "layout": "g-obsidian-systems-diptych",
+        "diagnostics": [],
+        "requested": "g-obsidian-systems-diptych",
+        "family": "picture-diptych",
+        "native": [
+          {
+            "name": "sf:90490c85-ae19-41a6-a55e-d78a8283c84c/hero",
+            "kind": "image",
+            "asset": "6b1fa20611f48f14b2224a41/20adbd223e179a89dfb441c835b703dd/1",
+            "box": {
+              "x": 0.7026470588235296,
+              "y": 1.97,
+              "w": 3.914705882352941,
+              "h": 2.42
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 3.914705882352941,
+              "h": 2.42
+            },
+            "alt": "Control panel and trend line.",
+            "ref": {
+              "fileId": "6b1fa20611f48f14b2224a41",
+              "id": "20adbd223e179a89dfb441c835b703dd",
+              "revision": 1
+            },
+            "checksum": "23b3cd81b5f3bf199eab2a427c9f4eb8b051d2f784c0748391480f5b857b0cb9"
+          },
+          {
+            "name": "sf:90490c85-ae19-41a6-a55e-d78a8283c84c/hero-secondary",
+            "kind": "image",
+            "asset": "6b1fa20611f48f14b2224a41/ea6f8a9cae3e70bfdc2b576fe7867890/1",
+            "box": {
+              "x": 5.7329687499999995,
+              "y": 1.97,
+              "w": 3.2140625,
+              "h": 2.42
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 3.2140625,
+              "h": 2.42
+            },
+            "alt": "Green enclosure detail.",
+            "ref": {
+              "fileId": "6b1fa20611f48f14b2224a41",
+              "id": "ea6f8a9cae3e70bfdc2b576fe7867890",
+              "revision": 1
+            },
+            "checksum": "c67e4cf0ae95ea2d6ba228b3b0bffc2bd1585ac642c9e708bde698d302343d39"
+          }
+        ],
+        "title": "Control panel before and after",
+        "themePin": {
+          "id": "obsidian-systems",
+          "version": 2
+        },
+        "previewWaitMs": 128,
+        "credits": [
+          {
+            "name": "sf:90490c85-ae19-41a6-a55e-d78a8283c84c/credit",
+            "text": "Before: dashboard · bench-trials.pptx · slide 1"
+          },
+          {
+            "name": "sf:90490c85-ae19-41a6-a55e-d78a8283c84c/credit-secondary",
+            "text": "After: enclosure detail · bench-trials.pptx · slide 2"
+          }
+        ]
+      },
+      {
+        "type": "chart",
+        "layout": "g-data-intelligence-exhibit",
+        "diagnostics": [],
+        "requested": "g-data-intelligence-exhibit",
+        "family": "picture-exhibit",
+        "native": [
+          {
+            "name": "sf:e7896a93-8133-4617-b247-28186f4e27e7/hero",
+            "kind": "image",
+            "asset": "6b1fa20611f48f14b2224a42/666fb82b738603c2e6e31bcb9a4f3bb8/1",
+            "box": {
+              "x": 6.12096,
+              "y": 2.1743876363636363,
+              "w": 3.39904,
+              "h": 2.101224727272727
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 3.39904,
+              "h": 2.101224727272727
+            },
+            "alt": "Control panel and trend line.",
+            "ref": {
+              "fileId": "6b1fa20611f48f14b2224a42",
+              "id": "666fb82b738603c2e6e31bcb9a4f3bb8",
+              "revision": 1
+            },
+            "checksum": "23b3cd81b5f3bf199eab2a427c9f4eb8b051d2f784c0748391480f5b857b0cb9"
+          },
+          {
+            "name": "sf:e7896a93-8133-4617-b247-28186f4e27e7/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Samples",
+                "values": [
+                  12,
+                  20,
+                  16
+                ]
+              }
+            ],
+            "categories": [
+              "Bench",
+              "Field",
+              "Quay"
+            ],
+            "chartType": "column"
+          }
+        ],
+        "citation": "Source: calibration.xlsx · Calibration",
+        "title": "Calibration samples",
+        "themePin": {
+          "id": "data-intelligence",
+          "version": 3
+        },
+        "previewWaitMs": 126,
+        "credits": [
+          {
+            "name": "sf:e7896a93-8133-4617-b247-28186f4e27e7/credit",
+            "text": "Workbook figure · calibration.xlsx · Calibration"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "layout": "g-swiss-grid-diptych",
+        "diagnostics": [],
+        "requested": "g-swiss-grid-diptych",
+        "family": "picture-diptych",
+        "native": [
+          {
+            "name": "sf:1fd9c63a-1477-4f19-aa4f-788375231ede/hero",
+            "kind": "image",
+            "asset": "6b1fa20611f48f14b2224a3f/5896168050a9aea5ba3017f2f287ff65/1",
+            "box": {
+              "x": 0.48,
+              "y": 2.23984,
+              "w": 4.339199999999999,
+              "h": 1.8803199999999995
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 4.339199999999999,
+              "h": 1.8803199999999995
+            },
+            "alt": "Fictional quay at dusk.",
+            "ref": {
+              "fileId": "6b1fa20611f48f14b2224a3f",
+              "id": "5896168050a9aea5ba3017f2f287ff65",
+              "revision": 1
+            },
+            "checksum": "a8f9eab56468d34879ac2b0c660cd6680aa156b9b0ab0dd7020736b0902f8fe3"
+          },
+          {
+            "name": "sf:1fd9c63a-1477-4f19-aa4f-788375231ede/hero-secondary",
+            "kind": "image",
+            "asset": "6b1fa20611f48f14b2224a3f/047680e968945ae7b756260ba61bd9c9/1",
+            "box": {
+              "x": 5.402094915254237,
+              "y": 1.97,
+              "w": 3.8966101694915256,
+              "h": 2.42
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 3.8966101694915256,
+              "h": 2.42
+            },
+            "alt": "Station line figure with axes.",
+            "ref": {
+              "fileId": "6b1fa20611f48f14b2224a3f",
+              "id": "047680e968945ae7b756260ba61bd9c9",
+              "revision": 1
+            },
+            "checksum": "a50748602788b4988db35e03416cba3fa050738575c79c7c58b3c81277697301"
+          }
+        ],
+        "title": "Two field records",
+        "themePin": {
+          "id": "swiss-grid",
+          "version": 2
+        },
+        "previewWaitMs": 140,
+        "credits": [
+          {
+            "name": "sf:1fd9c63a-1477-4f19-aa4f-788375231ede/credit",
+            "text": "Survey page 1 · field-survey.pdf · page 1"
+          },
+          {
+            "name": "sf:1fd9c63a-1477-4f19-aa4f-788375231ede/credit-secondary",
+            "text": "Survey page 2 · field-survey.pdf · page 2"
+          }
+        ]
+      }
+    ],
+    "bytes": 329399,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [
+      {
+        "code": "CROP_FALLBACK",
+        "slideNumber": 1,
+        "message": "Crop was replaced with whole-image fit to preserve the source figure or evidence."
+      }
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "research-folio",
+      "version": 2
+    }
+  },
+  {
+    "theme": "editorial-and-cinematic",
+    "slides": [
+      {
+        "type": "image",
+        "layout": "e-cinematic-reveal",
+        "diagnostics": [],
+        "requested": "e-cinematic-reveal",
+        "family": "reveal",
+        "native": [
+          {
+            "name": "sf:683cc407-3bf7-436b-bbe7-db72c6e5b3a4/hero",
+            "kind": "image",
+            "asset": "6b1fa20611f48f14b2224a3d/e9777039d7c4cea14d4e2016a8dba449/1",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 10,
+              "h": 5.625
+            },
+            "crop": {
+              "x": 2.9807692307692317,
+              "y": 0,
+              "w": 12.980769230769232,
+              "h": 5.625
+            },
+            "alt": "Fictional North Quay at dusk.",
+            "ref": {
+              "fileId": "6b1fa20611f48f14b2224a3d",
+              "id": "e9777039d7c4cea14d4e2016a8dba449",
+              "revision": 1
+            },
+            "checksum": "be7b317145481c4421c374024da48ecfc4aeba501b90f49e0d1210ed266fbfc1"
+          }
+        ],
+        "title": "North Quay",
+        "themePin": {
+          "id": "cinematic",
+          "version": 3
+        },
+        "previewWaitMs": 46,
+        "credits": [
+          {
+            "name": "sf:683cc407-3bf7-436b-bbe7-db72c6e5b3a4/credit",
+            "text": "Quay at dusk · quay-panorama.jpg"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "layout": "e-dispatch-figure",
+        "diagnostics": [],
+        "requested": "e-dispatch-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:8bbf0e07-834b-46ab-9579-32588825a9f0/hero",
+            "kind": "image",
+            "asset": "6b1fa20611f48f14b2224a3d/e9777039d7c4cea14d4e2016a8dba449/1",
+            "box": {
+              "x": 0.55,
+              "y": 1.3215833333333336,
+              "w": 5.785,
+              "h": 2.5068333333333332
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 5.785,
+              "h": 2.5068333333333332
+            },
+            "alt": "Fictional North Quay at dusk.",
+            "ref": {
+              "fileId": "6b1fa20611f48f14b2224a3d",
+              "id": "e9777039d7c4cea14d4e2016a8dba449",
+              "revision": 1
+            },
+            "checksum": "be7b317145481c4421c374024da48ecfc4aeba501b90f49e0d1210ed266fbfc1"
+          }
+        ],
+        "title": "A wider view of North Quay",
+        "themePin": {
+          "id": "dispatch",
+          "version": 2
+        },
+        "previewWaitMs": 107,
+        "credits": [
+          {
+            "name": "sf:8bbf0e07-834b-46ab-9579-32588825a9f0/credit",
+            "text": "The full frame · quay-panorama.jpg"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "layout": "e-dispatch-figure",
+        "diagnostics": [],
+        "requested": "e-dispatch-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:1230d601-7e92-4e21-a98b-88899a991ad8/hero",
+            "kind": "image",
+            "asset": "6b1fa20611f48f14b2224a3d/e9777039d7c4cea14d4e2016a8dba449/1",
+            "box": {
+              "x": 0.55,
+              "y": 0.56,
+              "w": 5.785,
+              "h": 4.03
+            },
+            "crop": {
+              "x": 3.515000000000001,
+              "y": 0,
+              "w": 9.3,
+              "h": 4.03
+            },
+            "alt": "Right-hand view of the quay.",
+            "ref": {
+              "fileId": "6b1fa20611f48f14b2224a3d",
+              "id": "e9777039d7c4cea14d4e2016a8dba449",
+              "revision": 1
+            },
+            "checksum": "be7b317145481c4421c374024da48ecfc4aeba501b90f49e0d1210ed266fbfc1"
+          }
+        ],
+        "title": "Reframing the shoreline",
+        "themePin": {
+          "id": "dispatch",
+          "version": 2
+        },
+        "previewWaitMs": 84,
+        "credits": [
+          {
+            "name": "sf:1230d601-7e92-4e21-a98b-88899a991ad8/credit",
+            "text": "Right-weighted crop · quay-panorama.jpg"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "layout": "e-swiss-grid-reading",
+        "diagnostics": [
+          {
+            "code": "COMPOSITION_FALLBACK",
+            "message": "Showing Wide reading and reflow because Figure and reading rail cannot show the saved content in its protected regions."
+          },
+          {
+            "code": "MISSING_ASSET",
+            "message": "This composition requires one approved picture."
+          }
+        ],
+        "requested": "e-swiss-grid-figure",
+        "family": "reading",
+        "native": [],
+        "title": "An intentionally empty frame",
+        "themePin": {
+          "id": "swiss-grid",
+          "version": 2
+        },
+        "credits": []
+      }
+    ],
+    "bytes": 111231,
+    "charts": 0,
+    "workbooks": 0,
+    "warnings": [
+      {
+        "code": "COMPOSITION_FALLBACK",
+        "slideNumber": 4,
+        "message": "Showing Wide reading and reflow because Figure and reading rail cannot show the saved content in its protected regions."
+      },
+      {
+        "code": "MISSING_ASSET",
+        "slideNumber": 4,
+        "message": "This composition requires one approved picture."
+      }
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "cinematic",
+      "version": 3
+    }
+  }
+]

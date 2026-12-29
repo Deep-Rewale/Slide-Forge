@@ -1,0 +1,40 @@
+﻿{
+    "application":  "16.0",
+    "build":  "16.0.20326.20318",
+    "decks":  [
+                  {
+                      "name":  "studio-pop",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  3,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true
+                  },
+                  {
+                      "name":  "atelier",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  4,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true
+                  },
+                  {
+                      "name":  "campaign-signal",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  2,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true
+                  }
+              ],
+    "editsReopened":  false
+}

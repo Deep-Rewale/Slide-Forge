@@ -2,7 +2,7 @@ export default function Card({ as: Tag = 'div', className = '', interactive = fa
   return (
     <Tag
       className={[
-        'rounded-xl border border-ink-100 bg-white',
+        'rounded-md border border-ink-100 bg-panel',
         interactive
           ? 'transition-all duration-200 hover:border-ink-200 hover:shadow-[0_4px_16px_-8px_rgba(10,13,18,0.25)]'
           : '',

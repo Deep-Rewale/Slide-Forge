@@ -29,6 +29,23 @@ export const authRateLimiter = rateLimit({
   handler: buildHandler('RATE_LIMITED', 'Too many attempts. Please wait a few minutes and try again.'),
 });
 
+export const googleAuthRateLimiter = rateLimit({
+  windowMs: env.security.rateLimits.windowMs,
+  limit: env.security.rateLimits.authMax,
+  standardHeaders: true,
+  legacyHeaders: false,
+  handler: buildHandler('RATE_LIMITED', 'Too many Google sign-in attempts. Please try again in a few minutes.'),
+});
+
+export const googleLinkConfirmRateLimiter = rateLimit({
+  windowMs: env.security.rateLimits.windowMs,
+  limit: 5,
+  keyGenerator: (req) => req.user.id,
+  standardHeaders: true,
+  legacyHeaders: false,
+  handler: buildHandler('RATE_LIMITED', 'Too many Google linking confirmations. Please try again in a few minutes.'),
+});
+
 /**
  * Ceiling for AI planning requests — every accepted request spends provider
  * tokens, so this is the cost-control gate (on top of the per-request file,
@@ -41,6 +58,47 @@ export const planningRateLimiter = rateLimit({
   standardHeaders: true,
   legacyHeaders: false,
   handler: buildHandler('RATE_LIMITED', 'Too many planning requests. Please wait a few minutes and try again.'),
+});
+
+export const critiqueRateLimiter = rateLimit({
+  windowMs: env.security.rateLimits.windowMs,
+  limit: Math.min(8, env.security.rateLimits.planningMax),
+  keyGenerator: (req) => req.user.id,
+  standardHeaders: true,
+  legacyHeaders: false,
+  handler: buildHandler('RATE_LIMITED', 'Too many AI review requests. Please wait before trying again.'),
+});
+
+export const refinementRateLimiter = rateLimit({
+  windowMs: env.security.rateLimits.windowMs,
+  limit: 6,
+  keyGenerator: (req) => req.user.id,
+  standardHeaders: true,
+  legacyHeaders: false,
+  handler: buildHandler('RATE_LIMITED', 'Too many AI refinement requests. Please wait before trying again.'),
+});
+
+export const versionRateLimiter = rateLimit({
+  windowMs: env.security.rateLimits.windowMs,
+  limit: 30,
+  keyGenerator: (req) => req.user.id,
+  standardHeaders: true,
+  legacyHeaders: false,
+  handler: buildHandler('RATE_LIMITED', 'Too many version changes. Try again shortly.'),
+});
+
+export const designRateLimiter = rateLimit({
+  windowMs: 10 * 60_000, limit: 8, standardHeaders: 'draft-7', legacyHeaders: false,
+  skip: (req) => Boolean(req.body.manual),
+  keyGenerator: (req) => String(req.user.id),
+  handler: buildHandler('RATE_LIMITED', 'Too many design recommendation requests. Please wait before trying again.'),
+});
+
+export const manualDesignRateLimiter = rateLimit({
+  windowMs: 10 * 60_000, limit: 90, standardHeaders: 'draft-7', legacyHeaders: false,
+  skip: (req) => req.method === 'POST' && !req.body.manual,
+  keyGenerator: (req) => String(req.user.id),
+  handler: buildHandler('RATE_LIMITED', 'Too many design previews. Please wait before trying again.'),
 });
 
 /**

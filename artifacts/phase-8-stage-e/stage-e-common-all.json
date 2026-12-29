@@ -1,0 +1,2719 @@
+[
+  {
+    "theme": "boardroom",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "e-boardroom-statement",
+        "diagnostics": [],
+        "requested": "e-boardroom-statement",
+        "family": "statement",
+        "native": []
+      },
+      {
+        "type": "agenda",
+        "layout": "e-boardroom-columns",
+        "diagnostics": [],
+        "requested": "e-boardroom-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "e-boardroom-statement",
+        "diagnostics": [],
+        "requested": "e-boardroom-statement",
+        "family": "statement",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-boardroom-rail",
+        "diagnostics": [],
+        "requested": "e-boardroom-rail",
+        "family": "rail",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-boardroom-article",
+        "diagnostics": [],
+        "requested": "e-boardroom-article",
+        "family": "article",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-boardroom-pair",
+        "diagnostics": [],
+        "requested": "e-boardroom-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-boardroom-measure",
+        "diagnostics": [],
+        "requested": "e-boardroom-measure",
+        "family": "measure",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-boardroom-plot",
+        "diagnostics": [],
+        "requested": "e-boardroom-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:799414a7-0ed9-4d06-bdab-510c2c2288f5/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Repair rate",
+                "values": [
+                  38,
+                  45,
+                  54,
+                  62
+                ]
+              }
+            ],
+            "categories": [
+              "W1",
+              "W2",
+              "W3",
+              "W4"
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-boardroom-matrix",
+        "diagnostics": [],
+        "requested": "e-boardroom-matrix",
+        "family": "matrix",
+        "native": [
+          {
+            "name": "sf:94ad7dc4-c113-4709-bcf7-1e9e291dcafb/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-boardroom-rail",
+        "diagnostics": [],
+        "requested": "e-boardroom-rail",
+        "family": "rail",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-boardroom-columns",
+        "diagnostics": [],
+        "requested": "e-boardroom-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-boardroom-reading",
+        "diagnostics": [],
+        "requested": "e-boardroom-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-boardroom-figure",
+        "diagnostics": [],
+        "requested": "e-boardroom-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:d4f9feea-e7f9-4a8a-af37-506c60efe03a/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "e-boardroom-register",
+        "diagnostics": [],
+        "requested": "e-boardroom-register",
+        "family": "register",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-boardroom-ledger",
+        "diagnostics": [],
+        "requested": "e-boardroom-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:989f024f-7fd0-48d2-ac9d-3f25837ba020/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      }
+    ],
+    "bytes": 690064,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      38,
+      45,
+      54,
+      62
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "boardroom",
+      "version": 2
+    }
+  },
+  {
+    "theme": "swiss-grid",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "e-swiss-grid-statement",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-statement",
+        "family": "statement",
+        "native": []
+      },
+      {
+        "type": "agenda",
+        "layout": "e-swiss-grid-sequence",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "e-swiss-grid-statement",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-statement",
+        "family": "statement",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-swiss-grid-rail",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-rail",
+        "family": "rail",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-swiss-grid-article",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-article",
+        "family": "article",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-swiss-grid-pair",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-swiss-grid-reading",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-reading",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-swiss-grid-plot",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:9722daa7-cfab-4682-aad7-d3f35b1f8fd9/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Repair rate",
+                "values": [
+                  38,
+                  45,
+                  54,
+                  62
+                ]
+              }
+            ],
+            "categories": [
+              "W1",
+              "W2",
+              "W3",
+              "W4"
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-swiss-grid-matrix",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-matrix",
+        "family": "matrix",
+        "native": [
+          {
+            "name": "sf:81b9ce73-18d7-41a5-9ebd-e59b8805cd6b/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-swiss-grid-sequence",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-swiss-grid-alternating",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-alternating",
+        "family": "alternating",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-swiss-grid-quote",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-quote",
+        "family": "quote",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-swiss-grid-figure",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:0abf3485-8e53-4c4d-a05e-84ac0d09c0ca/hero",
+            "kind": "image",
+            "asset": "repair-lamp-mono"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "e-swiss-grid-register",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-register",
+        "family": "register",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-swiss-grid-ledger",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:21c9ca50-296d-4da7-837e-138a15469fb6/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      }
+    ],
+    "bytes": 496821,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      38,
+      45,
+      54,
+      62
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "swiss-grid",
+      "version": 2
+    }
+  },
+  {
+    "theme": "data-intelligence",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "e-data-intelligence-reading",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-reading",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "agenda",
+        "layout": "e-data-intelligence-sequence",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "e-data-intelligence-reading",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-data-intelligence-rail",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-rail",
+        "family": "rail",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-data-intelligence-article",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-article",
+        "family": "article",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-data-intelligence-pair",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-data-intelligence-measure",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-measure",
+        "family": "measure",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-data-intelligence-evidence",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-evidence",
+        "family": "evidence",
+        "native": [
+          {
+            "name": "sf:1d8b04b5-7dea-44f6-adc6-81bada472386/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Repair rate",
+                "values": [
+                  38,
+                  45,
+                  54,
+                  62
+                ]
+              }
+            ],
+            "categories": [
+              "W1",
+              "W2",
+              "W3",
+              "W4"
+            ]
+          },
+          {
+            "name": "sf:1d8b04b5-7dea-44f6-adc6-81bada472386/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-data-intelligence-matrix",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-matrix",
+        "family": "matrix",
+        "native": [
+          {
+            "name": "sf:3e81260f-659c-43c9-8d5b-8543c2f50bce/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-data-intelligence-sequence",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-data-intelligence-sequence",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-data-intelligence-reading",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-data-intelligence-figure",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:8415fc3d-5ee4-4cf8-8ab6-d16383c4397a/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "e-data-intelligence-register",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-register",
+        "family": "register",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-data-intelligence-ledger",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:8b6eea55-9c44-410d-8443-a13c9038c2c0/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      }
+    ],
+    "bytes": 717810,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      38,
+      45,
+      54,
+      62
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "data-intelligence",
+      "version": 3
+    }
+  },
+  {
+    "theme": "cinematic",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "e-cinematic-reveal",
+        "diagnostics": [],
+        "requested": "e-cinematic-reveal",
+        "family": "reveal",
+        "native": [
+          {
+            "name": "sf:99635c24-0368-4fb5-aa5d-5d076380db8e/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "agenda",
+        "layout": "e-cinematic-sequence",
+        "diagnostics": [],
+        "requested": "e-cinematic-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "e-cinematic-statement",
+        "diagnostics": [],
+        "requested": "e-cinematic-statement",
+        "family": "statement",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-cinematic-register",
+        "diagnostics": [],
+        "requested": "e-cinematic-register",
+        "family": "register",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-cinematic-reading",
+        "diagnostics": [],
+        "requested": "e-cinematic-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-cinematic-reading",
+        "diagnostics": [],
+        "requested": "e-cinematic-reading",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-cinematic-measure",
+        "diagnostics": [],
+        "requested": "e-cinematic-measure",
+        "family": "measure",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-cinematic-plot",
+        "diagnostics": [],
+        "requested": "e-cinematic-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:7379acf4-febf-4f8e-9069-994ee539b401/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Repair rate",
+                "values": [
+                  38,
+                  45,
+                  54,
+                  62
+                ]
+              }
+            ],
+            "categories": [
+              "W1",
+              "W2",
+              "W3",
+              "W4"
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-cinematic-ledger",
+        "diagnostics": [],
+        "requested": "e-cinematic-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:db2219e4-3cd8-4f6c-a451-743e4c5f8be1/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-cinematic-sequence",
+        "diagnostics": [],
+        "requested": "e-cinematic-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-cinematic-sequence",
+        "diagnostics": [],
+        "requested": "e-cinematic-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-cinematic-quote",
+        "diagnostics": [],
+        "requested": "e-cinematic-quote",
+        "family": "quote",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-cinematic-figure",
+        "diagnostics": [],
+        "requested": "e-cinematic-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:33532a3d-2dba-4d3c-860b-44b4100a4e7f/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "e-cinematic-figure",
+        "diagnostics": [],
+        "requested": "e-cinematic-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:7cac81ee-a0d3-4ba4-b072-1294f0e8cb3d/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "appendix",
+        "layout": "e-cinematic-ledger",
+        "diagnostics": [],
+        "requested": "e-cinematic-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:25661482-9310-4857-9cb5-be174e9aafd9/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      }
+    ],
+    "bytes": 1495745,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      38,
+      45,
+      54,
+      62
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "cinematic",
+      "version": 3
+    }
+  },
+  {
+    "theme": "venture",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "e-venture-statement",
+        "diagnostics": [],
+        "requested": "e-venture-statement",
+        "family": "statement",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "agenda",
+        "layout": "e-venture-sequence",
+        "diagnostics": [],
+        "requested": "e-venture-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "e-venture-statement",
+        "diagnostics": [],
+        "requested": "e-venture-statement",
+        "family": "statement",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-venture-register",
+        "diagnostics": [],
+        "requested": "e-venture-register",
+        "family": "register",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-venture-columns",
+        "diagnostics": [],
+        "requested": "e-venture-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-venture-pair",
+        "diagnostics": [],
+        "requested": "e-venture-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-venture-measure",
+        "diagnostics": [],
+        "requested": "e-venture-measure",
+        "family": "measure",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-venture-plot",
+        "diagnostics": [],
+        "requested": "e-venture-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:969fdade-3c51-4635-8c34-dbd3c1c81e75/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Repair rate",
+                "values": [
+                  38,
+                  45,
+                  54,
+                  62
+                ]
+              }
+            ],
+            "categories": [
+              "W1",
+              "W2",
+              "W3",
+              "W4"
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-venture-ledger",
+        "diagnostics": [],
+        "requested": "e-venture-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:7cf102be-3c54-4c9b-b338-1e8f515c2b73/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-venture-sequence",
+        "diagnostics": [],
+        "requested": "e-venture-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-venture-sequence",
+        "diagnostics": [],
+        "requested": "e-venture-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-venture-reading",
+        "diagnostics": [],
+        "requested": "e-venture-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-venture-figure",
+        "diagnostics": [],
+        "requested": "e-venture-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:ed948e5c-2e4d-4fd4-a6b6-1882dff5fdea/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "e-venture-register",
+        "diagnostics": [],
+        "requested": "e-venture-register",
+        "family": "register",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-venture-ledger",
+        "diagnostics": [],
+        "requested": "e-venture-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:3e6604c5-4c44-414a-a0c6-148603cb8c42/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      }
+    ],
+    "bytes": 691346,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      38,
+      45,
+      54,
+      62
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "venture",
+      "version": 2
+    }
+  },
+  {
+    "theme": "dispatch",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "e-dispatch-portrait",
+        "diagnostics": [],
+        "requested": "e-dispatch-portrait",
+        "family": "portrait",
+        "native": [
+          {
+            "name": "sf:ada03537-b8ce-45f3-b284-797ee5f6b0bb/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "agenda",
+        "layout": "e-dispatch-columns",
+        "diagnostics": [],
+        "requested": "e-dispatch-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "e-dispatch-portrait",
+        "diagnostics": [],
+        "requested": "e-dispatch-portrait",
+        "family": "portrait",
+        "native": [
+          {
+            "name": "sf:0ec9251c-742c-4c51-8f8a-20ee411aebfb/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-dispatch-rail",
+        "diagnostics": [],
+        "requested": "e-dispatch-rail",
+        "family": "rail",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-dispatch-article",
+        "diagnostics": [],
+        "requested": "e-dispatch-article",
+        "family": "article",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-dispatch-pair",
+        "diagnostics": [],
+        "requested": "e-dispatch-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-dispatch-reading",
+        "diagnostics": [],
+        "requested": "e-dispatch-reading",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-dispatch-plot",
+        "diagnostics": [],
+        "requested": "e-dispatch-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:f3189038-c385-4aa6-b070-d79b559aeab2/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Repair rate",
+                "values": [
+                  38,
+                  45,
+                  54,
+                  62
+                ]
+              }
+            ],
+            "categories": [
+              "W1",
+              "W2",
+              "W3",
+              "W4"
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-dispatch-ledger",
+        "diagnostics": [],
+        "requested": "e-dispatch-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:2fbd9ce2-8b02-4883-98b8-ab40c7bd2130/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-dispatch-rail",
+        "diagnostics": [],
+        "requested": "e-dispatch-rail",
+        "family": "rail",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-dispatch-columns",
+        "diagnostics": [],
+        "requested": "e-dispatch-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-dispatch-quote",
+        "diagnostics": [],
+        "requested": "e-dispatch-quote",
+        "family": "quote",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-dispatch-figure",
+        "diagnostics": [],
+        "requested": "e-dispatch-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:251779a6-1326-4c71-b973-9d4971e349ec/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "e-dispatch-register",
+        "diagnostics": [],
+        "requested": "e-dispatch-register",
+        "family": "register",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-dispatch-ledger",
+        "diagnostics": [],
+        "requested": "e-dispatch-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:b4529e36-3fdc-480b-b1ad-2106af68f45d/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      }
+    ],
+    "bytes": 1501360,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      38,
+      45,
+      54,
+      62
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "dispatch",
+      "version": 2
+    }
+  },
+  {
+    "theme": "research-folio",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "e-research-folio-portrait",
+        "diagnostics": [],
+        "requested": "e-research-folio-portrait",
+        "family": "portrait",
+        "native": [
+          {
+            "name": "sf:a23d2e8e-289e-425b-890a-a4148026dba1/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "agenda",
+        "layout": "e-research-folio-columns",
+        "diagnostics": [],
+        "requested": "e-research-folio-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "e-research-folio-reading",
+        "diagnostics": [],
+        "requested": "e-research-folio-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-research-folio-rail",
+        "diagnostics": [],
+        "requested": "e-research-folio-rail",
+        "family": "rail",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-research-folio-article",
+        "diagnostics": [],
+        "requested": "e-research-folio-article",
+        "family": "article",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-research-folio-pair",
+        "diagnostics": [],
+        "requested": "e-research-folio-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-research-folio-reading",
+        "diagnostics": [],
+        "requested": "e-research-folio-reading",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-research-folio-plot",
+        "diagnostics": [],
+        "requested": "e-research-folio-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:dac3a10c-9784-4abc-852c-524c31455343/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Repair rate",
+                "values": [
+                  38,
+                  45,
+                  54,
+                  62
+                ]
+              }
+            ],
+            "categories": [
+              "W1",
+              "W2",
+              "W3",
+              "W4"
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-research-folio-matrix",
+        "diagnostics": [],
+        "requested": "e-research-folio-matrix",
+        "family": "matrix",
+        "native": [
+          {
+            "name": "sf:e7f82add-2909-49b9-be15-57bedd8e339b/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-research-folio-rail",
+        "diagnostics": [],
+        "requested": "e-research-folio-rail",
+        "family": "rail",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-research-folio-columns",
+        "diagnostics": [],
+        "requested": "e-research-folio-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-research-folio-quote",
+        "diagnostics": [],
+        "requested": "e-research-folio-quote",
+        "family": "quote",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-research-folio-figure",
+        "diagnostics": [],
+        "requested": "e-research-folio-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:6109576a-fb5c-465f-b4a8-81a5abd52c5c/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "e-research-folio-register",
+        "diagnostics": [],
+        "requested": "e-research-folio-register",
+        "family": "register",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-research-folio-ledger",
+        "diagnostics": [],
+        "requested": "e-research-folio-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:23c9e8d2-4150-4b62-84d9-ba0e795d5b13/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      }
+    ],
+    "bytes": 1096819,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      38,
+      45,
+      54,
+      62
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "research-folio",
+      "version": 2
+    }
+  },
+  {
+    "theme": "obsidian-systems",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "e-obsidian-systems-statement",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-statement",
+        "family": "statement",
+        "native": []
+      },
+      {
+        "type": "agenda",
+        "layout": "e-obsidian-systems-columns",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "e-obsidian-systems-statement",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-statement",
+        "family": "statement",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-obsidian-systems-rail",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-rail",
+        "family": "rail",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-obsidian-systems-article",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-article",
+        "family": "article",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-obsidian-systems-pair",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-obsidian-systems-reading",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-reading",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-obsidian-systems-plot",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:94426aa3-a4d2-4b6e-bed9-e7f733e2ddba/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Repair rate",
+                "values": [
+                  38,
+                  45,
+                  54,
+                  62
+                ]
+              }
+            ],
+            "categories": [
+              "W1",
+              "W2",
+              "W3",
+              "W4"
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-obsidian-systems-matrix",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-matrix",
+        "family": "matrix",
+        "native": [
+          {
+            "name": "sf:2ed4d385-a155-461e-8d61-c615fd499433/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-obsidian-systems-alternating",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-alternating",
+        "family": "alternating",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-obsidian-systems-alternating",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-alternating",
+        "family": "alternating",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-obsidian-systems-reading",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-obsidian-systems-figure",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:e39486b2-2e06-4c17-9a05-94e7d1c93825/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "e-obsidian-systems-register",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-register",
+        "family": "register",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-obsidian-systems-ledger",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:1cec5a6a-cd69-435e-b744-5d2357073993/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      }
+    ],
+    "bytes": 690891,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      38,
+      45,
+      54,
+      62
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "obsidian-systems",
+      "version": 2
+    }
+  },
+  {
+    "theme": "studio-pop",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "e-studio-pop-portrait",
+        "diagnostics": [],
+        "requested": "e-studio-pop-portrait",
+        "family": "portrait",
+        "native": [
+          {
+            "name": "sf:c4a72221-5f2c-41bc-9d5f-9d15f22f9618/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "agenda",
+        "layout": "e-studio-pop-sequence",
+        "diagnostics": [],
+        "requested": "e-studio-pop-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "e-studio-pop-statement",
+        "diagnostics": [],
+        "requested": "e-studio-pop-statement",
+        "family": "statement",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-studio-pop-register",
+        "diagnostics": [],
+        "requested": "e-studio-pop-register",
+        "family": "register",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-studio-pop-columns",
+        "diagnostics": [],
+        "requested": "e-studio-pop-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-studio-pop-pair",
+        "diagnostics": [],
+        "requested": "e-studio-pop-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-studio-pop-measure",
+        "diagnostics": [],
+        "requested": "e-studio-pop-measure",
+        "family": "measure",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-studio-pop-plot",
+        "diagnostics": [],
+        "requested": "e-studio-pop-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:a3943fa6-20b1-4453-9746-5fbde3ba853a/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Repair rate",
+                "values": [
+                  38,
+                  45,
+                  54,
+                  62
+                ]
+              }
+            ],
+            "categories": [
+              "W1",
+              "W2",
+              "W3",
+              "W4"
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-studio-pop-ledger",
+        "diagnostics": [],
+        "requested": "e-studio-pop-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:e0d01e6c-6b0c-4112-bf18-3581267c2259/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-studio-pop-sequence",
+        "diagnostics": [],
+        "requested": "e-studio-pop-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-studio-pop-alternating",
+        "diagnostics": [],
+        "requested": "e-studio-pop-alternating",
+        "family": "alternating",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-studio-pop-quote",
+        "diagnostics": [],
+        "requested": "e-studio-pop-quote",
+        "family": "quote",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-studio-pop-figure",
+        "diagnostics": [],
+        "requested": "e-studio-pop-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:0c2132e4-b148-4b63-82b8-26f71e1af8c3/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "e-studio-pop-figure",
+        "diagnostics": [],
+        "requested": "e-studio-pop-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:51c05bf0-105d-474a-85b5-53d2a0fd8555/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "appendix",
+        "layout": "e-studio-pop-ledger",
+        "diagnostics": [],
+        "requested": "e-studio-pop-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:d015af01-e880-4b06-a34e-8eeb68e6597a/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      }
+    ],
+    "bytes": 1503671,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      38,
+      45,
+      54,
+      62
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "studio-pop",
+      "version": 2
+    }
+  },
+  {
+    "theme": "atelier",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "e-atelier-portrait",
+        "diagnostics": [],
+        "requested": "e-atelier-portrait",
+        "family": "portrait",
+        "native": [
+          {
+            "name": "sf:6d1fd0ca-9add-4141-a5b6-36e528981975/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "agenda",
+        "layout": "e-atelier-reading",
+        "diagnostics": [],
+        "requested": "e-atelier-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "e-atelier-portrait",
+        "diagnostics": [],
+        "requested": "e-atelier-portrait",
+        "family": "portrait",
+        "native": [
+          {
+            "name": "sf:22cd8ffe-c8de-45e4-aa5e-ff106ffb9c13/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-atelier-article",
+        "diagnostics": [],
+        "requested": "e-atelier-article",
+        "family": "article",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-atelier-article",
+        "diagnostics": [],
+        "requested": "e-atelier-article",
+        "family": "article",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-atelier-reading",
+        "diagnostics": [],
+        "requested": "e-atelier-reading",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-atelier-measure",
+        "diagnostics": [],
+        "requested": "e-atelier-measure",
+        "family": "measure",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-atelier-plot",
+        "diagnostics": [],
+        "requested": "e-atelier-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:7009b4da-9114-490f-8f40-51679eb980f9/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Repair rate",
+                "values": [
+                  38,
+                  45,
+                  54,
+                  62
+                ]
+              }
+            ],
+            "categories": [
+              "W1",
+              "W2",
+              "W3",
+              "W4"
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-atelier-matrix",
+        "diagnostics": [],
+        "requested": "e-atelier-matrix",
+        "family": "matrix",
+        "native": [
+          {
+            "name": "sf:88c37d20-1671-493b-932f-11a0076cef84/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-atelier-reading",
+        "diagnostics": [],
+        "requested": "e-atelier-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-atelier-reading",
+        "diagnostics": [],
+        "requested": "e-atelier-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-atelier-quote",
+        "diagnostics": [],
+        "requested": "e-atelier-quote",
+        "family": "quote",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-atelier-figure",
+        "diagnostics": [],
+        "requested": "e-atelier-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:a75c0b6b-5dda-45d0-8f2a-daeac876a22c/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "e-atelier-figure",
+        "diagnostics": [],
+        "requested": "e-atelier-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:f11fe731-d43d-4d02-b609-0671be6933ff/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "appendix",
+        "layout": "e-atelier-ledger",
+        "diagnostics": [],
+        "requested": "e-atelier-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:028115c2-e1e9-4022-9e70-bba2bdd53c90/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      }
+    ],
+    "bytes": 1891328,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      38,
+      45,
+      54,
+      62
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "atelier",
+      "version": 2
+    }
+  },
+  {
+    "theme": "campaign-signal",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "e-campaign-signal-figure",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:3c59a25a-7815-4ae5-aab4-5f7d7e663137/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "agenda",
+        "layout": "e-campaign-signal-sequence",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "e-campaign-signal-statement",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-statement",
+        "family": "statement",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-campaign-signal-article",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-article",
+        "family": "article",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-campaign-signal-article",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-article",
+        "family": "article",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-campaign-signal-pair",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-campaign-signal-reading",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-reading",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-campaign-signal-plot",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:6c9a67df-1c03-4c66-a59d-c0502a1ae2f1/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Repair rate",
+                "values": [
+                  38,
+                  45,
+                  54,
+                  62
+                ]
+              }
+            ],
+            "categories": [
+              "W1",
+              "W2",
+              "W3",
+              "W4"
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-campaign-signal-ledger",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:c6a0ca06-23d7-4dbc-8b08-138936ccd1fb/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-campaign-signal-sequence",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-campaign-signal-alternating",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-alternating",
+        "family": "alternating",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-campaign-signal-reading",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-campaign-signal-figure",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:24b1f0e3-37c0-43ed-85a2-a62c6dfaf8c0/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "e-campaign-signal-register",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-register",
+        "family": "register",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-campaign-signal-ledger",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:88acf540-afeb-4d58-9e65-7437957e4d66/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      }
+    ],
+    "bytes": 1094681,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      38,
+      45,
+      54,
+      62
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "campaign-signal",
+      "version": 2
+    }
+  }
+]

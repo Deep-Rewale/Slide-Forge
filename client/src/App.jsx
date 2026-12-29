@@ -1,11 +1,11 @@
 import { lazy, Suspense } from 'react';
 import { Route, Routes } from 'react-router-dom';
-import MarketingLayout from './layouts/MarketingLayout.jsx';
 import AuthLayout from './layouts/AuthLayout.jsx';
 import AppLayout from './layouts/AppLayout.jsx';
 import ProtectedRoute from './components/routing/ProtectedRoute.jsx';
-import ScrollToTop from './components/routing/ScrollToTop.jsx';
+import PageScroll from './components/routing/PageScroll.jsx';
 import FullScreenLoader from './components/ui/FullScreenLoader.jsx';
+import { AppearanceProvider } from './components/ui/Appearance.jsx';
 
 // Route-level code splitting: each page ships as its own chunk.
 const LandingPage = lazy(() => import('./pages/LandingPage.jsx'));
@@ -18,14 +18,12 @@ const NotFoundPage = lazy(() => import('./pages/NotFoundPage.jsx'));
 
 export default function App() {
   return (
-    <>
-      <ScrollToTop />
+    <AppearanceProvider>
+      <PageScroll />
       <Suspense fallback={<FullScreenLoader label="Loading page…" />}>
         <Routes>
-          <Route element={<MarketingLayout />}>
-            <Route path="/" element={<LandingPage />} />
-            <Route path="*" element={<NotFoundPage />} />
-          </Route>
+          <Route path="/" element={<LandingPage />} />
+          <Route path="*" element={<NotFoundPage />} />
 
           <Route element={<AuthLayout />}>
             <Route path="/login" element={<LoginPage />} />
@@ -59,6 +57,6 @@ export default function App() {
           />
         </Routes>
       </Suspense>
-    </>
+    </AppearanceProvider>
   );
 }

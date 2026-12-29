@@ -7,6 +7,7 @@ const SIZES = {
 const TONES = {
   default: 'border-ink-200 border-t-ink-900',
   invert: 'border-white/40 border-t-white',
+  current: 'border-current/30 border-t-current',
 };
 
 export default function Spinner({ size = 'md', tone = 'default', label, className = '' }) {

@@ -1,4 +1,5 @@
 import mongoose from 'mongoose';
+import { isDeepStrictEqual } from 'node:util';
 import UploadedFile from '../models/UploadedFile.js';
 import DocumentContent from '../models/DocumentContent.js';
 import Presentation from '../models/Presentation.js';
@@ -22,6 +23,16 @@ import { startGeneration } from './presentation/renderPresentationService.js';
 import { createWorkQueue, newWork } from './durableWork.js';
 import { currentVersion, exportVersion, isStaleExport, prepareEditedPlan, getSlideAssets, suggestSlide } from './presentation/workspaceService.js';
 import { EDITOR_LIMITS } from '../validators/planEditingSchemas.js';
+import { buildCheckpoint, checkpointWrite, readSnapshotSources, sameSourceRevisions, versionFence } from './presentation/presentationSnapshots.js';
+import { artifactChecksum, createExportIdentity, matchesExportIdentity, publicExportArtifact } from './presentation/exportIdentity.js';
+import { checkDesignWrite } from './presentation/design/designWrites.js';
+import { getVisualAsset, listVisualAssets, pinnedVisualDescriptors, validatePictureChanges } from './visualAssets/catalogService.js';
+import { pinnedPictures } from './presentation/design/ownedPictures.js';
+import { usesVersionedDesign } from './presentation/design/designPins.js';
+import { sourceRevisionsFor } from './presentation/quality/qualityFreshness.js';
+import { designNewPlan } from './presentation/designIntelligence/designRecommendationService.js';
+import { designWritesEnabled } from './presentation/designIntelligence/contract.js';
+import { qualityIdentityFor, queuedQualityFields, startQualityAnalysis } from './presentation/quality/qualityService.js';
 
 /**
  * Presentation service — the Phase 3 domain layer.
@@ -40,11 +51,11 @@ import { EDITOR_LIMITS } from '../validators/planEditingSchemas.js';
  */
 
 /** A presentation that exists and belongs to the user — 404 otherwise. */
-async function requireOwnedPresentation(userId, presentationId, projection) {
+export async function requireOwnedPresentation(userId, presentationId, projection) {
   if (!mongoose.isValidObjectId(presentationId)) {
     throw ApiError.notFound('Presentation not found.');
   }
-  const presentation = await Presentation.findOne({ _id: presentationId }, projection).lean();
+  const presentation = await Presentation.findOne({ _id: presentationId, owner: userId }, projection).lean();
   if (!presentation) throw ApiError.notFound('Presentation not found.');
   // Scoped through the owning project (same pattern as files).
   await projectService.getProject(userId, String(presentation.project));
@@ -131,8 +142,9 @@ function generationState(presentation) {
 }
 
 /** A user-safe view of a presentation record (no filesystem paths, no keys). */
-export function toPublicPresentation(presentation, { files = [], includeAnalysis = true } = {}) {
+export function toPublicPresentation(presentation, { files = [], includeAnalysis = true, sourceStale = false } = {}) {
   const byId = new Map(files.map((file) => [String(file._id), file]));
+  const stale = isStaleExport(presentation) || sourceStale;
 
   return {
     id: String(presentation._id),
@@ -161,6 +173,7 @@ export function toPublicPresentation(presentation, { files = [], includeAnalysis
     editorLimits: EDITOR_LIMITS,
     analysis: includeAnalysis ? presentation.analysis || null : null,
     aiMetadata: presentation.aiMetadata || null,
+    ...(presentation.designResult && { designResult: presentation.designResult }),
     processingError: presentation.processingError || null,
     /**
      * Phase 4 generation state. Never includes `generatedFilePath` (a
@@ -169,16 +182,18 @@ export function toPublicPresentation(presentation, { files = [], includeAnalysis
      */
     generation: {
       status: presentation.generationStatus || 'none',
-      state: presentation.plan ? generationState(presentation) : 'none',
+      state: !presentation.plan ? 'none' : stale && presentation.status === 'generated' ? 'stale' : generationState(presentation),
       warnings: presentation.generationWarnings || [],
       error: presentation.generationError || null,
       theme: presentation.generatedTheme || null,
       rendererVersion: presentation.rendererVersion || null,
       generatedAt: presentation.generatedAt || null,
       fileSize: presentation.generatedFileSize ?? null,
-      hasFile: presentation.status === 'generated' && Boolean(presentation.generatedFilePath),
+      hasFile: presentation.status === 'generated' && Boolean(presentation.generatedFilePath) && !stale,
       planVersion: exportVersion(presentation),
-      stale: isStaleExport(presentation),
+      stale,
+      artifact: publicExportArtifact(presentation.exportArtifact),
+      jobId: presentation.exportJob?.jobId ?? null,
       meta: presentation.generationMeta || null,
     },
     createdAt: presentation.createdAt,
@@ -204,6 +219,8 @@ function initialAiMetadata() {
 async function runPlanning(presentation, filter) {
   const presentationId = String(presentation._id);
   let result;
+  let checkpoint;
+  let designedResult;
   try {
     await projectService.getProject(String(presentation.owner), String(presentation.project));
     const { documents } = await loadSourceMaterials(presentation.project, presentation.sourceFiles.map(String));
@@ -249,12 +266,40 @@ async function runPlanning(presentation, filter) {
         completedAt: new Date().toISOString(),
       },
     };
+    if (presentation.designRequest) {
+      try {
+        const design = await designNewPlan(presentation, documents, plan, signal);
+        if (design) designedResult = { ...result, plan: design.plan, slideCount: design.plan.slides.length, designResult: design.summary,
+          ...(design.changes.length && queuedQualityFields(qualityIdentityFor(presentation, documents))) };
+      } catch {
+        // Design selection never consumes or fails a successfully planned deck.
+        logger.warn('planning.design_fallback', { presentationId });
+      }
+      if (!designedResult) result.designResult = { mode: 'standard', planVersion: currentVersion(presentation),
+        diagnostics: ['The standard design was retained because a current eligible design proposal was unavailable.'] };
+    }
+    if (currentVersion(presentation) === 0 || !presentation.slideCount) {
+      checkpoint = buildCheckpoint({ ...presentation, plan: designedResult?.plan ?? plan },
+        sourceRevisionsFor(presentation.sourceFiles, documents), { reason: 'initial' });
+    }
   } catch (error) {
     if (!(error instanceof ApiError)) throw error;
     result = { status: 'failed', processingError: planningErrorMessage(error), plan: null };
     logger.error('planning.failed', { presentationId, code: error instanceof ApiError ? error.code : 'INTERNAL_ERROR' });
   }
-  await Presentation.updateOne(filter, { $set: result, $unset: { work: 1 } });
+  if (checkpoint) {
+    const history = await checkpointWrite(presentation, checkpoint);
+    const saved = await Presentation.updateOne({ ...filter, ...history.fence,
+      qualitySourceEpoch: presentation.qualitySourceEpoch ?? null }, {
+      $set: designedResult ?? result, $unset: { work: 1, designRequest: 1 }, ...history.update,
+    });
+    if (saved.matchedCount) {
+      if (designedResult?.qualityWork) startQualityAnalysis();
+      return;
+    }
+  }
+  // A legacy/oversize plan or changing source must not lose a successful plan.
+  await Presentation.updateOne(filter, { $set: result, $unset: { work: 1, designRequest: 1 } });
 }
 
 const startPlanning = createWorkQueue({
@@ -262,6 +307,7 @@ const startPlanning = createWorkQueue({
   model: Presentation,
   pending: { status: 'analyzing' },
   started: {},
+  projection: '+qualitySourceEpoch +designRequest',
   exhausted: { status: 'failed', processingError: 'Planning was interrupted. Regenerate the plan to try again.' },
   run: runPlanning,
 });
@@ -271,11 +317,14 @@ const startPlanning = createWorkQueue({
  * Validates everything up-front (so bad requests create no records), then
  * runs the AI in the background.
  */
-export async function createPlan(userId, projectId, { fileIds, objective, audience, slideCount, title }) {
+export async function createPlan(userId, projectId, { fileIds, objective, audience, slideCount, title, design }) {
   const project = await projectService.getProject(userId, projectId);
 
   // Fail fast on configuration: 503 before a record exists.
   resolveAiConfig();
+  if (design && design.mode !== 'standard' && !designWritesEnabled()) {
+    throw ApiError.unprocessable('Experimental design edits are disabled on this server.');
+  }
 
   const { files, documents, ids } = await loadSourceMaterials(project._id, fileIds);
   const digest = buildPlanningDigest(documents);
@@ -290,6 +339,8 @@ export async function createPlan(userId, projectId, { fileIds, objective, audien
     objective: objective || '',
     audience: audience || '',
     requestedSlideCount: slideCount ?? PLANNING_LIMITS.defaultSlides,
+    ...(design?.standardTheme && { visualStyle: design.standardTheme }),
+    ...(design && design.mode !== 'standard' && { designRequest: design }),
     aiMetadata: initialAiMetadata(),
     plan: null,
     analysis: null,
@@ -310,9 +361,9 @@ export async function createPlan(userId, projectId, { fileIds, objective, audien
 
 /** GET /api/presentations/:presentationId */
 export async function getPresentation(userId, presentationId) {
-  const presentation = await requireOwnedPresentation(userId, presentationId);
+  const presentation = await requireOwnedPresentation(userId, presentationId, '+exportArtifact +exportJob +qualitySourceEpoch');
   const files = await filesFor(presentation);
-  return toPublicPresentation(presentation, { files, includeAnalysis: true });
+  return toPublicPresentation(presentation, { files, includeAnalysis: true, sourceStale: await hasStaleExportInputs(presentation) });
 }
 
 /**
@@ -321,20 +372,19 @@ export async function getPresentation(userId, presentationId) {
  */
 export async function listPresentationsForProject(userId, projectId) {
   await projectService.getProject(userId, projectId);
-  const presentations = await Presentation.find({ project: projectId })
-    .select('-analysis -work')
+  const presentations = await Presentation.find({ project: projectId, owner: userId })
+    .select('-analysis -work +exportArtifact +qualitySourceEpoch')
     .sort({ updatedAt: -1 })
     .lean();
   const ids = presentations.flatMap((presentation) => presentation.sourceFiles || []);
   const files = ids.length ? await UploadedFile.find({ _id: { $in: ids } }) : [];
-  return presentations.map((presentation) =>
-    toPublicPresentation(presentation, { files, includeAnalysis: false }),
-  );
+  return Promise.all(presentations.map(async (presentation) =>
+    toPublicPresentation(presentation, { files, includeAnalysis: false, sourceStale: await hasStaleExportInputs(presentation) })));
 }
 
 /** POST /api/presentations/:presentationId/regenerate */
 export async function regeneratePlan(userId, presentationId, patch = {}) {
-  const existing = await requireOwnedPresentation(userId, presentationId);
+  const existing = await requireOwnedPresentation(userId, presentationId, '+qualitySourceEpoch');
 
   if (existing.status === 'analyzing') {
     throw ApiError.conflict('This presentation is already being planned.');
@@ -342,6 +392,7 @@ export async function regeneratePlan(userId, presentationId, patch = {}) {
   if (existing.status === 'generating') {
     throw ApiError.conflict('This presentation is currently being rendered. Try again later.');
   }
+  if (currentVersion(existing) >= Number.MAX_SAFE_INTEGER) throw ApiError.conflict('This presentation has reached its revision limit.');
 
   resolveAiConfig();
 
@@ -357,9 +408,13 @@ export async function regeneratePlan(userId, presentationId, patch = {}) {
     audience: patch.audience ?? existing.audience ?? '',
     slideCount: patch.slideCount ?? existing.requestedSlideCount ?? PLANNING_LIMITS.defaultSlides,
   };
+  const sources = existing.plan ? await readSnapshotSources(existing) : null;
+  const checkpoint = sources?.ready ? buildCheckpoint(existing, sources.revisions, { reason: 'before-regeneration' }) : null;
+  const history = await checkpointWrite(existing, checkpoint);
 
   const updated = await Presentation.findOneAndUpdate(
-    { _id: existing._id, status: existing.status, updatedAt: existing.updatedAt },
+    { _id: existing._id, status: existing.status, updatedAt: existing.updatedAt, planVersion: versionFence(currentVersion(existing)),
+      qualitySourceEpoch: existing.qualitySourceEpoch ?? null, ...history.fence },
     {
       $set: {
         status: 'analyzing',
@@ -386,6 +441,8 @@ export async function regeneratePlan(userId, presentationId, patch = {}) {
         generatedPlanVersion: null,
       },
       $inc: { planVersion: 1 },
+      $unset: { exportArtifact: 1, exportJob: 1, designResult: 1, designRequest: 1 },
+      ...history.update,
     },
     { returnDocument: 'after' },
   ).lean();
@@ -410,7 +467,7 @@ export async function regeneratePlan(userId, presentationId, patch = {}) {
  * Re-issuing while a render is running answers 409.
  */
 export async function generatePresentation(userId, presentationId, { planVersion } = {}) {
-  const existing = await requireOwnedPresentation(userId, presentationId);
+  const existing = await requireOwnedPresentation(userId, presentationId, '+exportArtifact +qualitySourceEpoch');
   if (planVersion !== undefined && planVersion !== currentVersion(existing)) {
     throw ApiError.conflict('This presentation has changed. Reload before exporting it.');
   }
@@ -424,15 +481,20 @@ export async function generatePresentation(userId, presentationId, { planVersion
   if (existing.status === 'generating') {
     throw ApiError.conflict('This presentation is already being generated.');
   }
-  if (existing.status === 'generated') {
-    throw ApiError.conflict('Remove the generated PowerPoint before rebuilding it.');
-  }
   if (!renderPlanSchema.safeParse(existing.plan).success) {
+    if (usesVersionedDesign(existing.plan)) throw ApiError.unprocessable('This presentation has an incompatible design pin or plan. Its saved content was kept.');
     throw ApiError.unprocessable('This presentation has an invalid plan. Regenerate the plan first.');
   }
+  const sources = await readSnapshotSources(existing);
+  if (sources.busy) throw ApiError.conflict('Sources are still processing. Export when they are ready.');
+  if (existing.status === 'generated' && !isStaleExport(existing) && !await hasStaleExportInputs(existing, sources)) {
+    throw ApiError.conflict('Remove the generated PowerPoint before rebuilding it.');
+  }
+  const exportJob = await createExportIdentity(existing, sources);
 
   const updated = await Presentation.findOneAndUpdate(
-    { _id: existing._id, status: existing.status, updatedAt: existing.updatedAt },
+    { _id: existing._id, owner: existing.owner, project: existing.project, status: existing.status, updatedAt: existing.updatedAt,
+      planVersion: versionFence(currentVersion(existing)), qualitySourceEpoch: existing.qualitySourceEpoch ?? null },
     {
       $set: {
         status: 'generating',
@@ -440,10 +502,11 @@ export async function generatePresentation(userId, presentationId, { planVersion
         work: newWork(),
         generationError: null,
         generationWarnings: [],
+        exportJob,
       },
     },
     { returnDocument: 'after' },
-  ).lean();
+  ).select('+exportJob').lean();
   if (!updated) throw ApiError.conflict('This presentation is already being generated.');
 
   startGeneration();
@@ -452,18 +515,26 @@ export async function generatePresentation(userId, presentationId, { planVersion
   return toPublicPresentation(updated, { files: await filesFor(updated), includeAnalysis: false });
 }
 
+async function hasStaleExportInputs(row, sources) {
+  if (!row.generatedFilePath || isStaleExport(row)) return false;
+  // Older artifacts have no recorded extraction/renderer identity. Keep the
+  // bytes but require a verified rebuild before advertising a current file.
+  return !row.exportArtifact || !matchesExportIdentity(row.exportArtifact, row, sources ?? await readSnapshotSources(row));
+}
+
 /** GET /api/presentations/:presentationId/status — cheap poll payload. */
 export async function getGenerationStatus(userId, presentationId) {
   const presentation = await requireOwnedPresentation(userId, presentationId,
-    'project status plan.title generationStatus generationWarnings generationError generatedFileSize generatedAt generatedFilePath generatedTheme rendererVersion planVersion generatedPlanVersion generationMeta.validation.slideCount slideCount',
+    'project owner visualStyle sourceFiles status plan.title plan.slides.design generationStatus generationWarnings generationError generatedFileSize generatedAt generatedFilePath generatedTheme rendererVersion planVersion generatedPlanVersion generationMeta.validation.slideCount slideCount +exportArtifact +exportJob +qualitySourceEpoch',
   );
 
   if (!presentation.plan) {
     throw ApiError.unprocessable('This presentation has no plan to render yet. Create the plan first.');
   }
 
+  const stale = isStaleExport(presentation) || await hasStaleExportInputs(presentation);
   return {
-    state: generationState(presentation),
+    state: stale && presentation.status === 'generated' ? 'stale' : generationState(presentation),
     status: presentation.status,
     slideCount: presentation.generationMeta?.validation?.slideCount ?? presentation.slideCount ?? 0,
     theme: presentation.generatedTheme || null,
@@ -472,10 +543,12 @@ export async function getGenerationStatus(userId, presentationId) {
     error: presentation.generationError || null,
     fileSize: presentation.generatedFileSize ?? null,
     generatedAt: presentation.generatedAt || null,
-    hasFile: presentation.status === 'generated' && Boolean(presentation.generatedFilePath),
+    hasFile: presentation.status === 'generated' && Boolean(presentation.generatedFilePath) && !stale,
     planVersion: currentVersion(presentation),
     generatedPlanVersion: exportVersion(presentation),
-    stale: isStaleExport(presentation),
+    stale,
+    artifact: publicExportArtifact(presentation.exportArtifact),
+    jobId: presentation.exportJob?.jobId ?? null,
   };
 }
 
@@ -484,10 +557,13 @@ export async function getGenerationStatus(userId, presentationId) {
  * PPTX to its owner. Returns bytes + a safe attachment file name; the
  * controller owns the headers.
  */
-export async function downloadGeneratedFile(userId, presentationId, planVersion) {
-  const presentation = await requireOwnedPresentation(userId, presentationId);
-  if (isStaleExport(presentation) || (planVersion !== undefined && planVersion !== currentVersion(presentation))) {
-    throw ApiError.conflict('The PowerPoint export is outdated. Export the current presentation first.');
+export async function downloadGeneratedFile(userId, presentationId, planVersion, jobId) {
+  const presentation = await requireOwnedPresentation(userId, presentationId, '+exportArtifact +qualitySourceEpoch');
+  const outdated = () => ApiError.conflict('The PowerPoint export is outdated. Export the current presentation first.');
+  if (isStaleExport(presentation) || await hasStaleExportInputs(presentation)
+    || (planVersion !== undefined && planVersion !== currentVersion(presentation))
+    || (jobId !== undefined && jobId !== presentation.exportArtifact?.jobId)) {
+    throw outdated();
   }
 
   if (presentation.status !== 'generated' || !presentation.generatedFilePath) {
@@ -499,15 +575,32 @@ export async function downloadGeneratedFile(userId, presentationId, planVersion)
     throw ApiError.notFound('The generated file is not available.');
   }
 
+  const artifactFilter = {
+    _id: presentation._id, owner: presentation.owner, project: presentation.project, status: 'generated',
+    planVersion: versionFence(currentVersion(presentation)), qualitySourceEpoch: presentation.qualitySourceEpoch ?? null,
+    generatedFilePath: presentation.generatedFilePath, 'exportArtifact.jobId': presentation.exportArtifact.jobId,
+  };
+  const markUnavailable = (message) => Presentation.updateOne(artifactFilter, {
+    $set: { status: 'failed', generationStatus: 'failed', generationError: message },
+  });
   let buffer;
   try {
     buffer = await storageService.read(presentation.generatedFilePath, env.generation.maxGenerationFileSize);
   } catch (error) {
     if (error.code === 'ENOENT' || error.name === 'NoSuchKey') {
-      throw ApiError.notFound('The generated file is no longer available. Generate it again.');
+      const message = 'The generated file is no longer available. Generate it again.';
+      await markUnavailable(message);
+      throw ApiError.notFound(message);
     }
     throw ApiError.serviceUnavailable('The generated file could not be retrieved. Try again shortly.');
   }
+  if (artifactChecksum(buffer) !== presentation.exportArtifact.sha256) {
+    const message = 'The PowerPoint file did not match its integrity checksum. Generate it again.';
+    await markUnavailable(message);
+    throw ApiError.serviceUnavailable(message);
+  }
+  await projectService.getProject(userId, String(presentation.project));
+  if (await hasStaleExportInputs(presentation) || !await Presentation.exists(artifactFilter)) throw outdated();
 
   const title = presentation.plan?.title || presentation.title || 'presentation';
   return { buffer, fileName: `${safeFileSlug(title)}.pptx`, size: buffer.length };
@@ -525,7 +618,7 @@ export async function deleteGeneratedFile(userId, presentationId) {
   }
 
   const updated = await Presentation.findOneAndUpdate(
-    { _id: presentation._id, status: 'generated', generatedFilePath: presentation.generatedFilePath },
+    { _id: presentation._id, status: presentation.status, generatedFilePath: presentation.generatedFilePath },
     {
       $set: {
         status: presentation.plan ? 'planned' : presentation.status,
@@ -540,6 +633,7 @@ export async function deleteGeneratedFile(userId, presentationId) {
         generationMeta: null,
         generatedPlanVersion: null,
       },
+      $unset: { exportArtifact: 1, exportJob: 1 },
     },
     { returnDocument: 'after' },
   ).lean();
@@ -552,7 +646,7 @@ export async function deleteGeneratedFile(userId, presentationId) {
 
 /** PATCH /api/presentations/:presentationId — legacy brief or versioned editor changes. */
 export async function updatePresentation(userId, presentationId, patch) {
-  const existing = await requireOwnedPresentation(userId, presentationId);
+  const existing = await requireOwnedPresentation(userId, presentationId, '+exportArtifact +qualitySourceEpoch');
 
   const set = {};
   if (patch.title !== undefined) set.title = patch.title;
@@ -564,10 +658,18 @@ export async function updatePresentation(userId, presentationId, patch) {
   const changes = { $set: set };
   if (editing) {
     if (!existing.plan) throw ApiError.unprocessable('This presentation has no plan to edit.');
-    if (patch.planVersion !== currentVersion(existing) || ['analyzing', 'generating'].includes(existing.status)) {
+    if (patch.planVersion !== currentVersion(existing) || patch.planVersion === Number.MAX_SAFE_INTEGER || existing.status === 'analyzing') {
       throw ApiError.conflict('The presentation changed or is busy. Your edits were not saved.');
     }
     const plan = patch.presentationPlan ? await prepareEditedPlan(existing, patch.presentationPlan) : existing.plan;
+    if (patch.presentationPlan) {
+      const prior = new Map(existing.plan.slides.filter(({ design }) => design).map((slide) => [slide.design.slideId, slide]));
+      const movedPictureText = plan.slides.some(({ design, textPlacement }) => design?.pictures && textPlacement
+        && !isDeepStrictEqual(prior.get(design.slideId)?.textPlacement, textPlacement));
+      const visualAssets = movedPictureText ? await pinnedVisualDescriptors({ ...existing, plan }) : undefined;
+      checkDesignWrite(existing.plan, plan, visualAssets);
+      await validatePictureChanges(existing, plan);
+    }
     Object.assign(set, {
       plan,
       slideCount: plan.slides.length,
@@ -580,19 +682,21 @@ export async function updatePresentation(userId, presentationId, patch) {
     });
     if (patch.presentationPlan) set.title = plan.title;
     set.generatedPlanVersion = exportVersion(existing);
-    Object.assign(filter, { status: existing.status, updatedAt: existing.updatedAt });
+    Object.assign(filter, { status: existing.status, updatedAt: existing.updatedAt, planVersion: versionFence(patch.planVersion),
+      qualitySourceEpoch: existing.qualitySourceEpoch ?? null });
     changes.$inc = { planVersion: 1 };
+    if (existing.status === 'generating') changes.$unset = { exportJob: 1, work: 1 };
   }
   const updated = await Presentation.findOneAndUpdate(
     filter,
     changes,
     { returnDocument: 'after' },
-  ).lean();
+  ).select('+exportArtifact +qualitySourceEpoch').lean();
   if (!updated && editing) throw ApiError.conflict('The presentation changed while saving. Your edits were not saved.');
   if (!updated) throw ApiError.notFound('Presentation not found.');
 
   const files = await filesFor(updated);
-  return toPublicPresentation(updated, { files, includeAnalysis: false });
+  return toPublicPresentation(updated, { files, includeAnalysis: false, sourceStale: await hasStaleExportInputs(updated) });
 }
 
 export async function workspaceSlideAssets(userId, presentationId, input) {
@@ -601,16 +705,33 @@ export async function workspaceSlideAssets(userId, presentationId, input) {
   return getSlideAssets(presentation, input);
 }
 
-export async function regenerateSingleSlide(userId, presentationId, slideNumber, { instruction, planVersion }, signal) {
+export async function workspacePictureCatalog(userId, presentationId) {
   const presentation = await requireOwnedPresentation(userId, presentationId);
+  return { ...await listVisualAssets(presentation), writesEnabled: process.env.SLIDEFORGE_EXPERIMENTAL_DESIGN_WRITES === '1' };
+}
+
+export async function workspacePicture(userId, presentationId, ref, size) {
+  return getVisualAsset(await requireOwnedPresentation(userId, presentationId), ref, size);
+}
+
+export async function regenerateSingleSlide(userId, presentationId, slideNumber, { instruction, planVersion }, signal) {
+  const presentation = await requireOwnedPresentation(userId, presentationId, '+qualitySourceEpoch');
   if (currentVersion(presentation) !== planVersion || ['analyzing', 'generating'].includes(presentation.status)) {
     throw ApiError.conflict('Save the latest presentation before revising a slide.');
   }
   const current = presentation.plan?.slides?.[slideNumber - 1];
   if (!current) throw ApiError.notFound('Slide not found.');
+  const sources = await readSnapshotSources(presentation);
+  if (sources.busy) throw ApiError.conflict('Source files are still processing. Try again when they finish.');
   const slide = await suggestSlide(presentation, current, instruction, signal);
-  const unchanged = await Presentation.exists({ _id: presentation._id, updatedAt: presentation.updatedAt });
-  if (!unchanged) throw ApiError.conflict('The presentation changed during the revision. Try again with the latest version.');
+  const latest = await readSnapshotSources(presentation);
+  const unchanged = !latest.busy && sameSourceRevisions(sources.revisions, latest.revisions)
+    && sameSourceRevisions(sources.states, latest.states)
+    && await Presentation.exists({
+      _id: presentation._id, owner: presentation.owner, project: presentation.project, updatedAt: presentation.updatedAt,
+      planVersion: versionFence(planVersion), qualitySourceEpoch: presentation.qualitySourceEpoch ?? null,
+    });
+  if (!unchanged) throw ApiError.conflict('The presentation or sources changed during the revision. Try again with the latest version.');
   if (!renderPlanSchema.safeParse({ ...presentation.plan, slides: [slide] }).success) {
     throw ApiError.unprocessable('The AI did not return a valid slide.');
   }
@@ -631,9 +752,9 @@ export async function deletePresentation(userId, presentationId) {
 }
 
 /**
- * Mark presentations that were mid-planning or mid-generation when the
- * process stopped. Without this, a restart would leave rows stuck in
- * `analyzing` or `generating` forever.
+ * Mark presentations that were mid-planning, mid-generation or mid-quality
+ * analysis when the process stopped. Without this, a restart would leave rows
+ * stuck in `analyzing`, `generating` or a quality job forever.
  */
 export async function recoverStalePlanning() {
   const result = await Presentation.updateMany(
@@ -647,8 +768,8 @@ export async function recoverStalePlanning() {
     },
   );
 
-  // An interrupted render keeps its plan: only the file attempt is lost.
-  // Any partially written file is removed so no orphan bytes are left.
+  // An interrupted render keeps its plan and prior artifact. An unreferenced
+  // file from a crashed attempt is handled by storage reconciliation.
   const generation = await Presentation.updateMany(
     { status: 'generating', work: { $exists: false } },
     {
@@ -656,13 +777,22 @@ export async function recoverStalePlanning() {
         status: 'failed',
         generationStatus: 'failed',
         generationError: 'Generation was interrupted. Generate the PowerPoint again to retry.',
-        generatedFilePath: null,
-        generatedFileSize: null,
-        generatedAt: null,
-        generatedPlanVersion: null,
       },
+      $unset: { exportJob: 1 },
     },
   );
+
+  // A quality row without a lease was interrupted between claim and commit.
+  // Rows that still hold a lease are recovered by the queue after it expires.
+  const reviews = await Promise.all([
+    ['quality', 'Quality analysis was interrupted. Request analysis again to retry.'],
+    ['critique', 'AI review was interrupted. Request another review to retry.'],
+    ['refinement', 'AI refinement was interrupted. Request another proposal to retry.'],
+  ].map(([kind, message]) => Presentation.updateMany(
+    { [`${kind}Status`]: { $in: ['queued', 'processing'] }, [`${kind}Work`]: null },
+    { $set: { [`${kind}Status`]: 'failed', [`${kind}Error`]: message } },
+    { timestamps: false },
+  )));
 
   if (result.modifiedCount > 0) {
     logger.warn(`Recovered ${result.modifiedCount} presentation(s) left in "analyzing" by a restart.`);
@@ -672,7 +802,11 @@ export async function recoverStalePlanning() {
       `Recovered ${generation.modifiedCount} presentation(s) left in "generating" by a restart.`,
     );
   }
-  return result.modifiedCount + generation.modifiedCount;
+  const recoveredReviews = reviews.reduce((total, result) => total + result.modifiedCount, 0);
+  if (recoveredReviews > 0) {
+    logger.warn(`Recovered ${recoveredReviews} presentation review job(s) without leases.`);
+  }
+  return result.modifiedCount + generation.modifiedCount + recoveredReviews;
 }
 
 export default {

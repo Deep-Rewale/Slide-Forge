@@ -53,15 +53,9 @@ export function AuthProvider({ children }) {
   }, []);
 
   const logout = useCallback(async () => {
-    try {
-      await authService.logout();
-    } catch {
-      // Local session state is cleared either way; if the call failed the
-      // cookie simply remains valid server-side until it expires.
-    } finally {
-      setUser(null);
-      setStatus('guest');
-    }
+    await authService.logout();
+    setUser(null);
+    setStatus('guest');
   }, []);
 
   const value = useMemo(

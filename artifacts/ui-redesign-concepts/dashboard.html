@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SlideForge — Dashboard concept</title>
+  <link rel="stylesheet" href="assets/concept.css">
+  <script src="assets/concept.js" defer></script>
+</head>
+<body class="app-shell">
+  <aside class="rail" aria-label="Workspace navigation">
+    <div class="rail-brand"><a href="homepage.html" class="wordmark"><span class="brand-icon" data-brand></span>SlideForge</a></div>
+    <div class="rail-profile"><span class="avatar">ML</span><div><strong>Morgan Lee</strong><small>Personal workspace</small></div></div>
+    <div class="rail-group">
+      <p class="rail-label label">Workspace</p>
+      <a class="rail-link" href="dashboard.html" aria-current="page"><span data-icon="grid"></span>Projects</a>
+    </div>
+    <div class="rail-group">
+      <p class="rail-label label">Recent projects</p>
+      <a class="rail-link" href="project.html"><span data-icon="folder"></span>Quarterly review</a>
+      <span class="rail-link"><span data-icon="folder"></span>Customer research</span>
+      <span class="rail-link"><span data-icon="folder"></span>Operations briefing</span>
+    </div>
+    <div class="rail-foot"><a href="homepage.html"><span data-icon="diagonal"></span>Product overview</a><span class="label">Visual concept</span></div>
+  </aside>
+  <div>
+    <header class="app-bar">
+      <div class="crumbs"><a class="mobile-only" href="homepage.html" aria-label="SlideForge home"><span class="brand-icon" data-brand></span></a><span>Workspace</span><span data-icon="chev"></span><strong>Projects</strong></div>
+      <div class="app-bar-side"><span class="label desktop-only">Personal workspace</span><span class="avatar" aria-label="Morgan Lee">ML</span></div>
+    </header>
+    <main class="dashboard">
+      <header class="top-title">
+        <div><p class="label">Work register</p><h1 class="app-title">Projects</h1><p>Organize source files and build presentations from them.</p></div>
+        <button class="btn primary" type="button" popovertarget="new-project"><span data-icon="plus"></span>New project</button>
+      </header>
+      <div class="ledger" aria-label="Workspace totals">
+        <article><strong>04</strong><div><b>Projects</b><small>Across your workspace</small></div></article>
+        <article><strong>19</strong><div><b>Source files</b><small>Across all projects</small></div></article>
+        <article><strong>06</strong><div><b>Presentations</b><small>Drafts and exports</small></div></article>
+      </div>
+      <section class="register" aria-labelledby="register-heading">
+        <header class="register-head">
+          <h2 id="register-heading">Project register</h2>
+          <div class="register-controls">
+            <label class="search-field"><span data-icon="search"></span><input type="search" id="search-projects" placeholder="Find a project" aria-label="Find a project"></label>
+            <select class="filter" id="filter-projects" aria-label="Project status"><option value="">All statuses</option><option value="active">Active</option><option value="archived">Archived</option></select>
+          </div>
+        </header>
+        <table class="register-table">
+          <thead><tr><th scope="col">Project</th><th scope="col">Status</th><th scope="col">Sources</th><th scope="col">Presentations</th><th scope="col">Updated</th><th scope="col"><span class="desktop-only">Open</span></th></tr></thead>
+          <tbody>
+            <tr data-project-row data-status="active"><td><a href="project.html"><span class="icon-wrap"><i data-icon="folder"></i></span><span><strong>Quarterly review</strong><span class="muted">Finance &amp; Operations</span></span></a></td><td><span class="chip good"><i class="dot"></i>Active</span></td><td class="numeric">5</td><td class="numeric">2</td><td>Nov 28, 2026</td><td><a href="project.html" aria-label="Open Quarterly review"><i data-icon="chev"></i></a></td></tr>
+            <tr data-project-row data-status="active"><td><span class="project-name"><span class="icon-wrap"><i data-icon="folder"></i></span><span><strong>Customer research</strong><span class="muted">Product discovery</span></span></span></td><td><span class="chip good"><i class="dot"></i>Active</span></td><td class="numeric">4</td><td class="numeric">1</td><td>Nov 26, 2026</td><td><i data-icon="chev"></i></td></tr>
+            <tr data-project-row data-status="active"><td><span class="project-name"><span class="icon-wrap"><i data-icon="folder"></i></span><span><strong>Operations briefing</strong><span class="muted">Regional reporting</span></span></span></td><td><span class="chip good"><i class="dot"></i>Active</span></td><td class="numeric">7</td><td class="numeric">2</td><td>Nov 22, 2026</td><td><i data-icon="chev"></i></td></tr>
+            <tr data-project-row data-status="archived"><td><span class="project-name"><span class="icon-wrap"><i data-icon="folder"></i></span><span><strong>Annual offsite</strong><span class="muted">Workshop materials</span></span></span></td><td><span class="chip">Archived</span></td><td class="numeric">3</td><td class="numeric">1</td><td>Nov 15, 2026</td><td><i data-icon="chev"></i></td></tr>
+          </tbody>
+        </table>
+        <footer class="register-foot"><span id="project-count" role="status">4 projects</span><span>Most recently updated first</span></footer>
+      </section>
+      <section class="resume-strip" aria-label="Continue working">
+        <div><p class="label">Continue editing</p><h3>Quarterly revenue review</h3></div>
+        <p>Quarterly review project · Saved plan · 5 slides</p>
+        <a class="btn" href="editor.html">Open editor <span data-icon="arrow"></span></a>
+      </section>
+    </main>
+  </div>
+  <div id="new-project" class="prototype-popover" popover>
+    <header><h2>New project</h2><button class="btn square" type="button" popovertarget="new-project" popovertargetaction="hide" aria-label="Close"><span data-icon="close"></span></button></header>
+    <p class="muted">This review concept does not create projects.</p>
+    <label>Project name <input type="text" placeholder="e.g. Quarterly review"></label>
+    <label>Description <input type="text" placeholder="Optional context"></label>
+    <button class="btn primary" type="button" popovertarget="new-project" popovertargetaction="hide">Done</button>
+  </div>
+</body>
+</html>

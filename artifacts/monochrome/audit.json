@@ -1,0 +1,1348 @@
+{
+  "matrix": [
+    {
+      "key": "home-light-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 5423,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 300,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "home-dark-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 5423,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 300,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "login-light-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "login-dark-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "register-light-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 156,
+      "issues": []
+    },
+    {
+      "key": "register-dark-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 156,
+      "issues": []
+    },
+    {
+      "key": "not-found-light-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "not-found-dark-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "dashboard-light-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 932,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "dashboard-dark-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 932,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "project-light-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 922,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 56,
+      "issues": []
+    },
+    {
+      "key": "project-dark-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 922,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 56,
+      "issues": []
+    },
+    {
+      "key": "home-light-390",
+      "width": 390,
+      "scroll": 390,
+      "body": 5317,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 204,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "depth": 1,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "depth",
+            "where": "page",
+            "what": "Fewer than eight likely sections. Count each form, gallery or comparison once. Exclude credits. Which question is unanswered?"
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "home-dark-390",
+      "width": 390,
+      "scroll": 390,
+      "body": 5317,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 204,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "depth": 1,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "depth",
+            "where": "page",
+            "what": "Fewer than eight likely sections. Count each form, gallery or comparison once. Exclude credits. Which question is unanswered?"
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "login-light-390",
+      "width": 390,
+      "scroll": 390,
+      "body": 844,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "login-dark-390",
+      "width": 390,
+      "scroll": 390,
+      "body": 844,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "register-light-390",
+      "width": 390,
+      "scroll": 390,
+      "body": 844,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 156,
+      "issues": []
+    },
+    {
+      "key": "register-dark-390",
+      "width": 390,
+      "scroll": 390,
+      "body": 844,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 156,
+      "issues": []
+    },
+    {
+      "key": "not-found-light-390",
+      "width": 390,
+      "scroll": 390,
+      "body": 844,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 156,
+      "issues": []
+    },
+    {
+      "key": "not-found-dark-390",
+      "width": 390,
+      "scroll": 390,
+      "body": 844,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 156,
+      "issues": []
+    },
+    {
+      "key": "dashboard-light-390",
+      "width": 390,
+      "scroll": 390,
+      "body": 1214,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 160,
+      "issues": []
+    },
+    {
+      "key": "dashboard-dark-390",
+      "width": 390,
+      "scroll": 390,
+      "body": 1214,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 160,
+      "issues": []
+    },
+    {
+      "key": "project-light-390",
+      "width": 390,
+      "scroll": 390,
+      "body": 966,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 60,
+      "issues": []
+    },
+    {
+      "key": "project-dark-390",
+      "width": 390,
+      "scroll": 390,
+      "body": 966,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 60,
+      "issues": []
+    },
+    {
+      "key": "home-light-768",
+      "width": 768,
+      "scroll": 768,
+      "body": 5646,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 152,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "depth": 1,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "depth",
+            "where": "page",
+            "what": "Fewer than eight likely sections. Count each form, gallery or comparison once. Exclude credits. Which question is unanswered?"
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "home-dark-768",
+      "width": 768,
+      "scroll": 768,
+      "body": 5646,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 152,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "depth": 1,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "depth",
+            "where": "page",
+            "what": "Fewer than eight likely sections. Count each form, gallery or comparison once. Exclude credits. Which question is unanswered?"
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "login-light-768",
+      "width": 768,
+      "scroll": 768,
+      "body": 1024,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 156,
+      "issues": []
+    },
+    {
+      "key": "login-dark-768",
+      "width": 768,
+      "scroll": 768,
+      "body": 1024,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 156,
+      "issues": []
+    },
+    {
+      "key": "register-light-768",
+      "width": 768,
+      "scroll": 768,
+      "body": 1024,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "register-dark-768",
+      "width": 768,
+      "scroll": 768,
+      "body": 1024,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "not-found-light-768",
+      "width": 768,
+      "scroll": 768,
+      "body": 1024,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 148,
+      "issues": []
+    },
+    {
+      "key": "not-found-dark-768",
+      "width": 768,
+      "scroll": 768,
+      "body": 1024,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 148,
+      "issues": []
+    },
+    {
+      "key": "dashboard-light-768",
+      "width": 768,
+      "scroll": 768,
+      "body": 1244,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "dashboard-dark-768",
+      "width": 768,
+      "scroll": 768,
+      "body": 1244,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "project-light-768",
+      "width": 768,
+      "scroll": 768,
+      "body": 1024,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 60,
+      "issues": []
+    },
+    {
+      "key": "project-dark-768",
+      "width": 768,
+      "scroll": 768,
+      "body": 1024,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 60,
+      "issues": []
+    },
+    {
+      "key": "home-light-1280",
+      "width": 1280,
+      "scroll": 1280,
+      "body": 5055,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 176,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "home-dark-1280",
+      "width": 1280,
+      "scroll": 1280,
+      "body": 5055,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 176,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "login-light-1280",
+      "width": 1280,
+      "scroll": 1280,
+      "body": 800,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "login-dark-1280",
+      "width": 1280,
+      "scroll": 1280,
+      "body": 800,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "register-light-1280",
+      "width": 1280,
+      "scroll": 1280,
+      "body": 814,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 160,
+      "issues": []
+    },
+    {
+      "key": "register-dark-1280",
+      "width": 1280,
+      "scroll": 1280,
+      "body": 814,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 160,
+      "issues": []
+    },
+    {
+      "key": "not-found-light-1280",
+      "width": 1280,
+      "scroll": 1280,
+      "body": 800,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 156,
+      "issues": []
+    },
+    {
+      "key": "not-found-dark-1280",
+      "width": 1280,
+      "scroll": 1280,
+      "body": 800,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 156,
+      "issues": []
+    },
+    {
+      "key": "dashboard-light-1280",
+      "width": 1280,
+      "scroll": 1280,
+      "body": 892,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 148,
+      "issues": []
+    },
+    {
+      "key": "dashboard-dark-1280",
+      "width": 1280,
+      "scroll": 1280,
+      "body": 892,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 148,
+      "issues": []
+    },
+    {
+      "key": "project-light-1280",
+      "width": 1280,
+      "scroll": 1280,
+      "body": 913,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 60,
+      "issues": []
+    },
+    {
+      "key": "project-dark-1280",
+      "width": 1280,
+      "scroll": 1280,
+      "body": 913,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 60,
+      "issues": []
+    },
+    {
+      "key": "home-light-1024",
+      "width": 1024,
+      "scroll": 1024,
+      "body": 4469,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 152,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "depth": 1,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "depth",
+            "where": "page",
+            "what": "Fewer than eight likely sections. Count each form, gallery or comparison once. Exclude credits. Which question is unanswered?"
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "home-dark-1024",
+      "width": 1024,
+      "scroll": 1024,
+      "body": 4469,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 152,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "depth": 1,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "depth",
+            "where": "page",
+            "what": "Fewer than eight likely sections. Count each form, gallery or comparison once. Exclude credits. Which question is unanswered?"
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "login-light-1024",
+      "width": 1024,
+      "scroll": 1024,
+      "body": 768,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "login-dark-1024",
+      "width": 1024,
+      "scroll": 1024,
+      "body": 768,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "register-light-1024",
+      "width": 1024,
+      "scroll": 1024,
+      "body": 780,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "register-dark-1024",
+      "width": 1024,
+      "scroll": 1024,
+      "body": 780,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "not-found-light-1024",
+      "width": 1024,
+      "scroll": 1024,
+      "body": 768,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 212,
+      "issues": []
+    },
+    {
+      "key": "not-found-dark-1024",
+      "width": 1024,
+      "scroll": 1024,
+      "body": 768,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 212,
+      "issues": []
+    },
+    {
+      "key": "dashboard-light-1024",
+      "width": 1024,
+      "scroll": 1024,
+      "body": 841,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 180,
+      "issues": []
+    },
+    {
+      "key": "dashboard-dark-1024",
+      "width": 1024,
+      "scroll": 1024,
+      "body": 841,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 180,
+      "issues": []
+    },
+    {
+      "key": "project-light-1024",
+      "width": 1024,
+      "scroll": 1024,
+      "body": 939,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 60,
+      "issues": []
+    },
+    {
+      "key": "project-dark-1024",
+      "width": 1024,
+      "scroll": 1024,
+      "body": 939,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 60,
+      "issues": []
+    },
+    {
+      "key": "home-light-320",
+      "width": 320,
+      "scroll": 320,
+      "body": 5307,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 148,
+      "issues": []
+    },
+    {
+      "key": "home-dark-320",
+      "width": 320,
+      "scroll": 320,
+      "body": 5307,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 148,
+      "issues": []
+    },
+    {
+      "key": "login-light-320",
+      "width": 320,
+      "scroll": 320,
+      "body": 720,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "login-dark-320",
+      "width": 320,
+      "scroll": 320,
+      "body": 720,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "register-light-320",
+      "width": 320,
+      "scroll": 320,
+      "body": 764,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "register-dark-320",
+      "width": 320,
+      "scroll": 320,
+      "body": 764,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 152,
+      "issues": []
+    },
+    {
+      "key": "not-found-light-320",
+      "width": 320,
+      "scroll": 320,
+      "body": 720,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 156,
+      "issues": []
+    },
+    {
+      "key": "not-found-dark-320",
+      "width": 320,
+      "scroll": 320,
+      "body": 720,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 156,
+      "issues": []
+    },
+    {
+      "key": "dashboard-light-320",
+      "width": 320,
+      "scroll": 320,
+      "body": 1173,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 156,
+      "issues": []
+    },
+    {
+      "key": "dashboard-dark-320",
+      "width": 320,
+      "scroll": 320,
+      "body": 1173,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 156,
+      "issues": []
+    },
+    {
+      "key": "project-light-320",
+      "width": 320,
+      "scroll": 320,
+      "body": 1018,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 72,
+      "issues": []
+    },
+    {
+      "key": "project-dark-320",
+      "width": 320,
+      "scroll": 320,
+      "body": 1018,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 1,
+      "paint": 72,
+      "issues": []
+    }
+  ],
+  "scans": [
+    {
+      "name": "home-light-1440",
+      "problems": []
+    },
+    {
+      "name": "home-dark-1440",
+      "problems": []
+    },
+    {
+      "name": "workflow-understand-dark-1440",
+      "problems": []
+    },
+    {
+      "name": "workflow-create-dark-1440",
+      "problems": []
+    },
+    {
+      "name": "workflow-export-dark-1440",
+      "problems": []
+    },
+    {
+      "name": "workflow-understand-light-1440",
+      "problems": []
+    },
+    {
+      "name": "workflow-create-light-1440",
+      "problems": []
+    },
+    {
+      "name": "workflow-export-light-1440",
+      "problems": []
+    },
+    {
+      "name": "source review 1440",
+      "problems": []
+    },
+    {
+      "name": "gallery 1440",
+      "problems": []
+    },
+    {
+      "name": "login-light-1440",
+      "problems": []
+    },
+    {
+      "name": "login-dark-1440",
+      "problems": []
+    },
+    {
+      "name": "register-light-1440",
+      "problems": []
+    },
+    {
+      "name": "register-dark-1440",
+      "problems": []
+    },
+    {
+      "name": "not-found-light-1440",
+      "problems": []
+    },
+    {
+      "name": "not-found-dark-1440",
+      "problems": []
+    },
+    {
+      "name": "dashboard-light-1440",
+      "problems": []
+    },
+    {
+      "name": "dashboard-dark-1440",
+      "problems": []
+    },
+    {
+      "name": "settings",
+      "problems": []
+    },
+    {
+      "name": "themes",
+      "problems": []
+    },
+    {
+      "name": "project-light-1440",
+      "problems": []
+    },
+    {
+      "name": "project-dark-1440",
+      "problems": []
+    },
+    {
+      "name": "planning 1440",
+      "problems": []
+    },
+    {
+      "name": "home-light-390",
+      "problems": []
+    },
+    {
+      "name": "home-dark-390",
+      "problems": []
+    },
+    {
+      "name": "workflow-understand-dark-390",
+      "problems": []
+    },
+    {
+      "name": "workflow-create-dark-390",
+      "problems": []
+    },
+    {
+      "name": "workflow-export-dark-390",
+      "problems": []
+    },
+    {
+      "name": "workflow-understand-light-390",
+      "problems": []
+    },
+    {
+      "name": "workflow-create-light-390",
+      "problems": []
+    },
+    {
+      "name": "workflow-export-light-390",
+      "problems": []
+    },
+    {
+      "name": "source review 390",
+      "problems": []
+    },
+    {
+      "name": "gallery 390",
+      "problems": []
+    },
+    {
+      "name": "login-light-390",
+      "problems": []
+    },
+    {
+      "name": "login-dark-390",
+      "problems": []
+    },
+    {
+      "name": "register-light-390",
+      "problems": []
+    },
+    {
+      "name": "register-dark-390",
+      "problems": []
+    },
+    {
+      "name": "not-found-light-390",
+      "problems": []
+    },
+    {
+      "name": "not-found-dark-390",
+      "problems": []
+    },
+    {
+      "name": "dashboard-light-390",
+      "problems": []
+    },
+    {
+      "name": "dashboard-dark-390",
+      "problems": []
+    },
+    {
+      "name": "project-light-390",
+      "problems": []
+    },
+    {
+      "name": "project-dark-390",
+      "problems": []
+    },
+    {
+      "name": "planning 390",
+      "problems": []
+    },
+    {
+      "name": "home-light-768",
+      "problems": []
+    },
+    {
+      "name": "home-dark-768",
+      "problems": []
+    },
+    {
+      "name": "login-light-768",
+      "problems": []
+    },
+    {
+      "name": "login-dark-768",
+      "problems": []
+    },
+    {
+      "name": "register-light-768",
+      "problems": []
+    },
+    {
+      "name": "register-dark-768",
+      "problems": []
+    },
+    {
+      "name": "not-found-light-768",
+      "problems": []
+    },
+    {
+      "name": "not-found-dark-768",
+      "problems": []
+    },
+    {
+      "name": "dashboard-light-768",
+      "problems": []
+    },
+    {
+      "name": "dashboard-dark-768",
+      "problems": []
+    },
+    {
+      "name": "project-light-768",
+      "problems": []
+    },
+    {
+      "name": "project-dark-768",
+      "problems": []
+    }
+  ],
+  "interactions": [
+    "workflow-upload-dark-1440",
+    "workflow-understand-dark-1440",
+    "workflow-create-dark-1440",
+    "workflow-export-dark-1440",
+    "workflow-upload-light-1440",
+    "workflow-understand-light-1440",
+    "workflow-create-light-1440",
+    "workflow-export-light-1440",
+    "review and gallery 1440",
+    "account, themes, search, creation",
+    "open planning 1440",
+    "workflow-upload-dark-390",
+    "workflow-understand-dark-390",
+    "workflow-create-dark-390",
+    "workflow-export-dark-390",
+    "workflow-upload-light-390",
+    "workflow-understand-light-390",
+    "workflow-create-light-390",
+    "workflow-export-light-390",
+    "review and gallery 390",
+    "open planning 390"
+  ],
+  "errors": []
+}

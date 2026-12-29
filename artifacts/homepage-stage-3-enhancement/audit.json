@@ -1,0 +1,3275 @@
+{
+  "layouts": [
+    {
+      "id": "light-1440-900",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "Enter",
+      "boxes": [
+        {
+          "video": [
+            96,
+            286.16,
+            680,
+            382.5
+          ],
+          "rail": [
+            800,
+            366.41,
+            544,
+            222
+          ],
+          "section": [
+            96,
+            88.11,
+            1248,
+            742.13
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            96,
+            286.16,
+            680,
+            382.5
+          ],
+          "rail": [
+            800,
+            366.41,
+            544,
+            222
+          ],
+          "section": [
+            96,
+            88.11,
+            1248,
+            742.13
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            96,
+            286.16,
+            680,
+            382.5
+          ],
+          "rail": [
+            800,
+            366.41,
+            544,
+            222
+          ],
+          "section": [
+            96,
+            88.11,
+            1248,
+            742.13
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            96,
+            286.16,
+            680,
+            382.5
+          ],
+          "rail": [
+            800,
+            366.41,
+            544,
+            222
+          ],
+          "section": [
+            96,
+            88.11,
+            1248,
+            742.13
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "dark-1440-900",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "Enter",
+      "boxes": [
+        {
+          "video": [
+            96,
+            286.16,
+            680,
+            382.5
+          ],
+          "rail": [
+            800,
+            366.41,
+            544,
+            222
+          ],
+          "section": [
+            96,
+            88.11,
+            1248,
+            742.13
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            96,
+            286.16,
+            680,
+            382.5
+          ],
+          "rail": [
+            800,
+            366.41,
+            544,
+            222
+          ],
+          "section": [
+            96,
+            88.11,
+            1248,
+            742.13
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            96,
+            286.16,
+            680,
+            382.5
+          ],
+          "rail": [
+            800,
+            366.41,
+            544,
+            222
+          ],
+          "section": [
+            96,
+            88.11,
+            1248,
+            742.13
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            96,
+            286.16,
+            680,
+            382.5
+          ],
+          "rail": [
+            800,
+            366.41,
+            544,
+            222
+          ],
+          "section": [
+            96,
+            88.11,
+            1248,
+            742.13
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "light-390-844",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "tap",
+      "boxes": [
+        {
+          "video": [
+            20,
+            260.08,
+            350,
+            196.88
+          ],
+          "rail": [
+            20,
+            472.95,
+            350,
+            222
+          ],
+          "section": [
+            20,
+            77.92,
+            350,
+            737.31
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            260.08,
+            350,
+            196.88
+          ],
+          "rail": [
+            20,
+            472.95,
+            350,
+            222
+          ],
+          "section": [
+            20,
+            77.92,
+            350,
+            737.31
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            260.08,
+            350,
+            196.88
+          ],
+          "rail": [
+            20,
+            472.95,
+            350,
+            222
+          ],
+          "section": [
+            20,
+            77.92,
+            350,
+            737.31
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            260.08,
+            350,
+            196.88
+          ],
+          "rail": [
+            20,
+            472.95,
+            350,
+            222
+          ],
+          "section": [
+            20,
+            77.92,
+            350,
+            737.31
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "dark-390-844",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "tap",
+      "boxes": [
+        {
+          "video": [
+            20,
+            260.08,
+            350,
+            196.88
+          ],
+          "rail": [
+            20,
+            472.95,
+            350,
+            222
+          ],
+          "section": [
+            20,
+            77.92,
+            350,
+            737.31
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            260.08,
+            350,
+            196.88
+          ],
+          "rail": [
+            20,
+            472.95,
+            350,
+            222
+          ],
+          "section": [
+            20,
+            77.92,
+            350,
+            737.31
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            260.08,
+            350,
+            196.88
+          ],
+          "rail": [
+            20,
+            472.95,
+            350,
+            222
+          ],
+          "section": [
+            20,
+            77.92,
+            350,
+            737.31
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            260.08,
+            350,
+            196.88
+          ],
+          "rail": [
+            20,
+            472.95,
+            350,
+            222
+          ],
+          "section": [
+            20,
+            77.92,
+            350,
+            737.31
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "light-768-1024",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "tap",
+      "boxes": [
+        {
+          "video": [
+            30.72,
+            220.06,
+            379.19,
+            213.28
+          ],
+          "rail": [
+            433.91,
+            215.7,
+            303.34,
+            222
+          ],
+          "section": [
+            30.72,
+            78.36,
+            706.55,
+            475.48
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            30.72,
+            220.06,
+            379.19,
+            213.28
+          ],
+          "rail": [
+            433.91,
+            215.7,
+            303.34,
+            222
+          ],
+          "section": [
+            30.72,
+            78.36,
+            706.55,
+            475.48
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            30.72,
+            220.06,
+            379.19,
+            213.28
+          ],
+          "rail": [
+            433.91,
+            215.7,
+            303.34,
+            222
+          ],
+          "section": [
+            30.72,
+            78.36,
+            706.55,
+            475.48
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            30.72,
+            220.06,
+            379.19,
+            213.28
+          ],
+          "rail": [
+            433.91,
+            215.7,
+            303.34,
+            222
+          ],
+          "section": [
+            30.72,
+            78.36,
+            706.55,
+            475.48
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "dark-768-1024",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "tap",
+      "boxes": [
+        {
+          "video": [
+            30.72,
+            220.06,
+            379.19,
+            213.28
+          ],
+          "rail": [
+            433.91,
+            215.7,
+            303.34,
+            222
+          ],
+          "section": [
+            30.72,
+            78.36,
+            706.55,
+            475.48
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            30.72,
+            220.06,
+            379.19,
+            213.28
+          ],
+          "rail": [
+            433.91,
+            215.7,
+            303.34,
+            222
+          ],
+          "section": [
+            30.72,
+            78.36,
+            706.55,
+            475.48
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            30.72,
+            220.06,
+            379.19,
+            213.28
+          ],
+          "rail": [
+            433.91,
+            215.7,
+            303.34,
+            222
+          ],
+          "section": [
+            30.72,
+            78.36,
+            706.55,
+            475.48
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            30.72,
+            220.06,
+            379.19,
+            213.28
+          ],
+          "rail": [
+            433.91,
+            215.7,
+            303.34,
+            222
+          ],
+          "section": [
+            30.72,
+            78.36,
+            706.55,
+            475.48
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "light-320-780",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "tap",
+      "boxes": [
+        {
+          "video": [
+            16,
+            276.45,
+            288,
+            162
+          ],
+          "rail": [
+            16,
+            454.45,
+            288,
+            222
+          ],
+          "section": [
+            16,
+            77.8,
+            288,
+            739.08
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            16,
+            276.45,
+            288,
+            162
+          ],
+          "rail": [
+            16,
+            454.45,
+            288,
+            222
+          ],
+          "section": [
+            16,
+            77.8,
+            288,
+            739.08
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            16,
+            276.45,
+            288,
+            162
+          ],
+          "rail": [
+            16,
+            454.45,
+            288,
+            222
+          ],
+          "section": [
+            16,
+            77.8,
+            288,
+            739.08
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            16,
+            276.45,
+            288,
+            162
+          ],
+          "rail": [
+            16,
+            454.45,
+            288,
+            222
+          ],
+          "section": [
+            16,
+            77.8,
+            288,
+            739.08
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "dark-320-780",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "tap",
+      "boxes": [
+        {
+          "video": [
+            16,
+            276.45,
+            288,
+            162
+          ],
+          "rail": [
+            16,
+            454.45,
+            288,
+            222
+          ],
+          "section": [
+            16,
+            77.8,
+            288,
+            739.08
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            16,
+            276.45,
+            288,
+            162
+          ],
+          "rail": [
+            16,
+            454.45,
+            288,
+            222
+          ],
+          "section": [
+            16,
+            77.8,
+            288,
+            739.08
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            16,
+            276.45,
+            288,
+            162
+          ],
+          "rail": [
+            16,
+            454.45,
+            288,
+            222
+          ],
+          "section": [
+            16,
+            77.8,
+            288,
+            739.08
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            16,
+            276.45,
+            288,
+            162
+          ],
+          "rail": [
+            16,
+            454.45,
+            288,
+            222
+          ],
+          "section": [
+            16,
+            77.8,
+            288,
+            739.08
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "light-375-812",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "tap",
+      "boxes": [
+        {
+          "video": [
+            20,
+            257.14,
+            335,
+            188.44
+          ],
+          "rail": [
+            20,
+            461.58,
+            335,
+            222
+          ],
+          "section": [
+            20,
+            77.89,
+            335,
+            746.11
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            257.14,
+            335,
+            188.44
+          ],
+          "rail": [
+            20,
+            461.58,
+            335,
+            222
+          ],
+          "section": [
+            20,
+            77.89,
+            335,
+            746.11
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            257.14,
+            335,
+            188.44
+          ],
+          "rail": [
+            20,
+            461.58,
+            335,
+            222
+          ],
+          "section": [
+            20,
+            77.89,
+            335,
+            746.11
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            257.14,
+            335,
+            188.44
+          ],
+          "rail": [
+            20,
+            461.58,
+            335,
+            222
+          ],
+          "section": [
+            20,
+            77.89,
+            335,
+            746.11
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "dark-375-812",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "tap",
+      "boxes": [
+        {
+          "video": [
+            20,
+            257.14,
+            335,
+            188.44
+          ],
+          "rail": [
+            20,
+            461.58,
+            335,
+            222
+          ],
+          "section": [
+            20,
+            77.89,
+            335,
+            746.11
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            257.14,
+            335,
+            188.44
+          ],
+          "rail": [
+            20,
+            461.58,
+            335,
+            222
+          ],
+          "section": [
+            20,
+            77.89,
+            335,
+            746.11
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            257.14,
+            335,
+            188.44
+          ],
+          "rail": [
+            20,
+            461.58,
+            335,
+            222
+          ],
+          "section": [
+            20,
+            77.89,
+            335,
+            746.11
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            257.14,
+            335,
+            188.44
+          ],
+          "rail": [
+            20,
+            461.58,
+            335,
+            222
+          ],
+          "section": [
+            20,
+            77.89,
+            335,
+            746.11
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "light-430-932",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "tap",
+      "boxes": [
+        {
+          "video": [
+            20,
+            267.97,
+            390,
+            219.38
+          ],
+          "rail": [
+            20,
+            503.34,
+            390,
+            222
+          ],
+          "section": [
+            20,
+            78,
+            390,
+            767.63
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            267.97,
+            390,
+            219.38
+          ],
+          "rail": [
+            20,
+            503.34,
+            390,
+            222
+          ],
+          "section": [
+            20,
+            78,
+            390,
+            767.63
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            267.97,
+            390,
+            219.38
+          ],
+          "rail": [
+            20,
+            503.34,
+            390,
+            222
+          ],
+          "section": [
+            20,
+            78,
+            390,
+            767.63
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            267.97,
+            390,
+            219.38
+          ],
+          "rail": [
+            20,
+            503.34,
+            390,
+            222
+          ],
+          "section": [
+            20,
+            78,
+            390,
+            767.63
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "dark-430-932",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "tap",
+      "boxes": [
+        {
+          "video": [
+            20,
+            267.97,
+            390,
+            219.38
+          ],
+          "rail": [
+            20,
+            503.34,
+            390,
+            222
+          ],
+          "section": [
+            20,
+            78,
+            390,
+            767.63
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            267.97,
+            390,
+            219.38
+          ],
+          "rail": [
+            20,
+            503.34,
+            390,
+            222
+          ],
+          "section": [
+            20,
+            78,
+            390,
+            767.63
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            267.97,
+            390,
+            219.38
+          ],
+          "rail": [
+            20,
+            503.34,
+            390,
+            222
+          ],
+          "section": [
+            20,
+            78,
+            390,
+            767.63
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            267.97,
+            390,
+            219.38
+          ],
+          "rail": [
+            20,
+            503.34,
+            390,
+            222
+          ],
+          "section": [
+            20,
+            78,
+            390,
+            767.63
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "light-639-900",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "tap",
+      "boxes": [
+        {
+          "video": [
+            20,
+            196.09,
+            599,
+            336.94
+          ],
+          "rail": [
+            20,
+            549.03,
+            599,
+            222
+          ],
+          "section": [
+            20,
+            78.36,
+            599,
+            788.81
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            196.09,
+            599,
+            336.94
+          ],
+          "rail": [
+            20,
+            549.03,
+            599,
+            222
+          ],
+          "section": [
+            20,
+            78.36,
+            599,
+            788.81
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            196.09,
+            599,
+            336.94
+          ],
+          "rail": [
+            20,
+            549.03,
+            599,
+            222
+          ],
+          "section": [
+            20,
+            78.36,
+            599,
+            788.81
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            196.09,
+            599,
+            336.94
+          ],
+          "rail": [
+            20,
+            549.03,
+            599,
+            222
+          ],
+          "section": [
+            20,
+            78.36,
+            599,
+            788.81
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "dark-639-900",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "tap",
+      "boxes": [
+        {
+          "video": [
+            20,
+            196.09,
+            599,
+            336.94
+          ],
+          "rail": [
+            20,
+            549.03,
+            599,
+            222
+          ],
+          "section": [
+            20,
+            78.36,
+            599,
+            788.81
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            196.09,
+            599,
+            336.94
+          ],
+          "rail": [
+            20,
+            549.03,
+            599,
+            222
+          ],
+          "section": [
+            20,
+            78.36,
+            599,
+            788.81
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            196.09,
+            599,
+            336.94
+          ],
+          "rail": [
+            20,
+            549.03,
+            599,
+            222
+          ],
+          "section": [
+            20,
+            78.36,
+            599,
+            788.81
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            196.09,
+            599,
+            336.94
+          ],
+          "rail": [
+            20,
+            549.03,
+            599,
+            222
+          ],
+          "section": [
+            20,
+            78.36,
+            599,
+            788.81
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "light-640-900",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "tap",
+      "boxes": [
+        {
+          "video": [
+            20,
+            216.89,
+            320,
+            180
+          ],
+          "rail": [
+            364,
+            195.89,
+            256,
+            222
+          ],
+          "section": [
+            20,
+            78.16,
+            600,
+            435.88
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            216.89,
+            320,
+            180
+          ],
+          "rail": [
+            364,
+            195.89,
+            256,
+            222
+          ],
+          "section": [
+            20,
+            78.16,
+            600,
+            435.88
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            216.89,
+            320,
+            180
+          ],
+          "rail": [
+            364,
+            195.89,
+            256,
+            222
+          ],
+          "section": [
+            20,
+            78.16,
+            600,
+            435.88
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            216.89,
+            320,
+            180
+          ],
+          "rail": [
+            364,
+            195.89,
+            256,
+            222
+          ],
+          "section": [
+            20,
+            78.16,
+            600,
+            435.88
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "dark-640-900",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "tap",
+      "boxes": [
+        {
+          "video": [
+            20,
+            216.89,
+            320,
+            180
+          ],
+          "rail": [
+            364,
+            195.89,
+            256,
+            222
+          ],
+          "section": [
+            20,
+            78.16,
+            600,
+            435.88
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            216.89,
+            320,
+            180
+          ],
+          "rail": [
+            364,
+            195.89,
+            256,
+            222
+          ],
+          "section": [
+            20,
+            78.16,
+            600,
+            435.88
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            216.89,
+            320,
+            180
+          ],
+          "rail": [
+            364,
+            195.89,
+            256,
+            222
+          ],
+          "section": [
+            20,
+            78.16,
+            600,
+            435.88
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            20,
+            216.89,
+            320,
+            180
+          ],
+          "rail": [
+            364,
+            195.89,
+            256,
+            222
+          ],
+          "section": [
+            20,
+            78.16,
+            600,
+            435.88
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "light-1024-840",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "Enter",
+      "boxes": [
+        {
+          "video": [
+            40.95,
+            242.05,
+            510.03,
+            286.89
+          ],
+          "rail": [
+            574.98,
+            274.48,
+            408.05,
+            222
+          ],
+          "section": [
+            40.95,
+            88.33,
+            942.08,
+            570.56
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            40.95,
+            242.05,
+            510.03,
+            286.89
+          ],
+          "rail": [
+            574.98,
+            274.48,
+            408.05,
+            222
+          ],
+          "section": [
+            40.95,
+            88.33,
+            942.08,
+            570.56
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            40.95,
+            242.05,
+            510.03,
+            286.89
+          ],
+          "rail": [
+            574.98,
+            274.48,
+            408.05,
+            222
+          ],
+          "section": [
+            40.95,
+            88.33,
+            942.08,
+            570.56
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            40.95,
+            242.05,
+            510.03,
+            286.89
+          ],
+          "rail": [
+            574.98,
+            274.48,
+            408.05,
+            222
+          ],
+          "section": [
+            40.95,
+            88.33,
+            942.08,
+            570.56
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "dark-1024-840",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "Enter",
+      "boxes": [
+        {
+          "video": [
+            40.95,
+            242.05,
+            510.03,
+            286.89
+          ],
+          "rail": [
+            574.98,
+            274.48,
+            408.05,
+            222
+          ],
+          "section": [
+            40.95,
+            88.33,
+            942.08,
+            570.56
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            40.95,
+            242.05,
+            510.03,
+            286.89
+          ],
+          "rail": [
+            574.98,
+            274.48,
+            408.05,
+            222
+          ],
+          "section": [
+            40.95,
+            88.33,
+            942.08,
+            570.56
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            40.95,
+            242.05,
+            510.03,
+            286.89
+          ],
+          "rail": [
+            574.98,
+            274.48,
+            408.05,
+            222
+          ],
+          "section": [
+            40.95,
+            88.33,
+            942.08,
+            570.56
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            40.95,
+            242.05,
+            510.03,
+            286.89
+          ],
+          "rail": [
+            574.98,
+            274.48,
+            408.05,
+            222
+          ],
+          "section": [
+            40.95,
+            88.33,
+            942.08,
+            570.56
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "light-1280-800",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "Enter",
+      "boxes": [
+        {
+          "video": [
+            76.8,
+            270.73,
+            612.44,
+            344.48
+          ],
+          "rail": [
+            713.23,
+            331.97,
+            489.94,
+            222
+          ],
+          "section": [
+            76.8,
+            88.27,
+            1126.39,
+            676.36
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            76.8,
+            270.73,
+            612.44,
+            344.48
+          ],
+          "rail": [
+            713.23,
+            331.97,
+            489.94,
+            222
+          ],
+          "section": [
+            76.8,
+            88.27,
+            1126.39,
+            676.36
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            76.8,
+            270.73,
+            612.44,
+            344.48
+          ],
+          "rail": [
+            713.23,
+            331.97,
+            489.94,
+            222
+          ],
+          "section": [
+            76.8,
+            88.27,
+            1126.39,
+            676.36
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            76.8,
+            270.73,
+            612.44,
+            344.48
+          ],
+          "rail": [
+            713.23,
+            331.97,
+            489.94,
+            222
+          ],
+          "section": [
+            76.8,
+            88.27,
+            1126.39,
+            676.36
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "dark-1280-800",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "Enter",
+      "boxes": [
+        {
+          "video": [
+            76.8,
+            270.73,
+            612.44,
+            344.48
+          ],
+          "rail": [
+            713.23,
+            331.97,
+            489.94,
+            222
+          ],
+          "section": [
+            76.8,
+            88.27,
+            1126.39,
+            676.36
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            76.8,
+            270.73,
+            612.44,
+            344.48
+          ],
+          "rail": [
+            713.23,
+            331.97,
+            489.94,
+            222
+          ],
+          "section": [
+            76.8,
+            88.27,
+            1126.39,
+            676.36
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            76.8,
+            270.73,
+            612.44,
+            344.48
+          ],
+          "rail": [
+            713.23,
+            331.97,
+            489.94,
+            222
+          ],
+          "section": [
+            76.8,
+            88.27,
+            1126.39,
+            676.36
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            76.8,
+            270.73,
+            612.44,
+            344.48
+          ],
+          "rail": [
+            713.23,
+            331.97,
+            489.94,
+            222
+          ],
+          "section": [
+            76.8,
+            88.27,
+            1126.39,
+            676.36
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "light-1440-620",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "Enter",
+      "boxes": [
+        {
+          "video": [
+            96,
+            286.16,
+            680,
+            382.5
+          ],
+          "rail": [
+            800,
+            366.41,
+            544,
+            222
+          ],
+          "section": [
+            96,
+            88.11,
+            1248,
+            742.13
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            96,
+            286.16,
+            680,
+            382.5
+          ],
+          "rail": [
+            800,
+            366.41,
+            544,
+            222
+          ],
+          "section": [
+            96,
+            88.11,
+            1248,
+            742.13
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            96,
+            286.16,
+            680,
+            382.5
+          ],
+          "rail": [
+            800,
+            366.41,
+            544,
+            222
+          ],
+          "section": [
+            96,
+            88.11,
+            1248,
+            742.13
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            96,
+            286.16,
+            680,
+            382.5
+          ],
+          "rail": [
+            800,
+            366.41,
+            544,
+            222
+          ],
+          "section": [
+            96,
+            88.11,
+            1248,
+            742.13
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    },
+    {
+      "id": "dark-1440-620",
+      "init": [],
+      "dh": 0,
+      "heightRange": 0,
+      "topRange": 0,
+      "manual": [
+        [
+          0.01,
+          "#story-upload"
+        ],
+        [
+          6.41,
+          "#story-understand"
+        ],
+        [
+          17.51,
+          "#story-create"
+        ],
+        [
+          28.41,
+          "#story-export"
+        ]
+      ],
+      "method": "Enter",
+      "boxes": [
+        {
+          "video": [
+            96,
+            286.16,
+            680,
+            382.5
+          ],
+          "rail": [
+            800,
+            366.41,
+            544,
+            222
+          ],
+          "section": [
+            96,
+            88.11,
+            1248,
+            742.13
+          ],
+          "active": 0,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            96,
+            286.16,
+            680,
+            382.5
+          ],
+          "rail": [
+            800,
+            366.41,
+            544,
+            222
+          ],
+          "section": [
+            96,
+            88.11,
+            1248,
+            742.13
+          ],
+          "active": 1,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            96,
+            286.16,
+            680,
+            382.5
+          ],
+          "rail": [
+            800,
+            366.41,
+            544,
+            222
+          ],
+          "section": [
+            96,
+            88.11,
+            1248,
+            742.13
+          ],
+          "active": 2,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        },
+        {
+          "video": [
+            96,
+            286.16,
+            680,
+            382.5
+          ],
+          "rail": [
+            800,
+            366.41,
+            544,
+            222
+          ],
+          "section": [
+            96,
+            88.11,
+            1248,
+            742.13
+          ],
+          "active": 3,
+          "filter": "none",
+          "horizontal": false,
+          "collision": false,
+          "duration": 34.5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "media": [
+    {
+      "width": 1440,
+      "step": 1,
+      "crop": {
+        "left": 100,
+        "top": 291,
+        "width": 672,
+        "height": 374
+      },
+      "ignoreBottomRightCss": 50,
+      "difference": 0
+    },
+    {
+      "width": 1440,
+      "step": 2,
+      "crop": {
+        "left": 100,
+        "top": 291,
+        "width": 672,
+        "height": 374
+      },
+      "ignoreBottomRightCss": 50,
+      "difference": 0
+    },
+    {
+      "width": 1440,
+      "step": 3,
+      "crop": {
+        "left": 100,
+        "top": 291,
+        "width": 672,
+        "height": 374
+      },
+      "ignoreBottomRightCss": 50,
+      "difference": 0
+    },
+    {
+      "width": 1440,
+      "step": 4,
+      "crop": {
+        "left": 100,
+        "top": 291,
+        "width": 672,
+        "height": 374
+      },
+      "ignoreBottomRightCss": 50,
+      "difference": 0
+    },
+    {
+      "width": 390,
+      "step": 1,
+      "crop": {
+        "left": 72,
+        "top": 793,
+        "width": 1026,
+        "height": 566
+      },
+      "ignoreBottomRightCss": 50,
+      "difference": 0
+    },
+    {
+      "width": 390,
+      "step": 2,
+      "crop": {
+        "left": 72,
+        "top": 793,
+        "width": 1026,
+        "height": 566
+      },
+      "ignoreBottomRightCss": 50,
+      "difference": 0
+    },
+    {
+      "width": 390,
+      "step": 3,
+      "crop": {
+        "left": 72,
+        "top": 793,
+        "width": 1026,
+        "height": 566
+      },
+      "ignoreBottomRightCss": 50,
+      "difference": 0
+    },
+    {
+      "width": 390,
+      "step": 4,
+      "crop": {
+        "left": 72,
+        "top": 793,
+        "width": 1026,
+        "height": 566
+      },
+      "ignoreBottomRightCss": 50,
+      "difference": 0
+    },
+    {
+      "width": 768,
+      "step": 1,
+      "crop": {
+        "left": 70,
+        "top": 449,
+        "width": 742,
+        "height": 410
+      },
+      "ignoreBottomRightCss": 50,
+      "difference": 0
+    },
+    {
+      "width": 768,
+      "step": 2,
+      "crop": {
+        "left": 70,
+        "top": 449,
+        "width": 742,
+        "height": 410
+      },
+      "ignoreBottomRightCss": 50,
+      "difference": 0
+    },
+    {
+      "width": 768,
+      "step": 3,
+      "crop": {
+        "left": 70,
+        "top": 449,
+        "width": 742,
+        "height": 410
+      },
+      "ignoreBottomRightCss": 50,
+      "difference": 0
+    },
+    {
+      "width": 768,
+      "step": 4,
+      "crop": {
+        "left": 70,
+        "top": 449,
+        "width": 742,
+        "height": 410
+      },
+      "ignoreBottomRightCss": 50,
+      "difference": 0
+    }
+  ],
+  "axe": [
+    {
+      "id": "light-1440-900",
+      "step": 1,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-1440-900",
+      "step": 2,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-1440-900",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-1440-900",
+      "step": 4,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1440-900",
+      "step": 1,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1440-900",
+      "step": 2,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1440-900",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1440-900",
+      "step": 4,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-390-844",
+      "step": 1,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-390-844",
+      "step": 2,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-390-844",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-390-844",
+      "step": 4,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-390-844",
+      "step": 1,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-390-844",
+      "step": 2,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-390-844",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-390-844",
+      "step": 4,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-768-1024",
+      "step": 1,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-768-1024",
+      "step": 2,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-768-1024",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-768-1024",
+      "step": 4,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-768-1024",
+      "step": 1,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-768-1024",
+      "step": 2,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-768-1024",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-768-1024",
+      "step": 4,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-320-780",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-320-780",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-375-812",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-375-812",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-430-932",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-430-932",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-639-900",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-639-900",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-640-900",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-640-900",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-1024-840",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1024-840",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-1280-800",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1280-800",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-1440-620",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1440-620",
+      "step": 3,
+      "passes": 15,
+      "violations": [],
+      "incomplete": []
+    }
+  ],
+  "taste": [
+    {
+      "id": "light-1440-900",
+      "findings": []
+    },
+    {
+      "id": "dark-1440-900",
+      "findings": []
+    },
+    {
+      "id": "light-390-844",
+      "findings": []
+    },
+    {
+      "id": "dark-390-844",
+      "findings": []
+    },
+    {
+      "id": "light-768-1024",
+      "findings": []
+    },
+    {
+      "id": "dark-768-1024",
+      "findings": []
+    }
+  ]
+}

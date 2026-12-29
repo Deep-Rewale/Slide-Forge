@@ -22,8 +22,12 @@ export default defineConfig({
     fs: {
       allow: [
         searchForWorkspaceRoot(srcDir),
-        ...['planEditing.js', 'pptx/pptxLayoutEngine.js', 'pptx/pptxHelpers.js', 'pptx/pptxTheme.js']
+        ...['planEditing.js', 'previewLayout.js', 'pptx/pptxLayoutEngine.js', 'pptx/pptxHelpers.js', 'pptx/pptxTheme.js',
+          'design/resolveSlide.js', 'design/designRegistry.js', 'design/designPins.js', 'design/experimentalDesigns.js',
+          'design/designFit.js', 'design/designCatalog.js', 'design/editionArt.js', 'design/premium', 'design/assets/editions',
+          'design/assets/repair-lamp-v1.png', 'design/assets/repair-lamp-mono-v1.png']
           .map((file) => fileURLToPath(new URL(`../server/src/services/presentation/${file}`, import.meta.url))),
+        fileURLToPath(new URL('../server/src/config/constants.js', import.meta.url)),
       ],
     },
     // Same-origin in development: cookies work without CORS configuration.

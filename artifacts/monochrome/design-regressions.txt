@@ -1,0 +1,122 @@
+TAP version 13
+# {"timestamp":"2026-12-24T17:29:29.046Z","level":"warn","message":"http.request","details":{"requestId":"e187c52f-a654-4015-8ba1-e9ad93fc980f","method":"GET","route":"/me","durationMs":11,"status":401}}
+# {"timestamp":"2026-12-24T17:29:29.404Z","level":"warn","message":"http.request","details":{"requestId":"6234c337-d99b-4b3c-8ea2-d84eece62f73","method":"GET","route":"/me","durationMs":2,"status":401}}
+# {"timestamp":"2026-12-24T17:29:29.777Z","level":"warn","message":"http.request","details":{"requestId":"b195743c-8133-4fc8-a97b-f2a28cd19682","method":"GET","route":"/me","durationMs":1,"status":401}}
+# {"timestamp":"2026-12-24T17:29:30.045Z","level":"warn","message":"http.request","details":{"requestId":"7e31b3a7-65d7-4bb7-91f2-130fe1e09a4d","method":"GET","route":"/me","durationMs":1,"status":401}}
+# {"timestamp":"2026-12-24T17:29:30.468Z","level":"warn","message":"http.request","details":{"requestId":"09367a3f-2735-486d-aa21-19b1ac9722cb","method":"GET","route":"/me","durationMs":2,"status":401}}
+# {"timestamp":"2026-12-24T17:29:30.789Z","level":"warn","message":"http.request","details":{"requestId":"458e02de-f6d8-4dbb-9ffc-96c7af910ddd","method":"GET","route":"/me","durationMs":2,"status":401}}
+# Subtest: login and registration fit desktop, tablet and mobile; Google is reachable by keyboard
+ok 1 - login and registration fit desktop, tablet and mobile; Google is reachable by keyboard
+  ---
+  duration_ms: 7982.0735
+  type: 'test'
+  ...
+# {"timestamp":"2026-12-24T17:29:31.289Z","level":"warn","message":"http.request","details":{"requestId":"f3d2b46d-b9b1-46d9-8445-9df09c178d6a","method":"GET","route":"/me","durationMs":1,"status":401}}
+# {"timestamp":"2026-12-24T17:29:31.557Z","level":"warn","message":"http.request","details":{"requestId":"3c183703-8186-4e27-86db-fe45d0cc8c30","method":"GET","route":"/me","durationMs":1,"status":401}}
+# {"timestamp":"2026-12-24T17:29:32.046Z","level":"warn","message":"http.request","details":{"requestId":"c30ad59e-3701-4dd3-8d66-c92ce55707fe","method":"GET","route":"/me","durationMs":1,"status":401}}
+# {"timestamp":"2026-12-24T17:29:33.414Z","level":"warn","message":"http.request","details":{"requestId":"6b6acfc7-4191-4dc3-a02f-385f42faaafc","method":"GET","route":"/me","durationMs":1,"status":401}}
+# Subtest: availability hides disabled controls while leaving password registration, login and logout usable
+ok 2 - availability hides disabled controls while leaving password registration, login and logout usable
+  ---
+  duration_ms: 3131.1089
+  type: 'test'
+  ...
+# {"timestamp":"2026-12-24T17:29:34.475Z","level":"warn","message":"http.request","details":{"requestId":"eaa892fa-ff2b-43da-b40e-49cc0c684eec","method":"GET","route":"/me","durationMs":1,"status":401}}
+# {"timestamp":"2026-12-24T17:29:36.097Z","level":"warn","message":"http.request","details":{"requestId":"c596e11a-6171-4a03-9345-4fd5ba7d0530","method":"GET","route":"/me","durationMs":1,"status":401}}
+# {"timestamp":"2026-12-24T17:29:36.430Z","level":"warn","message":"http.request","details":{"requestId":"2561f8b4-1cee-4bec-a50e-30575654870b","method":"GET","route":"/me","durationMs":1,"status":401}}
+# Subtest: registration and returning login round-trip through the real API and preserve a project destination
+ok 3 - registration and returning login round-trip through the real API and preserve a project destination
+  ---
+  duration_ms: 3718.7363
+  type: 'test'
+  ...
+# {"timestamp":"2026-12-24T17:29:38.135Z","level":"warn","message":"http.request","details":{"requestId":"0fe0c349-ba7e-4142-908f-6a899e7fa419","method":"GET","route":"/me","durationMs":1,"status":401}}
+# {"timestamp":"2026-12-24T17:29:38.571Z","level":"warn","message":"http.request","details":{"requestId":"0fef2510-3e07-417e-baf1-cfb9867492d0","method":"GET","route":"/me","durationMs":1,"status":401}}
+# {"timestamp":"2026-12-24T17:29:39.509Z","level":"warn","message":"http.request","details":{"requestId":"d7473198-607c-4332-a051-4274d16d5f98","method":"GET","route":"/me","durationMs":1,"status":401}}
+# {"timestamp":"2026-12-24T17:29:39.681Z","level":"warn","message":"http.request","details":{"requestId":"db895890-984b-438c-9da0-0ab2ff425d65","method":"GET","route":"/me","durationMs":2,"status":401}}
+# {"timestamp":"2026-12-24T17:29:39.824Z","level":"warn","message":"http.request","details":{"requestId":"133d9a7d-110d-4389-ad74-b4e6d677e6ef","method":"GET","route":"/me","durationMs":1,"status":401}}
+# {"timestamp":"2026-12-24T17:29:40.239Z","level":"warn","message":"http.request","details":{"requestId":"d9518ab1-4f7d-4e55-a6f3-a712da691a85","method":"GET","route":"/me","durationMs":1,"status":401}}
+# {"timestamp":"2026-12-24T17:29:41.271Z","level":"warn","message":"http.request","details":{"requestId":"81d01543-76a7-4c16-acbb-4f3fe44b9645","method":"GET","route":"/me","durationMs":1,"status":401}}
+# {"timestamp":"2026-12-24T17:29:41.494Z","level":"warn","message":"http.request","details":{"requestId":"705fa454-1874-4c8b-9f1a-9ad5c55e8794","method":"GET","route":"/me","durationMs":1,"status":401}}
+# Subtest: pending actions block duplicates; startup errors, cancellation, collisions and expiry are readable
+ok 4 - pending actions block duplicates; startup errors, cancellation, collisions and expiry are readable
+  ---
+  duration_ms: 3671.5288
+  type: 'test'
+  ...
+# {"timestamp":"2026-12-24T17:29:41.760Z","level":"warn","message":"http.request","details":{"requestId":"ff029d6d-8854-4ab0-b79d-8d944fdddc78","method":"GET","route":"/me","durationMs":1,"status":401}}
+# Subtest: account settings and linking are keyboard-accessible and use the exact pending ETag and verified email
+ok 5 - account settings and linking are keyboard-accessible and use the exact pending ETag and verified email
+  ---
+  duration_ms: 2651.1475
+  type: 'test'
+  ...
+# {"timestamp":"2026-12-24T17:29:44.414Z","level":"warn","message":"http.request","details":{"requestId":"e6133f90-d358-415a-a5af-cd755731bf7a","method":"GET","route":"/me","durationMs":1,"status":401}}
+# {"timestamp":"2026-12-24T17:29:46.196Z","level":"warn","message":"http.request","details":{"requestId":"1d8f5da2-9532-4878-a43e-761f8b0e2203","method":"POST","route":"/google/link/confirm","durationMs":9,"status":409}}
+# {"timestamp":"2026-12-24T17:29:46.504Z","level":"warn","message":"http.request","details":{"requestId":"f6f549e7-a6f8-4f10-9886-6658a3735848","method":"GET","route":"/me","durationMs":1,"status":401}}
+# Subtest: on mobile, expired confirmations can restart and logout 503 can be retried
+ok 6 - on mobile, expired confirmations can restart and logout 503 can be retried
+  ---
+  duration_ms: 2325.5153
+  type: 'test'
+  ...
+# {"timestamp":"2026-12-24T17:29:46.712Z","level":"warn","message":"http.request","details":{"requestId":"de87563d-5d5a-4185-9f51-88c69d7c5713","method":"GET","route":"/me","durationMs":1,"status":401}}
+# Subtest: a lost session returns to login without carrying the linking confirmation URL forward
+ok 7 - a lost session returns to login without carrying the linking confirmation URL forward
+  ---
+  duration_ms: 297.5569
+  type: 'test'
+  ...
+# {"timestamp":"2026-12-24T17:29:47.033Z","level":"warn","message":"http.request","details":{"requestId":"d339fadf-6cc7-48cb-a9c0-095a4a1521ba","method":"GET","route":"/me","durationMs":1,"status":401}}
+# {"timestamp":"2026-12-24T17:29:49.058Z","level":"warn","message":"http.request","details":{"requestId":"ba72f834-6043-4aa5-b7a9-85b8a5b785ca","method":"POST","route":"/google/link/confirm","durationMs":5,"status":403}}
+# Subtest: a newer password session revokes pending confirmation without signing out the older browser
+ok 8 - a newer password session revokes pending confirmation without signing out the older browser
+  ---
+  duration_ms: 2310.3716
+  type: 'test'
+  ...
+# Subtest: live Stage C workspace uses saved pins for preview, editing, restore and real export
+ok 9 - live Stage C workspace uses saved pins for preview, editing, restore and real export
+  ---
+  duration_ms: 17521.9522
+  type: 'test'
+  ...
+# Subtest: Stage D workspace and native export share each premium composition
+ok 10 - Stage D workspace and native export share each premium composition
+  ---
+  duration_ms: 39727.052
+  type: 'test'
+  ...
+# Subtest: Stage H document genres, design review, Undo/Redo and native API exports
+ok 11 - Stage H document genres, design review, Undo/Redo and native API exports
+  ---
+  duration_ms: 29573.0719
+  type: 'test'
+  ...
+# Subtest: Production design library, planning, reviewed design changes, history and native export
+ok 12 - Production design library, planning, reviewed design changes, history and native export
+  ---
+  duration_ms: 22540.207
+  type: 'test'
+  ...
+# Subtest: mobile checkpoint preview is read-only and confirmed restore is one undoable edit
+ok 13 - mobile checkpoint preview is read-only and confirmed restore is one undoable edit
+  ---
+  duration_ms: 5329.655
+  type: 'test'
+  ...
+# Subtest: named checkpoint and export details are advisory; competing save stops automatic download
+ok 14 - named checkpoint and export details are advisory; competing save stops automatic download
+  ---
+  duration_ms: 2361.6774
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 154902.3803

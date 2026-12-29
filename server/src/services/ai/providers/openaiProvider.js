@@ -7,7 +7,7 @@ export default {
 
   create({ apiKey, model, timeoutMs }) {
     return {
-      async complete({ system, user, signal, retry }) {
+      async complete({ system, user, signal, retry, maxOutputTokens = MAX_OUTPUT_TOKENS }) {
         checkPrompt(system, user);
         const data = await postCompletion({
           provider: 'openai',
@@ -15,7 +15,7 @@ export default {
           headers: { Authorization: `Bearer ${apiKey}` },
           body: {
             model,
-            max_completion_tokens: MAX_OUTPUT_TOKENS,
+            max_completion_tokens: Math.min(maxOutputTokens, MAX_OUTPUT_TOKENS),
             response_format: { type: 'json_object' },
             messages: [{ role: 'system', content: system }, { role: 'user', content: user }],
           },

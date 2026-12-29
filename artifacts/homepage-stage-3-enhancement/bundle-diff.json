@@ -1,0 +1,143 @@
+{
+  "before": 79,
+  "after": 79,
+  "identical": [
+    "alpine-lake-DBxc6_PM.webp",
+    "api-5nFkUfxw.js",
+    "architecture-QRmKwj5z.webp",
+    "axonRenderer-Cvq2CK0V.js",
+    "bodonimoda-400-7Xn9GvBm.woff2",
+    "bodonimoda-700-Bm4sEoPJ.woff2",
+    "bricolage-grotesque-latin-C5Lc8Qmc.woff2",
+    "canopy-DX8mGgen.png",
+    "capability-editor-DAMmre7X.webp",
+    "capability-plan-C3g2eqtA.webp",
+    "capability-review-CoocE_4D.webp",
+    "capability-sources-dB5HiK0C.webp",
+    "chunk-YDNE64FV-Czown_xi.js",
+    "DashboardPage-kj9F75uM.css",
+    "daybreak-BjxWMIdI.png",
+    "deckRibbonRenderer-CXA0bg9_.js",
+    "event-path-DtWjtT8v.png",
+    "geist-latin-BgDaEnEv.woff2",
+    "geist-mono-latin-XN7g48iV.woff2",
+    "google-g-CpxN0HWb.png",
+    "google-sans-medium-DL4ee5e9.woff2",
+    "grasslands-Cp4aFgPV.webp",
+    "halo-B6o59wwB.png",
+    "headphones-TRFJdnO8.webp",
+    "ibmplexmono-400-C-SBB-bw.woff2",
+    "ibmplexmono-700-DXjtWYQI.woff2",
+    "ibmplexsans-400-BiEB_oxT.woff2",
+    "ibmplexsans-700-CDYgCOW4.woff2",
+    "index-_KOjZxVQ.css",
+    "inter-400-WogScZdM.woff2",
+    "inter-700-DjeucJAV.woff2",
+    "jsx-runtime-C3cWAN_r.js",
+    "LandingPage-DTQLEl2U.css",
+    "landingScroll-fOJvfYOR.css",
+    "landingScroll-Oe0xVutB.js",
+    "manrope-400-B3k4Uxm1.woff2",
+    "manrope-700-mVhdyLSk.woff2",
+    "material-study-DlFc4VBe.png",
+    "module-Btq03R4w.png",
+    "notosans-400-AsA7qJbW.woff2",
+    "notosans-700-BzBpAuIf.woff2",
+    "pictureLayouts-Bc1rq6Yx.js",
+    "pop-specimen-CYL0-F24.png",
+    "presentation.service-D2JtWpIc.js",
+    "repair-lamp-mono-v1-Bbgtgs7t.png",
+    "repair-lamp-v1-CXOvZH8e.png",
+    "resolve-elements-2g1bhzhP.js",
+    "rolldown-runtime-XKyaHtl9.js",
+    "salt-yard-CVS4Oeqp.png",
+    "SlideCover-XIpJbTbV.js",
+    "sourceserif4-400-BKPmPIhr.woff2",
+    "sourceserif4-700-q_1MAYfB.woff2",
+    "spacegrotesk-400-DG7ZIkDi.woff2",
+    "spacegrotesk-700-Dxkb7l4h.woff2",
+    "strategy-D-q8ar-B.png",
+    "StudioIcon-S0De0dGD.js",
+    "TabHighlight-D3_GpWQz.js",
+    "terra-Cj8goJWP.png",
+    "ThemeGallery-C3LOnnYF.css",
+    "UploadDropzone-BOLp4ojM.js",
+    "useDocumentTitle-CX7EnuAl.js",
+    "villa-rtW3gbUc.webp",
+    "wind-farm-lF3VTcet.webp",
+    "workspace-B6w_lA6W.css",
+    "workspace-Dsp86cWq.js"
+  ],
+  "scripts": [
+    {
+      "old": "DashboardPage-BIoZ7QTj.js",
+      "new": "DashboardPage-Debc_nIa.js",
+      "identicalAfterAssetNameSubstitution": true
+    },
+    {
+      "old": "GoogleSignIn-_AIWMcCs.js",
+      "new": "GoogleSignIn-CIJsR8gA.js",
+      "identicalAfterAssetNameSubstitution": true
+    },
+    {
+      "old": "index-BmDiInHO.js",
+      "new": "index-BFQb6UPB.js",
+      "identicalAfterAssetNameSubstitution": true
+    },
+    {
+      "old": "LandingPage-CEmUZ61r.js",
+      "new": "LandingPage-DxuVgAJt.js",
+      "identicalAfterAssetNameSubstitution": true
+    },
+    {
+      "old": "LoginPage-DQYK3x9q.js",
+      "new": "LoginPage-BnnOF7bR.js",
+      "identicalAfterAssetNameSubstitution": true
+    },
+    {
+      "old": "NotFoundPage-CXICPTsV.js",
+      "new": "NotFoundPage-SIC2pI-L.js",
+      "identicalAfterAssetNameSubstitution": true
+    },
+    {
+      "old": "PlanningForm-BIdY3eqj.js",
+      "new": "PlanningForm-DLOXqWF9.js",
+      "identicalAfterAssetNameSubstitution": true
+    },
+    {
+      "old": "PresentationWorkspacePage-D_FWQd6M.js",
+      "new": "PresentationWorkspacePage-yS8X-RJy.js",
+      "identicalAfterAssetNameSubstitution": true
+    },
+    {
+      "old": "ProjectPage-CyzfiZdS.js",
+      "new": "ProjectPage-DpxbrVBW.js",
+      "identicalAfterAssetNameSubstitution": true
+    },
+    {
+      "old": "RegisterPage-Ca7xsve1.js",
+      "new": "RegisterPage-Bt9LMD6U.js",
+      "identicalAfterAssetNameSubstitution": true
+    },
+    {
+      "old": "ThemeGallery-DuPZHJyk.js",
+      "new": "ThemeGallery-B9AOQ_fs.js",
+      "identicalAfterAssetNameSubstitution": true
+    },
+    {
+      "old": "ThemePicker-DpqsBjyZ.js",
+      "new": "ThemePicker-BBEUtH3B.js",
+      "identicalAfterAssetNameSubstitution": true
+    }
+  ],
+  "media": [
+    [
+      "alpine-recovery-B6v7ZLw6.mp4",
+      "alpine-recovery-Bnam4zWS.mp4"
+    ],
+    [
+      "alpine-recovery-DsA74wi2.webp",
+      "alpine-recovery-CU_ADMIj.webp"
+    ]
+  ]
+}

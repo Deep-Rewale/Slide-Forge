@@ -23,9 +23,14 @@ import logger from '../../utils/logger.js';
 import env from '../../config/env.js';
 import { EXTENSION_KINDS, RENDERER_VERSION } from '../../config/constants.js';
 import storageService from '../storageService.js';
+import { loadVisualExport } from '../visualAssets/catalogService.js';
+import { pinnedPictures } from './design/ownedPictures.js';
 import { resolveTheme } from './pptx/pptxTheme.js';
 import { inspectOfficeArchive } from '../parsers/officeArchive.js';
 import { createWorkQueue } from '../durableWork.js';
+import { checkpointFingerprint, readSnapshotSources, sameSourceRevisions, versionFence } from './presentationSnapshots.js';
+import { artifactChecksum, matchesExportIdentity } from './exportIdentity.js';
+import { sourceRevisionsFor } from './quality/qualityFreshness.js';
 
 /** Embedded images above this size are skipped (keeps decks bounded). */
 const MAX_IMAGE_BYTES_FOR_EMBED = 8 * 1024 * 1024;
@@ -179,13 +184,13 @@ async function readMediaBuffer(zip, name, maxBytes) {
  * Only what the renderer needs is carried over (no text blocks, no stats),
  * and image bytes are resolved once here — the renderer never touches disk.
  */
-export async function loadSourceDocuments(presentation, { includeImages = presentation.plan.slides.some(({ type }) => type === 'image') } = {}) {
-  const fileIds = (presentation.sourceFiles || []).map(String);
+export async function loadSourceDocuments(presentation, { includeImages = presentation.plan.slides.some(({ type, design }) => type === 'image' && !design),
+  includeRevision = false, fileIds = (presentation.sourceFiles || []).map(String) } = {}) {
   if (fileIds.length === 0) return [];
 
   const [files, documents] = await Promise.all([
     includeImages ? UploadedFile.find({ _id: { $in: fileIds }, project: presentation.project }).select('extension storagePath').lean() : [],
-    DocumentContent.find({ project: presentation.project, file: { $in: fileIds } }).select('file fileName fileType tables sheets images').lean(),
+    DocumentContent.find({ project: presentation.project, file: { $in: fileIds } }).select('file fileName fileType tables sheets images processingRevision updatedAt').lean(),
   ]);
   const fileById = new Map(files.map((file) => [String(file._id), file]));
 
@@ -205,6 +210,7 @@ export async function loadSourceDocuments(presentation, { includeImages = presen
       sheets: document.sheets || [],
       images: document.images || [],
       imageBytes,
+      ...(includeRevision && { _id: document._id, processingRevision: document.processingRevision, updatedAt: document.updatedAt }),
     });
   }
 
@@ -215,20 +221,46 @@ export async function loadSourceDocuments(presentation, { includeImages = presen
  * Persist render errors on the presentation. Storage and commit errors
  * flow to the queue for a bounded retry.
  */
-async function runGeneration(presentation, filter, token) {
+export async function runGeneration(presentation, claim, token) {
   const id = String(presentation._id);
+  const job = presentation.exportJob;
+  const filter = { ...claim, project: presentation.project, owner: presentation.owner,
+    planVersion: versionFence(presentation.planVersion ?? 0), qualitySourceEpoch: presentation.qualitySourceEpoch ?? null };
+  const superseded = () => Presentation.updateOne(claim, {
+    $set: { status: 'failed', generationStatus: 'failed', generationError: 'The export inputs changed. Generate the current revision again.' },
+    $unset: { work: 1, exportJob: 1 },
+  });
+  const current = async () => matchesExportIdentity(job, presentation, await readSnapshotSources(presentation))
+    && Boolean(await Presentation.exists(filter));
   let result;
   let validation;
+  const visualSourceFiles = [...new Set(pinnedPictures(presentation.plan).map(({ fileId }) => fileId))];
   try {
     if (!presentation.plan || !await Project.exists({ _id: presentation.project, user: presentation.owner })) {
       throw new Error('This presentation has no plan to render yet.');
     }
+    if (!await current() || checkpointFingerprint(presentation, job.sourceRevisions) !== job.snapshotHash) {
+      await superseded(); return;
+    }
     const theme = resolveTheme(presentation.visualStyle);
-    const sourceDocuments = await loadSourceDocuments(presentation);
+    const allowedFiles = new Set(job.sourceRevisions.filter(({ documentId }) => documentId).map(({ fileId }) => fileId));
+    const sourceDocuments = await loadSourceDocuments(presentation, { includeRevision: true,
+      fileIds: (presentation.sourceFiles ?? []).map(String).filter((id) => allowedFiles.has(id)) });
+    if (!sameSourceRevisions(job.sourceRevisions, sourceRevisionsFor(presentation.sourceFiles ?? [], sourceDocuments)) || !await current()) {
+      await superseded(); return;
+    }
 
+    let visualExports;
+    try { visualExports = await loadVisualExport(presentation); }
+    catch (error) {
+      if (error.statusCode === 422) throw new GenerationValidationError(error.message);
+      throw error;
+    }
+    if (visualExports.length && !await current()) { await superseded(); return; }
     ({ result, validation } = await renderInWorker({
       presentationPlan: presentation.plan,
       sourceDocuments,
+      visualExports,
       theme,
     }));
 
@@ -239,16 +271,23 @@ async function runGeneration(presentation, filter, token) {
     }
 
   } catch (error) {
-    await Presentation.updateOne(filter, {
+    await Presentation.updateOne(claim, {
       $set: { status: 'failed', generationStatus: 'failed', generationError: generationErrorMessage(error) },
-      $unset: { work: 1 },
+      $unset: { work: 1, exportJob: 1 },
     });
     logger.error('generation.failed', { presentationId: id, type: error.name });
     return;
   }
 
-  if (!await Presentation.exists(filter)) return;
+  if (!await current() || !await Project.exists({ _id: presentation.project, user: presentation.owner })) {
+    await superseded(); return;
+  }
   const storagePath = await storageService.writeGenerated(`${id}-${token}.pptx`, result.buffer);
+  if (!await current() || !await Project.exists({ _id: presentation.project, user: presentation.owner })) {
+    await storageService.remove(storagePath);
+    await superseded(); return;
+  }
+  const generatedAt = new Date();
   // If the database write outcome is ambiguous, retain the immutable object for reconciliation.
   const saved = await Presentation.updateOne(
     filter,
@@ -260,10 +299,12 @@ async function runGeneration(presentation, filter, token) {
         generationError: null,
         generatedTheme: result.theme.id,
         rendererVersion: result.rendererVersion || RENDERER_VERSION,
-        generatedAt: new Date(),
+        generatedAt,
         generatedFileSize: validation.info.size,
         generatedFilePath: storagePath,
         generatedPlanVersion: presentation.planVersion ?? 0,
+         exportArtifact: { ...job, artifactId: token, generatedAt: generatedAt.toISOString(), sha256: artifactChecksum(result.buffer),
+           ...(visualSourceFiles.length && { visualSourceFiles }) },
         generationMeta: {
           ...result.meta,
           validation: {
@@ -275,24 +316,28 @@ async function runGeneration(presentation, filter, token) {
         },
         processingError: null,
       },
-      $unset: { work: 1 },
+      $unset: { work: 1, exportJob: 1 },
     },
   );
   if (!saved.matchedCount) {
     await storageService.remove(storagePath);
+    await superseded();
     return;
   }
 
-  await storageService.remove(presentation.generatedFilePath);
+  if (presentation.generatedFilePath) await storageService.remove(presentation.generatedFilePath);
   logger.info('generation.completed', { presentationId: id, bytes: validation.info.size, slides: result.slideCount });
 }
 
 export const startGeneration = createWorkQueue({
   name: 'render',
   model: Presentation,
+  identityField: 'exportJob.jobId',
+  projection: '+exportJob +qualitySourceEpoch',
   pending: { status: 'generating' },
   started: { generationStatus: 'generating' },
-  exhausted: { status: 'failed', generationStatus: 'failed', generationError: 'Generation was interrupted. Generate the PowerPoint again to retry.' },
+  exhausted: { status: 'failed', generationStatus: 'failed', exportJob: null,
+    generationError: 'Generation was interrupted. Generate the PowerPoint again to retry.' },
   run: runGeneration,
 });
 

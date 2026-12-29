@@ -4,7 +4,7 @@ import path from 'node:path';
 import { randomUUID } from 'node:crypto';
 import { addAbortSignal, Transform } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
-import { S3Client, PutObjectCommand, GetObjectCommand, DeleteObjectCommand, HeadBucketCommand, ListObjectsV2Command } from '@aws-sdk/client-s3';
+import { S3Client, PutObjectCommand, GetObjectCommand, DeleteObjectCommand, HeadBucketCommand, HeadObjectCommand, ListObjectsV2Command } from '@aws-sdk/client-s3';
 import env from '../config/env.js';
 import logger from '../utils/logger.js';
 
@@ -21,7 +21,7 @@ const client = config.provider === 's3' ? new S3Client({
 }) : null;
 
 export function ensureStorageLayout() {
-  for (const dir of ['uploads', 'tmp', 'processed', 'generated']) {
+  for (const dir of ['uploads', 'tmp', 'processed', 'generated', 'visuals']) {
     fs.mkdirSync(path.join(root, dir), { recursive: true, mode: 0o700 });
   }
   return root;
@@ -33,7 +33,7 @@ export function stagingDir() {
 }
 
 export function assertStorageKey(key) {
-  if (typeof key !== 'string' || !/^(?:uploads\/[A-Za-z0-9_-]+\.[a-zA-Z0-9]+|generated\/[A-Za-z0-9_-]+\.pptx)$/.test(key)) {
+  if (typeof key !== 'string' || !/^(?:uploads\/[A-Za-z0-9_-]+\.[a-zA-Z0-9]+|generated\/[A-Za-z0-9_-]+\.pptx|visuals\/[a-f0-9]{24}-[a-f0-9]{64}\.(?:png|jpeg|webp))$/.test(key)) {
     throw new Error('Invalid storage key.');
   }
   return key;
@@ -59,8 +59,8 @@ export async function put(sourcePath, name) {
   return key;
 }
 
-export async function writeGenerated(name, bytes) {
-  const key = assertStorageKey(`generated/${name}`);
+async function writeBytes(key, bytes) {
+  assertStorageKey(key);
   if (client) {
     await send(PutObjectCommand, { Key: key, Body: bytes, ContentLength: bytes.length });
   } else {
@@ -74,6 +74,9 @@ export async function writeGenerated(name, bytes) {
   }
   return key;
 }
+
+export const writeGenerated = (name, bytes) => writeBytes(`generated/${name}`, bytes);
+export const writeVisual = (name, bytes) => writeBytes(`visuals/${name}`, bytes);
 
 async function open(key, signal) {
   assertStorageKey(key);
@@ -92,6 +95,18 @@ export async function read(key, maxBytes) {
     chunks.push(chunk);
   }
   return Buffer.concat(chunks, bytes);
+}
+
+export async function hasSize(key, expected) {
+  assertStorageKey(key);
+  try {
+    if (client) return (await send(HeadObjectCommand, { Key: key })).ContentLength === expected;
+    const info = await fsp.stat(resolve(key));
+    return info.isFile() && info.size === expected;
+  } catch (error) {
+    if (['ENOENT', 'NotFound', 'NoSuchKey'].includes(error.code ?? error.name)) return false;
+    throw error;
+  }
 }
 
 export async function withLocalFile(key, maxBytes, callback) {
@@ -132,7 +147,7 @@ export async function remove(key, { strict = false } = {}) {
 }
 
 export async function* listStoredObjects() {
-  for (const folder of ['uploads', 'generated']) {
+  for (const folder of ['uploads', 'generated', 'visuals']) {
     if (client) {
       let continuation;
       do {
@@ -176,4 +191,4 @@ export async function checkStorage() {
   }
 }
 
-export default { stagingDir, put, writeGenerated, remove, read, withLocalFile };
+export default { stagingDir, put, writeGenerated, writeVisual, remove, read, hasSize, withLocalFile };

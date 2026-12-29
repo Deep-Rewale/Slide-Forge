@@ -1,0 +1,95 @@
+{
+  "width": 390,
+  "height": 844,
+  "scroll": 18946,
+  "styles": [
+    [
+      "We find you customers,\nand keep them coming back.",
+      "V2Serif, Georgia, serif",
+      "45.24px",
+      "44.3352px",
+      "400",
+      "-0.99528px",
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 250, 242)",
+      "relative"
+    ],
+    [
+      "and keep them coming back.",
+      "IT, system-ui, sans-serif",
+      "47.0496px",
+      "46.1086px",
+      "600",
+      "-1.64674px",
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 106, 31)",
+      "static"
+    ],
+    [
+      "Ads, websites, CRM and follow-up for\nbusiness owners. One team plans it, fi",
+      "IT, \"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "17px",
+      "23.8px",
+      "500",
+      "normal",
+      "rgba(0, 0, 0, 0)",
+      "rgb(255, 250, 242)",
+      "static"
+    ],
+    [
+      "Start your upgrade\n↗",
+      "IT, \"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "16px",
+      "normal",
+      "400",
+      "normal",
+      "rgba(0, 0, 0, 0)",
+      "rgb(246, 242, 234)",
+      "fixed"
+    ],
+    [
+      "Custom\nsoftware.",
+      "V2Serif, Georgia, serif",
+      "48px",
+      "44.16px",
+      "400",
+      "-1.056px",
+      "rgba(0, 0, 0, 0)",
+      "rgb(22, 17, 14)",
+      "static"
+    ],
+    [
+      "Drop us your links. We’ll come back with what we found.",
+      "V2Serif, Georgia, serif",
+      "42.9px",
+      "42.042px",
+      "400",
+      "-0.9438px",
+      "rgba(0, 0, 0, 0)",
+      "rgb(246, 242, 234)",
+      "static"
+    ],
+    [
+      "",
+      "V2Serif, Georgia, serif",
+      "40px",
+      "36px",
+      "400",
+      "-0.88px",
+      "rgba(0, 0, 0, 0)",
+      "rgb(22, 17, 14)",
+      "relative"
+    ],
+    [
+      "Your business is next.\nStart your upgrade\n↗\nEMAIL US · UPGRADE@MYTECHUPGRAD",
+      "IT, \"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "16px",
+      "normal",
+      "400",
+      "normal",
+      "rgb(22, 17, 14)",
+      "rgb(246, 242, 234)",
+      "relative"
+    ]
+  ]
+}

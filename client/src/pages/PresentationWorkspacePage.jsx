@@ -5,22 +5,33 @@ import usePlanEditor from '../hooks/usePlanEditor.js';
 import useSlideAsset from '../hooks/useSlideAsset.js';
 import useWorkspaceExport from '../hooks/useWorkspaceExport.js';
 import useDocumentTitle from '../hooks/useDocumentTitle.js';
-import { get, reviseSlide } from '../services/presentation.service.js';
+import { get, getPictureCatalog, restoreVersion, reviseSlide } from '../services/presentation.service.js';
 import { resolveTheme } from '../../../server/src/services/presentation/pptx/pptxTheme.js';
-import { constrainBox } from '../../../server/src/services/presentation/planEditing.js';
+import { resolvedCanvasItems } from '../components/presentation/ResolvedElements.jsx';
+import { resolvePreview } from '../components/presentation/resolvePreview.js';
+import { constrainPlacement } from '../../../server/src/services/presentation/planEditing.js';
 import Alert from '../components/ui/Alert.jsx';
 import Button from '../components/ui/Button.jsx';
 import FullScreenLoader from '../components/ui/FullScreenLoader.jsx';
 import WorkspaceHeader from '../components/presentation/WorkspaceHeader.jsx';
 import SlideSidebar from '../components/presentation/SlideSidebar.jsx';
 import SlideCanvas from '../components/presentation/SlideCanvas.jsx';
+import CompositionReview from '../components/presentation/CompositionReview.jsx';
+import PictureReview from '../components/presentation/PictureReview.jsx';
+import DesignReview from '../components/presentation/DesignReview.jsx';
+import DesignPanel from '../components/presentation/DesignPanel.jsx';
+import { PicturePreviewContext } from '../components/presentation/SourcePicture.jsx';
+import { pictureKey } from '../../../server/src/services/presentation/design/ownedPictures.js';
 import PropertiesPanel from '../components/presentation/PropertiesPanel.jsx';
-import BottomToolbar, { FIT } from '../components/presentation/BottomToolbar.jsx';
+import QualityPanel from '../components/presentation/QualityPanel.jsx';
+import { ExportReviewDialog, VersionHistoryDialog } from '../components/presentation/VersionHistoryDialog.jsx';
+import BottomToolbar, { EditorToolbar, FIT } from '../components/presentation/BottomToolbar.jsx';
 import { LAYOUTS, newSlide, replaceSlide, withSlides } from '../components/presentation/editorState.js';
 import { previewLayout } from '../components/presentation/previewLayout.js';
 import '../components/presentation/workspace.css';
 
 const NUDGES = { ArrowUp: [0, -1], ArrowDown: [0, 1], ArrowLeft: [-1, 0], ArrowRight: [1, 0] };
+const NARROW_WORKSPACE = '(max-width: 900px)';
 
 function UnsavedDialog({ blocker, onSave }) {
   const dialog = useRef(null);
@@ -49,32 +60,80 @@ function UnsavedDialog({ blocker, onSave }) {
 }
 
 function PresentationWorkspace({ initial }) {
-  const { history, dispatch, edit, save, record, applyRecord, saveState, dirty, blocker } = usePlanEditor(initial);
-  const { exporting, error: exportError, exportDeck } = useWorkspaceExport({ record, save, applyRecord });
+  const { history, dispatch, edit, save, record, syncExportRecord, saveState, dirty, blocker,
+    applyFixes, acceptRefinement, restoreCheckpoint, acceptComposition, acceptDesign, applyingReviewedEdit } = usePlanEditor(initial);
+  const { exporting, error: exportError, exportDeck, downloadCount } = useWorkspaceExport({ record, save, syncExportRecord });
   const [selected, setSelected] = useState(0);
   const [element, setElement] = useState(null);
   const [panel, setPanel] = useState('content');
   const [mobilePanel, setMobilePanel] = useState(false);
+  const [narrow, setNarrow] = useState(() => window.matchMedia(NARROW_WORKSPACE).matches);
+  const canvas = useRef(null);
   const [zoom, setZoom] = useState(FIT);
   const [revising, setRevising] = useState(false);
   const [message, setMessage] = useState(null);
   const [selection, setSelection] = useState(0);
+  const [feedback, setFeedback] = useState(null);
+  const [dialog, setDialog] = useState(null);
+  const [pictureCatalog, setPictureCatalog] = useState(null);
+  const [missingPictures, setMissingPictures] = useState(() => new Set());
   const { plan, theme: themeId } = history.present;
   const index = Math.min(selected, plan.slides.length - 1);
   const slide = plan.slides[index];
   const theme = resolveTheme(themeId);
   const asset = useSlideAsset(initial.id, slide, selection);
-  const slideItems = useMemo(() => previewLayout(slide, plan, theme, asset.value), [slide, plan, theme, asset.value]);
+  const ownsPictures = plan.slides.some(({ design }) => design?.pictures);
+  const reviewingPictures = dialog === 'pictures';
+  useEffect(() => {
+    if (!ownsPictures && !reviewingPictures) return undefined;
+    const controller = new AbortController();
+    getPictureCatalog(initial.id, controller.signal)
+      .then((catalog) => {
+        if (controller.signal.aborted) return;
+        setPictureCatalog(catalog);
+        setMissingPictures(new Set());
+      }).catch((error) => {
+        if (!controller.signal.aborted) setPictureCatalog({ error: error.message });
+      });
+    return () => controller.abort();
+  }, [initial.id, ownsPictures, reviewingPictures]);
+  const visualAssets = useMemo(() => new Map((pictureCatalog?.assets ?? []).map((asset) => {
+    const key = pictureKey(asset.ref);
+    return [key, missingPictures.has(key) ? { ...asset, available: false } : asset];
+  })), [pictureCatalog, missingPictures]);
+  const onPictureMissing = useCallback((key) => setMissingPictures((prior) =>
+    prior.has(key) ? prior : new Set([...prior, key])), []);
+  const pictureContext = useMemo(() => ({ id: initial.id, onMissing: onPictureMissing }), [initial.id, onPictureMissing]);
+  const { scene, error: designError } = useMemo(() => resolvePreview(slide, plan, visualAssets), [slide, plan, visualAssets]);
+  const slideItems = useMemo(() => {
+    if (designError) return [];
+    return scene ? resolvedCanvasItems(scene) : previewLayout(slide, plan, theme, asset.value);
+  }, [slide, plan, theme, asset.value, scene, designError]);
   const current = slideItems.find((item) => item.kind === element && item.movable);
-  const locked = exporting || revising;
+  const locked = exporting || revising || applyingReviewedEdit;
   const limits = record.editorLimits;
   const outdated = Boolean(record.generation.stale || dirty && record.generation.hasFile);
   useDocumentTitle(`${plan.title || 'Presentation'} · Workspace`);
   useEffect(() => {
-    if (mobilePanel && window.matchMedia('(max-width: 900px)').matches) {
-      document.getElementById('deck-panel-title')?.scrollIntoView({ block: 'nearest' });
-    }
-  }, [mobilePanel, panel]);
+    const media = window.matchMedia(NARROW_WORKSPACE);
+    const onChange = (event) => setNarrow(event.matches);
+    media.addEventListener('change', onChange);
+    return () => media.removeEventListener('change', onChange);
+  }, []);
+  useEffect(() => {
+    if (!mobilePanel) return;
+    const heading = document.getElementById('deck-panel-title');
+    if (narrow) heading?.scrollIntoView({ block: 'nearest' });
+    if (panel === 'quality') heading?.focus({ preventScroll: true });
+  }, [mobilePanel, panel, narrow]);
+  useEffect(() => {
+    if (downloadCount) setFeedback({ label: 'PowerPoint download started' });
+  }, [downloadCount]);
+  useEffect(() => {
+    if (!feedback) return undefined;
+    const timeout = setTimeout(() => setFeedback(null), 2500);
+    return () => clearTimeout(timeout);
+  }, [feedback]);
 
   const selectSlide = useCallback((next) => {
     setSelected(next);
@@ -83,19 +142,38 @@ function PresentationWorkspace({ initial }) {
     setMessage(null);
   }, []);
 
+  const viewQualitySlide = (slideNumber) => {
+    selectSlide(slideNumber - 1);
+    if (narrow) setMobilePanel(false);
+    canvas.current?.focus();
+  };
+
+  const closePanel = () => {
+    setMobilePanel(false);
+    if (panel === 'quality') document.getElementById('deck-quality-toggle')?.focus();
+  };
+
   const changeSlide = (update, group) => {
     edit((draft) => ({ ...draft, plan: replaceSlide(draft.plan, index, update) }), group ? `${index}:${group}` : undefined);
   };
   const patch = (changes, group) => changeSlide((entry) => ({ ...entry, ...changes }), group);
   const placeText = (field, placement, group) => changeSlide((entry) => ({
     ...entry,
-    textPlacement: { ...entry.textPlacement, [field]: placement },
+    textPlacement: placement ? { ...entry.textPlacement, [field]: placement }
+      : Object.fromEntries(Object.entries(entry.textPlacement ?? {}).filter(([name]) => name !== field)),
   }), group);
   const editOrder = (slides, nextIndex) => {
     edit((draft) => ({ ...draft, plan: withSlides(draft.plan, slides) }));
     selectSlide(nextIndex);
   };
   const insert = (entry) => editOrder(plan.slides.toSpliced(index + 1, 0, entry), index + 1);
+  const duplicate = () => {
+    if (!slide.design) return insert({ ...slide });
+    const { continuity: _continuity, material, ...design } = slide.design;
+    const { page: _page, ...content } = material ?? {};
+    return insert({ ...slide, design: { ...design, slideId: crypto.randomUUID(),
+      ...(Object.keys(content).length && { material: content }) } });
+  };
   const moveSlide = (delta) => {
     const next = index + delta;
     if (next < 0 || next >= plan.slides.length) return;
@@ -108,14 +186,18 @@ function PresentationWorkspace({ initial }) {
 
   const selectElement = (kind) => {
     setElement(kind);
+    if (kind === 'image' && slide.design?.pictures) { setDialog('pictures'); return; }
     setPanel(kind === 'footer' ? 'sources' : 'content');
     setMobilePanel(true);
   };
   const trySave = () => save().catch(() => {});
   function historyAction(type) {
+    const available = type === 'undo' ? history.past.length : history.future.length;
+    if (locked || !available) return;
     setElement(null);
     setMessage(null);
     dispatch({ type });
+    setFeedback({ label: type === 'undo' ? 'Change undone' : 'Change redone' });
   }
 
   async function revise(instruction) {
@@ -136,7 +218,8 @@ function PresentationWorkspace({ initial }) {
 
   useEffect(() => {
     function onKey(event) {
-      if (event.defaultPrevented || event.isComposing || blocker.state === 'blocked') return;
+      if (event.defaultPrevented || event.isComposing || blocker.state === 'blocked'
+        || event.target instanceof Element && event.target.closest('dialog[open]')) return;
       const typing = event.target instanceof Element && Boolean(event.target.closest('input, textarea, select, [contenteditable]'));
       const modifier = event.ctrlKey || event.metaKey;
       const key = event.key.toLowerCase();
@@ -148,7 +231,8 @@ function PresentationWorkspace({ initial }) {
         return;
       }
       if (event.key === 'Escape') setElement(null);
-      if (typing || modifier || event.altKey || locked) return;
+      if (typing || modifier || event.altKey || locked
+        || event.target instanceof Element && event.target.closest('[data-quality-panel], [data-design-panel]')) return;
       if (event.key === 'Delete') {
         event.preventDefault();
         if (!element) deleteSlide();
@@ -160,7 +244,7 @@ function PresentationWorkspace({ initial }) {
         const [dx, dy] = NUDGES[event.key];
         const step = event.shiftKey ? 0.04 : 0.01;
         placeText(current.kind, {
-          ...constrainBox({ ...current.rect, x: current.rect.x + dx * step, y: current.rect.y + dy * step }),
+          ...constrainPlacement({ ...current.rect, x: current.rect.x + dx * step, y: current.rect.y + dy * step }, current.region),
           align: current.align,
         }, `nudge:${current.kind}`);
       } else if (!element && ['ArrowLeft', 'ArrowRight'].includes(event.key)) {
@@ -173,8 +257,11 @@ function PresentationWorkspace({ initial }) {
   });
 
   return (
+    <PicturePreviewContext.Provider value={pictureContext}>
     <main className="deck-workspace">
-      <WorkspaceHeader project={record.project} title={plan.title} dirty={dirty} saveState={saveState} savingDisabled={locked}
+      <WorkspaceHeader project={record.project} title={plan.title} dirty={dirty} saveState={saveState} savingDisabled={locked} feedback={feedback}
+        onFeedback={(label, icon) => setFeedback({ label, icon })}
+        onVersions={() => setDialog('history')} onExportReview={() => setDialog('export')}
         exporting={exporting} exportAvailable={record.generation.hasFile && !outdated} exportStale={outdated}
         onSave={trySave} onExport={exportDeck} onUndo={() => historyAction('undo')} onRedo={() => historyAction('redo')}
         canUndo={!locked && history.past.length > 0} canRedo={!locked && history.future.length > 0}
@@ -184,32 +271,95 @@ function PresentationWorkspace({ initial }) {
         {saveState.failed || exportError}{saveState.failed ? ' Your changes are still in the editor.' : ''}
       </Alert></div>}
       {outdated && <p className="deck-stale" role="status">PowerPoint export is outdated. Export again to include your latest changes.</p>}
+      <EditorToolbar activePanel={!narrow || mobilePanel ? panel : null}
+        onPanel={(key) => { setPanel(key); setMobilePanel(true); }} />
       <div className={`deck-workspace-grid${mobilePanel ? ' deck-panel-open' : ''}`}>
         <SlideSidebar slides={plan.slides} selected={index} theme={theme} max={limits.slides} disabled={locked}
-          onSelect={selectSlide} onAdd={(type) => insert(newSlide(type))} onDuplicate={() => insert({ ...slide })}
+          onSelect={selectSlide} onAdd={(type) => insert(newSlide(type))} onDuplicate={duplicate}
           onDelete={deleteSlide} onMove={moveSlide} />
-        <section className="deck-canvas-area" aria-label="Live slide preview">
+        <section ref={canvas} tabIndex={-1} className="deck-canvas-area" aria-label="Live slide preview">
           <div className="deck-canvas-heading">
             <span><i /> LIVE PREVIEW</span><span>{LAYOUTS[slide.type] || 'Slide'} · 16:9</span>
           </div>
           <div className="deck-stage">
             <div className={`deck-zoom-frame${zoom === FIT ? ' deck-fit' : ''}`} style={zoom === FIT ? undefined : { width: `${zoom}%` }}>
-              <SlideCanvas slide={slide} items={slideItems} theme={theme} assetState={asset.status} selected={element}
-                onSelect={locked ? undefined : selectElement} onMove={locked ? undefined : placeText} />
+               <SlideCanvas slide={slide} items={slideItems} theme={theme} scene={scene} assetState={asset.status} selected={element}
+                 onSelect={locked ? undefined : selectElement} onMove={locked ? undefined : placeText} />
+              {selection > 0 && <div key={selection} className="deck-slide-transition" aria-hidden="true" />}
             </div>
           </div>
           <div className="deck-canvas-caption"><span>Slide {String(slide.slideNumber).padStart(2, '0')}</span><span>{slide.title || 'Untitled slide'}</span></div>
+          {designError && <Alert tone="error">{designError}</Alert>}
+           {scene?.diagnostics.length > 0 && <ul role="status" className="deck-muted">
+            {scene.diagnostics.map(({ code, message, slot }, index) => <li key={`${code}:${slot}:${index}`}>{message}</li>)}
+           </ul>}
+          <div className="deck-preview-actions">
+            {scene?.comparison && <Button size="sm" variant="secondary" disabled={locked}
+              onClick={() => setDialog({ kind: 'composition', plan, index, scene, version: record.planVersion })}>Review composition</Button>}
+            {record.sourceFiles?.length > 0 && <Button size="sm" variant="secondary" disabled={locked}
+              onClick={() => setDialog('pictures')}>Source pictures</Button>}
+            <Button size="sm" variant="secondary" disabled={locked} onClick={() => setDialog('design')}>Design recommendation</Button>
+          </div>
+          <details className="deck-notes-preview">
+            <summary>Speaker notes preview</summary>
+             <p>{slide.speakerNotes || 'No speaker notes on this slide.'}</p>
+             {scene?.comparison && scene.overflowNotes.map((note, n) => <p key={n}>{note}</p>)}
+            <Button variant="ghost" size="sm" onClick={() => { setPanel('notes'); setMobilePanel(true); }}>Edit notes</Button>
+          </details>
         </section>
-        <PropertiesPanel panel={panel} slide={slide} theme={themeId} patch={patch} onPosition={placeText}
-          onTheme={(value) => edit((draft) => draft.theme === value ? draft : { ...draft, theme: value })}
+        <PropertiesPanel panel={panel} slide={slide} patch={patch} onPosition={placeText}
+          designPanel={(!narrow || mobilePanel) && <DesignPanel key={`${record.planVersion}:${index}`} record={record} plan={plan}
+            theme={themeId} slide={slide} dirty={dirty} disabled={locked}
+            onReview={(proposal) => setDialog(proposal ? { kind: 'design', proposal } : 'design')}
+            onPictures={() => setDialog('pictures')} />}
           current={current} selected={element} asset={asset.value} assetState={asset.status} limits={limits}
           onRevise={revise} revising={revising} message={message} disabled={locked}
-          onEndGroup={() => dispatch({ type: 'endGroup' })} onClose={() => setMobilePanel(false)} />
+           onEndGroup={() => dispatch({ type: 'endGroup' })} onClose={closePanel}
+           qualityPanel={(!narrow || mobilePanel) && <QualityPanel presentationId={record.id}
+              planVersion={record.planVersion} dirty={dirty} plan={plan} theme={themeId} onViewSlide={viewQualitySlide}
+              onAcceptRefinement={async (proposal) => {
+                await acceptRefinement(proposal);
+                selectSlide(proposal.operation.slideNumber - 1);
+                setFeedback({ label: 'AI refinement applied' });
+              }}
+             fixesDisabled={locked} onApplyFixes={async (input) => {
+               const count = await applyFixes(input);
+               setFeedback({ label: count === 1 ? 'Quality fix applied' : `${count} quality fixes applied` });
+             }} />} />
       </div>
-      <BottomToolbar panel={panel} onPanel={(key) => { setPanel(key); setMobilePanel(true); }}
-        zoom={zoom} onZoom={setZoom} index={index} count={plan.slides.length} />
-      <UnsavedDialog blocker={blocker} onSave={save} />
-    </main>
+      <BottomToolbar zoom={zoom} onZoom={setZoom} index={index} count={plan.slides.length} />
+      {dialog === 'history' && <VersionHistoryDialog record={record} dirty={dirty} locked={locked}
+        onSave={save} onClose={() => setDialog(null)} onRestore={async (id, version) => {
+          await restoreCheckpoint(id, version);
+          setDialog(null);
+          selectSlide(0);
+          setFeedback({ label: 'Checkpoint restored' });
+        }} />}
+      {dialog === 'export' && <ExportReviewDialog record={record} dirty={dirty} onClose={() => setDialog(null)} />}
+       {dialog?.kind === 'composition' && <CompositionReview {...dialog} theme={theme} maxSlides={limits.slides} visualAssets={visualAssets}
+        disabled={dirty || record.planVersion !== dialog.version || plan !== dialog.plan}
+        onClose={() => setDialog(null)} onAccept={async (next, version) => {
+          await acceptComposition(next, version);
+          setDialog(null);
+          selectSlide(dialog.index);
+          setFeedback({ label: 'Composition change applied' });
+         }} />}
+       {reviewingPictures && <PictureReview slide={slide} plan={plan} theme={theme} catalog={pictureCatalog} assets={visualAssets}
+         onClose={() => setDialog(null)} onApply={(design) => {
+           patch({ design });
+           setDialog(null);
+           setFeedback({ label: 'Picture draft updated' });
+         }} />}
+        {(dialog === 'design' || dialog?.kind === 'design') && <DesignReview record={record} plan={plan} theme={theme} dirty={dirty}
+          initial={dialog.proposal}
+          onClose={() => setDialog(null)} onAccept={async (id, version) => {
+            await acceptDesign(id, version);
+            setDialog(null);
+            setFeedback({ label: dialog.proposal ? 'Design change applied' : 'Design recommendation applied' });
+         }} />}
+       <UnsavedDialog blocker={blocker} onSave={save} />
+     </main>
+     </PicturePreviewContext.Provider>
   );
 }
 
@@ -218,7 +368,8 @@ export default function PresentationWorkspacePage() {
   const fetchPresentation = useCallback(() => get(presentationId), [presentationId]);
   const request = useAsync(fetchPresentation);
   const presentation = request.data;
-  if (request.isLoading) return <FullScreenLoader label="Loading presentation workspace…" />;
+  const [showRecovery, setShowRecovery] = useState(false);
+  if (request.isLoading) return <FullScreenLoader workspace label="Loading presentation workspace…" />;
   if (request.isError || !presentation?.plan) {
     return (
       <main className="deck-empty">
@@ -226,8 +377,15 @@ export default function PresentationWorkspacePage() {
         <Alert tone={request.isError ? 'error' : 'info'}>{request.error?.message || presentation?.processingError || 'This presentation does not have a plan yet.'}</Alert>
         <div className="deck-inline">
           <Link to={presentation?.project ? `/projects/${presentation.project}` : '/dashboard'}>Back to {presentation?.project ? 'project' : 'projects'}</Link>
+          {presentation?.status === 'failed' && <Button size="sm" variant="secondary" onClick={() => setShowRecovery(true)}>Version history</Button>}
           <Button size="sm" variant="secondary" onClick={() => request.execute()}>Retry</Button>
         </div>
+        {showRecovery && presentation && <VersionHistoryDialog record={presentation} locked={presentation.status === 'analyzing'}
+          onClose={() => setShowRecovery(false)} onRestore={async (id, version) => {
+            await restoreVersion(presentation.id, id, version);
+            setShowRecovery(false);
+            await request.execute();
+          }} />}
       </main>
     );
   }

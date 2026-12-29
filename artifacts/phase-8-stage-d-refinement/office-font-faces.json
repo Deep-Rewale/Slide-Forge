@@ -1,0 +1,235 @@
+[
+  {
+    "deck": "boardroom",
+    "display": "Manrope-Bold",
+    "renderedFaces": [
+      "IBMPlexMono",
+      "IBMPlexMono-Bold",
+      "Inter-Regular",
+      "Manrope-Bold"
+    ]
+  },
+  {
+    "deck": "boardroom-genre",
+    "display": "Manrope-Bold",
+    "renderedFaces": [
+      "IBMPlexMono",
+      "IBMPlexMono-Bold",
+      "Inter-Regular",
+      "Manrope-Bold"
+    ]
+  },
+  {
+    "deck": "swiss-grid",
+    "display": "Inter-Bold",
+    "renderedFaces": [
+      "IBMPlexMono",
+      "IBMPlexMono-Bold",
+      "Inter-Bold",
+      "Inter-Regular"
+    ]
+  },
+  {
+    "deck": "swiss-grid-genre",
+    "display": "Inter-Bold",
+    "renderedFaces": [
+      "IBMPlexMono",
+      "IBMPlexMono-Bold",
+      "Inter-Bold",
+      "Inter-Regular"
+    ]
+  },
+  {
+    "deck": "data-intelligence",
+    "display": "IBMPlexSans-Bold",
+    "renderedFaces": [
+      "IBMPlexMono",
+      "IBMPlexMono-Bold",
+      "IBMPlexSans",
+      "IBMPlexSans-Bold"
+    ]
+  },
+  {
+    "deck": "data-intelligence-genre",
+    "display": "IBMPlexSans-Bold",
+    "renderedFaces": [
+      "IBMPlexMono",
+      "IBMPlexMono-Bold",
+      "IBMPlexSans",
+      "IBMPlexSans-Bold"
+    ]
+  },
+  {
+    "deck": "cinematic",
+    "display": "SpaceGrotesk-Bold",
+    "renderedFaces": [
+      "Manrope-Bold",
+      "Manrope-Regular",
+      "SpaceGrotesk-Bold"
+    ]
+  },
+  {
+    "deck": "cinematic-genre",
+    "display": "SpaceGrotesk-Bold",
+    "renderedFaces": [
+      "Manrope-Bold",
+      "Manrope-Regular",
+      "SpaceGrotesk-Bold"
+    ]
+  },
+  {
+    "deck": "venture",
+    "display": "Manrope-Bold",
+    "renderedFaces": [
+      "Inter-Bold",
+      "Inter-Regular",
+      "Manrope-Bold"
+    ]
+  },
+  {
+    "deck": "venture-genre",
+    "display": "Manrope-Bold",
+    "renderedFaces": [
+      "Inter-Bold",
+      "Inter-Regular",
+      "Manrope-Bold"
+    ]
+  },
+  {
+    "deck": "dispatch",
+    "display": "SourceSerif4",
+    "renderedFaces": [
+      "Inter-Bold",
+      "Inter-Regular",
+      "SourceSerif4Roman-28pt"
+    ]
+  },
+  {
+    "deck": "dispatch-genre",
+    "display": "SourceSerif4",
+    "renderedFaces": [
+      "Inter-Bold",
+      "Inter-Regular",
+      "SourceSerif4Roman-28pt"
+    ]
+  },
+  {
+    "deck": "research-folio",
+    "display": "SourceSerif4",
+    "renderedFaces": [
+      "IBMPlexMono",
+      "IBMPlexMono-Bold",
+      "NotoSans-Regular",
+      "SourceSerif4Roman-28pt"
+    ]
+  },
+  {
+    "deck": "research-folio-genre",
+    "display": "SourceSerif4",
+    "renderedFaces": [
+      "IBMPlexMono",
+      "IBMPlexMono-Bold",
+      "NotoSans-Regular",
+      "SourceSerif4Roman-28pt"
+    ]
+  },
+  {
+    "deck": "obsidian-systems",
+    "display": "SpaceGrotesk-Bold",
+    "renderedFaces": [
+      "IBMPlexMono",
+      "IBMPlexMono-Bold",
+      "IBMPlexSans",
+      "SpaceGrotesk-Bold"
+    ]
+  },
+  {
+    "deck": "obsidian-systems-genre",
+    "display": "SpaceGrotesk-Bold",
+    "renderedFaces": [
+      "IBMPlexMono",
+      "IBMPlexMono-Bold",
+      "IBMPlexSans",
+      "SpaceGrotesk-Bold"
+    ]
+  },
+  {
+    "deck": "studio-pop",
+    "display": "SpaceGrotesk-Bold",
+    "renderedFaces": [
+      "Inter-Bold",
+      "Inter-Regular",
+      "SpaceGrotesk-Bold"
+    ]
+  },
+  {
+    "deck": "studio-pop-genre",
+    "display": "SpaceGrotesk-Bold",
+    "renderedFaces": [
+      "Inter-Bold",
+      "Inter-Regular",
+      "SpaceGrotesk-Bold"
+    ]
+  },
+  {
+    "deck": "atelier",
+    "display": "BodoniModa",
+    "renderedFaces": [
+      "BodoniModa-48pt",
+      "Inter-Bold",
+      "Inter-Regular"
+    ]
+  },
+  {
+    "deck": "atelier-genre",
+    "display": "BodoniModa",
+    "renderedFaces": [
+      "BodoniModa-48pt",
+      "Inter-Bold",
+      "Inter-Regular"
+    ]
+  },
+  {
+    "deck": "campaign-signal",
+    "display": "Manrope-Bold",
+    "renderedFaces": [
+      "IBMPlexSans",
+      "IBMPlexSans-Bold",
+      "Manrope-Bold"
+    ]
+  },
+  {
+    "deck": "campaign-signal-genre",
+    "display": "Manrope-Bold",
+    "renderedFaces": [
+      "IBMPlexSans",
+      "IBMPlexSans-Bold",
+      "Manrope-Bold"
+    ]
+  },
+  {
+    "deck": "studio-pop-portable",
+    "display": "Arial",
+    "renderedFaces": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ]
+  },
+  {
+    "deck": "atelier-portable",
+    "display": "Georgia",
+    "renderedFaces": [
+      "Arial-BoldMT",
+      "ArialMT",
+      "Georgia"
+    ]
+  },
+  {
+    "deck": "campaign-signal-portable",
+    "display": "Arial",
+    "renderedFaces": [
+      "Arial-BoldMT",
+      "ArialMT"
+    ]
+  }
+]

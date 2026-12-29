@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import { PLANNING_LIMITS } from '../config/constants.js';
 import { editedPlanSchema, editorThemeSchema, planVersionSchema } from './planEditingSchemas.js';
+import { designRequestSchema } from '../services/presentation/designIntelligence/contract.js';
 
 const objectIdPattern = /^[0-9a-fA-F]{24}$/;
 
@@ -19,6 +20,7 @@ export const createPlanSchema = z.object({
     .max(PLANNING_LIMITS.maxSlides, `At most ${PLANNING_LIMITS.maxSlides} slides`)
     .optional(),
   title: z.string().min(1).max(200).optional(),
+  design: designRequestSchema.optional(),
 });
 
 /** `/api/presentations/:presentationId[...]` */

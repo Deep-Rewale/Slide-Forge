@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "aceternity-ui": {
+        "type": "local",
+        "command": ["cmd.exe", "/d", "/c", "npx", "--yes", "shadcn@4.24.1", "mcp"],
+        "cwd": "client",
+        "protocol": "legacy",
+        "timeout": { "startup": 120000 }
+      }
+    }
+  }
+}

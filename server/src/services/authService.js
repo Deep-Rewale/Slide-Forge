@@ -2,9 +2,9 @@ import User from '../models/User.js';
 import ApiError from '../utils/ApiError.js';
 import sanitizeUser from '../utils/sanitizeUser.js';
 import { hashPassword, verifyPassword } from '../utils/password.js';
-import { signAccessToken } from './tokenService.js';
+import { signPasswordSession } from './googleLinkSession.js';
 
-function normalizeEmail(email) {
+export function normalizeEmail(email) {
   return String(email).trim().toLowerCase();
 }
 
@@ -22,7 +22,7 @@ export async function register({ name, email, password }) {
   const passwordHash = await hashPassword(password);
   const user = await User.create({ name: name.trim(), email: normalizedEmail, passwordHash });
 
-  return { user: sanitizeUser(user), token: signAccessToken(sanitizeUser(user)) };
+  return { user: sanitizeUser(user), token: await signPasswordSession(user) };
 }
 
 /**
@@ -32,10 +32,10 @@ export async function register({ name, email, password }) {
  */
 export async function login({ email, password }) {
   const user = await User.findOne({ email: normalizeEmail(email) }).select('+passwordHash');
-  if (!user) throw ApiError.unauthorized('Invalid email or password.');
+  if (!user?.passwordHash) throw ApiError.unauthorized('Invalid email or password.');
 
   const matches = await verifyPassword(password, user.passwordHash);
   if (!matches) throw ApiError.unauthorized('Invalid email or password.');
 
-  return { user: sanitizeUser(user), token: signAccessToken(sanitizeUser(user)) };
+  return { user: sanitizeUser(user), token: await signPasswordSession(user) };
 }

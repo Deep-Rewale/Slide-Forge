@@ -1,0 +1,12 @@
+{
+  "mixed60": {
+    "editorReadyMs": 455,
+    "jumpToSlide60Ms": 60,
+    "exportMs": 1329,
+    "pptxBytes": 1252675,
+    "requestBytes": 54631,
+    "switchPreviewMs": 549,
+    "switchAcceptMs": 521,
+    "nodePeakMiB": 463
+  }
+}

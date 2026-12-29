@@ -1,0 +1,50 @@
+{
+  "node": "v22.18.0",
+  "platform": "win32",
+  "results": [
+    {
+      "name": "small",
+      "slides": 5,
+      "medianResolveMs": 2.1,
+      "maxWarmResolveMs": 3.4,
+      "renderAndValidateMs": 467,
+      "requestBytes": 4053,
+      "checkpointBytes": 4496,
+      "pptxBytes": 576701,
+      "peakProcessWithWorkerMiB": 144.3
+    },
+    {
+      "name": "data-heavy",
+      "slides": 24,
+      "medianResolveMs": 16.2,
+      "maxWarmResolveMs": 28.7,
+      "renderAndValidateMs": 677,
+      "requestBytes": 29569,
+      "checkpointBytes": 30012,
+      "pptxBytes": 1338713,
+      "peakProcessWithWorkerMiB": 191
+    },
+    {
+      "name": "image-heavy",
+      "slides": 24,
+      "medianResolveMs": 4.6,
+      "maxWarmResolveMs": 9,
+      "renderAndValidateMs": 890,
+      "requestBytes": 14797,
+      "checkpointBytes": 15240,
+      "pptxBytes": 9980196,
+      "peakProcessWithWorkerMiB": 185.7
+    },
+    {
+      "name": "mixed-60",
+      "slides": 60,
+      "medianResolveMs": 19.8,
+      "maxWarmResolveMs": 26.9,
+      "renderAndValidateMs": 825,
+      "requestBytes": 46873,
+      "checkpointBytes": 47316,
+      "pptxBytes": 6483913,
+      "peakProcessWithWorkerMiB": 202.4
+    }
+  ]
+}

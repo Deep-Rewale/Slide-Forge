@@ -1,0 +1,110 @@
+
+> slideforge-client@0.1.0 test:quality
+> node --test test/quality-workspace.test.mjs test/quality-fixes.test.mjs test/quality-critique.test.mjs test/quality-refinement.test.mjs
+
+TAP version 13
+# Subtest: an explicit review shows queued and processing states, filters findings and navigates without editing
+ok 1 - an explicit review shows queued and processing states, filters findings and navigates without editing
+  ---
+  duration_ms: 9771.2282
+  type: 'test'
+  ...
+# Subtest: failure and retry stay independent of deterministic analysis, then edits hide stale advice
+ok 2 - failure and retry stay independent of deterministic analysis, then edits hide stale advice
+  ---
+  duration_ms: 4328.9448
+  type: 'test'
+  ...
+# Subtest: provider-unavailable state fits the mobile inspector without blocking deterministic checks
+ok 3 - provider-unavailable state fits the mobile inspector without blocking deterministic checks
+  ---
+  duration_ms: 1525.6338
+  type: 'test'
+  ...
+# Subtest: single preview requires explicit confirmation, locks editing, changes the live slide and is undoable/redoable
+ok 4 - single preview requires explicit confirmation, locks editing, changes the live slide and is undoable/redoable
+  ---
+  duration_ms: 9576.7096
+  type: 'test'
+  ...
+# Subtest: mobile batch uses one confirmation and one undo, with no horizontal overflow
+ok 5 - mobile batch uses one confirmation and one undo, with no horizontal overflow
+  ---
+  duration_ms: 2152.2857
+  type: 'test'
+  ...
+# Subtest: a dirty or stale workspace cannot apply; an apply conflict keeps the draft and requires reload for external edits
+ok 6 - a dirty or stale workspace cannot apply; an apply conflict keeps the draft and requires reload for external edits
+  ---
+  duration_ms: 1857.1695
+  type: 'test'
+  ...
+# Subtest: generation, visual before/after and confirmed authoritative edit with one undo and redo
+ok 7 - generation, visual before/after and confirmed authoritative edit with one undo and redo
+  ---
+  duration_ms: 17290.7231
+  type: 'test'
+  ...
+# Subtest: dirty drafts, mobile rejection, retry and a stale conflict never write a proposed slide
+ok 8 - dirty drafts, mobile rejection, retry and a stale conflict never write a proposed slide
+  ---
+  duration_ms: 9178.2376
+  type: 'test'
+  ...
+# Subtest: loading and duplicate clicks are guarded; refresh resumes an active job and picks up its report
+ok 9 - loading and duplicate clicks are guarded; refresh resumes an active job and picks up its report
+  ---
+  duration_ms: 9443.0569
+  type: 'test'
+  ...
+# Subtest: current summary and filters reflect the report; a finding selects and focuses the real slide
+ok 10 - current summary and filters reflect the report; a finding selects and focuses the real slide
+  ---
+  duration_ms: 1751.6252
+  type: 'test'
+  ...
+# Subtest: failed analysis shows its safe error; retry can return a current report with zero findings
+ok 11 - failed analysis shows its safe error; retry can return a current report with zero findings
+  ---
+  duration_ms: 1809.3783
+  type: 'test'
+  ...
+# Subtest: an interrupted POST is checked against the server before another analysis can be requested
+ok 12 - an interrupted POST is checked against the server before another analysis can be requested
+  ---
+  duration_ms: 4240.6567
+  type: 'test'
+  ...
+# Subtest: leaving the inspector during a pending analysis does not replace editor state
+ok 13 - leaving the inspector during a pending analysis does not replace editor state
+  ---
+  duration_ms: 1337.6774
+  type: 'test'
+  ...
+# Subtest: unsaved edits hide findings, autosave invalidates the old response, and undo/redo still edit the slide
+ok 14 - unsaved edits hide findings, autosave invalidates the old response, and undo/redo still edit the slide
+  ---
+  duration_ms: 2762.6614
+  type: 'test'
+  ...
+# Subtest: the narrow inspector fits the viewport; source-only staleness removes links and slide navigation closes the panel
+ok 15 - the narrow inspector fits the viewport; source-only staleness removes links and slide navigation closes the panel
+  ---
+  duration_ms: 1469.5765
+  type: 'test'
+  ...
+# Subtest: resizing from the canvas corner updates the inspector as a single undoable edit
+ok 16 - resizing from the canvas corner updates the inspector as a single undoable edit
+  ---
+  duration_ms: 959.7645
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 28371.297

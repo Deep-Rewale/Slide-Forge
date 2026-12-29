@@ -12,40 +12,56 @@ export function newWork() {
   return { availableAt: new Date(), attempts: 0 };
 }
 
-export function createWorkQueue({ name, model, pending, started, exhausted, increments, run }) {
+/**
+ * @param {string} field lease path on the model (`work` by default). A second
+ *   job type (e.g. quality analysis) uses its own lease/status fields on the
+ *   same document so concurrent job kinds never claim each other's records.
+ * @param {string} [identityField] job identity path to fence retargetable claims.
+ */
+export function createWorkQueue({
+  name, model, pending, started, exhausted, increments, run, field = 'work', identityField, projection,
+}) {
   let running;
   let signaled = false;
+  const path = (leaf) => `${field}.${leaf}`;
 
   async function drain() {
     while (!stopping && isDatabaseReady()) {
-      const due = { ...pending, 'work.availableAt': { $lte: new Date() } };
+      const due = { ...pending, [path('availableAt')]: { $lte: new Date() } };
       const token = randomUUID();
       const row = await model.findOneAndUpdate(
-        { ...due, 'work.attempts': { $lt: MAX_ATTEMPTS } },
+        { ...due, [path('attempts')]: { $lt: MAX_ATTEMPTS } },
         {
           $set: {
             ...started,
-            'work.token': token,
-            'work.availableAt': new Date(Date.now() + LEASE_MS),
+            [path('token')]: token,
+            [path('availableAt')]: new Date(Date.now() + LEASE_MS),
           },
-          $inc: { ...increments, 'work.attempts': 1 },
+          $inc: { ...increments, [path('attempts')]: 1 },
         },
-        { sort: { 'work.availableAt': 1 }, returnDocument: 'after', timestamps: false },
+        { sort: { [path('availableAt')]: 1 }, returnDocument: 'after', timestamps: false, projection },
       ).lean();
       if (!row) {
+        // Sweep only work that is still due and exhausted at the write.
+        // Replaced leases start at zero attempts and cannot match.
         await model.updateMany(
-          { ...due, 'work.attempts': { $gte: MAX_ATTEMPTS } },
-          { $set: exhausted, $unset: { work: 1 } },
+          { ...due, [path('attempts')]: { $gte: MAX_ATTEMPTS } },
+          { $set: exhausted, $unset: { [field]: 1 } },
+          field === 'work' ? undefined : { timestamps: false },
         );
         return;
       }
-      const filter = { _id: row._id, ...pending, 'work.token': token };
+      const filter = { _id: row._id, ...pending, [path('token')]: token };
+      if (identityField) {
+        const identity = identityField.split('.').reduce((value, key) => value?.[key], row);
+        filter[identityField] = identity ?? null;
+      }
       try {
         await run(row, filter, token);
       } catch (error) {
-        logger.error('jobs.attempt_uncommitted', { queue: name, type: error.name, attempt: row.work.attempts });
+        logger.error('jobs.attempt_uncommitted', { queue: name, type: error.name, attempt: row[field].attempts });
         await model.updateOne(filter, {
-          $set: { 'work.availableAt': new Date(Date.now() + 15_000 * 2 ** (row.work.attempts - 1)) },
+          $set: { [path('availableAt')]: new Date(Date.now() + 15_000 * 2 ** (row[field].attempts - 1)) },
         }, { timestamps: false });
       }
     }

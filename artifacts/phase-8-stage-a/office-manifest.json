@@ -1,0 +1,66 @@
+﻿{
+    "application":  "16.0",
+    "build":  "16.0.20326.20318",
+    "decks":  [
+                  {
+                      "deck":  "01-corporate",
+                      "slides":  8,
+                      "slideshowReachedLastSlide":  true
+                  },
+                  {
+                      "deck":  "02-startup-pitch",
+                      "slides":  8,
+                      "slideshowReachedLastSlide":  true
+                  },
+                  {
+                      "deck":  "03-financial-analysis",
+                      "slides":  9,
+                      "slideshowReachedLastSlide":  true
+                  },
+                  {
+                      "deck":  "04-education",
+                      "slides":  7,
+                      "slideshowReachedLastSlide":  true
+                  },
+                  {
+                      "deck":  "05-research",
+                      "slides":  8,
+                      "slideshowReachedLastSlide":  true
+                  },
+                  {
+                      "deck":  "06-product-overview",
+                      "slides":  7,
+                      "slideshowReachedLastSlide":  true
+                  },
+                  {
+                      "deck":  "07-marketing",
+                      "slides":  8,
+                      "slideshowReachedLastSlide":  true
+                  },
+                  {
+                      "deck":  "08-text-heavy",
+                      "slides":  7,
+                      "slideshowReachedLastSlide":  true
+                  },
+                  {
+                      "deck":  "09-data-heavy",
+                      "slides":  12,
+                      "slideshowReachedLastSlide":  true
+                  },
+                  {
+                      "deck":  "atlas-professional",
+                      "slides":  15,
+                      "slideshowReachedLastSlide":  true
+                  },
+                  {
+                      "deck":  "atlas-minimal",
+                      "slides":  15,
+                      "slideshowReachedLastSlide":  true
+                  },
+                  {
+                      "deck":  "atlas-dark",
+                      "slides":  15,
+                      "slideshowReachedLastSlide":  true
+                  }
+              ]
+}

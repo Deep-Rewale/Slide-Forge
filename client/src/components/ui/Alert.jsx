@@ -20,7 +20,7 @@ const ICONS = {
 };
 
 const TONES = {
-  error: 'border-ember-200 bg-ember-50 text-ember-800',
+  error: 'border-danger-line bg-danger-surface text-danger-text',
   success: 'border-success-600/20 bg-success-50 text-success-700',
   info: 'border-ink-200 bg-ink-50 text-ink-700',
 };

@@ -1,0 +1,420 @@
+[
+  {
+    "engine": "chromium",
+    "version": "159.0.8154.6",
+    "checks": {
+      "top entry": true,
+      "presentation, image and video styles and sources": true,
+      "two palettes only": true,
+      "reveal in both directions": true,
+      "theme geometry": true,
+      "system dark": true,
+      "rapid toggles": true,
+      "first FAQ jump": true,
+      "no intermediate highlights": true,
+      "return to home": true,
+      "Back to FAQ after ribbon initializes": true,
+      "Forward to Home": true,
+      "interrupt with another link": true,
+      "rapid menu reversal": true,
+      "focus restored on expansion": true,
+      "focus restored on collapse": true,
+      "reduced motion": true,
+      "phone first FAQ jump": true,
+      "no entry at restored hash": true,
+      "direct deep link": true
+    },
+    "measurements": {
+      "top entry": [
+        [
+          174,
+          "0",
+          16,
+          240
+        ],
+        [
+          324,
+          "0",
+          16,
+          240
+        ],
+        [
+          374,
+          "0.291395",
+          17.16558074951172,
+          240
+        ],
+        [
+          391,
+          "0.52234",
+          18.089359283447266,
+          240
+        ]
+      ],
+      "presentation, image and video styles and sources": {
+        "items": 154,
+        "changed": 0
+      },
+      "two palettes only": [
+        "rgb(229, 230, 233)/rgb(13, 13, 13)|rgb(13, 13, 13)/rgb(255, 255, 255)|rgba(0, 0, 0, 0)/rgb(80, 80, 80)",
+        "rgb(37, 37, 38)/rgb(247, 247, 245)|rgb(247, 247, 245)/rgb(13, 13, 13)|rgba(0, 0, 0, 0)/rgb(187, 187, 187)"
+      ],
+      "reveal in both directions": {
+        "frames": 42,
+        "medianMs": 33,
+        "p95Ms": 50,
+        "first": "circle(0px at 943.453px 50px)",
+        "last": "circle(1270px at 943.453px 50px)"
+      },
+      "theme geometry": {
+        "layoutShifts": []
+      },
+      "system dark": [
+        "rgb(13, 13, 13)",
+        [
+          "rgb(37, 37, 38)/rgb(247, 247, 245)|rgb(247, 247, 245)/rgb(13, 13, 13)|rgba(0, 0, 0, 0)/rgb(187, 187, 187)"
+        ]
+      ],
+      "first FAQ jump": [
+        "light",
+        false,
+        4801,
+        "#faq",
+        88,
+        "FAQ",
+        "faq"
+      ],
+      "no intermediate highlights": [
+        [
+          0,
+          "Home"
+        ],
+        [
+          0,
+          "FAQ"
+        ]
+      ],
+      "return to home": [
+        "light",
+        false,
+        0,
+        "#landing-main",
+        6032,
+        "Home",
+        "landing-main"
+      ],
+      "Back to FAQ after ribbon initializes": [
+        "light",
+        false,
+        5944,
+        "#faq",
+        88,
+        "FAQ",
+        "faq"
+      ],
+      "Forward to Home": [
+        "light",
+        false,
+        0,
+        "#landing-main",
+        6032,
+        "FAQ",
+        "faq"
+      ],
+      "interrupt with another link": [
+        88,
+        "features",
+        "Features"
+      ],
+      "phone first FAQ jump": 78,
+      "no entry at restored hash": [
+        true,
+        78
+      ],
+      "direct deep link": [
+        true,
+        78.109375,
+        14
+      ]
+    },
+    "errors": []
+  },
+  {
+    "engine": "firefox",
+    "version": "162.0",
+    "checks": {
+      "top entry": true,
+      "presentation, image and video styles and sources": true,
+      "two palettes only": true,
+      "reveal in both directions": true,
+      "theme geometry": true,
+      "system dark": true,
+      "rapid toggles": true,
+      "first FAQ jump": true,
+      "no intermediate highlights": true,
+      "return to home": true,
+      "Back to FAQ after ribbon initializes": true,
+      "Forward to Home": true,
+      "interrupt with another link": true,
+      "rapid menu reversal": true,
+      "focus restored on expansion": true,
+      "focus restored on collapse": true,
+      "reduced motion": true,
+      "phone first FAQ jump": true,
+      "no entry at restored hash": true,
+      "direct deep link": true
+    },
+    "measurements": {
+      "top entry": [
+        [
+          833,
+          "0",
+          16,
+          240
+        ],
+        [
+          902,
+          "0.819573",
+          19.283340454101562,
+          240
+        ],
+        [
+          937,
+          "0.935606",
+          19.75,
+          240
+        ],
+        [
+          951,
+          "0.958811",
+          19.833328247070312,
+          240
+        ]
+      ],
+      "presentation, image and video styles and sources": {
+        "items": 154,
+        "changed": 0
+      },
+      "two palettes only": [
+        "rgb(229, 230, 233)/rgb(13, 13, 13)|rgb(13, 13, 13)/rgb(255, 255, 255)|rgba(0, 0, 0, 0)/rgb(80, 80, 80)",
+        "rgb(37, 37, 38)/rgb(247, 247, 245)|rgb(247, 247, 245)/rgb(13, 13, 13)|rgba(0, 0, 0, 0)/rgb(187, 187, 187)"
+      ],
+      "reveal in both directions": {
+        "frames": 46,
+        "medianMs": 28,
+        "p95Ms": 55,
+        "first": "circle(0px at 943.483px 50px)",
+        "last": "circle(1270px at 943.483px 50px)"
+      },
+      "theme geometry": {
+        "layoutShifts": "unsupported"
+      },
+      "system dark": [
+        "rgb(13, 13, 13)",
+        [
+          "rgb(37, 37, 38)/rgb(247, 247, 245)|rgb(247, 247, 245)/rgb(13, 13, 13)|rgba(0, 0, 0, 0)/rgb(187, 187, 187)"
+        ]
+      ],
+      "first FAQ jump": [
+        "light",
+        false,
+        4801,
+        "#faq",
+        88,
+        "FAQ",
+        "faq"
+      ],
+      "no intermediate highlights": [
+        [
+          0,
+          "Home"
+        ],
+        [
+          0,
+          "FAQ"
+        ]
+      ],
+      "return to home": [
+        "light",
+        false,
+        0,
+        "#landing-main",
+        6032,
+        "Home",
+        "landing-main"
+      ],
+      "Back to FAQ after ribbon initializes": [
+        "light",
+        false,
+        5944,
+        "#faq",
+        88,
+        "FAQ",
+        "BODY"
+      ],
+      "Forward to Home": [
+        "light",
+        false,
+        0,
+        "#landing-main",
+        6032,
+        "Home",
+        "BODY"
+      ],
+      "interrupt with another link": [
+        88,
+        "features",
+        "Features"
+      ],
+      "phone first FAQ jump": 78,
+      "no entry at restored hash": [
+        true,
+        78
+      ],
+      "direct deep link": [
+        true,
+        78,
+        14
+      ]
+    },
+    "errors": []
+  },
+  {
+    "engine": "webkit",
+    "version": "27.2",
+    "checks": {
+      "top entry": true,
+      "presentation, image and video styles and sources": true,
+      "two palettes only": true,
+      "reveal in both directions": true,
+      "theme geometry": true,
+      "system dark": true,
+      "rapid toggles": true,
+      "first FAQ jump": true,
+      "no intermediate highlights": true,
+      "return to home": true,
+      "Back to FAQ after ribbon initializes": true,
+      "Forward to Home": true,
+      "interrupt with another link": true,
+      "rapid menu reversal": true,
+      "focus restored on expansion": true,
+      "focus restored on collapse": true,
+      "reduced motion": true,
+      "phone first FAQ jump": true,
+      "no entry at restored hash": true,
+      "direct deep link": true
+    },
+    "measurements": {
+      "top entry": [
+        [
+          1191,
+          "0",
+          16,
+          240
+        ],
+        [
+          1286,
+          "0.914593",
+          19.658370971679688,
+          240
+        ],
+        [
+          1314,
+          "0.965099",
+          19.860395431518555,
+          240
+        ],
+        [
+          1329,
+          "0.979502",
+          19.918006896972656,
+          240
+        ]
+      ],
+      "presentation, image and video styles and sources": {
+        "items": 154,
+        "changed": 0
+      },
+      "two palettes only": [
+        "rgb(229, 230, 233)/rgb(13, 13, 13)|rgb(13, 13, 13)/rgb(255, 255, 255)|rgba(0, 0, 0, 0)/rgb(80, 80, 80)",
+        "rgb(37, 37, 38)/rgb(247, 247, 245)|rgb(247, 247, 245)/rgb(13, 13, 13)|rgba(0, 0, 0, 0)/rgb(187, 187, 187)"
+      ],
+      "reveal in both directions": {
+        "frames": 11,
+        "first": "circle(0px at 943.453125px 50px)",
+        "last": "circle(1270px at 943.453125px 50px)"
+      },
+      "theme geometry": {
+        "layoutShifts": "unsupported"
+      },
+      "system dark": [
+        "rgb(13, 13, 13)",
+        [
+          "rgb(37, 37, 38)/rgb(247, 247, 245)|rgb(247, 247, 245)/rgb(13, 13, 13)|rgba(0, 0, 0, 0)/rgb(187, 187, 187)"
+        ]
+      ],
+      "first FAQ jump": [
+        "light",
+        false,
+        4801,
+        "#faq",
+        88,
+        "FAQ",
+        "faq"
+      ],
+      "no intermediate highlights": [
+        [
+          0,
+          "Home"
+        ],
+        [
+          72,
+          "FAQ"
+        ]
+      ],
+      "return to home": [
+        "light",
+        false,
+        0,
+        "#landing-main",
+        6032,
+        "Home",
+        "landing-main"
+      ],
+      "Back to FAQ after ribbon initializes": [
+        "light",
+        false,
+        5944,
+        "#faq",
+        88,
+        "FAQ",
+        "faq"
+      ],
+      "Forward to Home": [
+        "light",
+        false,
+        0,
+        "#landing-main",
+        6032,
+        "Home",
+        "landing-main"
+      ],
+      "interrupt with another link": [
+        88,
+        "features",
+        "Features"
+      ],
+      "phone first FAQ jump": 78,
+      "no entry at restored hash": [
+        true,
+        78
+      ],
+      "direct deep link": [
+        true,
+        78.109375,
+        14
+      ]
+    },
+    "errors": []
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "node": "v22.18.0",
+  "platform": "win32",
+  "results": [
+    {
+      "profile": "small",
+      "slides": 5,
+      "medianResolveMs": 3.8,
+      "maxWarmResolveMs": 4.3,
+      "renderAndValidateMs": 508,
+      "requestBytes": 3588,
+      "checkpointBytes": 4031,
+      "pptxBytes": 393433,
+      "peakProcessWithWorkerMiB": 178.5
+    },
+    {
+      "profile": "text-24",
+      "slides": 24,
+      "medianResolveMs": 48,
+      "maxWarmResolveMs": 53.8,
+      "renderAndValidateMs": 617,
+      "requestBytes": 18332,
+      "checkpointBytes": 18775,
+      "pptxBytes": 343105,
+      "peakProcessWithWorkerMiB": 202.3
+    },
+    {
+      "profile": "data-24",
+      "slides": 24,
+      "medianResolveMs": 35.8,
+      "maxWarmResolveMs": 48.2,
+      "renderAndValidateMs": 611,
+      "requestBytes": 23771,
+      "checkpointBytes": 24214,
+      "pptxBytes": 752316,
+      "peakProcessWithWorkerMiB": 213
+    },
+    {
+      "profile": "image-24",
+      "slides": 24,
+      "medianResolveMs": 14.6,
+      "maxWarmResolveMs": 31.2,
+      "renderAndValidateMs": 872,
+      "requestBytes": 15165,
+      "checkpointBytes": 15608,
+      "pptxBytes": 9087118,
+      "peakProcessWithWorkerMiB": 232.3
+    },
+    {
+      "profile": "mixed-60",
+      "slides": 60,
+      "medianResolveMs": 56.2,
+      "maxWarmResolveMs": 61.5,
+      "renderAndValidateMs": 709,
+      "requestBytes": 43897,
+      "checkpointBytes": 44340,
+      "pptxBytes": 3172756,
+      "peakProcessWithWorkerMiB": 225.1
+    },
+    {
+      "profile": "dense-continuation",
+      "slides": 11,
+      "medianResolveMs": 16.5,
+      "maxWarmResolveMs": 33.8,
+      "renderAndValidateMs": 512,
+      "requestBytes": 9158,
+      "checkpointBytes": 9601,
+      "pptxBytes": 269197,
+      "peakProcessWithWorkerMiB": 213.4
+    }
+  ]
+}

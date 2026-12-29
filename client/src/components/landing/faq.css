@@ -1,0 +1,65 @@
+/* Hallmark · SlideForge · FAQ · component */
+/* Match the gallery heading and keep the questions on a single reading edge. */
+.forge-faq-content {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 2rem clamp(2rem, 4vw, 4rem);
+  padding-block: var(--forge-space);
+  align-items: start;
+}
+.forge-faq-content h2 {
+  font: 500 clamp(2rem, 3.45vw, 3.15rem)/1.08 var(--font-display);
+  letter-spacing: -.03em;
+}
+.forge-faq-list { border-bottom: 1px solid var(--forge-line); }
+.forge-faq-row { border-top: 1px solid var(--forge-line); }
+.forge-faq-row button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.5rem;
+  text-align: left;
+  font: 500 clamp(1.125rem, 1.4vw, 1.25rem)/1.4 var(--font-sans);
+  letter-spacing: -.015em;
+}
+.forge-faq-row svg { width: 1.5rem; flex: none; color: var(--color-ink-600); }
+.forge-faq-row svg path:last-child { transform-origin: center; }
+.forge-faq-row button:is([aria-expanded="true"], :focus-visible, :active) svg { color: var(--forge-ink); }
+.forge-faq-row [aria-expanded="true"] svg { rotate: 180deg; }
+.forge-faq-row [aria-expanded="true"] svg path:last-child { scale: 1 0; }
+.forge-faq-answer { display: grid; grid-template-rows: 1fr; }
+.forge-faq-answer[aria-hidden="true"] { grid-template-rows: 0fr; }
+.forge-faq-answer > div { overflow: clip; min-height: 0; }
+.forge-faq-answer p {
+  max-width: min(60ch, 100% - 2.5rem);
+  padding-bottom: 1.5rem;
+  color: var(--color-ink-600);
+  font: 400 1rem/1.6 var(--font-sans);
+  text-wrap: balance;
+}
+@media (hover: hover) {
+  .forge-faq-row button:hover svg { color: var(--forge-ink); scale: 1.1; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .forge-faq-row svg {
+    transition: rotate var(--motion-enter) var(--motion-ease), scale var(--motion-fast), color var(--motion-fast);
+  }
+  .forge-faq-row svg path:last-child { transition: scale var(--motion-enter) var(--motion-ease); }
+  .forge-faq-answer { transition: grid-template-rows var(--motion-enter) var(--motion-ease); }
+  .forge-faq-answer p { transition: opacity var(--motion-state), translate var(--motion-enter) var(--motion-ease); }
+  .forge-faq-answer[aria-hidden="true"] p {
+    opacity: 0;
+    translate: 0 -.25rem;
+    transition-duration: var(--motion-fast);
+  }
+}
+@media (max-width: 860px) {
+  .forge-faq-content { grid-template-columns: minmax(0, 1fr); }
+  .forge-faq-row button { padding-block: 1.25rem; }
+  .forge-faq-answer p { max-width: 60ch; text-wrap: pretty; }
+}
+@media (max-width: 480px) {
+  .forge-faq-row button { font-size: 1.0625rem; gap: .75rem; }
+}

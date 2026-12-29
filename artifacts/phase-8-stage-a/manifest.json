@@ -1,0 +1,620 @@
+{
+  "provider": "mock",
+  "model": "mock-1",
+  "decks": [
+    {
+      "id": "01-corporate",
+      "title": "Northwind Service Group — Q3 operating review",
+      "theme": "professional",
+      "mode": "mock-planned",
+      "presentationId": "6b1143851cbe195cc604ebe0",
+      "planVersion": 0,
+      "sourceFormats": [
+        "txt",
+        "csv"
+      ],
+      "planningMs": 30,
+      "exportMs": 451,
+      "planBytes": 7411,
+      "bytes": 180587,
+      "slides": 8,
+      "charts": 1,
+      "workbooks": 1,
+      "pictures": 0,
+      "notes": 8,
+      "tables": 1,
+      "duplicateObjectIds": [
+        {
+          "slideNumber": 5,
+          "ids": [
+            "6"
+          ]
+        }
+      ],
+      "warnings": [],
+      "types": [
+        "title",
+        "agenda",
+        "executive-summary",
+        "chart",
+        "table",
+        "metric",
+        "text",
+        "conclusion"
+      ],
+      "slideTitles": [
+        "Northwind Service Group — Q3 operating review",
+        "Agenda",
+        "Executive summary",
+        "Observed figures",
+        "Table",
+        "Observed figure 5",
+        "Northeast 5.6 6.1 22",
+        "Conclusion"
+      ]
+    },
+    {
+      "id": "02-startup-pitch",
+      "title": "RouteKit — seed financing brief",
+      "theme": "dark",
+      "mode": "mock-planned",
+      "presentationId": "6b1143881cbe195cc604ebe3",
+      "planVersion": 1,
+      "sourceFormats": [
+        "txt",
+        "csv"
+      ],
+      "planningMs": 175,
+      "exportMs": 447,
+      "planBytes": 7778,
+      "bytes": 172677,
+      "slides": 8,
+      "charts": 1,
+      "workbooks": 1,
+      "pictures": 0,
+      "notes": 8,
+      "tables": 1,
+      "duplicateObjectIds": [
+        {
+          "slideNumber": 5,
+          "ids": [
+            "6"
+          ]
+        }
+      ],
+      "warnings": [],
+      "types": [
+        "title",
+        "agenda",
+        "executive-summary",
+        "chart",
+        "table",
+        "metric",
+        "text",
+        "conclusion"
+      ],
+      "slideTitles": [
+        "RouteKit — seed financing brief",
+        "Agenda",
+        "Executive summary",
+        "Observed figures",
+        "Table",
+        "Observed figure 5",
+        "Baseline 3 208 21",
+        "Conclusion"
+      ]
+    },
+    {
+      "id": "03-financial-analysis",
+      "title": "Veridian Components — margin and working capital",
+      "theme": "minimal",
+      "mode": "mock-planned",
+      "presentationId": "6b11438b1cbe195cc604ebe6",
+      "planVersion": 1,
+      "sourceFormats": [
+        "txt",
+        "xlsx"
+      ],
+      "planningMs": 22,
+      "exportMs": 446,
+      "planBytes": 9974,
+      "bytes": 189967,
+      "slides": 9,
+      "charts": 2,
+      "workbooks": 2,
+      "pictures": 0,
+      "notes": 9,
+      "tables": 0,
+      "duplicateObjectIds": [],
+      "warnings": [],
+      "types": [
+        "title",
+        "agenda",
+        "executive-summary",
+        "chart",
+        "text",
+        "metric",
+        "text",
+        "chart",
+        "conclusion"
+      ],
+      "slideTitles": [
+        "Veridian Components — margin and working capital",
+        "Agenda",
+        "Executive summary",
+        "Observed figures",
+        "Quarter Revenue USD M Gross profit USD M Gross margin % Inventory days Receivabl",
+        "Observed figure 5",
+        "Quarter Revenue USD M Gross profit USD M Gross margin % Inventory days Receivabl",
+        "Observed figures",
+        "Conclusion"
+      ]
+    },
+    {
+      "id": "04-education",
+      "title": "Why city blocks heat up",
+      "theme": "minimal",
+      "mode": "mock-planned",
+      "presentationId": "6b11438e1cbe195cc604ebe9",
+      "planVersion": 1,
+      "sourceFormats": [
+        "pdf",
+        "csv"
+      ],
+      "planningMs": 172,
+      "exportMs": 470,
+      "planBytes": 6037,
+      "bytes": 159772,
+      "slides": 7,
+      "charts": 1,
+      "workbooks": 1,
+      "pictures": 0,
+      "notes": 7,
+      "tables": 1,
+      "duplicateObjectIds": [
+        {
+          "slideNumber": 5,
+          "ids": [
+            "6"
+          ]
+        }
+      ],
+      "warnings": [],
+      "types": [
+        "title",
+        "agenda",
+        "executive-summary",
+        "chart",
+        "table",
+        "metric",
+        "conclusion"
+      ],
+      "slideTitles": [
+        "Why city blocks heat up",
+        "Agenda",
+        "Executive summary",
+        "Observed figures",
+        "Table",
+        "Observed figure 5",
+        "Conclusion"
+      ]
+    },
+    {
+      "id": "05-research",
+      "title": "Shift timing and sleep — pilot results",
+      "theme": "professional",
+      "mode": "mock-planned",
+      "presentationId": "6b1143911cbe195cc604ebec",
+      "planVersion": 0,
+      "sourceFormats": [
+        "docx",
+        "csv"
+      ],
+      "planningMs": 21,
+      "exportMs": 441,
+      "planBytes": 7795,
+      "bytes": 173772,
+      "slides": 8,
+      "charts": 1,
+      "workbooks": 1,
+      "pictures": 0,
+      "notes": 8,
+      "tables": 1,
+      "duplicateObjectIds": [
+        {
+          "slideNumber": 5,
+          "ids": [
+            "6"
+          ]
+        }
+      ],
+      "warnings": [],
+      "types": [
+        "title",
+        "agenda",
+        "executive-summary",
+        "chart",
+        "table",
+        "metric",
+        "text",
+        "conclusion"
+      ],
+      "slideTitles": [
+        "Shift timing and sleep — pilot results",
+        "Agenda",
+        "Executive summary",
+        "Observed figures",
+        "Table",
+        "Observed figure 5",
+        "Early 16 7.1 94",
+        "Conclusion"
+      ]
+    },
+    {
+      "id": "06-product-overview",
+      "title": "Atlas Field Hub — product walkthrough",
+      "theme": "dark",
+      "mode": "mock-planned",
+      "presentationId": "6b1143941cbe195cc604ebef",
+      "planVersion": 1,
+      "sourceFormats": [
+        "txt",
+        "png"
+      ],
+      "planningMs": 177,
+      "exportMs": 595,
+      "planBytes": 7748,
+      "bytes": 113409,
+      "slides": 7,
+      "charts": 0,
+      "workbooks": 0,
+      "pictures": 0,
+      "notes": 7,
+      "tables": 0,
+      "duplicateObjectIds": [],
+      "warnings": [
+        {
+          "code": "MISSING_CHART_DATA",
+          "slideNumber": 4,
+          "message": "No numeric data was found in the source documents for this chart; the slide was rendered as an insight slide instead."
+        }
+      ],
+      "types": [
+        "title",
+        "agenda",
+        "executive-summary",
+        "chart",
+        "text",
+        "metric",
+        "conclusion"
+      ],
+      "slideTitles": [
+        "Atlas Field Hub — product walkthrough",
+        "Agenda",
+        "Executive summary",
+        "Observed figures",
+        "Atlas Field Hub",
+        "Observed figure 1",
+        "Conclusion"
+      ]
+    },
+    {
+      "id": "07-marketing",
+      "title": "Harbor Week — campaign readout",
+      "theme": "dark",
+      "mode": "mock-planned",
+      "presentationId": "6b1143971cbe195cc604ebf2",
+      "planVersion": 1,
+      "sourceFormats": [
+        "txt",
+        "csv"
+      ],
+      "planningMs": 159,
+      "exportMs": 578,
+      "planBytes": 7629,
+      "bytes": 179534,
+      "slides": 8,
+      "charts": 1,
+      "workbooks": 1,
+      "pictures": 0,
+      "notes": 8,
+      "tables": 1,
+      "duplicateObjectIds": [
+        {
+          "slideNumber": 5,
+          "ids": [
+            "6"
+          ]
+        }
+      ],
+      "warnings": [],
+      "types": [
+        "title",
+        "agenda",
+        "executive-summary",
+        "chart",
+        "table",
+        "metric",
+        "text",
+        "conclusion"
+      ],
+      "slideTitles": [
+        "Harbor Week — campaign readout",
+        "Agenda",
+        "Executive summary",
+        "Observed figures",
+        "Table",
+        "Observed figure 5",
+        "Email 12400 1450 420",
+        "Conclusion"
+      ]
+    },
+    {
+      "id": "08-text-heavy",
+      "title": "Continuity tabletop — incident playbook brief",
+      "theme": "professional",
+      "mode": "mock-planned",
+      "presentationId": "6b11439a1cbe195cc604ebf4",
+      "planVersion": 0,
+      "sourceFormats": [
+        "txt"
+      ],
+      "planningMs": 21,
+      "exportMs": 449,
+      "planBytes": 11645,
+      "bytes": 112232,
+      "slides": 7,
+      "charts": 0,
+      "workbooks": 0,
+      "pictures": 0,
+      "notes": 7,
+      "tables": 0,
+      "duplicateObjectIds": [],
+      "warnings": [],
+      "types": [
+        "title",
+        "agenda",
+        "executive-summary",
+        "text",
+        "text",
+        "text",
+        "conclusion"
+      ],
+      "slideTitles": [
+        "Continuity tabletop — incident playbook brief",
+        "Agenda",
+        "Executive summary",
+        "When dispatch loses its normal routing service, the duty manager opens the conti",
+        "When dispatch loses its normal routing service, the duty manager opens the conti",
+        "When dispatch loses its normal routing service, the duty manager opens the conti",
+        "Conclusion"
+      ]
+    },
+    {
+      "id": "09-data-heavy",
+      "title": "Harbor Fulfillment — throughput and service mix",
+      "theme": "minimal",
+      "mode": "mock-planned",
+      "presentationId": "6b11439d1cbe195cc604ebf7",
+      "planVersion": 1,
+      "sourceFormats": [
+        "txt",
+        "xlsx"
+      ],
+      "planningMs": 169,
+      "exportMs": 447,
+      "planBytes": 14029,
+      "bytes": 233213,
+      "slides": 12,
+      "charts": 2,
+      "workbooks": 2,
+      "pictures": 0,
+      "notes": 12,
+      "tables": 0,
+      "duplicateObjectIds": [],
+      "warnings": [],
+      "types": [
+        "title",
+        "agenda",
+        "executive-summary",
+        "chart",
+        "text",
+        "metric",
+        "text",
+        "chart",
+        "metric",
+        "text",
+        "text",
+        "conclusion"
+      ],
+      "slideTitles": [
+        "Harbor Fulfillment — throughput and service mix",
+        "Agenda",
+        "Executive summary",
+        "Observed figures",
+        "Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exceptio",
+        "Observed figure 5",
+        "Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exceptio",
+        "Observed figures",
+        "Observed figure 3",
+        "The Q4 sample includes 16 hubs. Throughput is recorded as completed orders; minu",
+        "Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exceptio",
+        "Conclusion"
+      ]
+    },
+    {
+      "id": "atlas-professional",
+      "title": "Operating review — controlled layout atlas",
+      "theme": "professional",
+      "mode": "controlled-atlas",
+      "presentationId": "6b1143a01cbe195cc604ebfa",
+      "planVersion": 1,
+      "sourceFormats": [
+        "csv",
+        "png"
+      ],
+      "planningMs": 160,
+      "exportMs": 452,
+      "planBytes": 6230,
+      "bytes": 284332,
+      "slides": 15,
+      "charts": 1,
+      "workbooks": 1,
+      "pictures": 1,
+      "notes": 15,
+      "tables": 1,
+      "duplicateObjectIds": [],
+      "warnings": [],
+      "types": [
+        "title",
+        "agenda",
+        "section",
+        "executive-summary",
+        "text",
+        "comparison",
+        "metric",
+        "chart",
+        "table",
+        "timeline",
+        "process",
+        "quote",
+        "image",
+        "conclusion",
+        "appendix"
+      ],
+      "slideTitles": [
+        "Title view",
+        "Agenda view",
+        "Section view",
+        "Executive summary view",
+        "Text view",
+        "Comparison view",
+        "Metric view",
+        "Chart view",
+        "Table view",
+        "Timeline view",
+        "Process view",
+        "Quote view",
+        "Image view",
+        "Conclusion view",
+        "Appendix view"
+      ]
+    },
+    {
+      "id": "atlas-minimal",
+      "title": "Operating review — controlled layout atlas",
+      "theme": "minimal",
+      "mode": "controlled-atlas",
+      "presentationId": "6b1143a41cbe195cc604ebfb",
+      "planVersion": 1,
+      "sourceFormats": [
+        "csv",
+        "png"
+      ],
+      "planningMs": 167,
+      "exportMs": 447,
+      "planBytes": 6230,
+      "bytes": 283632,
+      "slides": 15,
+      "charts": 1,
+      "workbooks": 1,
+      "pictures": 1,
+      "notes": 15,
+      "tables": 1,
+      "duplicateObjectIds": [],
+      "warnings": [],
+      "types": [
+        "title",
+        "agenda",
+        "section",
+        "executive-summary",
+        "text",
+        "comparison",
+        "metric",
+        "chart",
+        "table",
+        "timeline",
+        "process",
+        "quote",
+        "image",
+        "conclusion",
+        "appendix"
+      ],
+      "slideTitles": [
+        "Title view",
+        "Agenda view",
+        "Section view",
+        "Executive summary view",
+        "Text view",
+        "Comparison view",
+        "Metric view",
+        "Chart view",
+        "Table view",
+        "Timeline view",
+        "Process view",
+        "Quote view",
+        "Image view",
+        "Conclusion view",
+        "Appendix view"
+      ]
+    },
+    {
+      "id": "atlas-dark",
+      "title": "Operating review — controlled layout atlas",
+      "theme": "dark",
+      "mode": "controlled-atlas",
+      "presentationId": "6b1143a71cbe195cc604ebfc",
+      "planVersion": 1,
+      "sourceFormats": [
+        "csv",
+        "png"
+      ],
+      "planningMs": 176,
+      "exportMs": 449,
+      "planBytes": 6230,
+      "bytes": 284507,
+      "slides": 15,
+      "charts": 1,
+      "workbooks": 1,
+      "pictures": 1,
+      "notes": 15,
+      "tables": 1,
+      "duplicateObjectIds": [],
+      "warnings": [],
+      "types": [
+        "title",
+        "agenda",
+        "section",
+        "executive-summary",
+        "text",
+        "comparison",
+        "metric",
+        "chart",
+        "table",
+        "timeline",
+        "process",
+        "quote",
+        "image",
+        "conclusion",
+        "appendix"
+      ],
+      "slideTitles": [
+        "Title view",
+        "Agenda view",
+        "Section view",
+        "Executive summary view",
+        "Text view",
+        "Comparison view",
+        "Metric view",
+        "Chart view",
+        "Table view",
+        "Timeline view",
+        "Process view",
+        "Quote view",
+        "Image view",
+        "Conclusion view",
+        "Appendix view"
+      ]
+    }
+  ]
+}

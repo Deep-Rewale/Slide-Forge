@@ -1,0 +1,153 @@
+
+> slideforge-client@0.1.0 test:homepage
+> node --test test/homepage.test.mjs
+
+TAP version 13
+# Homepage JS + CSS, unique requests: 179.72 kB gzip
+# Subtest: the hero has meaningful guest destinations and all legacy links resolve
+ok 1 - the hero has meaningful guest destinations and all legacy links resolve
+  ---
+  duration_ms: 4378.0078
+  type: 'test'
+  ...
+# Subtest: the first visit exposes the hero and CTA even while the photograph is pending
+ok 2 - the first visit exposes the hero and CTA even while the photograph is pending
+  ---
+  duration_ms: 1027.0775
+  type: 'test'
+  ...
+# Subtest: preview categories work by touch and keyboard without shifting the page
+ok 3 - preview categories work by touch and keyboard without shifting the page
+  ---
+  duration_ms: 1186.3987
+  type: 'test'
+  ...
+# Subtest: the floating navbar clears the hero and anchored sections on desktop, tablet and phone
+ok 4 - the floating navbar clears the hero and anchored sections on desktop, tablet and phone
+  ---
+  duration_ms: 3516.8508
+  type: 'test'
+  ...
+# Subtest: direct fragments and Back/Forward preserve anchors through scope changes
+ok 5 - direct fragments and Back/Forward preserve anchors through scope changes
+  ---
+  duration_ms: 638.1738
+  type: 'test'
+  ...
+# Subtest: the features grid keeps the review deep links and keyboard access to the source example
+ok 6 - the features grid keeps the review deep links and keyboard access to the source example
+  ---
+  duration_ms: 509.604
+  type: 'test'
+  ...
+# Subtest: features use one or two columns and defer the four product captures without moving the gallery
+ok 7 - features use one or two columns and defer the four product captures without moving the gallery
+  ---
+  duration_ms: 2693.7171
+  type: 'test'
+  ...
+# Subtest: the gallery opens illustrative decks, switches slides and restores keyboard focus
+ok 8 - the gallery opens illustrative decks, switches slides and restores keyboard focus
+  ---
+  duration_ms: 1725.5259
+  type: 'test'
+  ...
+# Subtest: phone deck previews keep both the artwork and controls in place on a slide change
+ok 9 - phone deck previews keep both the artwork and controls in place on a slide change
+  ---
+  duration_ms: 2431.5855
+  type: 'test'
+  ...
+# Subtest: the Vante ribbon follows native scroll in both directions and lands six interactive decks
+ok 10 - the Vante ribbon follows native scroll in both directions and lands six interactive decks
+  ---
+  duration_ms: 3242.9857
+  type: 'test'
+  ...
+# Subtest: paused workflow seeks all four chapters with keyboard and history navigation
+ok 11 - paused workflow seeks all four chapters with keyboard and history navigation
+  ---
+  duration_ms: 639.9653
+  type: 'test'
+  ...
+# Subtest: workflow fetches on visibility, tracks playback and remembers manual pause offscreen
+ok 12 - workflow fetches on visibility, tracks playback and remembers manual pause offscreen
+  ---
+  duration_ms: 2529.717
+  type: 'test'
+  ...
+# Subtest: data saving defers media until requested and a failed video leaves a usable workflow
+ok 13 - data saving defers media until requested and a failed video leaves a usable workflow
+  ---
+  duration_ms: 628.3103
+  type: 'test'
+  ...
+# Subtest: Lenis smooths and reverses wheel input; native keyboard, anchors and motion changes still work
+ok 14 - Lenis smooths and reverses wheel input; native keyboard, anchors and motion changes still work
+  ---
+  duration_ms: 1559.8934
+  type: 'test'
+  ...
+# Subtest: touch navigation, file formats, gallery and FAQ work at 390 px
+ok 15 - touch navigation, file formats, gallery and FAQ work at 390 px
+  ---
+  duration_ms: 1306.9564
+  type: 'test'
+  ...
+# Subtest: new compositions fit five widths plus a short desktop viewport
+ok 16 - new compositions fit five widths plus a short desktop viewport
+  ---
+  duration_ms: 2850.0214
+  type: 'test'
+  ...
+# Subtest: the seven formats stay readable without motion or interaction on desktop
+ok 17 - the seven formats stay readable without motion or interaction on desktop
+  ---
+  duration_ms: 537.4905
+  type: 'test'
+  ...
+# Subtest: the live background and navigation survive fast and reverse scrolling
+ok 18 - the live background and navigation survive fast and reverse scrolling
+  ---
+  duration_ms: 736.7716
+  type: 'test'
+  ...
+# Subtest: keyboard FAQ disclosure respects reduced motion and footer navigation needs no video
+ok 19 - keyboard FAQ disclosure respects reduced motion and footer navigation needs no video
+  ---
+  duration_ms: 751.1244
+  type: 'test'
+  ...
+# Subtest: a normal-motion visit keeps the gallery and closing actions available without WebGL
+ok 20 - a normal-motion visit keeps the gallery and closing actions available without WebGL
+  ---
+  duration_ms: 2566.6497
+  type: 'test'
+  ...
+# Subtest: reduced motion and disabled WebGL keep the entire landing page usable
+ok 21 - reduced motion and disabled WebGL keep the entire landing page usable
+  ---
+  duration_ms: 766.8855
+  type: 'test'
+  ...
+# Subtest: appearance starts light, follows explicit changes across routes and leaves deck samples intact
+ok 22 - appearance starts light, follows explicit changes across routes and leaves deck samples intact
+  ---
+  duration_ms: 1327.0731
+  type: 'test'
+  ...
+# Subtest: authenticated CTAs and direct product pages do not load any landing assets
+ok 23 - authenticated CTAs and direct product pages do not load any landing assets
+  ---
+  duration_ms: 2220.9882
+  type: 'test'
+  ...
+1..23
+# tests 23
+# suites 0
+# pass 23
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 41017.5449

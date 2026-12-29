@@ -1,17 +1,17 @@
 import { useState } from 'react';
 import Button from '../ui/Button.jsx';
-import { THEMES } from '../../../../server/src/services/presentation/pptx/pptxTheme.js';
-import { constrainBox } from '../../../../server/src/services/presentation/planEditing.js';
+import { constrainPlacement } from '../../../../server/src/services/presentation/planEditing.js';
 import { LAYOUTS } from './editorState.js';
 import { ChartEditor, TableEditor } from './VisualEditors.jsx';
 
 export const PANELS = {
   content: 'Edit',
-  theme: 'Theme',
+  theme: 'Design',
   layout: 'Layout',
   sources: 'Sources',
   notes: 'Speaker notes',
   regenerate: 'Regenerate',
+  quality: 'Quality',
 };
 
 function TextEditor({ slide, patch, current, onPosition }) {
@@ -45,14 +45,14 @@ function PositionControls({ item, custom, onPosition }) {
   return (
     <fieldset className="deck-position">
       <legend>Selected text box</legend>
-      <p className="deck-muted">Drag the selected box, use arrow keys, or set its position as a percentage of the slide.</p>
+      <p className="deck-muted">Drag to move, use the corner to resize, or adjust the percentages here. Arrow keys move the selection.</p>
       <div className="deck-position-grid">
         {Object.entries({ x: 'X position', y: 'Y position', w: 'Width', h: 'Height' }).map(([key, label]) => (
           <label key={key}>{label} · {Math.round(position[key] * 100)}%
             <input type="range" min={0} max={100} step={1} value={Math.round(position[key] * 100)}
               aria-label={label} aria-valuetext={`${Math.round(position[key] * 100)} percent`}
               onChange={(event) => onPosition(item.kind, {
-                ...constrainBox({ ...position, [key]: Number(event.target.value) / 100 }), align: position.align,
+                 ...constrainPlacement({ ...position, [key]: Number(event.target.value) / 100 }, item.region), align: position.align,
               }, `position:${item.kind}:${key}`)} />
           </label>
         ))}
@@ -62,22 +62,6 @@ function PositionControls({ item, custom, onPosition }) {
       </select></label>
       {custom && <Button size="sm" variant="ghost" onClick={() => onPosition(item.kind, undefined)}>Reset position</Button>}
     </fieldset>
-  );
-}
-
-function ThemePanel({ theme, onTheme }) {
-  return (
-    <div className="deck-fields" aria-label="Presentation theme">
-      {Object.values(THEMES).map((item) => (
-        <button type="button" className="deck-theme-card" key={item.id} aria-pressed={theme === item.id} onClick={() => onTheme(item.id)}>
-          <span className="deck-theme-swatch" style={{ background: `#${item.background}`, color: `#${item.primary}`, fontFamily: item.fontHeading }}>
-            Aa<i style={{ background: `#${item.accent}` }} />
-          </span>
-          <strong>{item.name}</strong>
-          {item.id === theme && <span className="deck-theme-active">Active</span>}
-        </button>
-      ))}
-    </div>
   );
 }
 
@@ -113,31 +97,39 @@ function RegeneratePanel({ onRevise, revising, message }) {
 }
 
 export default function PropertiesPanel({
-  panel, slide, theme, patch, onTheme, onPosition, current, selected, asset, assetState, limits,
-  onRevise, revising, message, disabled, onEndGroup, onClose,
+  panel, slide, patch, onPosition, current, selected, asset, assetState, limits,
+  onRevise, revising, message, disabled, onEndGroup, onClose, qualityPanel, designPanel,
 }) {
   const visualFirst = selected === 'chart' || selected === 'table';
   const visualEditor = slide.type === 'chart'
     ? <div className="deck-field-section"><h3>Chart data</h3><ChartEditor slide={slide} asset={asset} patch={patch} /></div>
-    : (slide.type === 'table' || slide.type === 'appendix' && (slide.tableRecommendation || slide.tableData)) &&
+    : null;
+  const ledgerEditor = (slide.type === 'table' || slide.type === 'appendix' && (slide.tableRecommendation || slide.tableData)
+    || slide.design?.theme.id === 'data-intelligence') &&
       <div className="deck-field-section"><h3>Table data</h3><TableEditor slide={slide} asset={asset} limits={limits} patch={patch} /></div>;
   return (
-    <aside className="deck-properties" aria-labelledby="deck-panel-title">
+    <aside className="deck-properties" aria-labelledby="deck-panel-title"
+      data-quality-panel={panel === 'quality' ? '' : undefined}
+      data-design-panel={panel === 'theme' ? '' : undefined}>
       <div className="deck-properties-heading">
-        <div><p>SLIDE {String(slide.slideNumber).padStart(2, '0')}</p><h2 id="deck-panel-title">{PANELS[panel]}</h2></div>
+        <div>
+          <p>{panel === 'quality' ? 'PRESENTATION' : `SLIDE ${String(slide.slideNumber).padStart(2, '0')}`}</p>
+          <h2 id="deck-panel-title" tabIndex={panel === 'quality' ? -1 : undefined}>{PANELS[panel]}</h2>
+        </div>
         <button type="button" className="deck-mobile-close" onClick={onClose}>Close panel</button>
       </div>
-      <fieldset className="deck-panel-body" disabled={disabled} onBlur={onEndGroup}>
+      {panel === 'quality' ? qualityPanel : <fieldset key={panel} className="deck-panel-body" disabled={disabled} onBlur={onEndGroup}>
         {panel === 'content' && <>
-          {visualFirst && visualEditor}
+           {visualFirst && (selected === 'table' ? ledgerEditor : visualEditor)}
           <TextEditor slide={slide} patch={patch} current={current} onPosition={onPosition} />
           {assetState === 'loading' && <p className="deck-muted" role="status">Loading source preview…</p>}
           {assetState === 'error' && <p className="deck-muted" role="alert">Source preview could not be loaded. Select the slide again to retry.</p>}
-          {!visualFirst && visualEditor}
+           {selected !== 'chart' && visualEditor}
+           {selected !== 'table' && ledgerEditor}
         </>}
-        {panel === 'theme' && <ThemePanel theme={theme} onTheme={onTheme} />}
+        {panel === 'theme' && designPanel}
         {panel === 'layout' && <div className="deck-fields">
-          <label>Slide layout<select value={slide.type} onChange={(event) => patch({ type: event.target.value })}>
+          <label>Slide layout<select disabled={Boolean(slide.design)} value={slide.type} onChange={(event) => patch({ type: event.target.value })}>
             {Object.entries(LAYOUTS).map(([type, label]) => <option key={type} value={type}>{label}</option>)}
           </select></label>
           <p className="deck-muted">Switching layouts keeps your content and overrides. Some layouts hide fields such as body text, charts, or tables. Switch back to show them again.</p>
@@ -147,7 +139,7 @@ export default function PropertiesPanel({
             onChange={(event) => patch({ speakerNotes: event.target.value }, 'speakerNotes')} />
         </label><p className="deck-muted">Included on the PowerPoint notes page and hidden from the slide canvas.</p></div>}
         {panel === 'sources' && <SourcePanel slide={slide} asset={slide.chartData ?? slide.tableData ?? asset} />}
-      </fieldset>
+      </fieldset>}
       {panel === 'regenerate' && <div className="deck-panel-body">
         <RegeneratePanel key={slide.slideNumber} onRevise={onRevise} revising={revising || disabled} message={message} />
       </div>}

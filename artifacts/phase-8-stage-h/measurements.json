@@ -1,0 +1,38 @@
+[
+  {
+    "slides": 12,
+    "calls": 1,
+    "inputBytes": 5764,
+    "outputBytes": 626,
+    "candidateCount": 22,
+    "candidateMs": 45.7,
+    "validationMs": 16.4,
+    "elapsedMs": 92,
+    "readyMs": 295,
+    "exportMs": 960,
+    "pptxBytes": 270911,
+    "medianResolveMs": 23.9,
+    "requestBytes": 8558,
+    "planBytes": 8950,
+    "checkpointBytes": 9314,
+    "peakProcessMiB": 496
+  },
+  {
+    "slides": 60,
+    "calls": 5,
+    "inputBytes": 31782,
+    "outputBytes": 3166,
+    "candidateCount": 110,
+    "candidateMs": 249.3,
+    "validationMs": 87.6,
+    "elapsedMs": 509,
+    "readyMs": 853,
+    "exportMs": 1028,
+    "pptxBytes": 1035696,
+    "medianResolveMs": 80.4,
+    "requestBytes": 42382,
+    "planBytes": 44254,
+    "checkpointBytes": 43138,
+    "peakProcessMiB": 539
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "width": 1440,
+    "theme": "light",
+    "aboveGallery": 3348.53125,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowGalleryMatched": true
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "aboveGallery": 3348.53125,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowGalleryMatched": true
+  },
+  {
+    "width": 1280,
+    "theme": "light",
+    "aboveGallery": 3192.046875,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowGalleryMatched": true
+  },
+  {
+    "width": 1280,
+    "theme": "dark",
+    "aboveGallery": 3192.046875,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowGalleryMatched": true
+  },
+  {
+    "width": 1024,
+    "theme": "light",
+    "aboveGallery": 2974.96875,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowGalleryMatched": true
+  },
+  {
+    "width": 1024,
+    "theme": "dark",
+    "aboveGallery": 2974.96875,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowGalleryMatched": true
+  },
+  {
+    "width": 768,
+    "theme": "light",
+    "aboveGallery": 3236.109375,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowGalleryMatched": true
+  },
+  {
+    "width": 768,
+    "theme": "dark",
+    "aboveGallery": 3236.109375,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowGalleryMatched": true
+  },
+  {
+    "width": 390,
+    "theme": "light",
+    "aboveGallery": 4037.25,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowGalleryMatched": true
+  },
+  {
+    "width": 390,
+    "theme": "dark",
+    "aboveGallery": 4037.25,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowGalleryMatched": true
+  },
+  {
+    "width": 320,
+    "theme": "light",
+    "aboveGallery": 3978.828125,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowGalleryMatched": true
+  },
+  {
+    "width": 320,
+    "theme": "dark",
+    "aboveGallery": 3978.828125,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowGalleryMatched": true
+  }
+]

@@ -86,7 +86,7 @@ const CONTENT_TYPES = { png: 'image/png', jpeg: 'image/jpeg', webp: 'image/webp'
 export default {
   id: 'image',
 
-  async parse({ filePath, fileName, extension }) {
+  async parse({ filePath, fileName, extension, pictures }) {
     const buffer = await fsp.readFile(filePath);
     const dimensions = readImageSize(buffer, extension);
 
@@ -94,6 +94,8 @@ export default {
       throw ApiError.unprocessable(`Could not read the image header of "${fileName}".`);
     }
 
+    const visual = pictures && await pictures.add(buffer, CONTENT_TYPES[extension], { locator: { kind: 'upload' } });
+    if (pictures && !visual) throw ApiError.unprocessable('This image exceeds safe image-processing limits or could not be decoded.');
     const ocr = await ocrService.recognize(buffer);
     const provider = ocrService.describe().provider;
 

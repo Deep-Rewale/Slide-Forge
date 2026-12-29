@@ -1,0 +1,129 @@
+﻿{
+    "application":  "16.0",
+    "build":  "16.0.20326.20440",
+    "width":  960,
+    "decks":  [
+                  {
+                      "name":  "native-chart-atlas",
+                      "count":  13,
+                      "charts":  13,
+                      "tables":  0,
+                      "pictures":  0,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  13,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "chart-column",
+                                            "shape",
+                                            "title",
+                                            "chart-bar",
+                                            "chart-grouped-column",
+                                            "chart-grouped-bar",
+                                            "chart-stacked-bar",
+                                            "chart-stacked-column",
+                                            "chart-line",
+                                            "chart-area",
+                                            "chart-pie",
+                                            "chart-doughnut",
+                                            "chart-scatter",
+                                            "chart-combination"
+                                        ]
+                  },
+                  {
+                      "name":  "finance",
+                      "count":  9,
+                      "charts":  3,
+                      "tables":  5,
+                      "pictures":  0,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  3,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "chart-column",
+                                            "shape",
+                                            "title",
+                                            "chart-grouped-column",
+                                            "chart-combination",
+                                            "table"
+                                        ]
+                  },
+                  {
+                      "name":  "kpi-dashboard",
+                      "count":  4,
+                      "charts":  1,
+                      "tables":  1,
+                      "pictures":  0,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart-column",
+                                            "table"
+                                        ]
+                  },
+                  {
+                      "name":  "workflows-and-hierarchy",
+                      "count":  6,
+                      "charts":  0,
+                      "tables":  1,
+                      "pictures":  0,
+                      "connectors":  14,
+                      "inspectedWorkbooks":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "table"
+                                        ]
+                  },
+                  {
+                      "name":  "timelines-and-infographics",
+                      "count":  4,
+                      "charts":  0,
+                      "tables":  0,
+                      "pictures":  0,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title"
+                                        ]
+                  },
+                  {
+                      "name":  "funnels-and-matrices",
+                      "count":  5,
+                      "charts":  0,
+                      "tables":  2,
+                      "pictures":  0,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "table"
+                                        ]
+                  }
+              ]
+}

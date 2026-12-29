@@ -1,0 +1,298 @@
+[
+  {
+    "width": 1440,
+    "height": 900,
+    "errors": [],
+    "initial": [
+      {
+        "file": "index.html",
+        "type": "html",
+        "bytes": 672
+      },
+      {
+        "file": "assets/index-8BjqPgLd.js",
+        "type": "js",
+        "bytes": 76074
+      },
+      {
+        "file": "assets/rolldown-runtime-XKyaHtl9.js",
+        "type": "js",
+        "bytes": 429
+      },
+      {
+        "file": "assets/jsx-runtime-C3cWAN_r.js",
+        "type": "js",
+        "bytes": 3114
+      },
+      {
+        "file": "assets/chunk-YDNE64FV-Czown_xi.js",
+        "type": "js",
+        "bytes": 30578
+      },
+      {
+        "file": "assets/StudioIcon-S0De0dGD.js",
+        "type": "js",
+        "bytes": 991
+      },
+      {
+        "file": "assets/api-5nFkUfxw.js",
+        "type": "js",
+        "bytes": 21616
+      },
+      {
+        "file": "assets/index-CoHP1Ta_.css",
+        "type": "css",
+        "bytes": 11762
+      },
+      {
+        "file": "assets/LandingPage-4Qxfr83D.js",
+        "type": "js",
+        "bytes": 16975
+      },
+      {
+        "file": "assets/useDocumentTitle-CX7EnuAl.js",
+        "type": "js",
+        "bytes": 237
+      },
+      {
+        "file": "assets/resolve-elements-2g1bhzhP.js",
+        "type": "js",
+        "bytes": 2488
+      },
+      {
+        "file": "assets/LandingPage-Dbqq2u2q.css",
+        "type": "css",
+        "bytes": 8280
+      },
+      {
+        "file": "assets/geist-latin-BgDaEnEv.woff2",
+        "type": "woff2",
+        "bytes": 29400
+      },
+      {
+        "file": "assets/grasslands-Cp4aFgPV.webp",
+        "type": "webp",
+        "bytes": 120660
+      },
+      {
+        "file": "assets/bricolage-grotesque-latin-C5Lc8Qmc.woff2",
+        "type": "woff2",
+        "bytes": 131548
+      },
+      {
+        "file": "assets/geist-mono-latin-XN7g48iV.woff2",
+        "type": "woff2",
+        "bytes": 23128
+      },
+      {
+        "file": "theme-previews/research-folio/cover.webp",
+        "type": "webp",
+        "bytes": 11154
+      },
+      {
+        "file": "assets/landingScroll-Oe0xVutB.js",
+        "type": "js",
+        "bytes": 6089
+      },
+      {
+        "file": "assets/landingScroll-fOJvfYOR.css",
+        "type": "css",
+        "bytes": 227
+      }
+    ],
+    "total": 495422,
+    "taste": {
+      "counts": {
+        "mono-label": 2
+      },
+      "findings": [
+        {
+          "level": "review",
+          "code": "mono-label",
+          "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+          "what": "Replace uppercase mono labels with normal text."
+        },
+        {
+          "level": "review",
+          "code": "mono-label",
+          "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+          "what": "Replace uppercase mono labels with normal text."
+        }
+      ]
+    },
+    "firstFocus": "Skip to content",
+    "nextFocus": "Try for free",
+    "samePhotoPixels": true,
+    "heroBounds": {
+      "x": 0,
+      "y": 80,
+      "width": 1440,
+      "height": 734.390625
+    },
+    "addedByTabs": [
+      {
+        "file": "assets/villa-rtW3gbUc.webp",
+        "type": "webp",
+        "bytes": 58636
+      },
+      {
+        "file": "assets/wind-farm-lF3VTcet.webp",
+        "type": "webp",
+        "bytes": 62530
+      },
+      {
+        "file": "assets/alpine-lake-DBxc6_PM.webp",
+        "type": "webp",
+        "bytes": 126916
+      },
+      {
+        "file": "assets/headphones-TRFJdnO8.webp",
+        "type": "webp",
+        "bytes": 27042
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "errors": [],
+    "initial": [
+      {
+        "file": "index.html",
+        "type": "html",
+        "bytes": 672
+      },
+      {
+        "file": "assets/index-8BjqPgLd.js",
+        "type": "js",
+        "bytes": 76074
+      },
+      {
+        "file": "assets/rolldown-runtime-XKyaHtl9.js",
+        "type": "js",
+        "bytes": 429
+      },
+      {
+        "file": "assets/jsx-runtime-C3cWAN_r.js",
+        "type": "js",
+        "bytes": 3114
+      },
+      {
+        "file": "assets/chunk-YDNE64FV-Czown_xi.js",
+        "type": "js",
+        "bytes": 30578
+      },
+      {
+        "file": "assets/StudioIcon-S0De0dGD.js",
+        "type": "js",
+        "bytes": 991
+      },
+      {
+        "file": "assets/api-5nFkUfxw.js",
+        "type": "js",
+        "bytes": 21616
+      },
+      {
+        "file": "assets/index-CoHP1Ta_.css",
+        "type": "css",
+        "bytes": 11762
+      },
+      {
+        "file": "assets/LandingPage-4Qxfr83D.js",
+        "type": "js",
+        "bytes": 16975
+      },
+      {
+        "file": "assets/useDocumentTitle-CX7EnuAl.js",
+        "type": "js",
+        "bytes": 237
+      },
+      {
+        "file": "assets/resolve-elements-2g1bhzhP.js",
+        "type": "js",
+        "bytes": 2488
+      },
+      {
+        "file": "assets/LandingPage-Dbqq2u2q.css",
+        "type": "css",
+        "bytes": 8280
+      },
+      {
+        "file": "assets/geist-latin-BgDaEnEv.woff2",
+        "type": "woff2",
+        "bytes": 29400
+      },
+      {
+        "file": "assets/grasslands-Cp4aFgPV.webp",
+        "type": "webp",
+        "bytes": 120660
+      },
+      {
+        "file": "assets/bricolage-grotesque-latin-C5Lc8Qmc.woff2",
+        "type": "woff2",
+        "bytes": 131548
+      },
+      {
+        "file": "assets/geist-mono-latin-XN7g48iV.woff2",
+        "type": "woff2",
+        "bytes": 23128
+      },
+      {
+        "file": "theme-previews/research-folio/cover.webp",
+        "type": "webp",
+        "bytes": 11154
+      }
+    ],
+    "total": 489106,
+    "taste": {
+      "counts": {
+        "mono-label": 2
+      },
+      "findings": [
+        {
+          "level": "review",
+          "code": "mono-label",
+          "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+          "what": "Replace uppercase mono labels with normal text."
+        },
+        {
+          "level": "review",
+          "code": "mono-label",
+          "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+          "what": "Replace uppercase mono labels with normal text."
+        }
+      ]
+    },
+    "firstFocus": "Skip to content",
+    "nextFocus": "Try for free",
+    "samePhotoPixels": true,
+    "heroBounds": {
+      "x": 0,
+      "y": 70,
+      "width": 390,
+      "height": 759.015625
+    },
+    "addedByTabs": [
+      {
+        "file": "assets/villa-rtW3gbUc.webp",
+        "type": "webp",
+        "bytes": 58636
+      },
+      {
+        "file": "assets/wind-farm-lF3VTcet.webp",
+        "type": "webp",
+        "bytes": 62530
+      },
+      {
+        "file": "assets/alpine-lake-DBxc6_PM.webp",
+        "type": "webp",
+        "bytes": 126916
+      },
+      {
+        "file": "assets/headphones-TRFJdnO8.webp",
+        "type": "webp",
+        "bytes": 27042
+      }
+    ]
+  }
+]

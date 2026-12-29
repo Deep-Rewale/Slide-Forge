@@ -3,10 +3,10 @@ import { slideAssets } from '../services/presentation.service.js';
 import { effectiveChartType } from '../../../server/src/services/presentation/planEditing.js';
 
 export default function useSlideAsset(presentationId, slide, selection) {
-  const kind = slide.type === 'appendix' && slide.tableRecommendation ? 'table' : slide.type;
-  const needed = ['chart', 'table', 'image'].includes(kind);
-  const overrides = kind === 'chart' ? slide.chartData : slide.tableData;
-  const references = slide.sourceReferences.map(({ fileId, refKey }) => ({ fileId, refKey }));
+  const kind = slide?.type === 'appendix' && slide.tableRecommendation ? 'table' : slide?.type;
+  const needed = slide && !slide.design && ['chart', 'table', 'image'].includes(kind);
+  const overrides = kind === 'chart' ? slide?.chartData : slide?.tableData;
+  const references = slide?.sourceReferences.map(({ fileId, refKey }) => ({ fileId, refKey }));
   const assetKey = needed ? JSON.stringify({
     kind, sourceReferences: references,
     ...(kind === 'chart' && { chartType: effectiveChartType(slide) }),

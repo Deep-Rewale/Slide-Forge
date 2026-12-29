@@ -1,0 +1,2710 @@
+{
+  "sizes": [
+    {
+      "id": "390x844-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        169
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "768x1024-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        347
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "1440x900-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        400,
+        612
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "1440x900-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        400,
+        612
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "390x844-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        169
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "768x1024-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        347
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "320x568-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        138
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "360x640-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        158
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "361x640-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        155
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "360x640-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        158
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "320x568-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        138
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "361x640-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        155
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "430x932-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        189
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "480x780-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        214
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "375x812-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        162
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "430x932-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        189
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "480x780-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        214
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "375x812-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        162
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "568x320-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        258
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "650x720-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        299
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "481x800-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        215
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "568x320-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        258
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "650x720-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        299
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "481x800-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        215
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "700x530-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        316
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "760x610-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        343
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "761x880-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        343
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "700x530-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        316
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "760x610-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        343
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "761x880-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        343
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "820x1180-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        370
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "844x390-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        381
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "900x768-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        406
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "820x1180-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        370
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "844x390-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        381
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "900x768-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        406
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "901x780-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        266,
+        407
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "940x800-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        277,
+        424
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "1024x768-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        302,
+        462
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "901x780-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        266,
+        407
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "940x800-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        277,
+        424
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "1024x768-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        302,
+        462
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "1440x620-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        400,
+        612
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "1366x720-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        385,
+        589
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "1280x800-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        361,
+        552
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "1366x720-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        385,
+        589
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "1280x800-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        361,
+        552
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "1440x620-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        400,
+        612
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "1920x1080-light",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        400,
+        612
+      ],
+      "fonts": true,
+      "animations": 0
+    },
+    {
+      "id": "1920x1080-dark",
+      "count": 8,
+      "noOverlap": true,
+      "aligned": true,
+      "fits": true,
+      "widths": [
+        400,
+        612
+      ],
+      "fonts": true,
+      "animations": 0
+    }
+  ],
+  "scans": [
+    {
+      "id": "390x844-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "768x1024-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1440x900-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "390x844-light-preview",
+      "passes": 14,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 14,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1440x900-light-preview",
+      "passes": 14,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 14,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "768x1024-light-preview",
+      "passes": 14,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 14,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1440x900-light-outline",
+      "passes": 14,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 12,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "390x844-light-outline",
+      "passes": 14,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 12,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "768x1024-light-outline",
+      "passes": 14,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 12,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1440x900-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1440x900-dark-preview",
+      "passes": 14,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 14,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1440x900-dark-outline",
+      "passes": 14,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 12,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "390x844-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "768x1024-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "390x844-dark-preview",
+      "passes": 14,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 14,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "768x1024-dark-preview",
+      "passes": 14,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 14,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "390x844-dark-outline",
+      "passes": 14,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 12,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "768x1024-dark-outline",
+      "passes": 14,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 12,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "360x640-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "320x568-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "361x640-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "320x568-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "360x640-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "361x640-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "430x932-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "480x780-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "375x812-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "430x932-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "480x780-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "375x812-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "568x320-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "650x720-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "481x800-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "568x320-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "650x720-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "481x800-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "700x530-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "760x610-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "761x880-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "700x530-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "760x610-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "761x880-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "820x1180-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "844x390-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "900x768-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "820x1180-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "844x390-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "900x768-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "901x780-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "940x800-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1024x768-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "901x780-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "940x800-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1024x768-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1366x720-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1440x620-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1280x800-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1440x620-light-preview",
+      "passes": 14,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 14,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1440x620-light-outline",
+      "passes": 14,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 12,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1366x720-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1280x800-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1440x620-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1440x620-dark-preview",
+      "passes": 14,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 14,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1440x620-dark-outline",
+      "passes": 14,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 12,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1920x1080-light",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1920x1080-dark",
+      "passes": 17,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "count": 84,
+          "tags": [
+            "<text",
+            "<tspan"
+          ]
+        }
+      ]
+    }
+  ],
+  "motion": [],
+  "slideChanges": [
+    {
+      "id": "1440x900-light",
+      "i": 0,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x900-light",
+      "i": 1,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x900-light",
+      "i": 2,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "390x844-light",
+      "i": 0,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x900-light",
+      "i": 3,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "768x1024-light",
+      "i": 0,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x900-light",
+      "i": 4,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x900-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x900-light",
+      "i": 6,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x900-light",
+      "i": 7,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "390x844-light",
+      "i": 1,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "768x1024-light",
+      "i": 1,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x900-dark",
+      "i": 0,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x900-dark",
+      "i": 1,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "390x844-light",
+      "i": 2,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x900-dark",
+      "i": 2,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "768x1024-light",
+      "i": 2,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x900-dark",
+      "i": 3,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x900-dark",
+      "i": 4,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x900-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x900-dark",
+      "i": 6,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x900-dark",
+      "i": 7,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "390x844-light",
+      "i": 3,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "768x1024-light",
+      "i": 3,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "390x844-light",
+      "i": 4,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "768x1024-light",
+      "i": 4,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "390x844-light",
+      "i": 5,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "768x1024-light",
+      "i": 5,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "390x844-light",
+      "i": 6,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "768x1024-light",
+      "i": 6,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "390x844-light",
+      "i": 7,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "768x1024-light",
+      "i": 7,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "390x844-dark",
+      "i": 0,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "768x1024-dark",
+      "i": 0,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "390x844-dark",
+      "i": 1,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "768x1024-dark",
+      "i": 1,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "768x1024-dark",
+      "i": 2,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "390x844-dark",
+      "i": 2,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "768x1024-dark",
+      "i": 3,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "390x844-dark",
+      "i": 3,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "768x1024-dark",
+      "i": 4,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "390x844-dark",
+      "i": 4,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "768x1024-dark",
+      "i": 5,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "390x844-dark",
+      "i": 5,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "768x1024-dark",
+      "i": 6,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "390x844-dark",
+      "i": 6,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "768x1024-dark",
+      "i": 7,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "390x844-dark",
+      "i": 7,
+      "method": "swipe",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "360x640-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "320x568-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "361x640-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "360x640-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "320x568-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "361x640-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "430x932-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "480x780-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "375x812-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "430x932-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "480x780-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "375x812-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "568x320-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "650x720-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "481x800-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "568x320-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "650x720-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "481x800-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "700x530-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "760x610-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "761x880-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "700x530-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "760x610-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "761x880-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "820x1180-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "844x390-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "900x768-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "844x390-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "820x1180-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "900x768-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "901x780-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "940x800-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1024x768-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "901x780-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "940x800-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1024x768-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1366x720-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1280x800-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x620-light",
+      "i": 0,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x620-light",
+      "i": 1,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1366x720-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1280x800-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x620-light",
+      "i": 2,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x620-light",
+      "i": 3,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x620-light",
+      "i": 4,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x620-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x620-light",
+      "i": 6,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x620-light",
+      "i": 7,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x620-dark",
+      "i": 0,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x620-dark",
+      "i": 1,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x620-dark",
+      "i": 2,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x620-dark",
+      "i": 3,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x620-dark",
+      "i": 4,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x620-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x620-dark",
+      "i": 6,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1440x620-dark",
+      "i": 7,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1920x1080-light",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    },
+    {
+      "id": "1920x1080-dark",
+      "i": 5,
+      "method": "button & arrow",
+      "fits": true,
+      "stable": true,
+      "focusRestored": true,
+      "scrollDelta": 0,
+      "overflowY": 0
+    }
+  ],
+  "taste": [
+    {
+      "id": "390x844-light",
+      "findings": []
+    },
+    {
+      "id": "768x1024-light",
+      "findings": []
+    },
+    {
+      "id": "1440x900-light",
+      "findings": []
+    },
+    {
+      "id": "1440x900-dark",
+      "findings": []
+    },
+    {
+      "id": "390x844-dark",
+      "findings": []
+    },
+    {
+      "id": "768x1024-dark",
+      "findings": []
+    },
+    {
+      "id": "1440x620-light",
+      "findings": []
+    },
+    {
+      "id": "1440x620-dark",
+      "findings": []
+    }
+  ],
+  "errors": []
+}

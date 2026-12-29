@@ -1,0 +1,359 @@
+{
+  "id": "02-startup-pitch",
+  "title": "RouteKit — seed financing brief",
+  "theme": "dark",
+  "mode": "mock-planned",
+  "presentationId": "6b1143881cbe195cc604ebe3",
+  "planVersion": 1,
+  "sourceFormats": [
+    "txt",
+    "csv"
+  ],
+  "planningMs": 175,
+  "exportMs": 447,
+  "planBytes": 7778,
+  "bytes": 172677,
+  "slides": 8,
+  "charts": 1,
+  "workbooks": 1,
+  "pictures": 0,
+  "notes": 8,
+  "tables": 1,
+  "duplicateObjectIds": [
+    {
+      "slideNumber": 5,
+      "ids": [
+        "6"
+      ]
+    }
+  ],
+  "warnings": [],
+  "types": [
+    "title",
+    "agenda",
+    "executive-summary",
+    "chart",
+    "table",
+    "metric",
+    "text",
+    "conclusion"
+  ],
+  "slideTitles": [
+    "RouteKit — seed financing brief",
+    "Agenda",
+    "Executive summary",
+    "Observed figures",
+    "Table",
+    "Observed figure 5",
+    "Baseline 3 208 21",
+    "Conclusion"
+  ],
+  "plan": {
+    "title": "RouteKit — seed financing brief",
+    "subtitle": "For Seed investors",
+    "objective": "Describe the field-routing problem, the pilot evidence, and the next funding milestone.",
+    "audience": "Seed investors",
+    "estimatedSlideCount": 8,
+    "themeHints": [
+      "source-cited claims",
+      "clear structure"
+    ],
+    "slides": [
+      {
+        "slideNumber": 1,
+        "type": "title",
+        "title": "RouteKit — seed financing brief",
+        "subtitle": "For Seed investors",
+        "keyPoints": [],
+        "bodyContent": "",
+        "visualRecommendation": "Clean opening slide with the presentation title and objective.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Open the deck for Seed investors and state the objective: Describe the field-routing problem, the pilot evidence, and the next funding milestone."
+      },
+      {
+        "slideNumber": 2,
+        "type": "agenda",
+        "title": "Agenda",
+        "subtitle": "",
+        "keyPoints": [
+          "Independent maintenance operators lose billable time to rescheduling, duplicate site visits, and hand-entered job notes.",
+          "RouteKit combines a dispatch timeline with a mobile proof-of-work record for teams that do not have enterprise routing software.",
+          "A 12-week pilot covered 840 visits. Same-day rescheduling fell from 21% to 13% across the participating teams."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Numbered agenda list of the sections to come.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143881cbe195cc604ebe1",
+            "fileName": "02-startup-pitch-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b1143881cbe195cc604ebe1",
+            "fileName": "02-startup-pitch-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b1143881cbe195cc604ebe1",
+            "fileName": "02-startup-pitch-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          }
+        ],
+        "speakerNotes": "Talk through: Independent maintenance operators lose billable time to rescheduling, duplicate site visits, and hand-entered job notes.; RouteKit combines a dispatch timeline with a mobile proof-of-work record for teams that do not have enterprise routing software."
+      },
+      {
+        "slideNumber": 3,
+        "type": "executive-summary",
+        "title": "Executive summary",
+        "subtitle": "",
+        "keyPoints": [
+          "row 2: Week 4 | 3 | 249 | 17",
+          "row 3: Week 8 | 3 | 383 | 13"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Summary slide with the most important takeaways.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143881cbe195cc604ebe2",
+            "fileName": "02-startup-pitch-figures.csv",
+            "refKey": "csv:r1",
+            "format": "csv",
+            "label": "Row 1",
+            "row": 1
+          }
+        ],
+        "speakerNotes": "Talk through: row 2: Week 4 | 3 | 249 | 17; row 3: Week 8 | 3 | 383 | 13"
+      },
+      {
+        "slideNumber": 4,
+        "type": "chart",
+        "title": "Observed figures",
+        "subtitle": "",
+        "keyPoints": [
+          "Independent maintenance operators lose billable time to rescheduling, duplicate site visits, and hand-entered job notes.",
+          "RouteKit combines a dispatch timeline with a mobile proof-of-work record for teams that do not have enterprise routing software.",
+          "A 12-week pilot covered 840 visits. Same-day rescheduling fell from 21% to 13% across the participating teams."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Chart slide (bar) driven by the cited figures.",
+        "chartRecommendation": {
+          "chartType": "bar",
+          "description": "Compare the numeric values recorded in the source material."
+        },
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143881cbe195cc604ebe1",
+            "fileName": "02-startup-pitch-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b1143881cbe195cc604ebe1",
+            "fileName": "02-startup-pitch-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b1143881cbe195cc604ebe1",
+            "fileName": "02-startup-pitch-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          }
+        ],
+        "speakerNotes": "Talk through: Independent maintenance operators lose billable time to rescheduling, duplicate site visits, and hand-entered job notes.; RouteKit combines a dispatch timeline with a mobile proof-of-work record for teams that do not have enterprise routing software."
+      },
+      {
+        "slideNumber": 5,
+        "type": "table",
+        "title": "Table",
+        "subtitle": "",
+        "keyPoints": [
+          "Baseline 3 208 21",
+          "Week 4 3 249 17",
+          "Week 8 3 383 13"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Table slide rendering the cited tabular data.",
+        "chartRecommendation": null,
+        "tableRecommendation": {
+          "description": "Tabular data extracted from the source document.",
+          "columns": []
+        },
+        "sourceReferences": [
+          {
+            "fileId": "6b1143881cbe195cc604ebe2",
+            "fileName": "02-startup-pitch-figures.csv",
+            "refKey": "csv:r2",
+            "format": "csv",
+            "label": "Row 2",
+            "row": 2
+          },
+          {
+            "fileId": "6b1143881cbe195cc604ebe2",
+            "fileName": "02-startup-pitch-figures.csv",
+            "refKey": "csv:r3",
+            "format": "csv",
+            "label": "Row 3",
+            "row": 3
+          },
+          {
+            "fileId": "6b1143881cbe195cc604ebe2",
+            "fileName": "02-startup-pitch-figures.csv",
+            "refKey": "csv:r4",
+            "format": "csv",
+            "label": "Row 4",
+            "row": 4
+          },
+          {
+            "fileId": "6b1143881cbe195cc604ebe2",
+            "fileName": "02-startup-pitch-figures.csv",
+            "refKey": "csv:r1",
+            "format": "csv",
+            "label": "Row 1",
+            "row": 1
+          }
+        ],
+        "speakerNotes": "Talk through: Baseline 3 208 21; Week 4 3 249 17"
+      },
+      {
+        "slideNumber": 6,
+        "type": "metric",
+        "title": "Observed figure 5",
+        "subtitle": "",
+        "keyPoints": [
+          "Independent maintenance operators lose billable time to rescheduling, duplicate site visits, and hand-entered job notes.",
+          "RouteKit combines a dispatch timeline with a mobile proof-of-work record for teams that do not have enterprise routing software.",
+          "A 12-week pilot covered 840 visits. Same-day rescheduling fell from 21% to 13% across the participating teams."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Large-number metric slide with the cited value.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143881cbe195cc604ebe1",
+            "fileName": "02-startup-pitch-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b1143881cbe195cc604ebe1",
+            "fileName": "02-startup-pitch-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b1143881cbe195cc604ebe1",
+            "fileName": "02-startup-pitch-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          },
+          {
+            "fileId": "6b1143881cbe195cc604ebe2",
+            "fileName": "02-startup-pitch-figures.csv",
+            "refKey": "csv:r4",
+            "format": "csv",
+            "label": "Row 4",
+            "row": 4
+          }
+        ],
+        "speakerNotes": "Talk through: Independent maintenance operators lose billable time to rescheduling, duplicate site visits, and hand-entered job notes.; RouteKit combines a dispatch timeline with a mobile proof-of-work record for teams that do not have enterprise routing software."
+      },
+      {
+        "slideNumber": 7,
+        "type": "text",
+        "title": "Baseline 3 208 21",
+        "subtitle": "",
+        "keyPoints": [
+          "Baseline 3 208 21",
+          "Week 4 3 249 17",
+          "Week 8 3 383 13"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Content slide with cited bullet points.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143881cbe195cc604ebe2",
+            "fileName": "02-startup-pitch-figures.csv",
+            "refKey": "csv:r2",
+            "format": "csv",
+            "label": "Row 2",
+            "row": 2
+          },
+          {
+            "fileId": "6b1143881cbe195cc604ebe2",
+            "fileName": "02-startup-pitch-figures.csv",
+            "refKey": "csv:r3",
+            "format": "csv",
+            "label": "Row 3",
+            "row": 3
+          },
+          {
+            "fileId": "6b1143881cbe195cc604ebe2",
+            "fileName": "02-startup-pitch-figures.csv",
+            "refKey": "csv:r4",
+            "format": "csv",
+            "label": "Row 4",
+            "row": 4
+          }
+        ],
+        "speakerNotes": "Talk through: Baseline 3 208 21; Week 4 3 249 17"
+      },
+      {
+        "slideNumber": 8,
+        "type": "conclusion",
+        "title": "Conclusion",
+        "subtitle": "",
+        "keyPoints": [
+          "row 2: Week 4 | 3 | 249 | 17",
+          "row 3: Week 8 | 3 | 383 | 13"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Closing slide restating the conclusion and next steps.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143881cbe195cc604ebe2",
+            "fileName": "02-startup-pitch-figures.csv",
+            "refKey": "csv:r1",
+            "format": "csv",
+            "label": "Row 1",
+            "row": 1
+          }
+        ],
+        "speakerNotes": "Wrap up with the conclusion and open the floor for questions."
+      }
+    ]
+  }
+}

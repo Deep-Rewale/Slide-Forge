@@ -20,6 +20,7 @@
 import JSZip from 'jszip';
 import { posix } from 'node:path';
 import { XMLParser, XMLValidator } from 'fast-xml-parser';
+import { checkSlideObjectIds, isSlidePart } from './pptxObjectIds.js';
 import { normalizeText, truncate } from './pptxHelpers.js';
 
 const REQUIRED_PARTS = [
@@ -117,7 +118,7 @@ export async function validateGeneratedPptx(buffer, expectations = {}) {
 
   // Slide parts — count and well-formedness.
   const slideParts = names
-    .filter((name) => /^ppt\/slides\/slide\d+\.xml$/.test(name))
+    .filter(isSlidePart)
     .sort((a, b) => Number(a.match(/(\d+)/)[1]) - Number(b.match(/(\d+)/)[1]));
   info.slideCount = slideParts.length;
 
@@ -130,6 +131,7 @@ export async function validateGeneratedPptx(buffer, expectations = {}) {
   for (const part of slideParts) {
     const xml = await zip.file(part).async('string');
     if (!xmlWellFormed(xml, part, errors)) continue;
+    for (const failure of checkSlideObjectIds(xml)) errors.push(`${part}: ${failure}.`);
     if (!xml.includes('<p:sld') || !xml.includes('</p:sld>')) {
       errors.push(`${part} does not contain a p:sld root element.`);
       continue;

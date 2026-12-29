@@ -82,12 +82,17 @@ export function fieldErrorsFrom(error) {
 function attachResponseInterceptor(instance) {
   instance.interceptors.response.use(
     (response) => response,
-    (error) => {
+    async (error) => {
+      const response = error.response;
+      if (response?.data instanceof Blob && response.data.size <= 16_384
+        && response.headers?.['content-type']?.includes('application/json')) {
+        try { response.data = JSON.parse(await response.data.text()); } catch { /* Use the status fallback. */ }
+      }
       const normalized = toApiError(error);
       if (error?.response?.status === 401 && unauthorizedHandler) {
         unauthorizedHandler(normalized);
       }
-      return Promise.reject(normalized);
+      throw normalized;
     },
   );
 }

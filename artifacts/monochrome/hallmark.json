@@ -1,0 +1,82 @@
+[
+  {
+    "gate": "58",
+    "grade": "FAIL",
+    "evidence": "[1440px] 150 words on one screen (from y=3800)",
+    "fix": "One idea per screen: cut to about 80 words, make the section an object",
+    "file": "http://localhost:5173/#landing-main",
+    "line": 1
+  },
+  {
+    "gate": "59",
+    "grade": "REFLEX",
+    "evidence": "[1440px] smallest gap between sections is 104px (gaps: 104, 139, 220, 220, 229, 110, 80)",
+    "fix": "120px or more between sections, by the --section-gap steps",
+    "file": "http://localhost:5173/#landing-main",
+    "line": 1
+  },
+  {
+    "gate": "80",
+    "grade": "REFLEX",
+    "evidence": "[1440px] drawn illustration: div.sample-sheet (542x330, 45 shapes)",
+    "fix": "A photograph (theme.mjs photos), the product built, or type at scale; SVG is for icons, logos and labelled charts or diagrams (imagery.md § 7)",
+    "file": "http://localhost:5173/#landing-main",
+    "line": 1
+  },
+  {
+    "gate": "44c",
+    "grade": "REFLEX",
+    "evidence": "[1440px] hero ends at 719px of a 900px screen",
+    "fix": "Fill the first screen with the visual or the headline, not with copy",
+    "file": "http://localhost:5173/#landing-main",
+    "line": 1
+  },
+  {
+    "gate": "39b",
+    "grade": "REFLEX",
+    "evidence": "[1440px] control height outside 32 to 52px: button.forge-deck-card 293px, button.forge-deck-card 293px, button.forge-deck-card 293px",
+    "fix": "Marketing controls stand 44 to 52px; app UI 32 to 40px with a 44px hit target",
+    "file": "http://localhost:5173/#landing-main",
+    "line": 1
+  },
+  {
+    "gate": "62",
+    "grade": "FAIL",
+    "evidence": "[1440px] 31% of the page's text is still hidden after load",
+    "fix": "Visible by default: scope the hidden state under a .js class, or show the end state under reduced motion",
+    "file": "http://localhost:5173/#landing-main",
+    "line": 1
+  },
+  {
+    "gate": "77",
+    "grade": "WARN",
+    "evidence": "[1440px] 1 sections, hero and footer included",
+    "fix": "A landing strip, not a page: six to nine sections, five on a thin prompt (layout.md § 3)",
+    "file": "http://localhost:5173/login",
+    "line": 1
+  },
+  {
+    "gate": "80",
+    "grade": "REFLEX",
+    "evidence": "[1440px] drawn illustration: div.sample-sheet (520x316, 45 shapes)",
+    "fix": "A photograph (theme.mjs photos), the product built, or type at scale; SVG is for icons, logos and labelled charts or diagrams (imagery.md § 7)",
+    "file": "http://localhost:5173/login",
+    "line": 1
+  },
+  {
+    "gate": "85",
+    "grade": "REFLEX",
+    "evidence": "[1440px] the page closes on an email sign-up and the stamp names no job",
+    "fix": "End on what the visitor came to do (the booking, the buy box, the download, the next date, the latest issue) or on the last strong section; an email close is for a subscribe or join page, and the stamp says job: (anatomy.md)",
+    "file": "http://localhost:5173/login",
+    "line": 1
+  },
+  {
+    "gate": "79",
+    "grade": "REFLEX",
+    "evidence": "[1440px] 854px of nothing between the hero's last content (y 46) and the fold",
+    "fix": "Centre the content in the screen and grow the visual or the head (layout.md § 6); never fill it with copy",
+    "file": "http://localhost:5173/login",
+    "line": 1
+  }
+]

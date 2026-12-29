@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useId, useRef, useState } from 'react';
 import formatBytes from '../../utils/formatBytes.js';
 
 const FALLBACK_LIMITS = {
@@ -14,8 +14,9 @@ const FALLBACK_LIMITS = {
  * get instant feedback; the server remains the authority and its error
  * messages are shown as-is when a request is rejected.
  */
-export default function UploadDropzone({ limits, disabled = false, onFiles, children }) {
+export default function UploadDropzone({ limits, disabled = false, onFiles, children, renderPrompt }) {
   const inputRef = useRef(null);
+  const instructions = useId();
   const [dragging, setDragging] = useState(false);
   const dragDepth = useRef(0);
 
@@ -89,7 +90,9 @@ export default function UploadDropzone({ limits, disabled = false, onFiles, chil
       <div
         role="button"
         tabIndex={disabled ? -1 : 0}
-        aria-label="Upload files"
+        aria-describedby={renderPrompt ? undefined : instructions}
+        aria-disabled={disabled}
+        data-dragging={!disabled && dragging}
         onClick={() => !disabled && inputRef.current?.click()}
         onKeyDown={(event) => {
           if (!disabled && (event.key === 'Enter' || event.key === ' ')) {
@@ -111,28 +114,30 @@ export default function UploadDropzone({ limits, disabled = false, onFiles, chil
         }}
         onDrop={handleDrop}
         className={[
-          'flex cursor-pointer flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed px-6 py-10 text-center transition-colors',
-          dragging ? 'border-ember-400 bg-ember-50' : 'border-ink-200 bg-white hover:border-ink-300 hover:bg-ink-50/60',
+          'studio-dropzone',
           disabled ? 'pointer-events-none opacity-60' : '',
         ].join(' ')}
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="h-8 w-8 text-ink-300">
+        {renderPrompt ? renderPrompt({ dragging, extensions, limits: effective }) : <>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="motion-drop-icon" aria-hidden="true">
           <path d="M12 16V4m0 0 4 4m-4-4L8 8" strokeLinecap="round" strokeLinejoin="round" />
           <path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" strokeLinecap="round" />
         </svg>
         <p className="font-display text-sm font-semibold text-ink-900">
-          {dragging ? 'Drop to upload' : 'Drag files here, or click to browse'}
+          {disabled ? 'Uploading source files' : dragging ? 'Drop to upload' : 'Upload files'}
         </p>
-        <p className="text-xs leading-relaxed text-ink-500">
-          {extensions} — up to {formatBytes(effective.maxFileSizeBytes)} each,{' '}
-          {effective.maxFilesPerUpload} files per upload
-        </p>
-        {children}
+        </>}
       </div>
+      {!renderPrompt && <p id={instructions} className="mt-3 text-xs leading-relaxed text-ink-500">
+        Drop files or browse for {extensions}. Up to {formatBytes(effective.maxFileSizeBytes)} each,{' '}
+        {effective.maxFilesPerUpload} files per upload.
+      </p>}
+      {children}
 
       <input
         ref={inputRef}
         type="file"
+        accept={renderPrompt ? effective.supportedExtensions?.map((ext) => `.${ext}`).join(',') : undefined}
         multiple={effective.maxFilesPerUpload > 1}
         className="hidden"
         onChange={(event) => {

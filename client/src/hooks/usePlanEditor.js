@@ -1,7 +1,7 @@
-import { useCallback, useEffect, useReducer, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { useBlocker, useBeforeUnload } from 'react-router-dom';
 import { resolveTheme } from '../../../server/src/services/presentation/pptx/pptxTheme.js';
-import { update } from '../services/presentation.service.js';
+import { acceptDesignRecommendation, applyQualityFixes, applyRefinement, restoreVersion, update } from '../services/presentation.service.js';
 import { AUTOSAVE_DELAY, historyReducer } from '../components/presentation/editorState.js';
 
 function serializablePlan(plan) {
@@ -15,18 +15,19 @@ function serializablePlan(plan) {
 }
 
 export default function usePlanEditor(presentation) {
-  const [history, updateHistory] = useReducer(historyReducer, presentation, (initial) => ({
+  const [history, setHistory] = useState(() => ({
     past: [], future: [], group: null,
-    present: { plan: initial.plan, theme: resolveTheme(initial.visualStyle).id },
+    present: { plan: presentation.plan, theme: resolveTheme(presentation.visualStyle).id },
   }));
   const [saved, setSaved] = useState(history.present);
   const [record, setRecord] = useState(presentation);
   const [saveState, setSaveState] = useState({ pending: false, failed: null });
-  const latest = useRef(history.present);
+  const latest = useRef(history);
   const savedRef = useRef(saved);
   const recordRef = useRef(record);
   const inFlight = useRef(null);
-  latest.current = history.present;
+  const reviewedEditInFlight = useRef(false);
+  const [applyingReviewedEdit, setApplyingReviewedEdit] = useState(false);
   const dirty = history.present !== saved || saveState.pending;
 
   const applyRecord = useCallback((next) => {
@@ -36,7 +37,8 @@ export default function usePlanEditor(presentation) {
 
   const save = useCallback(async () => {
     while (inFlight.current) await inFlight.current;
-    const draft = latest.current;
+    if (reviewedEditInFlight.current) throw new Error('Wait for the reviewed change to finish.');
+    const draft = latest.current.present;
     if (draft === savedRef.current) return recordRef.current;
 
     setSaveState({ pending: true, failed: null });
@@ -68,10 +70,76 @@ export default function usePlanEditor(presentation) {
   }, [history.present, saved, saveState, record.status, save]);
 
   const dispatch = useCallback((action) => {
+    if (reviewedEditInFlight.current) return;
     if (action.type !== 'endGroup') setSaveState((state) => state.failed ? { ...state, failed: null } : state);
-    updateHistory(action);
+    latest.current = historyReducer(latest.current, action);
+    setHistory(latest.current);
   }, []);
   const edit = useCallback((update, group) => dispatch({ type: 'edit', update, group }), [dispatch]);
+
+  const acceptReviewedEdit = useCallback(async (planVersion, commit) => {
+    const before = latest.current;
+    if (reviewedEditInFlight.current || inFlight.current || before.present !== savedRef.current
+      || recordRef.current.planVersion !== planVersion) {
+      throw new Error('Save your changes and review the change against the current version.');
+    }
+    reviewedEditInFlight.current = true;
+    setApplyingReviewedEdit(true);
+    try {
+      const result = await commit();
+      const next = result.presentation;
+      if (next.id !== presentation.id || next.planVersion !== planVersion + 1
+        || latest.current !== before || recordRef.current.planVersion !== planVersion) {
+        throw new Error('The workspace changed while applying the reviewed edit. Reload to see the saved version.');
+      }
+      const snapshot = { plan: next.plan, theme: resolveTheme(next.visualStyle).id };
+      latest.current = historyReducer(before, { type: 'edit', update: () => snapshot });
+      savedRef.current = snapshot;
+      setSaved(snapshot);
+      setHistory(latest.current);
+      setSaveState({ pending: false, failed: null });
+      applyRecord(next);
+      return result;
+    } finally {
+      reviewedEditInFlight.current = false;
+      setApplyingReviewedEdit(false);
+    }
+  }, [applyRecord, presentation.id]);
+  const applyFixes = useCallback(async (input) => {
+    const result = await acceptReviewedEdit(input.planVersion, () => applyQualityFixes(presentation.id, input));
+    return result.appliedFindingIds.length;
+  }, [acceptReviewedEdit, presentation.id]);
+  const acceptRefinement = useCallback(({ id, planVersion }) =>
+    acceptReviewedEdit(planVersion, () => applyRefinement(presentation.id, id, planVersion)),
+  [acceptReviewedEdit, presentation.id]);
+  const restoreCheckpoint = useCallback((id, planVersion) =>
+    acceptReviewedEdit(planVersion, () => restoreVersion(presentation.id, id, planVersion)),
+  [acceptReviewedEdit, presentation.id]);
+  const acceptDesign = useCallback((id, planVersion) =>
+    acceptReviewedEdit(planVersion, () => acceptDesignRecommendation(presentation.id, id, planVersion)),
+  [acceptReviewedEdit, presentation.id]);
+  const acceptComposition = useCallback((plan, planVersion) =>
+    acceptReviewedEdit(planVersion, async () => ({
+      presentation: await update(presentation.id, { presentationPlan: serializablePlan(plan), planVersion }),
+    })), [acceptReviewedEdit, presentation.id]);
+
+  // An export started in this editor can be superseded from another session.
+  // Only adopt that revision if the current draft still matches our last save.
+  const syncExportRecord = useCallback((next, expectedVersion) => {
+    if (recordRef.current.planVersion !== expectedVersion || inFlight.current || reviewedEditInFlight.current) return;
+    if (next.planVersion !== expectedVersion || !next.plan) {
+      if (latest.current.present !== savedRef.current || !next.plan) {
+        applyRecord({ ...recordRef.current, status: 'planned', generation: { ...recordRef.current.generation, hasFile: false } });
+        return;
+      }
+      const present = { plan: next.plan, theme: resolveTheme(next.visualStyle).id };
+      latest.current = { past: [], future: [], group: null, present };
+      savedRef.current = present;
+      setHistory(latest.current);
+      setSaved(present);
+    }
+    applyRecord(next);
+  }, [applyRecord]);
 
   const blocker = useBlocker(dirty);
   useBeforeUnload(useCallback((event) => {
@@ -80,5 +148,6 @@ export default function usePlanEditor(presentation) {
     event.returnValue = '';
   }, [dirty]));
 
-  return { history, dispatch, edit, save, record, applyRecord, saveState, dirty, blocker };
+  return { history, dispatch, edit, save, record, syncExportRecord, saveState, dirty, blocker, applyFixes, acceptRefinement,
+    restoreCheckpoint, acceptComposition, acceptDesign, applyingReviewedEdit };
 }

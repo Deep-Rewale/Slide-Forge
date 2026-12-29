@@ -1,0 +1,43 @@
+{
+  "node": "v22.18.0",
+  "extraction": [
+    {
+      "format": "pdf",
+      "ms": 178,
+      "assets": 2
+    },
+    {
+      "format": "docx",
+      "ms": 122,
+      "assets": 2
+    },
+    {
+      "format": "pptx",
+      "ms": 62,
+      "assets": 2
+    },
+    {
+      "format": "xlsx",
+      "ms": 76,
+      "assets": 1
+    }
+  ],
+  "processing": [
+    {
+      "name": "lamp-prototype.png",
+      "bytes": 57390,
+      "medianMs": 34
+    },
+    {
+      "name": "quay-panorama.jpg",
+      "bytes": 21163,
+      "medianMs": 33.8
+    },
+    {
+      "name": "enclosure-study.webp",
+      "bytes": 3960,
+      "medianMs": 29.8
+    }
+  ],
+  "peakProcessMiB": 122
+}

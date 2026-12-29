@@ -1,0 +1,267 @@
+{
+  "application": "16.0",
+  "build": "16.0.20326.20318",
+  "decks": [
+    {
+      "name": "boardroom",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 1,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "swiss-grid",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 1,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "data-intelligence",
+      "count": 15,
+      "charts": 1,
+      "tables": 3,
+      "pictures": 1,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "cinematic",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 3,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "venture",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 1,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "dispatch",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 3,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "research-folio",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 2,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "obsidian-systems",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 1,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "studio-pop",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 3,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "atelier",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 4,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "campaign-signal",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 2,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "boardroom-genre",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 1,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "swiss-grid-genre",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 1,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "data-intelligence-genre",
+      "count": 15,
+      "charts": 1,
+      "tables": 3,
+      "pictures": 1,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "cinematic-genre",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 3,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "venture-genre",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 1,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "dispatch-genre",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 3,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "research-folio-genre",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 2,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "obsidian-systems-genre",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 1,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "studio-pop-genre",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 3,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "atelier-genre",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 4,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "campaign-signal-genre",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 2,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "studio-pop-portable",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 3,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "atelier-portable",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 4,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "campaign-signal-portable",
+      "count": 15,
+      "charts": 1,
+      "tables": 2,
+      "pictures": 2,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": true
+    },
+    {
+      "name": "fallback-proof",
+      "count": 4,
+      "charts": 0,
+      "tables": 1,
+      "pictures": 0,
+      "outlyingTextBounds": [],
+      "slideshow": true,
+      "editsReopened": false
+    }
+  ],
+  "editsReopened": true
+}

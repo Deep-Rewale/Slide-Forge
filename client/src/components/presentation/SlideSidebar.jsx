@@ -39,7 +39,7 @@ export default function SlideSidebar({ slides, selected, theme, max, disabled, o
         event.currentTarget.querySelectorAll('button')[index]?.focus();
       }}>
         {slides.map((slide) => (
-          <SlideThumbnail key={slide.slideNumber} slide={slide} theme={theme} active={slide.slideNumber === selected + 1} onSelect={onSelect} />
+          <SlideThumbnail key={slide.design?.slideId ?? slide.slideNumber} slide={slide} theme={theme} active={slide.slideNumber === selected + 1} onSelect={onSelect} />
         ))}
       </div>
       <label className="deck-mobile-select">

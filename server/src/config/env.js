@@ -90,6 +90,46 @@ if (origins.length === 0 || origins.some((origin) => {
 }
 const proxyIps = process.env.TRUST_PROXY?.split(',').map((entry) => entry.trim()).filter(Boolean) || [];
 if (proxyIps.some((ip) => !isIP(ip))) throw new Error('TRUST_PROXY must list exact proxy IP addresses.');
+
+function readGoogleOAuth() {
+  const enabled = booleanEnv('GOOGLE_OAUTH_ENABLED');
+  const allowNewUsers = booleanEnv('GOOGLE_OAUTH_ALLOW_NEW_USERS');
+  if (!enabled) {
+    return Object.freeze({ enabled, allowNewUsers, clientId: '', clientSecret: '', redirectUri: '', secure: isProduction });
+  }
+  const clientId = process.env.GOOGLE_OAUTH_CLIENT_ID?.trim() || '';
+  const clientSecret = process.env.GOOGLE_OAUTH_CLIENT_SECRET?.trim() || '';
+  const redirectUri = process.env.GOOGLE_OAUTH_REDIRECT_URI?.trim() || '';
+  if (!clientId || !clientSecret || !redirectUri) {
+    throw new Error('Google OAuth requires GOOGLE_OAUTH_CLIENT_ID, GOOGLE_OAUTH_CLIENT_SECRET and GOOGLE_OAUTH_REDIRECT_URI.');
+  }
+  if (!/^[\w-]{1,200}\.apps\.googleusercontent\.com$/.test(clientId)) {
+    throw new Error('GOOGLE_OAUTH_CLIENT_ID must be a Google OAuth web client ID.');
+  }
+  if (!/^[\x21-\x7E]{1,512}$/.test(clientSecret)) {
+    throw new Error('GOOGLE_OAUTH_CLIENT_SECRET must be a Google OAuth client secret.');
+  }
+  try {
+    const url = new URL(redirectUri);
+    const loopback = ['localhost', '127.0.0.1', '[::1]'].includes(url.hostname);
+    const secure = url.protocol === 'https:';
+    if ((!secure && (isProduction || url.protocol !== 'http:' || !loopback))
+      || redirectUri !== `${url.origin}/api/auth/google/callback` || !origins.includes(url.origin)) {
+      throw new Error();
+    }
+    return Object.freeze({ enabled, allowNewUsers, clientId, clientSecret, redirectUri, origin: url.origin, secure });
+  } catch {
+    throw new Error('GOOGLE_OAUTH_REDIRECT_URI must be the exact /api/auth/google/callback URL on a configured CORS_ORIGIN (HTTPS except local loopback).');
+  }
+}
+
+function booleanEnv(name) {
+  const value = process.env[name]?.trim();
+  if (!value || value === 'false') return false;
+  if (value === 'true') return true;
+  throw new Error(`${name} must be true or false.`);
+}
+
 const jwtDurationMs = parseDurationMs(process.env.JWT_EXPIRES_IN, 7 * 86_400_000);
 if (!Number.isSafeInteger(jwtDurationMs) || jwtDurationMs < 1000 || jwtDurationMs > 30 * 86_400_000) {
   throw new Error('JWT_EXPIRES_IN must be between one second and 30 days.');
@@ -142,6 +182,7 @@ const env = Object.freeze({
     cookieSecure: process.env.COOKIE_SECURE === 'true' || isProduction,
     sameSite: 'lax',
   },
+  googleOAuth: readGoogleOAuth(),
   cors: {
     origins,
   },

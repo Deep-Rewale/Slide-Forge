@@ -47,10 +47,10 @@ function parseInWorker(filePath, file) {
  */
 export async function extractDocument(file) {
   try {
-    const { parsed, parserType } = await storageService.withLocalFile(
+    const { parsed, parserType, pictures, pictureIssues } = await storageService.withLocalFile(
       file.storagePath, env.upload.maxFileSizeBytes, (filePath) => parseInWorker(filePath, file),
     );
-    return { document: normalize({ parsed, file }), parserType };
+    return { document: normalize({ parsed, file }), parserType, pictures, pictureIssues };
   } catch (error) {
     if (error instanceof ApiError) throw error;
     logger.error('parser.failed', { parser: file.extension, type: error.name });

@@ -36,8 +36,13 @@ import { addChartElement, SUPPORTED_CHART_TYPES } from './elements/chartElement.
 import { addTableElement } from './elements/tableElement.js';
 import { addImageElement } from './elements/imageElement.js';
 import { deriveChartData, deriveTableData, imageCandidatesFor } from './pptxData.js';
-import { chartDataSchema, tableDataSchema, textPlacementSchema } from '../../../validators/planEditingSchemas.js';
+import { chartDataSchema, normalizeLegacyPlacement, tableDataSchema, textPlacementSchema } from '../../../validators/planEditingSchemas.js';
 import { bodyTextBoxes, chartForType, effectiveChartType, textPlacement } from '../planEditing.js';
+import { slideDesignSchema, validateDesignIdentities, validateSlideDesign } from '../design/designPins.js';
+import { resolveDesignSlide } from '../design/resolveSlide.js';
+import { repairPackageObjectIds } from './pptxObjectIds.js';
+import { addResolvedSlide, loadDesignPicture } from './resolvedSlidePptx.js';
+import { pictureKey, pinnedPictures } from '../design/ownedPictures.js';
 
 const { TYPE, FOOTER } = layout;
 
@@ -59,9 +64,15 @@ const renderSlide = planSlide.extend({
   chartData: chartDataSchema.optional(),
   tableData: tableDataSchema.optional(),
   textPlacement: textPlacementSchema.optional(),
-});
+  design: slideDesignSchema.optional(),
+}).overwrite(normalizeLegacyPlacement);
 export const renderPlanSchema = presentationPlanSchema.extend({
   slides: z.array(renderSlide).min(1).max(PLANNING_LIMITS.maxSlides * 2),
+}).superRefine((plan, ctx) => {
+  validateDesignIdentities(plan, ctx);
+  plan.slides.forEach((slide, index) => validateSlideDesign(slide, {
+    addIssue: (issue) => ctx.addIssue({ ...issue, path: ['slides', index, ...issue.path] }),
+  }));
 });
 
 /** Fonts that exist on Windows, macOS, Google Slides and LibreOffice. */
@@ -877,6 +888,7 @@ function placeNotes(ctx) {
 export async function renderPresentation({
   presentationPlan,
   sourceDocuments = [],
+  visualExports = [],
   theme: themeInput,
   limits: limitsInput = {},
 }) {
@@ -923,12 +935,42 @@ export async function renderPresentation({
   }
 
   const meta = { charts: [], tables: [], images: [] };
+  const assetIds = new Set(slides.flatMap(({ design }) => [design?.asset?.id, design?.material?.second?.id].filter(Boolean)));
+  const pictures = new Map(await Promise.all([...assetIds].map(async (id) => [id, await loadDesignPicture(id)])));
+  const visualAssets = new Map();
+  const ownedMedia = new Map();
+  for (const { asset, mediaKey, data } of visualExports) {
+    const key = pictureKey(asset.ref);
+    visualAssets.set(key, asset);
+    ownedMedia.set(key, mediaKey);
+    pictures.set(key, data);
+  }
+  if (pinnedPictures({ slides }).some((ref) => !visualAssets.has(pictureKey(ref)))) {
+    throw new RenderError('A pinned source picture is unavailable.');
+  }
+  let notesCount = 0;
 
   slides.forEach((entry, index) => {
     const slideNumber = index + 1;
     const slide = pptx.addSlide();
     slide.background = { fill: baseTheme.background };
     const warn = (code, message) => addWarning(code, message, slideNumber);
+
+    const resolved = resolveDesignSlide(entry, plan, {
+      pictureAvailable: pictures.has(entry.design?.asset?.id), hasPicture: (id) => pictures.has(id), visualAssets,
+    });
+    if (resolved) {
+      const notes = helpers.normalizeNotes(entry.speakerNotes);
+      addResolvedSlide(slide, resolved, pictures, notes, ownedMedia);
+      for (const { code, message } of resolved.diagnostics) warn(code, message);
+      for (const element of resolved.elements) {
+        if (element.kind === 'chart') meta.charts.push({ slideNumber, chartType: element.chartType, source: element.data.source });
+        if (element.kind === 'table') meta.tables.push({ slideNumber, rows: element.data.rows.length, columns: element.data.header.length });
+        if (element.kind === 'image') meta.images.push({ slideNumber, asset: element.asset.id });
+      }
+      if (notes || resolved.diagnostics.length || entry.design.pictures && resolved.overflowNotes.length) notesCount += 1;
+      return;
+    }
 
     const ctx = {
       pptx,
@@ -955,9 +997,10 @@ export async function renderPresentation({
 
     placeFooter(ctx);
     placeNotes(ctx);
+    if (helpers.normalizeNotes(entry.speakerNotes)) notesCount += 1;
   });
 
-  const buffer = await pptx.write({ outputType: 'nodebuffer' });
+  const buffer = await repairPackageObjectIds(await pptx.write({ outputType: 'nodebuffer' }));
 
   return {
     buffer,
@@ -966,7 +1009,7 @@ export async function renderPresentation({
     theme: { id: baseTheme.id || 'custom', name: baseTheme.name || 'Custom' },
     rendererVersion: RENDERER_VERSION,
     meta,
-    notesCount: slides.filter((entry) => helpers.normalizeNotes(entry.speakerNotes)).length,
+    notesCount,
   };
 }
 

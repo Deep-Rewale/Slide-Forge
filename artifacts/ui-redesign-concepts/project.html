@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SlideForge — Project workspace concept</title>
+  <link rel="stylesheet" href="assets/concept.css">
+  <script src="assets/concept.js" defer></script>
+</head>
+<body class="app-shell">
+  <aside class="rail" aria-label="Workspace navigation">
+    <div class="rail-brand"><a href="homepage.html" class="wordmark"><span class="brand-icon" data-brand></span>SlideForge</a></div>
+    <div class="rail-profile"><span class="avatar">ML</span><div><strong>Morgan Lee</strong><small>Personal workspace</small></div></div>
+    <div class="rail-group"><p class="rail-label label">Workspace</p><a class="rail-link" href="dashboard.html"><span data-icon="grid"></span>Projects</a></div>
+    <div class="rail-group">
+      <p class="rail-label label">Recent projects</p>
+      <a class="rail-link" href="project.html" aria-current="page"><span data-icon="folder"></span>Quarterly review</a>
+      <span class="rail-link"><span data-icon="folder"></span>Customer research</span>
+      <span class="rail-link"><span data-icon="folder"></span>Operations briefing</span>
+    </div>
+    <div class="rail-foot"><a href="homepage.html"><span data-icon="diagonal"></span>Product overview</a><span class="label">Visual concept</span></div>
+  </aside>
+  <div>
+    <header class="app-bar">
+      <div class="crumbs"><a class="mobile-only" href="dashboard.html" aria-label="Back to projects"><span data-icon="back"></span></a><a href="dashboard.html">Projects</a><span data-icon="chev"></span><strong>Quarterly review</strong></div>
+      <div class="app-bar-side"><span class="label desktop-only">Personal workspace</span><span class="avatar" aria-label="Morgan Lee">ML</span></div>
+    </header>
+    <main class="project">
+      <header class="project-head">
+        <div class="top-title">
+          <div><p class="label">Project / Finance &amp; Operations</p><h1 class="app-title">Quarterly review</h1><p class="subhead">Source material for the Q4 revenue presentation.</p></div>
+          <button class="btn primary" type="button" popovertarget="create-plan"><span data-icon="plus"></span>Plan a deck</button>
+        </div>
+        <div class="tab-line project-tabs" aria-label="Project sections">
+          <button type="button" data-project-tab="files" aria-pressed="true"><span data-icon="folder"></span> Sources <span class="chip">5</span></button>
+          <button type="button" data-project-tab="plan" aria-pressed="false"><span data-icon="deck"></span> Presentations <span class="chip">2</span></button>
+        </div>
+      </header>
+      <section id="project-sources" aria-label="Source files and preview">
+        <div class="mobile-switch" aria-label="Source workspace view">
+          <button type="button" data-mobile-mode="files" aria-pressed="false">Files · 5</button>
+          <button type="button" data-mobile-mode="preview" aria-pressed="true">Preview</button>
+        </div>
+        <div class="project-grid" data-mode="preview">
+          <aside class="source-list" aria-label="Source queue">
+            <header class="list-heading"><h2 class="section-title">Source queue</h2><span class="label">05 files</span></header>
+            <button class="upload-box" type="button" popovertarget="upload-source">
+              <span data-icon="upload"></span><span><b>Drop or add files</b><small>PDF, Office files, text and images</small></span>
+            </button>
+            <div role="group" aria-label="Select a source">
+              <button class="source-row" type="button" data-source data-filename="Q4-field-report.pdf" data-type="PDF" data-info="PDF · 1.8 MB · 6 pages" data-state="Processed" data-view="text" aria-pressed="true">
+                <span class="file-label">PDF</span><span><strong>Q4-field-report.pdf</strong><small><i class="dot"></i> Processed · 6 pages</small></span>
+              </button>
+              <button class="source-row" type="button" data-source data-filename="Q4-regional-sales.xlsx" data-type="XLSX" data-info="Excel workbook · 312 KB · 2 sheets" data-state="Processed" data-view="sheets" aria-pressed="false">
+                <span class="file-label">XLSX</span><span><strong>Q4-regional-sales.xlsx</strong><small><i class="dot"></i> Processed · 2 sheets</small></span>
+              </button>
+              <button class="source-row" type="button" data-source data-filename="Finance-brief.docx" data-type="DOCX" data-info="Word document · 86 KB" data-state="Processed" data-view="brief" aria-pressed="false">
+                <span class="file-label">DOCX</span><span><strong>Finance-brief.docx</strong><small><i class="dot"></i> Processed · 14 excerpts</small></span>
+              </button>
+              <button class="source-row" type="button" data-source data-filename="Site-visit.webp" data-type="WEBP" data-info="Image · 694 KB" data-state="Processing" data-view="processing" aria-pressed="false">
+                <span class="file-label">WEBP</span><span><strong>Site-visit.webp</strong><small class="warn-text"><i class="dot"></i> Processing</small></span>
+              </button>
+              <button class="source-row" type="button" data-source data-filename="Forecast-draft.xlsx" data-type="XLSX" data-info="Excel workbook · 201 KB" data-state="Failed" data-view="failed" aria-pressed="false">
+                <span class="file-label">XLSX</span><span><strong>Forecast-draft.xlsx</strong><small class="error-text"><i class="dot"></i> Needs attention</small></span>
+              </button>
+            </div>
+            <p class="workspace-note">3 processed · 1 processing · 1 failed</p>
+          </aside>
+          <article class="evidence" aria-labelledby="ev-filename">
+            <header class="evidence-head">
+              <span class="file-label" id="ev-type">PDF</span>
+              <div><h2 id="ev-filename">Q4-field-report.pdf</h2><p id="ev-info">PDF · 1.8 MB · 6 pages</p></div>
+              <span class="chip good" id="ev-state">Processed</span>
+            </header>
+            <div class="tab-line" aria-label="Extracted content">
+              <button type="button" data-evidence-tab="text" aria-pressed="true">Text</button>
+              <button type="button" data-evidence-tab="sheets" aria-pressed="false" hidden>Sheets</button>
+              <button type="button" data-evidence-tab="brief" aria-pressed="false" hidden>Text</button>
+              <button type="button" data-evidence-tab="processing" aria-pressed="false" hidden>Status</button>
+              <button type="button" data-evidence-tab="failed" aria-pressed="false" hidden>Status</button>
+              <button type="button" data-evidence-tab="sources" aria-pressed="false">Sources</button>
+              <button type="button" data-evidence-tab="details" aria-pressed="false">Details</button>
+            </div>
+            <div class="reader" data-evidence-view="text">
+              <article class="reader-page">
+                <p class="label">Extracted text / Page 2 of 6</p>
+                <h3 class="reader-heading">Quarterly field report</h3>
+                <p>Quarterly totals show growth concentrated in the West region, with the South and East following.</p>
+                <div class="source-highlight">
+                  <h3>Regional performance</h3>
+                  <p>West recorded 84, the highest result across the four regions. South finished at 71.</p>
+                  <span class="citation">PAGE 2 · EXCERPT 04</span>
+                </div>
+                <p>Standardize the regional reporting template before the next quarterly review.</p>
+              </article>
+              <footer class="reader-footer"><span>Extracted preview · Text and references</span><span>Page 2 / 6</span></footer>
+            </div>
+            <div class="reader" data-evidence-view="sheets" hidden>
+              <article class="reader-page"><p class="label">Extracted workbook / Regions</p><h3 class="reader-heading">Regional sales</h3>
+                <table class="evidence-table"><thead><tr><th>Cell</th><th>Region</th><th>Result</th></tr></thead><tbody>
+                  <tr><td>B2</td><td>North</td><td>48</td></tr><tr><td>B3</td><td>East</td><td>62</td></tr><tr><td>B4</td><td>South</td><td>71</td></tr><tr><td>B5</td><td>West</td><td>84</td></tr>
+                </tbody></table>
+              </article>
+            </div>
+            <div class="reader" data-evidence-view="brief" hidden>
+              <article class="reader-page"><p class="label">Extracted text / Finance brief</p><h3 class="reader-heading">Q4 review objective</h3><p>Explain regional performance and agree on a reporting template for Q1.</p></article>
+            </div>
+            <div class="file-status-panel" data-evidence-view="sources" hidden><h3>Source references</h3><p class="muted">View the page, sheet or text location on the extracted preview for the selected source.</p></div>
+            <div class="file-status-panel" data-evidence-view="details" hidden><h3>File details</h3><p class="muted">Document type, size and processing state appear above. The implemented view also surfaces parser metadata and extraction totals.</p></div>
+            <div class="file-status-panel" data-evidence-view="processing" hidden><h3>Extraction in progress</h3><p class="muted">The image remains in the queue. You can work with other files while it processes.</p></div>
+            <div class="file-status-panel" data-evidence-view="failed" hidden><h3>Could not extract the workbook</h3><p class="muted">The file could not be read. Check the source and retry processing.</p><p class="label">Retry is represented here as a state, with no file processing in this concept.</p></div>
+            <div class="handoff">
+              <div><strong>Ready for planning</strong><p>3 processed source files are available for your next draft.</p></div>
+              <button class="btn" type="button" data-project-tab="plan">View plans <span data-icon="arrow"></span></button>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="project-plan" class="project-plan" aria-label="Presentation plans" hidden>
+        <div class="plan-panel">
+          <p class="label">Saved plan / 05 slides</p><h2 class="section-title">Quarterly revenue review</h2>
+          <p class="muted">For Finance &amp; Operations · Review the quarter and agree on next steps.</p>
+          <ul><li>01 · Quarterly review</li><li>02 · Regional performance <span class="citation">Regions!B2:B5</span></li>
+            <li>03 · Regional detail <span class="citation">Regions!B2:B5</span></li><li>04 · What to carry into Q1 <span class="citation">Page 2</span></li><li>05 · Untitled slide</li></ul>
+          <a class="btn primary" href="editor.html">Preview &amp; edit <span data-icon="arrow"></span></a>
+        </div>
+        <div class="plan-panel"><p class="label">Saved presentation / Alternate brief</p><h2 class="section-title">Regional results briefing</h2><p class="muted">Related deck for the operations team.</p></div>
+      </section>
+    </main>
+  </div>
+  <div id="upload-source" class="prototype-popover" popover>
+    <header><h2>Add source files</h2><button class="btn square" type="button" popovertarget="upload-source" popovertargetaction="hide" aria-label="Close"><span data-icon="close"></span></button></header>
+    <p>This concept shows the upload layout using sample files. Your files are never sent.</p><label>Choose local files <input type="file" multiple></label>
+  </div>
+  <div id="create-plan" class="prototype-popover" popover>
+    <header><h2>Plan a presentation</h2><button class="btn square" type="button" popovertarget="create-plan" popovertargetaction="hide" aria-label="Close"><span data-icon="close"></span></button></header>
+    <p>Choose processed files and describe what the deck should cover. This example does not send a planning request.</p>
+    <label>Title <input type="text" value="Quarterly revenue review"></label>
+    <label>Audience <input type="text" value="Finance &amp; Operations"></label>
+    <label>Objective <input type="text" value="Review Q4 performance"></label>
+    <a class="btn primary" href="editor.html">View sample plan</a>
+  </div>
+</body>
+</html>

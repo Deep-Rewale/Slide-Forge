@@ -1,0 +1,160 @@
+/* Hallmark · SlideForge · GooseUI Video Synced Steps · posture: restrained */
+/* Keep the demo and four chapters together; the video remains the color accent. */
+.forge-workflow {
+  position: relative;
+  margin-block-start: calc(var(--forge-header) + .5rem);
+  padding-block: clamp(2rem, 4vw, 4rem) var(--forge-space);
+}
+.forge-workflow #forge-workflow-title {
+  font: 550 clamp(2rem, 3.45vw, 3.15rem)/1.08 var(--font-display);
+  font-variation-settings: "opsz" 48;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.forge-workflow-heading p {
+  margin-block: .875rem clamp(2rem, 3.5vw, 3rem);
+  font: 400 1rem/1.5 var(--font-sans);
+  color: var(--color-ink-600);
+  text-wrap: pretty;
+}
+.forge-workflow video { display: block; box-shadow: var(--shadow-sm); }
+.forge-workflow [data-slot="video-step-controls"] {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  margin-top: .25rem;
+}
+.forge-workflow [data-slot="video-step-playback"] {
+  position: static;
+  width: auto;
+  min-height: 2.75rem;
+  gap: .5rem;
+  padding-inline: .5rem;
+  border-radius: .55rem;
+  background: transparent;
+  color: var(--color-ink-600);
+  font: 500 .875rem/1.4 var(--font-sans);
+  backdrop-filter: none;
+}
+.forge-workflow [data-slot="video-step-playback"] > span { display: inline; }
+.forge-workflow [data-slot="video-step-playback"]:not(:focus-visible) { box-shadow: none; }
+.forge-workflow [data-slot="video-step-playback"]:is(:hover, :active) {
+  background: var(--color-ink-50);
+  color: var(--forge-ink);
+}
+.forge-workflow [data-slot="video-step-error"] {
+  position: static;
+  max-width: none;
+  padding: 0;
+  background: transparent;
+  color: var(--color-ink-600);
+}
+.forge-workflow ol button {
+  min-height: 2.75rem;
+  border-color: transparent;
+  border-radius: .55rem;
+  font-family: var(--font-sans);
+  color: var(--color-ink-700);
+}
+.forge-workflow ol button[aria-current="step"] {
+  background: var(--color-ink-50);
+  color: var(--forge-ink);
+  box-shadow: none;
+}
+.forge-workflow ol button:not([aria-current]):is(:hover, :active) {
+  background: var(--color-ink-50);
+  color: var(--forge-ink);
+}
+.forge-workflow ol button:focus-visible [data-slot="video-step-title"] {
+  text-decoration: underline 2px;
+  text-underline-offset: .2em;
+}
+.forge-workflow [data-slot="video-step-number"] {
+  width: 1.75rem;
+  height: 1.75rem;
+  font-family: var(--font-mono);
+}
+.forge-workflow button[aria-current="step"] [data-slot="video-step-number"] {
+  background: var(--color-brand);
+  color: var(--color-brand-ink);
+}
+.forge-workflow [data-slot="video-step-title"] {
+  font-size: clamp(1rem, 1.2vw, 1.0625rem);
+  font-weight: 530;
+  line-height: 1.75rem;
+}
+.forge-workflow [data-slot="video-step-description"] {
+  font-size: .875rem;
+  line-height: 1.35rem;
+  color: var(--color-ink-600);
+}
+.forge-workflow-caption {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .25rem 1rem;
+  margin-top: 1rem;
+}
+.forge-workflow-caption small { font-size: .8125rem; color: var(--forge-muted); }
+.forge-workflow-caption .forge-button {
+  min-height: 2.75rem;
+  padding: .5rem 1.125rem;
+  border-radius: .55rem;
+  background: var(--color-ink-50);
+  color: var(--color-ink-700);
+  font-size: .9rem;
+}
+.forge-workflow-caption .forge-button:is(:hover, :active) {
+  background: var(--color-ink-100);
+  color: var(--forge-ink);
+}
+@media (max-width: 40rem) {
+  .forge-workflow { padding-block: 1.5rem 2.75rem; }
+  .forge-workflow-heading p { margin-block: .75rem 1.5rem; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .forge-workflow [data-workflow-enter] {
+    animation: forge-workflow-enter 520ms var(--motion-ease) var(--step-delay, 0ms) backwards;
+  }
+
+  .forge-workflow li:nth-child(2) { --step-delay: 55ms; }
+  .forge-workflow li:nth-child(3) { --step-delay: 110ms; }
+  .forge-workflow li:nth-child(4) { --step-delay: 165ms; }
+
+  @keyframes forge-workflow-enter {
+    from { opacity: .25; translate: 0 1rem; }
+    to { opacity: 1; translate: 0 0; }
+  }
+
+  @supports (view-timeline-name: --workflow-demo) and (animation-range: cover 0% cover 60%) {
+    .forge-workflow [data-slot="video-synced-steps"] {
+      view-timeline-name: --workflow-demo;
+    }
+
+    .forge-workflow [data-slot="video-step-media"]:not(:focus-within) video {
+      animation: forge-workflow-scroll 1ms linear both;
+      animation-timeline: --workflow-demo;
+      animation-range: cover 0% cover 60%;
+      transform-origin: center top;
+    }
+
+    .forge-workflow ol:not(:focus-within) {
+      animation: forge-workflow-steps-scroll 1ms linear both;
+      animation-timeline: --workflow-demo;
+      animation-range: cover 8% cover 57%;
+    }
+
+    @keyframes forge-workflow-scroll {
+      from { opacity: .58; translate: 0 11%; scale: .89; }
+      to { opacity: 1; translate: 0 0; scale: 1; }
+    }
+
+    @keyframes forge-workflow-steps-scroll {
+      from { opacity: .58; translate: 0 1.75rem; }
+      to { opacity: 1; translate: 0 0; }
+    }
+  }
+}

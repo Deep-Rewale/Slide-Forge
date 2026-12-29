@@ -13,3 +13,15 @@ export const loginSchema = z.object({
   email: z.string().trim().email('Enter a valid email address').max(254),
   password: z.string().min(1, 'Password is required').max(128),
 });
+
+export const googleSubjectPattern = /^[\x21-\x7E]{1,255}$/;
+export const googleStartSchema = z.strictObject({
+  intent: z.enum(['login', 'register']),
+  returnTo: z.string().max(512).optional(),
+});
+
+export const googleLinkStartSchema = z.strictObject({});
+export const googleLinkConfirmSchema = z.strictObject({
+  confirmed: z.literal(true),
+  password: loginSchema.shape.password,
+});

@@ -4,8 +4,11 @@ import { useAuth } from '../hooks/useAuth.js';
 import useDocumentTitle from '../hooks/useDocumentTitle.js';
 import { fieldErrorsFrom } from '../services/api.js';
 import Input from '../components/ui/Input.jsx';
+import PasswordField from '../components/ui/PasswordField.jsx';
 import Button from '../components/ui/Button.jsx';
 import Alert from '../components/ui/Alert.jsx';
+import GoogleSignIn from '../components/auth/GoogleSignIn.jsx';
+import { useAuthSubmission } from '../hooks/useGoogleAuth.js';
 
 export default function LoginPage() {
   useDocumentTitle('Sign in');
@@ -17,7 +20,8 @@ export default function LoginPage() {
   const [values, setValues] = useState({ email: '', password: '' });
   const [fieldErrors, setFieldErrors] = useState({});
   const [formError, setFormError] = useState(null);
-  const [submitting, setSubmitting] = useState(false);
+  const flow = useAuthSubmission('login', redirectTo);
+  const submitting = Boolean(flow.pending);
 
   if (isAuthenticated) return <Navigate to={redirectTo} replace />;
 
@@ -36,13 +40,14 @@ export default function LoginPage() {
 
   async function handleSubmit(event) {
     event.preventDefault();
+    if (submitting) return;
     setFormError(null);
 
     const errors = validate();
     setFieldErrors(errors);
     if (Object.keys(errors).length) return;
 
-    setSubmitting(true);
+    if (!flow.begin('password')) return;
     try {
       await login({ email: values.email.trim(), password: values.password });
       navigate(redirectTo, { replace: true });
@@ -50,19 +55,21 @@ export default function LoginPage() {
       const details = fieldErrorsFrom(error);
       if (Object.keys(details).length) setFieldErrors(details);
       setFormError(error.message);
-      setSubmitting(false);
+      flow.finish();
     }
   }
 
   return (
-    <div className="rounded-2xl border border-ink-100 bg-white p-6 shadow-[0_24px_60px_-40px_rgba(10,13,18,0.4)] sm:p-8">
+    <div className="motion-enter auth-fields">
       <div className="mb-7">
-        <h1 className="text-2xl font-semibold text-ink-950">Welcome back</h1>
+        <p className="studio-label">Workspace access</p>
+        <h1>Welcome back</h1>
         <p className="mt-1.5 text-sm text-ink-500">Sign in to continue to your workspace.</p>
       </div>
 
-      <form onSubmit={handleSubmit} noValidate className="space-y-4">
-        {formError ? <Alert tone="error">{formError}</Alert> : null}
+      <GoogleSignIn flow={flow} />
+      <form onSubmit={handleSubmit} noValidate aria-busy={submitting} className="space-y-4">
+        {formError && !flow.googleMessage && flow.pending !== 'google' ? <Alert tone="error">{formError}</Alert> : null}
 
         <Input
           label="Email"
@@ -76,10 +83,7 @@ export default function LoginPage() {
           disabled={submitting}
         />
 
-        <Input
-          label="Password"
-          type="password"
-          name="password"
+        <PasswordField
           autoComplete="current-password"
           placeholder="••••••••"
           value={values.password}
@@ -88,14 +92,14 @@ export default function LoginPage() {
           disabled={submitting}
         />
 
-        <Button type="submit" loading={submitting} className="w-full" size="md">
-          {submitting ? 'Signing in…' : 'Sign in'}
+        <Button type="submit" loading={flow.pending === 'password'} disabled={submitting} className="auth-submit" size="md">
+          {flow.pending === 'password' ? 'Signing in…' : 'Sign in'}
         </Button>
       </form>
 
       <p className="mt-6 text-center text-sm text-ink-500">
         Don&apos;t have an account?{' '}
-        <Link to="/register" className="font-semibold text-ember-700 hover:text-ember-800">
+        <Link to="/register" state={location.state} className="font-semibold text-ember-700 hover:text-ember-800">
           Create one
         </Link>
       </p>

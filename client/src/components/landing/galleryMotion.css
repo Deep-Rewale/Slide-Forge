@@ -1,0 +1,93 @@
+/* Hallmark · SlideForge · Gallery motion · component */
+/* Aceternity's radial mask and dot reveal, behind the artwork. */
+.forge-deck-arrow svg:last-child { opacity: 0; }
+.forge-deck-card:is(:focus-visible, [data-spotlight]) .forge-deck-arrow { color: var(--forge-ink); }
+.forge-deck-card:is(:focus-visible, [data-spotlight]) .forge-deck-arrow svg:first-child { opacity: 0; }
+.forge-deck-card:is(:focus-visible, [data-spotlight]) .forge-deck-arrow svg:last-child { opacity: 1; }
+.forge-deck-pointer { display: none; }
+
+@media (any-hover: hover) and (prefers-reduced-motion: no-preference) {
+  .forge-deck-card::before {
+    --spotlight-radius: clamp(9rem, 19vw, 17rem);
+    --spotlight-wash: color-mix(in srgb, currentColor 18%, transparent);
+    --spotlight-dot: color-mix(in srgb, currentColor 50%, transparent);
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    background: radial-gradient(circle, var(--spotlight-dot) .8px, transparent 1.25px) 0 0 / 7px 7px, var(--spotlight-wash);
+    mask-image: radial-gradient(var(--spotlight-radius) circle at var(--deck-spotlight-x, 50%) var(--deck-spotlight-y, 50%),
+      var(--forge-ink), transparent 80%);
+    opacity: 0;
+    transition: opacity 300ms var(--motion-ease);
+  }
+  .forge-deck-card[data-spotlight]::before { opacity: 1; }
+}
+
+/* Aceternity's Following Pointer, using the same position as the spotlight. */
+@media (any-hover: hover) and (prefers-reduced-motion: no-preference) {
+  .forge-deck-card[data-spotlight]:hover { z-index: 2; cursor: none; }
+  .forge-deck-pointer {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    translate: var(--deck-spotlight-x, 0px) var(--deck-spotlight-y, 0px);
+    opacity: 0;
+    transition: opacity var(--motion-state) var(--motion-ease);
+  }
+  .forge-deck-card[data-spotlight]:hover .forge-deck-pointer { opacity: 1; }
+  .forge-deck-pointer svg {
+    display: block;
+    width: 1.375rem;
+    height: 1.375rem;
+    stroke: var(--deck-paper);
+    transform-origin: 88% 14%;
+    transform: translate(-88%, -14%) rotate(-65deg);
+  }
+  .forge-deck-pointer span {
+    position: absolute;
+    inset: .875rem auto auto .875rem;
+    padding: .375rem .625rem;
+    border-radius: 999rem;
+    background: color-mix(in srgb, var(--deck-paper) 84%, var(--deck-accent));
+    box-shadow: var(--shadow-sm);
+    color: var(--forge-ink);
+    font: 550 .75rem/1.25 var(--font-sans);
+    white-space: nowrap;
+    transform-origin: top left;
+    scale: .85;
+    transition: scale var(--motion-state) var(--motion-ease);
+  }
+  .forge-deck-card[data-spotlight]:hover .forge-deck-pointer span { scale: 1; }
+  .forge-deck-card[data-pointer-left] .forge-deck-pointer span {
+    inset-inline: auto calc(100% + .875rem);
+    transform-origin: top right;
+  }
+  .forge-deck-card[data-pointer-up] .forge-deck-pointer span { inset-block: auto calc(100% + .875rem); }
+}
+@media (forced-colors: active) {
+  .forge-deck-card::before { content: none; }
+  .forge-deck-card[data-spotlight]:hover { cursor: pointer; }
+  .forge-deck-pointer { display: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .forge-deck-dialog[open] { animation: forge-deck-surface 360ms var(--motion-ease) backwards; }
+  .forge-deck-dialog[open]::backdrop { animation: forge-deck-veil 300ms var(--motion-ease) backwards; }
+  .forge-deck-dialog[open] :is(.forge-deck-label, .forge-deck-detail-copy) {
+    animation: forge-deck-copy 300ms var(--motion-ease) 90ms backwards;
+  }
+  .forge-deck-detail-copy [role="group"]::before { transition: translate var(--motion-enter) var(--motion-ease); }
+
+  @keyframes forge-deck-surface {
+    from { background-color: color-mix(in srgb, var(--deck-paper) 55%, transparent); box-shadow: none; }
+  }
+  @keyframes forge-deck-veil { from { opacity: 0; } }
+  @keyframes forge-deck-copy { from { opacity: .5; translate: 0 .5rem; } }
+
+  .forge-deck-arrow svg { transition: opacity var(--motion-state); }
+}

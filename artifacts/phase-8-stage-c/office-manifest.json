@@ -1,0 +1,18 @@
+﻿{
+    "version":  "16.0",
+    "build":  "16.0.20326.20318",
+    "decks":  [
+                  {
+                      "deck":  "legacy-brief",
+                      "slides":  5,
+                      "slideshowReachedLastSlide":  true
+                  },
+                  {
+                      "deck":  "opt-in-fixtures",
+                      "slides":  5,
+                      "slideshowReachedLastSlide":  true
+                  }
+              ],
+    "legacyTableRenderIdentical":  true,
+    "nativeTextTableWorkbookPictureEditsReopened":  true
+}

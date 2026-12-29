@@ -1,0 +1,335 @@
+{
+  "suite": "Isolated API and local test documents only (stage-e and stage-h fixtures)",
+  "issues": [],
+  "scans": [
+    {
+      "label": "no projects",
+      "problems": []
+    },
+    {
+      "label": "covers light",
+      "problems": []
+    },
+    {
+      "label": "covers dark",
+      "problems": []
+    },
+    {
+      "label": "covers phone",
+      "problems": []
+    },
+    {
+      "label": "editor-dark-1440",
+      "problems": []
+    },
+    {
+      "label": "editor-light-1440",
+      "problems": []
+    },
+    {
+      "label": "notes",
+      "problems": []
+    },
+    {
+      "label": "sources",
+      "problems": []
+    },
+    {
+      "label": "layout",
+      "problems": []
+    },
+    {
+      "label": "design",
+      "problems": []
+    },
+    {
+      "label": "editor-themes",
+      "problems": []
+    },
+    {
+      "label": "quality",
+      "problems": []
+    },
+    {
+      "label": "analysis",
+      "problems": []
+    },
+    {
+      "label": "critique",
+      "problems": []
+    },
+    {
+      "label": "regenerate",
+      "problems": []
+    },
+    {
+      "label": "version-history",
+      "problems": []
+    },
+    {
+      "label": "export-details",
+      "problems": []
+    },
+    {
+      "label": "editor-light-1024",
+      "problems": []
+    },
+    {
+      "label": "editor-dark-1024",
+      "problems": []
+    },
+    {
+      "label": "editor-light-768",
+      "problems": []
+    },
+    {
+      "label": "editor-dark-768",
+      "problems": []
+    },
+    {
+      "label": "editor-light-390",
+      "problems": []
+    },
+    {
+      "label": "editor-dark-390",
+      "problems": []
+    },
+    {
+      "label": "phone-design",
+      "problems": []
+    },
+    {
+      "label": "phone-themes",
+      "problems": []
+    },
+    {
+      "label": "editor-light-320",
+      "problems": []
+    },
+    {
+      "label": "editor-dark-320",
+      "problems": []
+    },
+    {
+      "label": "presentations list",
+      "problems": []
+    }
+  ],
+  "planning": "Upload, create project, submit to test provider, poll and render",
+  "pptxBytes": 147793,
+  "slideStyles": [
+    [
+      "rgb(16, 16, 15)",
+      "\"SlideForge Manrope\", Manrope, Arial, sans-serif",
+      "\"SlideForge Space Grotesk\", \"Space Grotesk\", Arial, sans-serif",
+      "\"SlideForge Manrope\", Manrope, Arial, sans-serif",
+      "\"SlideForge Manrope\", Manrope, Arial, sans-serif"
+    ],
+    [
+      "rgb(245, 238, 228)",
+      "\"SlideForge Inter\", Inter, Arial, sans-serif",
+      "\"SlideForge Bodoni Moda 48pt\", \"Bodoni Moda 48pt\", Georgia, sans-serif",
+      "\"SlideForge Inter\", Inter, Arial, sans-serif",
+      "\"SlideForge Inter\", Inter, Arial, sans-serif"
+    ],
+    [
+      "rgb(20, 16, 38)",
+      "\"SlideForge Inter\", Inter, Arial, sans-serif",
+      "\"SlideForge Space Grotesk\", \"Space Grotesk\", Arial, sans-serif",
+      "\"SlideForge Inter\", Inter, Arial, sans-serif",
+      "\"SlideForge Inter\", Inter, Arial, sans-serif"
+    ],
+    [
+      "rgb(245, 244, 240)",
+      "\"SlideForge IBM Plex Mono\", \"IBM Plex Mono\", Consolas, sans-serif",
+      "\"SlideForge IBM Plex Mono\", \"IBM Plex Mono\", Consolas, sans-serif",
+      "\"SlideForge Manrope\", Manrope, Arial, sans-serif",
+      "\"SlideForge Inter\", Inter, Arial, sans-serif"
+    ],
+    [
+      "rgb(249, 245, 235)",
+      "\"SlideForge Inter\", Inter, Arial, sans-serif",
+      "\"SlideForge Inter\", Inter, Arial, sans-serif",
+      "\"SlideForge Source Serif 4 28pt\", \"Source Serif 4 28pt\", Georgia, sans-serif",
+      "\"SlideForge Source Serif 4 28pt\", \"Source Serif 4 28pt\", Georgia, sans-serif",
+      "\"SlideForge Inter\", Inter, Arial, sans-serif"
+    ],
+    [
+      "rgb(250, 250, 247)",
+      "\"SlideForge IBM Plex Mono\", \"IBM Plex Mono\", Consolas, sans-serif",
+      "\"SlideForge IBM Plex Mono\", \"IBM Plex Mono\", Consolas, sans-serif",
+      "\"SlideForge IBM Plex Mono\", \"IBM Plex Mono\", Consolas, sans-serif",
+      "\"SlideForge Inter\", Inter, Arial, sans-serif",
+      "\"SlideForge Inter\", Inter, Arial, sans-serif"
+    ]
+  ],
+  "editor": [
+    {
+      "name": "editor-dark-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "clipped": []
+    },
+    {
+      "name": "editor-light-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "clipped": []
+    },
+    {
+      "name": "notes",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "clipped": []
+    },
+    {
+      "name": "sources",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "clipped": []
+    },
+    {
+      "name": "layout",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "clipped": []
+    },
+    {
+      "name": "design",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "clipped": []
+    },
+    {
+      "name": "editor-themes",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "clipped": []
+    },
+    {
+      "name": "quality",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "clipped": []
+    },
+    {
+      "name": "analysis",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "clipped": []
+    },
+    {
+      "name": "critique",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "clipped": []
+    },
+    {
+      "name": "regenerate",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "clipped": []
+    },
+    {
+      "name": "version-history",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "clipped": []
+    },
+    {
+      "name": "export-details",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 900,
+      "clipped": []
+    },
+    {
+      "name": "editor-light-1024",
+      "width": 1024,
+      "scroll": 1024,
+      "body": 768,
+      "clipped": []
+    },
+    {
+      "name": "editor-dark-1024",
+      "width": 1024,
+      "scroll": 1024,
+      "body": 768,
+      "clipped": []
+    },
+    {
+      "name": "editor-light-768",
+      "width": 768,
+      "scroll": 768,
+      "body": 1553,
+      "clipped": []
+    },
+    {
+      "name": "editor-dark-768",
+      "width": 768,
+      "scroll": 768,
+      "body": 1553,
+      "clipped": []
+    },
+    {
+      "name": "editor-light-390",
+      "width": 390,
+      "scroll": 390,
+      "body": 1448,
+      "clipped": []
+    },
+    {
+      "name": "editor-dark-390",
+      "width": 390,
+      "scroll": 390,
+      "body": 1448,
+      "clipped": []
+    },
+    {
+      "name": "phone-design",
+      "width": 390,
+      "scroll": 390,
+      "body": 1603,
+      "clipped": []
+    },
+    {
+      "name": "phone-themes",
+      "width": 390,
+      "scroll": 390,
+      "body": 1603,
+      "clipped": []
+    },
+    {
+      "name": "editor-light-320",
+      "width": 320,
+      "scroll": 320,
+      "body": 992,
+      "clipped": []
+    },
+    {
+      "name": "editor-dark-320",
+      "width": 320,
+      "scroll": 320,
+      "body": 992,
+      "clipped": []
+    }
+  ],
+  "back": "Pass",
+  "delete": "Pass",
+  "firstBatch": 12,
+  "peak": 3,
+  "totalDetails": 15,
+  "completed": true
+}

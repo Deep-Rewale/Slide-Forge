@@ -1,0 +1,418 @@
+{
+  "tested": [
+    "No document overflow light 1440",
+    "UI fonts light 1440",
+    "palette 1440 light",
+    "No document overflow dark 1440",
+    "UI fonts dark 1440",
+    "palette 1440 dark",
+    "No document overflow light 1280",
+    "UI fonts light 1280",
+    "palette 1280 light",
+    "No document overflow dark 1280",
+    "UI fonts dark 1280",
+    "palette 1280 dark",
+    "No document overflow light 1024",
+    "UI fonts light 1024",
+    "palette 1024 light",
+    "No document overflow dark 1024",
+    "UI fonts dark 1024",
+    "palette 1024 dark",
+    "No document overflow light 768",
+    "UI fonts light 768",
+    "palette 768 light",
+    "No document overflow dark 768",
+    "UI fonts dark 768",
+    "palette 768 dark",
+    "No document overflow light 390",
+    "UI fonts light 390",
+    "palette 390 light",
+    "No document overflow dark 390",
+    "UI fonts dark 390",
+    "palette 390 dark",
+    "No document overflow light 320",
+    "UI fonts light 320",
+    "palette 320 light",
+    "No document overflow dark 320",
+    "UI fonts dark 320",
+    "palette 320 dark",
+    "No unexpected browser errors"
+  ],
+  "errors": [],
+  "scans": [
+    {
+      "name": "light-1440",
+      "violations": []
+    },
+    {
+      "name": "dark-1440",
+      "violations": []
+    },
+    {
+      "name": "light-1280",
+      "violations": []
+    },
+    {
+      "name": "dark-1280",
+      "violations": []
+    },
+    {
+      "name": "light-1024",
+      "violations": []
+    },
+    {
+      "name": "dark-1024",
+      "violations": []
+    },
+    {
+      "name": "light-768",
+      "violations": []
+    },
+    {
+      "name": "dark-768",
+      "violations": []
+    },
+    {
+      "name": "light-390",
+      "violations": []
+    },
+    {
+      "name": "dark-390",
+      "violations": []
+    },
+    {
+      "name": "light-320",
+      "violations": []
+    },
+    {
+      "name": "dark-320",
+      "violations": []
+    }
+  ],
+  "audit": [
+    {
+      "mode": "light",
+      "width": 1440,
+      "back": "rgb(247, 247, 245)",
+      "fore": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "ui": "Geist, ui-sans-serif, system-ui, sans-serif",
+      "mono": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+      "body": 932,
+      "viewport": 1440,
+      "paint": 212,
+      "nav": 176.20000000018626,
+      "issues": [],
+      "taste": {
+        "findings": [
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.5 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ],
+        "counts": {
+          "weight": 1
+        }
+      }
+    },
+    {
+      "mode": "dark",
+      "width": 1440,
+      "back": "rgb(13, 13, 13)",
+      "fore": "rgb(247, 247, 245)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "ui": "Geist, ui-sans-serif, system-ui, sans-serif",
+      "mono": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+      "body": 932,
+      "viewport": 1440,
+      "paint": 212,
+      "nav": 176.20000000018626,
+      "issues": [],
+      "taste": {
+        "findings": [
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.5 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ],
+        "counts": {
+          "weight": 1
+        }
+      }
+    },
+    {
+      "mode": "light",
+      "width": 1280,
+      "back": "rgb(247, 247, 245)",
+      "fore": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "ui": "Geist, ui-sans-serif, system-ui, sans-serif",
+      "mono": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+      "body": 892,
+      "viewport": 1280,
+      "paint": 196,
+      "nav": 160,
+      "issues": [],
+      "taste": {
+        "findings": [
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.5 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ],
+        "counts": {
+          "weight": 1
+        }
+      }
+    },
+    {
+      "mode": "dark",
+      "width": 1280,
+      "back": "rgb(13, 13, 13)",
+      "fore": "rgb(247, 247, 245)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "ui": "Geist, ui-sans-serif, system-ui, sans-serif",
+      "mono": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+      "body": 892,
+      "viewport": 1280,
+      "paint": 196,
+      "nav": 160,
+      "issues": [],
+      "taste": {
+        "findings": [
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.5 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ],
+        "counts": {
+          "weight": 1
+        }
+      }
+    },
+    {
+      "mode": "light",
+      "width": 1024,
+      "back": "rgb(247, 247, 245)",
+      "fore": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "ui": "Geist, ui-sans-serif, system-ui, sans-serif",
+      "mono": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+      "body": 841,
+      "viewport": 1024,
+      "paint": 160,
+      "nav": 128.29999999981374,
+      "issues": [],
+      "taste": {
+        "findings": [
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.5 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ],
+        "counts": {
+          "weight": 1
+        }
+      }
+    },
+    {
+      "mode": "dark",
+      "width": 1024,
+      "back": "rgb(13, 13, 13)",
+      "fore": "rgb(247, 247, 245)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "ui": "Geist, ui-sans-serif, system-ui, sans-serif",
+      "mono": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+      "body": 841,
+      "viewport": 1024,
+      "paint": 160,
+      "nav": 128.29999999981374,
+      "issues": [],
+      "taste": {
+        "findings": [
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.5 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ],
+        "counts": {
+          "weight": 1
+        }
+      }
+    },
+    {
+      "mode": "light",
+      "width": 768,
+      "back": "rgb(247, 247, 245)",
+      "fore": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "ui": "Geist, ui-sans-serif, system-ui, sans-serif",
+      "mono": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+      "body": 1244,
+      "viewport": 768,
+      "paint": 148,
+      "nav": 118.10000000009313,
+      "issues": [],
+      "taste": {
+        "findings": [
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.5 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ],
+        "counts": {
+          "weight": 1
+        }
+      }
+    },
+    {
+      "mode": "dark",
+      "width": 768,
+      "back": "rgb(13, 13, 13)",
+      "fore": "rgb(247, 247, 245)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "ui": "Geist, ui-sans-serif, system-ui, sans-serif",
+      "mono": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+      "body": 1244,
+      "viewport": 768,
+      "paint": 148,
+      "nav": 118.10000000009313,
+      "issues": [],
+      "taste": {
+        "findings": [
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.5 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ],
+        "counts": {
+          "weight": 1
+        }
+      }
+    },
+    {
+      "mode": "light",
+      "width": 390,
+      "back": "rgb(247, 247, 245)",
+      "fore": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "ui": "Geist, ui-sans-serif, system-ui, sans-serif",
+      "mono": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+      "body": 1214,
+      "viewport": 390,
+      "paint": 160,
+      "nav": 133.10000000009313,
+      "issues": [],
+      "taste": {
+        "findings": [
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.5 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ],
+        "counts": {
+          "weight": 1
+        }
+      }
+    },
+    {
+      "mode": "dark",
+      "width": 390,
+      "back": "rgb(13, 13, 13)",
+      "fore": "rgb(247, 247, 245)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "ui": "Geist, ui-sans-serif, system-ui, sans-serif",
+      "mono": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+      "body": 1214,
+      "viewport": 390,
+      "paint": 160,
+      "nav": 133.10000000009313,
+      "issues": [],
+      "taste": {
+        "findings": [
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.5 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ],
+        "counts": {
+          "weight": 1
+        }
+      }
+    },
+    {
+      "mode": "light",
+      "width": 320,
+      "back": "rgb(247, 247, 245)",
+      "fore": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "ui": "Geist, ui-sans-serif, system-ui, sans-serif",
+      "mono": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+      "body": 1173,
+      "viewport": 320,
+      "paint": 156,
+      "nav": 121.10000000009313,
+      "issues": [],
+      "taste": {
+        "findings": [
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.5 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ],
+        "counts": {
+          "weight": 1
+        }
+      }
+    },
+    {
+      "mode": "dark",
+      "width": 320,
+      "back": "rgb(13, 13, 13)",
+      "fore": "rgb(247, 247, 245)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "ui": "Geist, ui-sans-serif, system-ui, sans-serif",
+      "mono": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+      "body": 1173,
+      "viewport": 320,
+      "paint": 156,
+      "nav": 121.10000000009313,
+      "issues": [],
+      "taste": {
+        "findings": [
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.5 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ],
+        "counts": {
+          "weight": 1
+        }
+      }
+    }
+  ]
+}

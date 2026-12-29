@@ -2,11 +2,13 @@ import mongoose from 'mongoose';
 import env from '../src/config/env.js';
 import { verifyDatabaseIndexes } from '../src/config/db.js';
 import '../src/models/User.js';
+import '../src/models/GoogleOAuthAttempt.js';
 import '../src/models/Project.js';
 import '../src/models/UploadedFile.js';
 import '../src/models/DocumentContent.js';
 import '../src/models/Presentation.js';
 import '../src/models/Slide.js';
+import '../src/models/VisualAssetCatalog.js';
 
 try {
   await mongoose.connect(env.db.uri, {

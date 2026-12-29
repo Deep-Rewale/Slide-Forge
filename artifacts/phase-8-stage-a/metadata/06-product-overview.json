@@ -1,0 +1,359 @@
+{
+  "id": "06-product-overview",
+  "title": "Atlas Field Hub — product walkthrough",
+  "theme": "dark",
+  "mode": "mock-planned",
+  "presentationId": "6b1143941cbe195cc604ebef",
+  "planVersion": 1,
+  "sourceFormats": [
+    "txt",
+    "png"
+  ],
+  "planningMs": 177,
+  "exportMs": 595,
+  "planBytes": 7748,
+  "bytes": 113409,
+  "slides": 7,
+  "charts": 0,
+  "workbooks": 0,
+  "pictures": 0,
+  "notes": 7,
+  "tables": 0,
+  "duplicateObjectIds": [],
+  "warnings": [
+    {
+      "code": "MISSING_CHART_DATA",
+      "slideNumber": 4,
+      "message": "No numeric data was found in the source documents for this chart; the slide was rendered as an insight slide instead."
+    }
+  ],
+  "types": [
+    "title",
+    "agenda",
+    "executive-summary",
+    "chart",
+    "text",
+    "metric",
+    "conclusion"
+  ],
+  "slideTitles": [
+    "Atlas Field Hub — product walkthrough",
+    "Agenda",
+    "Executive summary",
+    "Observed figures",
+    "Atlas Field Hub",
+    "Observed figure 1",
+    "Conclusion"
+  ],
+  "plan": {
+    "title": "Atlas Field Hub — product walkthrough",
+    "subtitle": "For Operations buyers",
+    "objective": "Show the dispatch-to-handoff workflow and the product’s intended users.",
+    "audience": "Operations buyers",
+    "estimatedSlideCount": 7,
+    "themeHints": [
+      "source-cited claims",
+      "clear structure"
+    ],
+    "slides": [
+      {
+        "slideNumber": 1,
+        "type": "title",
+        "title": "Atlas Field Hub — product walkthrough",
+        "subtitle": "For Operations buyers",
+        "keyPoints": [],
+        "bodyContent": "",
+        "visualRecommendation": "Clean opening slide with the presentation title and objective.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Open the deck for Operations buyers and state the objective: Show the dispatch-to-handoff workflow and the product’s intended users."
+      },
+      {
+        "slideNumber": 2,
+        "type": "agenda",
+        "title": "Agenda",
+        "subtitle": "",
+        "keyPoints": [
+          "Atlas Field Hub gives dispatchers and field managers one queue for open, in-progress, and completed service visits.",
+          "A dispatcher assigns an owner and time window. The technician records a checklist and a handoff note.",
+          "Field managers can read the shift board without opening each job. Customers receive only the approved handoff summary."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Numbered agenda list of the sections to come.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143931cbe195cc604ebed",
+            "fileName": "06-product-overview-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b1143931cbe195cc604ebed",
+            "fileName": "06-product-overview-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b1143931cbe195cc604ebed",
+            "fileName": "06-product-overview-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          }
+        ],
+        "speakerNotes": "Talk through: Atlas Field Hub gives dispatchers and field managers one queue for open, in-progress, and completed service visits.; A dispatcher assigns an owner and time window. The technician records a checklist and a handoff note."
+      },
+      {
+        "slideNumber": 3,
+        "type": "executive-summary",
+        "title": "Executive summary",
+        "subtitle": "",
+        "keyPoints": [
+          "Dispatch queue - All locations - Demonstration data",
+          "IMAGE \"atlas-shift-board.png\" (no readable text)"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Summary slide with the most important takeaways.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143931cbe195cc604ebee",
+            "fileName": "atlas-shift-board.png",
+            "refKey": "image:74,139,838,278",
+            "format": "image",
+            "label": "Text region 74,139 (838×278)",
+            "textRegion": {
+              "x": 74,
+              "y": 139,
+              "width": 838,
+              "height": 278
+            }
+          },
+          {
+            "fileId": "6b1143931cbe195cc604ebee",
+            "fileName": "atlas-shift-board.png",
+            "refKey": "image:0,0,1100,620",
+            "format": "image",
+            "label": "Text region 0,0 (1100×620)",
+            "textRegion": {
+              "x": 0,
+              "y": 0,
+              "width": 1100,
+              "height": 620
+            }
+          }
+        ],
+        "speakerNotes": "Talk through: Dispatch queue - All locations - Demonstration data; IMAGE \"atlas-shift-board.png\" (no readable text)"
+      },
+      {
+        "slideNumber": 4,
+        "type": "chart",
+        "title": "Observed figures",
+        "subtitle": "",
+        "keyPoints": [
+          "Atlas Field Hub gives dispatchers and field managers one queue for open, in-progress, and completed service visits.",
+          "A dispatcher assigns an owner and time window. The technician records a checklist and a handoff note.",
+          "Field managers can read the shift board without opening each job. Customers receive only the approved handoff summary."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Chart slide (bar) driven by the cited figures.",
+        "chartRecommendation": {
+          "chartType": "bar",
+          "description": "Compare the numeric values recorded in the source material."
+        },
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143931cbe195cc604ebed",
+            "fileName": "06-product-overview-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b1143931cbe195cc604ebed",
+            "fileName": "06-product-overview-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b1143931cbe195cc604ebed",
+            "fileName": "06-product-overview-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          },
+          {
+            "fileId": "6b1143931cbe195cc604ebee",
+            "fileName": "atlas-shift-board.png",
+            "refKey": "image:74,139,838,278",
+            "format": "image",
+            "label": "Text region 74,139 (838×278)",
+            "textRegion": {
+              "x": 74,
+              "y": 139,
+              "width": 838,
+              "height": 278
+            }
+          }
+        ],
+        "speakerNotes": "Talk through: Atlas Field Hub gives dispatchers and field managers one queue for open, in-progress, and completed service visits.; A dispatcher assigns an owner and time window. The technician records a checklist and a handoff note."
+      },
+      {
+        "slideNumber": 5,
+        "type": "text",
+        "title": "Atlas Field Hub",
+        "subtitle": "",
+        "keyPoints": [
+          "Atlas Field Hub",
+          "Synthetic product source - Dispatch shift board",
+          "OPEN IN PROGRESS COMPLETED"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Content slide with cited bullet points.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143931cbe195cc604ebee",
+            "fileName": "atlas-shift-board.png",
+            "refKey": "image:73,81,319,32",
+            "format": "image",
+            "label": "Text region 73,81 (319×32)",
+            "textRegion": {
+              "x": 73,
+              "y": 81,
+              "width": 319,
+              "height": 32
+            }
+          },
+          {
+            "fileId": "6b1143931cbe195cc604ebee",
+            "fileName": "atlas-shift-board.png",
+            "refKey": "image:74,139,838,278",
+            "format": "image",
+            "label": "Text region 74,139 (838×278)",
+            "textRegion": {
+              "x": 74,
+              "y": 139,
+              "width": 838,
+              "height": 278
+            }
+          }
+        ],
+        "speakerNotes": "Talk through: Atlas Field Hub; Synthetic product source - Dispatch shift board"
+      },
+      {
+        "slideNumber": 6,
+        "type": "metric",
+        "title": "Observed figure 1",
+        "subtitle": "",
+        "keyPoints": [
+          "Atlas Field Hub gives dispatchers and field managers one queue for open, in-progress, and completed service visits.",
+          "A dispatcher assigns an owner and time window. The technician records a checklist and a handoff note.",
+          "Field managers can read the shift board without opening each job. Customers receive only the approved handoff summary."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Large-number metric slide with the cited value.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143931cbe195cc604ebed",
+            "fileName": "06-product-overview-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b1143931cbe195cc604ebed",
+            "fileName": "06-product-overview-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b1143931cbe195cc604ebed",
+            "fileName": "06-product-overview-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          },
+          {
+            "fileId": "6b1143931cbe195cc604ebee",
+            "fileName": "atlas-shift-board.png",
+            "refKey": "image:74,139,838,278",
+            "format": "image",
+            "label": "Text region 74,139 (838×278)",
+            "textRegion": {
+              "x": 74,
+              "y": 139,
+              "width": 838,
+              "height": 278
+            }
+          }
+        ],
+        "speakerNotes": "Talk through: Atlas Field Hub gives dispatchers and field managers one queue for open, in-progress, and completed service visits.; A dispatcher assigns an owner and time window. The technician records a checklist and a handoff note."
+      },
+      {
+        "slideNumber": 7,
+        "type": "conclusion",
+        "title": "Conclusion",
+        "subtitle": "",
+        "keyPoints": [
+          "Dispatch queue - All locations - Demonstration data",
+          "IMAGE \"atlas-shift-board.png\" (no readable text)"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Closing slide restating the conclusion and next steps.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143931cbe195cc604ebee",
+            "fileName": "atlas-shift-board.png",
+            "refKey": "image:74,139,838,278",
+            "format": "image",
+            "label": "Text region 74,139 (838×278)",
+            "textRegion": {
+              "x": 74,
+              "y": 139,
+              "width": 838,
+              "height": 278
+            }
+          },
+          {
+            "fileId": "6b1143931cbe195cc604ebee",
+            "fileName": "atlas-shift-board.png",
+            "refKey": "image:0,0,1100,620",
+            "format": "image",
+            "label": "Text region 0,0 (1100×620)",
+            "textRegion": {
+              "x": 0,
+              "y": 0,
+              "width": 1100,
+              "height": 620
+            }
+          }
+        ],
+        "speakerNotes": "Wrap up with the conclusion and open the floor for questions."
+      }
+    ]
+  }
+}

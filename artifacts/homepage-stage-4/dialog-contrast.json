@@ -1,0 +1,56 @@
+[
+  {
+    "m": "light",
+    "passes": 11,
+    "violations": [],
+    "incomplete": [
+      [
+        "color-contrast",
+        [
+          "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        ]
+      ]
+    ],
+    "contrast": [
+      19.44,
+      19.44,
+      19.44,
+      8.06,
+      19.44,
+      19.44,
+      8.06,
+      19.44,
+      19.44,
+      8.06,
+      19.44
+    ],
+    "focus": true
+  },
+  {
+    "m": "dark",
+    "passes": 11,
+    "violations": [],
+    "incomplete": [
+      [
+        "color-contrast",
+        [
+          "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        ]
+      ]
+    ],
+    "contrast": [
+      16.55,
+      16.55,
+      16.55,
+      9.25,
+      16.55,
+      16.55,
+      9.25,
+      16.55,
+      16.55,
+      9.25,
+      18.12
+    ],
+    "focus": true
+  }
+]

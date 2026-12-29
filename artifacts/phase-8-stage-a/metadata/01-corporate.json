@@ -1,0 +1,359 @@
+{
+  "id": "01-corporate",
+  "title": "Northwind Service Group — Q3 operating review",
+  "theme": "professional",
+  "mode": "mock-planned",
+  "presentationId": "6b1143851cbe195cc604ebe0",
+  "planVersion": 0,
+  "sourceFormats": [
+    "txt",
+    "csv"
+  ],
+  "planningMs": 30,
+  "exportMs": 451,
+  "planBytes": 7411,
+  "bytes": 180587,
+  "slides": 8,
+  "charts": 1,
+  "workbooks": 1,
+  "pictures": 0,
+  "notes": 8,
+  "tables": 1,
+  "duplicateObjectIds": [
+    {
+      "slideNumber": 5,
+      "ids": [
+        "6"
+      ]
+    }
+  ],
+  "warnings": [],
+  "types": [
+    "title",
+    "agenda",
+    "executive-summary",
+    "chart",
+    "table",
+    "metric",
+    "text",
+    "conclusion"
+  ],
+  "slideTitles": [
+    "Northwind Service Group — Q3 operating review",
+    "Agenda",
+    "Executive summary",
+    "Observed figures",
+    "Table",
+    "Observed figure 5",
+    "Northeast 5.6 6.1 22",
+    "Conclusion"
+  ],
+  "plan": {
+    "title": "Northwind Service Group — Q3 operating review",
+    "subtitle": "For Operating committee",
+    "objective": "Explain regional performance and decide where to prioritize service capacity.",
+    "audience": "Operating committee",
+    "estimatedSlideCount": 8,
+    "themeHints": [
+      "source-cited claims",
+      "clear structure"
+    ],
+    "slides": [
+      {
+        "slideNumber": 1,
+        "type": "title",
+        "title": "Northwind Service Group — Q3 operating review",
+        "subtitle": "For Operating committee",
+        "keyPoints": [],
+        "bodyContent": "",
+        "visualRecommendation": "Clean opening slide with the presentation title and objective.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Open the deck for Operating committee and state the objective: Explain regional performance and decide where to prioritize service capacity."
+      },
+      {
+        "slideNumber": 2,
+        "type": "agenda",
+        "title": "Agenda",
+        "subtitle": "",
+        "keyPoints": [
+          "Northwind Service Group ended Q3 with $18.4M in recognized revenue, up from $17.1M in Q2.",
+          "The Northeast recovered after opening a second consolidation window; on-time delivery reached 97.8%.",
+          "The Southwest has the most urgent capacity risk. Two overtime shifts were needed each week in September."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Numbered agenda list of the sections to come.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143851cbe195cc604ebde",
+            "fileName": "01-corporate-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b1143851cbe195cc604ebde",
+            "fileName": "01-corporate-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b1143851cbe195cc604ebde",
+            "fileName": "01-corporate-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          }
+        ],
+        "speakerNotes": "Talk through: Northwind Service Group ended Q3 with $18.4M in recognized revenue, up from $17.1M in Q2.; The Northeast recovered after opening a second consolidation window; on-time delivery reached 97.8%."
+      },
+      {
+        "slideNumber": 3,
+        "type": "executive-summary",
+        "title": "Executive summary",
+        "subtitle": "",
+        "keyPoints": [
+          "row 3: Southwest | 3.9 | 4.4 | 15",
+          "row 4: Pacific | 2.8 | 2.9 | 21"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Summary slide with the most important takeaways.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143851cbe195cc604ebdf",
+            "fileName": "01-corporate-figures.csv",
+            "refKey": "csv:r1",
+            "format": "csv",
+            "label": "Row 1",
+            "row": 1
+          }
+        ],
+        "speakerNotes": "Talk through: row 3: Southwest | 3.9 | 4.4 | 15; row 4: Pacific | 2.8 | 2.9 | 21"
+      },
+      {
+        "slideNumber": 4,
+        "type": "chart",
+        "title": "Observed figures",
+        "subtitle": "",
+        "keyPoints": [
+          "Northwind Service Group ended Q3 with $18.4M in recognized revenue, up from $17.1M in Q2.",
+          "The Northeast recovered after opening a second consolidation window; on-time delivery reached 97.8%.",
+          "The Southwest has the most urgent capacity risk. Two overtime shifts were needed each week in September."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Chart slide (bar) driven by the cited figures.",
+        "chartRecommendation": {
+          "chartType": "bar",
+          "description": "Compare the numeric values recorded in the source material."
+        },
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143851cbe195cc604ebde",
+            "fileName": "01-corporate-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b1143851cbe195cc604ebde",
+            "fileName": "01-corporate-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b1143851cbe195cc604ebde",
+            "fileName": "01-corporate-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          }
+        ],
+        "speakerNotes": "Talk through: Northwind Service Group ended Q3 with $18.4M in recognized revenue, up from $17.1M in Q2.; The Northeast recovered after opening a second consolidation window; on-time delivery reached 97.8%."
+      },
+      {
+        "slideNumber": 5,
+        "type": "table",
+        "title": "Table",
+        "subtitle": "",
+        "keyPoints": [
+          "Northeast 5.6 6.1 22",
+          "Central 4.8 5 19",
+          "Southwest 3.9 4.4 15"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Table slide rendering the cited tabular data.",
+        "chartRecommendation": null,
+        "tableRecommendation": {
+          "description": "Tabular data extracted from the source document.",
+          "columns": []
+        },
+        "sourceReferences": [
+          {
+            "fileId": "6b1143851cbe195cc604ebdf",
+            "fileName": "01-corporate-figures.csv",
+            "refKey": "csv:r2",
+            "format": "csv",
+            "label": "Row 2",
+            "row": 2
+          },
+          {
+            "fileId": "6b1143851cbe195cc604ebdf",
+            "fileName": "01-corporate-figures.csv",
+            "refKey": "csv:r3",
+            "format": "csv",
+            "label": "Row 3",
+            "row": 3
+          },
+          {
+            "fileId": "6b1143851cbe195cc604ebdf",
+            "fileName": "01-corporate-figures.csv",
+            "refKey": "csv:r4",
+            "format": "csv",
+            "label": "Row 4",
+            "row": 4
+          },
+          {
+            "fileId": "6b1143851cbe195cc604ebdf",
+            "fileName": "01-corporate-figures.csv",
+            "refKey": "csv:r1",
+            "format": "csv",
+            "label": "Row 1",
+            "row": 1
+          }
+        ],
+        "speakerNotes": "Talk through: Northeast 5.6 6.1 22; Central 4.8 5 19"
+      },
+      {
+        "slideNumber": 6,
+        "type": "metric",
+        "title": "Observed figure 5",
+        "subtitle": "",
+        "keyPoints": [
+          "Northwind Service Group ended Q3 with $18.4M in recognized revenue, up from $17.1M in Q2.",
+          "The Northeast recovered after opening a second consolidation window; on-time delivery reached 97.8%.",
+          "The Southwest has the most urgent capacity risk. Two overtime shifts were needed each week in September."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Large-number metric slide with the cited value.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143851cbe195cc604ebde",
+            "fileName": "01-corporate-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b1143851cbe195cc604ebde",
+            "fileName": "01-corporate-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b1143851cbe195cc604ebde",
+            "fileName": "01-corporate-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          },
+          {
+            "fileId": "6b1143851cbe195cc604ebdf",
+            "fileName": "01-corporate-figures.csv",
+            "refKey": "csv:r4",
+            "format": "csv",
+            "label": "Row 4",
+            "row": 4
+          }
+        ],
+        "speakerNotes": "Talk through: Northwind Service Group ended Q3 with $18.4M in recognized revenue, up from $17.1M in Q2.; The Northeast recovered after opening a second consolidation window; on-time delivery reached 97.8%."
+      },
+      {
+        "slideNumber": 7,
+        "type": "text",
+        "title": "Northeast 5.6 6.1 22",
+        "subtitle": "",
+        "keyPoints": [
+          "Northeast 5.6 6.1 22",
+          "Central 4.8 5 19",
+          "Southwest 3.9 4.4 15"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Content slide with cited bullet points.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143851cbe195cc604ebdf",
+            "fileName": "01-corporate-figures.csv",
+            "refKey": "csv:r2",
+            "format": "csv",
+            "label": "Row 2",
+            "row": 2
+          },
+          {
+            "fileId": "6b1143851cbe195cc604ebdf",
+            "fileName": "01-corporate-figures.csv",
+            "refKey": "csv:r3",
+            "format": "csv",
+            "label": "Row 3",
+            "row": 3
+          },
+          {
+            "fileId": "6b1143851cbe195cc604ebdf",
+            "fileName": "01-corporate-figures.csv",
+            "refKey": "csv:r4",
+            "format": "csv",
+            "label": "Row 4",
+            "row": 4
+          }
+        ],
+        "speakerNotes": "Talk through: Northeast 5.6 6.1 22; Central 4.8 5 19"
+      },
+      {
+        "slideNumber": 8,
+        "type": "conclusion",
+        "title": "Conclusion",
+        "subtitle": "",
+        "keyPoints": [
+          "row 3: Southwest | 3.9 | 4.4 | 15",
+          "row 4: Pacific | 2.8 | 2.9 | 21"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Closing slide restating the conclusion and next steps.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143851cbe195cc604ebdf",
+            "fileName": "01-corporate-figures.csv",
+            "refKey": "csv:r1",
+            "format": "csv",
+            "label": "Row 1",
+            "row": 1
+          }
+        ],
+        "speakerNotes": "Wrap up with the conclusion and open the floor for questions."
+      }
+    ]
+  }
+}

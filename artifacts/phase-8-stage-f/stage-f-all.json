@@ -1,0 +1,4244 @@
+[
+  {
+    "theme": "native-chart-atlas",
+    "slides": [
+      {
+        "type": "chart",
+        "layout": "e-boardroom-plot",
+        "diagnostics": [],
+        "requested": "e-boardroom-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:cb2f7b2e-f053-47eb-884d-587fc3934936/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Visits",
+                "values": [
+                  12,
+                  18,
+                  24,
+                  34
+                ]
+              }
+            ],
+            "categories": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "chartType": "column"
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Visits recorded"
+      },
+      {
+        "type": "chart",
+        "layout": "e-boardroom-plot",
+        "diagnostics": [],
+        "requested": "e-boardroom-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:a7c8c3ff-7943-463a-8a65-5c4177ffdb71/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Visits",
+                "values": [
+                  12,
+                  18,
+                  24,
+                  34
+                ]
+              }
+            ],
+            "categories": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "chartType": "column"
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Visits recorded",
+        "visualization": {
+          "requested": "column",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "stacked-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                }
+              ]
+            },
+            {
+              "form": "grouped-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                }
+              ]
+            },
+            {
+              "form": "line",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "area",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "pie",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "doughnut",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "scatter",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The scatter treatment takes one Y series with at least two different X coordinates."
+                }
+              ]
+            },
+            {
+              "form": "combination",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The same-axis combination takes two named series: columns first, line second."
+                }
+              ]
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "count",
+          "typography": {
+            "preferred": "Inter",
+            "face": "Inter",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 12,
+          "labels": [
+            "Visits"
+          ],
+          "palette": [
+            "385B90",
+            "536172",
+            "162334"
+          ],
+          "resolved": "column"
+        }
+      },
+      {
+        "type": "chart",
+        "layout": "e-swiss-grid-plot",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:52dc812b-63b4-4e32-939b-a7a178b815e8/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Visits",
+                "values": [
+                  28,
+                  15,
+                  23,
+                  12
+                ]
+              }
+            ],
+            "categories": [
+              "North",
+              "East",
+              "South",
+              "West"
+            ],
+            "chartType": "bar"
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Regional visits",
+        "visualization": {
+          "requested": "bar",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "A highlighted category requires a valid index and a single bar or column series."
+                }
+              ]
+            },
+            {
+              "form": "stacked-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "A highlighted category requires a valid index and a single bar or column series."
+                }
+              ]
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "A highlighted category requires a valid index and a single bar or column series."
+                }
+              ]
+            },
+            {
+              "form": "grouped-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "A highlighted category requires a valid index and a single bar or column series."
+                }
+              ]
+            },
+            {
+              "form": "line",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "A highlighted category requires a valid index and a single bar or column series."
+                }
+              ]
+            },
+            {
+              "form": "area",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "A highlighted category requires a valid index and a single bar or column series."
+                }
+              ]
+            },
+            {
+              "form": "pie",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "A highlighted category requires a valid index and a single bar or column series."
+                }
+              ]
+            },
+            {
+              "form": "doughnut",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "A highlighted category requires a valid index and a single bar or column series."
+                }
+              ]
+            },
+            {
+              "form": "scatter",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The scatter treatment takes one Y series with at least two different X coordinates."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "A highlighted category requires a valid index and a single bar or column series."
+                }
+              ]
+            },
+            {
+              "form": "combination",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The same-axis combination takes two named series: columns first, line second."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "A highlighted category requires a valid index and a single bar or column series."
+                }
+              ]
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "A highlighted category requires a valid index and a single bar or column series."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "count",
+          "typography": {
+            "preferred": "Inter",
+            "face": "Inter",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 12,
+          "labels": [
+            "Visits"
+          ],
+          "palette": [
+            "333333",
+            "C52223",
+            "151515"
+          ],
+          "resolved": "bar"
+        }
+      },
+      {
+        "type": "chart",
+        "layout": "e-data-intelligence-plot",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:5cb46f55-480a-44d2-adc6-71769a696f28/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Visits",
+                "values": [
+                  12,
+                  18,
+                  24,
+                  34
+                ]
+              },
+              {
+                "name": "Plan",
+                "values": [
+                  15,
+                  21,
+                  25,
+                  30
+                ]
+              }
+            ],
+            "categories": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "chartType": "grouped-column"
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Volume vs plan",
+        "visualization": {
+          "requested": "grouped-column",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "stacked-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "grouped-column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "line",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "area",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The area treatment requires one nonnegative magnitude series."
+                }
+              ]
+            },
+            {
+              "form": "pie",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "doughnut",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "scatter",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The scatter treatment takes one Y series with at least two different X coordinates."
+                }
+              ]
+            },
+            {
+              "form": "combination",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "count",
+          "typography": {
+            "preferred": "IBM Plex Sans",
+            "face": "IBM Plex Sans",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 12,
+          "labels": [
+            "Visits",
+            "Plan"
+          ],
+          "palette": [
+            "007969",
+            "4F6667",
+            "102A31"
+          ],
+          "resolved": "grouped-column"
+        }
+      },
+      {
+        "type": "chart",
+        "layout": "e-boardroom-plot",
+        "diagnostics": [],
+        "requested": "e-boardroom-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:575da847-6510-4c99-b461-3c970c632dfc/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Available",
+                "values": [
+                  17,
+                  22,
+                  26,
+                  31
+                ]
+              },
+              {
+                "name": "Required",
+                "values": [
+                  19,
+                  25,
+                  25,
+                  29
+                ]
+              }
+            ],
+            "categories": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "chartType": "grouped-bar"
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Regional capacity",
+        "visualization": {
+          "requested": "grouped-bar",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "stacked-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "grouped-column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "line",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "area",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The area treatment requires one nonnegative magnitude series."
+                }
+              ]
+            },
+            {
+              "form": "pie",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "doughnut",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "scatter",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The scatter treatment takes one Y series with at least two different X coordinates."
+                }
+              ]
+            },
+            {
+              "form": "combination",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "count",
+          "typography": {
+            "preferred": "Inter",
+            "face": "Inter",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 12,
+          "labels": [
+            "Available",
+            "Required"
+          ],
+          "palette": [
+            "385B90",
+            "536172",
+            "162334"
+          ],
+          "resolved": "grouped-bar"
+        }
+      },
+      {
+        "type": "chart",
+        "layout": "e-studio-pop-plot",
+        "diagnostics": [],
+        "requested": "e-studio-pop-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:b5828364-09a8-4ac0-a084-518c9f6f8029/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Digital",
+                "values": [
+                  5,
+                  9,
+                  16,
+                  19
+                ]
+              },
+              {
+                "name": "On site",
+                "values": [
+                  7,
+                  9,
+                  8,
+                  15
+                ]
+              }
+            ],
+            "categories": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "chartType": "stacked-bar"
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Channels by quarter",
+        "visualization": {
+          "requested": "stacked-bar",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "grouped-column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "line",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "area",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The area treatment requires one nonnegative magnitude series."
+                }
+              ]
+            },
+            {
+              "form": "pie",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "doughnut",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "scatter",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The scatter treatment takes one Y series with at least two different X coordinates."
+                }
+              ]
+            },
+            {
+              "form": "combination",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "count",
+          "typography": {
+            "preferred": "Inter",
+            "face": "Inter",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 12,
+          "labels": [
+            "Digital",
+            "On site"
+          ],
+          "palette": [
+            "694490",
+            "51455D",
+            "141026"
+          ],
+          "resolved": "stacked-bar"
+        }
+      },
+      {
+        "type": "chart",
+        "layout": "e-obsidian-systems-plot",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:f6b089ec-9aa7-4843-ac96-e12f8e4f8aac/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Ingress",
+                "values": [
+                  12,
+                  18,
+                  25,
+                  28
+                ]
+              },
+              {
+                "name": "Offline",
+                "values": [
+                  -3,
+                  -6,
+                  -5,
+                  -4
+                ]
+              }
+            ],
+            "categories": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "chartType": "stacked-column"
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Capacity movements",
+        "visualization": {
+          "requested": "stacked-column",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "grouped-column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "line",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "area",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The area treatment requires one nonnegative magnitude series."
+                }
+              ]
+            },
+            {
+              "form": "pie",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "doughnut",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "scatter",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The scatter treatment takes one Y series with at least two different X coordinates."
+                }
+              ]
+            },
+            {
+              "form": "combination",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "count",
+          "typography": {
+            "preferred": "IBM Plex Sans",
+            "face": "IBM Plex Sans",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 12,
+          "labels": [
+            "Ingress",
+            "Offline"
+          ],
+          "palette": [
+            "7DE3C7",
+            "AAB6CD",
+            "EEF4FA"
+          ],
+          "resolved": "stacked-column"
+        }
+      },
+      {
+        "type": "chart",
+        "layout": "e-venture-plot",
+        "diagnostics": [],
+        "requested": "e-venture-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:b7501ecf-8311-4046-a313-ea5c662b7ef8/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Sites",
+                "values": [
+                  -2.25,
+                  0,
+                  null,
+                  3.875
+                ]
+              }
+            ],
+            "categories": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "chartType": "line"
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Net additions",
+        "visualization": {
+          "requested": "line",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Incomplete stacks, filled areas or scatter coordinates use a ledger."
+                }
+              ]
+            },
+            {
+              "form": "stacked-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Incomplete stacks, filled areas or scatter coordinates use a ledger."
+                }
+              ]
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                }
+              ]
+            },
+            {
+              "form": "grouped-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                }
+              ]
+            },
+            {
+              "form": "line",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "area",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The area treatment requires one nonnegative magnitude series."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Incomplete stacks, filled areas or scatter coordinates use a ledger."
+                }
+              ]
+            },
+            {
+              "form": "pie",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "doughnut",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "scatter",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The scatter treatment takes one Y series with at least two different X coordinates."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Incomplete stacks, filled areas or scatter coordinates use a ledger."
+                }
+              ]
+            },
+            {
+              "form": "combination",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The same-axis combination takes two named series: columns first, line second."
+                }
+              ]
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "count",
+          "typography": {
+            "preferred": "Inter",
+            "face": "Inter",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 12,
+          "labels": [
+            "Sites"
+          ],
+          "palette": [
+            "2446C2",
+            "51617C",
+            "17214B"
+          ],
+          "resolved": "line"
+        }
+      },
+      {
+        "type": "chart",
+        "layout": "e-dispatch-plot",
+        "diagnostics": [],
+        "requested": "e-dispatch-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:4bcc5ca0-558c-40cf-b8aa-2270347f65aa/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Visits",
+                "values": [
+                  12,
+                  18,
+                  24,
+                  34
+                ]
+              }
+            ],
+            "categories": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "chartType": "area"
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Field visits",
+        "visualization": {
+          "requested": "area",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "stacked-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                }
+              ]
+            },
+            {
+              "form": "grouped-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                }
+              ]
+            },
+            {
+              "form": "line",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "area",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "pie",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "doughnut",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "scatter",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The scatter treatment takes one Y series with at least two different X coordinates."
+                }
+              ]
+            },
+            {
+              "form": "combination",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The same-axis combination takes two named series: columns first, line second."
+                }
+              ]
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "count",
+          "typography": {
+            "preferred": "Inter",
+            "face": "Inter",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 12,
+          "labels": [
+            "Visits"
+          ],
+          "palette": [
+            "5E5B56",
+            "943C29",
+            "242220"
+          ],
+          "resolved": "area"
+        }
+      },
+      {
+        "type": "chart",
+        "layout": "e-atelier-plot",
+        "diagnostics": [],
+        "requested": "e-atelier-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:25e66f93-a4c3-4441-88b9-795ef05e8edc/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Pieces",
+                "values": [
+                  10,
+                  13,
+                  17
+                ]
+              }
+            ],
+            "categories": [
+              "Clay",
+              "Stone",
+              "Glass"
+            ],
+            "chartType": "pie"
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Material mix",
+        "visualization": {
+          "requested": "pie",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                }
+              ]
+            },
+            {
+              "form": "stacked-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                }
+              ]
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                }
+              ]
+            },
+            {
+              "form": "grouped-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                }
+              ]
+            },
+            {
+              "form": "line",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                }
+              ]
+            },
+            {
+              "form": "area",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                }
+              ]
+            },
+            {
+              "form": "pie",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "doughnut",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "scatter",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The scatter treatment takes one Y series with at least two different X coordinates."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                }
+              ]
+            },
+            {
+              "form": "combination",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The same-axis combination takes two named series: columns first, line second."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                }
+              ]
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                },
+                {
+                  "code": "PLOT_DENSITY",
+                  "message": "Direct data labels need a small, spacious single series."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "count",
+          "typography": {
+            "preferred": "Inter",
+            "face": "Inter",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 11,
+          "labels": [
+            "Pieces"
+          ],
+          "palette": [
+            "785337",
+            "5F544D",
+            "2E231E"
+          ],
+          "resolved": "pie"
+        }
+      },
+      {
+        "type": "chart",
+        "layout": "e-campaign-signal-plot",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:16897345-669a-4546-b6b4-b72070fba991/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Requests",
+                "values": [
+                  28,
+                  30,
+                  42
+                ]
+              }
+            ],
+            "categories": [
+              "Email",
+              "Direct",
+              "Site"
+            ],
+            "chartType": "doughnut"
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Intake by channel",
+        "visualization": {
+          "requested": "doughnut",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "stacked-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                }
+              ]
+            },
+            {
+              "form": "grouped-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                }
+              ]
+            },
+            {
+              "form": "line",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "area",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "pie",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "doughnut",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "scatter",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The scatter treatment takes one Y series with at least two different X coordinates."
+                }
+              ]
+            },
+            {
+              "form": "combination",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The same-axis combination takes two named series: columns first, line second."
+                }
+              ]
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "count",
+          "typography": {
+            "preferred": "IBM Plex Sans",
+            "face": "IBM Plex Sans",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 12,
+          "labels": [
+            "Requests"
+          ],
+          "palette": [
+            "3556AA",
+            "B94537",
+            "241C35"
+          ],
+          "resolved": "doughnut"
+        }
+      },
+      {
+        "type": "chart",
+        "layout": "e-research-folio-plot",
+        "diagnostics": [],
+        "requested": "e-research-folio-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:1d0344c1-abc8-4c3e-ba68-a927d8d8f8ff/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Drift",
+                "values": [
+                  3.125,
+                  0,
+                  -1.75,
+                  2.5
+                ]
+              }
+            ],
+            "categories": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "chartType": "scatter",
+            "xValues": [
+              0,
+              1.25,
+              3.5,
+              4
+            ]
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Bench observations",
+        "visualization": {
+          "requested": "scatter",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                }
+              ]
+            },
+            {
+              "form": "column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                }
+              ]
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "stacked-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                }
+              ]
+            },
+            {
+              "form": "grouped-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                }
+              ]
+            },
+            {
+              "form": "line",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                }
+              ]
+            },
+            {
+              "form": "area",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The area treatment requires one nonnegative magnitude series."
+                }
+              ]
+            },
+            {
+              "form": "pie",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "doughnut",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "scatter",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "combination",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The same-axis combination takes two named series: columns first, line second."
+                }
+              ]
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "hours",
+          "typography": {
+            "preferred": "Noto Sans",
+            "face": "Noto Sans",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 12,
+          "labels": [
+            "Drift"
+          ],
+          "palette": [
+            "2D5B80",
+            "526575",
+            "222C34"
+          ],
+          "resolved": "scatter"
+        }
+      },
+      {
+        "type": "chart",
+        "layout": "e-cinematic-plot",
+        "diagnostics": [],
+        "requested": "e-cinematic-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:eed40366-d6bf-4a4a-a447-17d4afd486f6/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Planned",
+                "values": [
+                  14,
+                  21,
+                  29,
+                  41
+                ]
+              },
+              {
+                "name": "Filled",
+                "values": [
+                  10,
+                  19,
+                  26,
+                  37
+                ]
+              }
+            ],
+            "categories": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "chartType": "combination"
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Shifts planned and filled",
+        "visualization": {
+          "requested": "combination",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "stacked-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "grouped-column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "line",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "area",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The area treatment requires one nonnegative magnitude series."
+                }
+              ]
+            },
+            {
+              "form": "pie",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "doughnut",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "scatter",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The scatter treatment takes one Y series with at least two different X coordinates."
+                }
+              ]
+            },
+            {
+              "form": "combination",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "count",
+          "typography": {
+            "preferred": "Manrope",
+            "face": "Manrope",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 12,
+          "labels": [
+            "Planned",
+            "Filled"
+          ],
+          "palette": [
+            "E9A15F",
+            "F9EFE0"
+          ],
+          "resolved": "combination"
+        }
+      }
+    ],
+    "bytes": 477096,
+    "charts": 13,
+    "workbooks": 13,
+    "warnings": [],
+    "values": [
+      -2.25,
+      0,
+      null,
+      3.875
+    ],
+    "source": "visualization-fixtures.csv",
+    "themePin": {
+      "id": "boardroom",
+      "version": 2
+    }
+  },
+  {
+    "theme": "finance",
+    "slides": [
+      {
+        "type": "chart",
+        "layout": "e-boardroom-plot",
+        "diagnostics": [],
+        "requested": "e-boardroom-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:8139da66-0d75-42f8-af88-25dbfb70ff8e/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Revenue",
+                "values": [
+                  621.25,
+                  708.5,
+                  782.75,
+                  819.25
+                ]
+              }
+            ],
+            "categories": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "chartType": "column"
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Revenue by quarter",
+        "visualization": {
+          "requested": "column",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "stacked-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                }
+              ]
+            },
+            {
+              "form": "grouped-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                }
+              ]
+            },
+            {
+              "form": "line",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "area",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "pie",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "doughnut",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "scatter",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The scatter treatment takes one Y series with at least two different X coordinates."
+                }
+              ]
+            },
+            {
+              "form": "combination",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The same-axis combination takes two named series: columns first, line second."
+                }
+              ]
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "USD",
+          "typography": {
+            "preferred": "Inter",
+            "face": "Inter",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 12,
+          "labels": [
+            "Revenue"
+          ],
+          "palette": [
+            "385B90",
+            "536172",
+            "162334"
+          ],
+          "resolved": "column"
+        }
+      },
+      {
+        "type": "chart",
+        "layout": "e-data-intelligence-plot",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:f475e5a4-0117-41b6-b18c-a6d9d5b45a17/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Budget",
+                "values": [
+                  150,
+                  165,
+                  177,
+                  182
+                ]
+              },
+              {
+                "name": "Actual",
+                "values": [
+                  151,
+                  159.5,
+                  178.25,
+                  179
+                ]
+              }
+            ],
+            "categories": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "chartType": "grouped-column"
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Expense budget and actual",
+        "visualization": {
+          "requested": "grouped-column",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "stacked-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "grouped-column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "line",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "area",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The area treatment requires one nonnegative magnitude series."
+                }
+              ]
+            },
+            {
+              "form": "pie",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "doughnut",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "scatter",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The scatter treatment takes one Y series with at least two different X coordinates."
+                }
+              ]
+            },
+            {
+              "form": "combination",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "USD",
+          "typography": {
+            "preferred": "IBM Plex Sans",
+            "face": "IBM Plex Sans",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 12,
+          "labels": [
+            "Budget · budget",
+            "Actual · actual"
+          ],
+          "palette": [
+            "007969",
+            "4F6667",
+            "102A31"
+          ],
+          "resolved": "grouped-column"
+        }
+      },
+      {
+        "type": "chart",
+        "layout": "e-data-intelligence-plot",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:1c12c1f2-4785-464f-9693-29856b1bd6df/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Actual",
+                "values": [
+                  12,
+                  18,
+                  24,
+                  null
+                ]
+              },
+              {
+                "name": "Forecast",
+                "values": [
+                  null,
+                  21,
+                  27,
+                  31
+                ]
+              }
+            ],
+            "categories": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "chartType": "combination"
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Volume outlook",
+        "visualization": {
+          "requested": "combination",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Incomplete stacks, filled areas or scatter coordinates use a ledger."
+                }
+              ]
+            },
+            {
+              "form": "stacked-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Incomplete stacks, filled areas or scatter coordinates use a ledger."
+                }
+              ]
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "grouped-column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "line",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "area",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The area treatment requires one nonnegative magnitude series."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Incomplete stacks, filled areas or scatter coordinates use a ledger."
+                }
+              ]
+            },
+            {
+              "form": "pie",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "doughnut",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "scatter",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The scatter treatment takes one Y series with at least two different X coordinates."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Incomplete stacks, filled areas or scatter coordinates use a ledger."
+                }
+              ]
+            },
+            {
+              "form": "combination",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "count",
+          "typography": {
+            "preferred": "IBM Plex Sans",
+            "face": "IBM Plex Sans",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 12,
+          "labels": [
+            "Actual · actual",
+            "Forecast · forecast"
+          ],
+          "palette": [
+            "007969",
+            "4F6667",
+            "102A31"
+          ],
+          "resolved": "combination"
+        }
+      },
+      {
+        "type": "table",
+        "layout": "e-boardroom-ledger",
+        "diagnostics": [],
+        "requested": "e-boardroom-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:1fc07623-f3aa-40eb-b4dd-1278e2fab341/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Accounts",
+                "Q3",
+                "Q4"
+              ],
+              [
+                "Revenue",
+                "782.75",
+                "819.25"
+              ],
+              [
+                "Cost of sales",
+                "−241",
+                "−249.50"
+              ],
+              [
+                "Gross profit",
+                "541.75",
+                "569.75"
+              ],
+              [
+                "Operating costs",
+                "−178.25",
+                "−179"
+              ],
+              [
+                "Operating income",
+                "363.50",
+                "390.75"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Profit and loss"
+      },
+      {
+        "type": "chart",
+        "layout": "f-data-intelligence-visual",
+        "diagnostics": [],
+        "requested": "f-data-intelligence-visual",
+        "family": "visualization",
+        "native": [],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "Opening to closing cash",
+        "visualization": {
+          "requested": "bridge",
+          "resolved": "bridge",
+          "reasons": []
+        }
+      },
+      {
+        "type": "chart",
+        "layout": "e-data-intelligence-ledger",
+        "diagnostics": [
+          {
+            "code": "COMPOSITION_FALLBACK",
+            "message": "Showing Full-width native ledger because Plot and interpretation rail cannot show the saved content in its protected regions."
+          },
+          {
+            "code": "UNSUPPORTED_CHART",
+            "message": "Secondary axes are not enabled; independent units remain in the ledger.",
+            "slot": "chart"
+          },
+          {
+            "code": "MIXED_UNITS",
+            "message": "Unlike values cannot share the same scale.",
+            "slot": "chart"
+          }
+        ],
+        "requested": "e-data-intelligence-plot",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:aa478e54-6157-4d13-9940-4bb8c6897b70/alternate-table",
+            "kind": "table",
+            "rows": [
+              [
+                "Category",
+                "Visits (count)",
+                "Cost (USD)"
+              ],
+              [
+                "Q1",
+                "12",
+                "72.5"
+              ],
+              [
+                "Q2",
+                "18",
+                "93"
+              ],
+              [
+                "Q3",
+                "24",
+                "106.25"
+              ],
+              [
+                "Q4",
+                "34",
+                "145"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Like periods, unlike units",
+        "visualization": {
+          "requested": "secondary-axis",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "MIXED_UNITS",
+                  "message": "Unlike values cannot share the same scale."
+                }
+              ]
+            },
+            {
+              "form": "column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "MIXED_UNITS",
+                  "message": "Unlike values cannot share the same scale."
+                }
+              ]
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "MIXED_UNITS",
+                  "message": "Unlike values cannot share the same scale."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "stacked-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "MIXED_UNITS",
+                  "message": "Unlike values cannot share the same scale."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "MIXED_UNITS",
+                  "message": "Unlike values cannot share the same scale."
+                }
+              ]
+            },
+            {
+              "form": "grouped-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "MIXED_UNITS",
+                  "message": "Unlike values cannot share the same scale."
+                }
+              ]
+            },
+            {
+              "form": "line",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "MIXED_UNITS",
+                  "message": "Unlike values cannot share the same scale."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "area",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "MIXED_UNITS",
+                  "message": "Unlike values cannot share the same scale."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The area treatment requires one nonnegative magnitude series."
+                }
+              ]
+            },
+            {
+              "form": "pie",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "MIXED_UNITS",
+                  "message": "Unlike values cannot share the same scale."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "doughnut",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "MIXED_UNITS",
+                  "message": "Unlike values cannot share the same scale."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "scatter",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "MIXED_UNITS",
+                  "message": "Unlike values cannot share the same scale."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The scatter treatment takes one Y series with at least two different X coordinates."
+                }
+              ]
+            },
+            {
+              "form": "combination",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "MIXED_UNITS",
+                  "message": "Unlike values cannot share the same scale."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                },
+                {
+                  "code": "MIXED_UNITS",
+                  "message": "Unlike values cannot share the same scale."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "count",
+          "typography": {
+            "preferred": "IBM Plex Sans",
+            "face": "IBM Plex Sans",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 12,
+          "labels": [
+            "Visits",
+            "Cost"
+          ],
+          "palette": [
+            "007969",
+            "4F6667",
+            "102A31"
+          ],
+          "resolved": "ledger"
+        }
+      },
+      {
+        "type": "table",
+        "layout": "e-boardroom-ledger",
+        "diagnostics": [],
+        "requested": "e-boardroom-ledger",
+        "family": "ledger",
+        "page": {
+          "root": "afda9325-c417-44b0-aea6-968ed06d5477",
+          "index": 1,
+          "total": 3
+        },
+        "native": [
+          {
+            "name": "sf:afda9325-c417-44b0-aea6-968ed06d5477/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Reference",
+                "Balance (USD)",
+                "Status"
+              ],
+              [
+                "R1",
+                "0.25",
+                "Pending"
+              ],
+              [
+                "R2",
+                "-1.25",
+                "Verified"
+              ],
+              [
+                "R3",
+                "2.25",
+                "Verified"
+              ],
+              [
+                "R4",
+                "-3.25",
+                "Pending"
+              ],
+              [
+                "R5",
+                "4.25",
+                "Verified"
+              ],
+              [
+                "R6",
+                "-5.25",
+                "Verified"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Reconciliation register"
+      },
+      {
+        "type": "table",
+        "layout": "e-boardroom-ledger",
+        "diagnostics": [],
+        "requested": "e-boardroom-ledger",
+        "family": "ledger",
+        "page": {
+          "root": "afda9325-c417-44b0-aea6-968ed06d5477",
+          "index": 2,
+          "total": 3
+        },
+        "native": [
+          {
+            "name": "sf:2e66be0a-3c26-40cb-9cb4-e7468c2ca018/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Reference",
+                "Balance (USD)",
+                "Status"
+              ],
+              [
+                "R7",
+                "6.25",
+                "Pending"
+              ],
+              [
+                "R8",
+                "-7.25",
+                "Verified"
+              ],
+              [
+                "R9",
+                "8.25",
+                "Verified"
+              ],
+              [
+                "R10",
+                "-9.25",
+                "Pending"
+              ],
+              [
+                "R11",
+                "10.25",
+                "Verified"
+              ],
+              [
+                "R12",
+                "-11.25",
+                "Verified"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Reconciliation register"
+      },
+      {
+        "type": "table",
+        "layout": "e-boardroom-ledger",
+        "diagnostics": [],
+        "requested": "e-boardroom-ledger",
+        "family": "ledger",
+        "page": {
+          "root": "afda9325-c417-44b0-aea6-968ed06d5477",
+          "index": 3,
+          "total": 3
+        },
+        "native": [
+          {
+            "name": "sf:87949ccb-cec1-4a02-bf8c-c75784aa10a4/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Reference",
+                "Balance (USD)",
+                "Status"
+              ],
+              [
+                "R13",
+                "12.25",
+                "Pending"
+              ],
+              [
+                "R14",
+                "-13.25",
+                "Verified"
+              ],
+              [
+                "R15",
+                "14.25",
+                "Verified"
+              ],
+              [
+                "R16",
+                "-15.25",
+                "Pending"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Reconciliation register"
+      }
+    ],
+    "bytes": 359463,
+    "charts": 3,
+    "workbooks": 3,
+    "warnings": [
+      {
+        "code": "COMPOSITION_FALLBACK",
+        "slideNumber": 6,
+        "message": "Showing Full-width native ledger because Plot and interpretation rail cannot show the saved content in its protected regions."
+      },
+      {
+        "code": "UNSUPPORTED_CHART",
+        "slideNumber": 6,
+        "message": "Secondary axes are not enabled; independent units remain in the ledger."
+      },
+      {
+        "code": "MIXED_UNITS",
+        "slideNumber": 6,
+        "message": "Unlike values cannot share the same scale."
+      }
+    ],
+    "source": "visualization-fixtures.csv",
+    "themePin": {
+      "id": "boardroom",
+      "version": 2
+    }
+  },
+  {
+    "theme": "kpi-dashboard",
+    "slides": [
+      {
+        "type": "metric",
+        "layout": "f-cinematic-visual",
+        "diagnostics": [],
+        "requested": "f-cinematic-visual",
+        "family": "visualization",
+        "native": [],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "Bench exposure",
+        "visualization": {
+          "requested": "kpi",
+          "resolved": "kpi",
+          "reasons": []
+        }
+      },
+      {
+        "type": "metric",
+        "layout": "f-data-intelligence-visual",
+        "diagnostics": [],
+        "requested": "f-data-intelligence-visual",
+        "family": "visualization",
+        "native": [],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "Quarterly measures",
+        "visualization": {
+          "requested": "kpi",
+          "resolved": "kpi",
+          "reasons": []
+        }
+      },
+      {
+        "type": "metric",
+        "layout": "f-venture-visual",
+        "diagnostics": [],
+        "requested": "f-venture-visual",
+        "family": "visualization",
+        "native": [],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "Opening a second region",
+        "visualization": {
+          "requested": "kpi",
+          "resolved": "kpi",
+          "reasons": []
+        }
+      },
+      {
+        "type": "chart",
+        "layout": "e-data-intelligence-dashboard",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-dashboard",
+        "family": "dashboard",
+        "native": [
+          {
+            "name": "sf:3e32fb5a-702b-4b1d-be2a-dfe4bc440838/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Visits",
+                "values": [
+                  12,
+                  18,
+                  24,
+                  34
+                ]
+              }
+            ],
+            "categories": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "chartType": "column"
+          },
+          {
+            "name": "sf:3e32fb5a-702b-4b1d-be2a-dfe4bc440838/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Visits"
+              ],
+              [
+                "Q3",
+                "24"
+              ],
+              [
+                "Q4",
+                "34"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Intake monitoring",
+        "visualization": {
+          "requested": "column",
+          "candidates": [
+            {
+              "form": "bar",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "column",
+              "eligible": true,
+              "reasons": []
+            },
+            {
+              "form": "stacked-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "stacked-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Stack additive series only when they share a stated scope and basis."
+                }
+              ]
+            },
+            {
+              "form": "grouped-bar",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                }
+              ]
+            },
+            {
+              "form": "grouped-column",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Grouping requires at least two comparable series."
+                }
+              ]
+            },
+            {
+              "form": "line",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "area",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                }
+              ]
+            },
+            {
+              "form": "pie",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "doughnut",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The positive parts must account for one explicit, reconciled whole."
+                }
+              ]
+            },
+            {
+              "form": "scatter",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Scatter requires complete paired X values and an explicit numeric X label/unit; other charts use named categories."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The scatter treatment takes one Y series with at least two different X coordinates."
+                }
+              ]
+            },
+            {
+              "form": "combination",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "Line, area and combination charts require an explicit time order."
+                },
+                {
+                  "code": "VISUAL_INELIGIBLE",
+                  "message": "The same-axis combination takes two named series: columns first, line second."
+                }
+              ]
+            },
+            {
+              "form": "secondary-axis",
+              "eligible": false,
+              "reasons": [
+                {
+                  "code": "UNSUPPORTED_CHART",
+                  "message": "Secondary axes are not enabled; independent units remain in the ledger."
+                }
+              ]
+            }
+          ],
+          "fallback": "ledger",
+          "unit": "count",
+          "typography": {
+            "preferred": "IBM Plex Sans",
+            "face": "IBM Plex Sans",
+            "weight": 400,
+            "script": "default",
+            "direction": "ltr",
+            "fallback": "Arial"
+          },
+          "points": 12,
+          "labels": [
+            "Visits"
+          ],
+          "palette": [
+            "007969",
+            "4F6667",
+            "102A31"
+          ],
+          "resolved": "column"
+        }
+      }
+    ],
+    "bytes": 137856,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "source": "visualization-fixtures.csv",
+    "themePin": {
+      "id": "cinematic",
+      "version": 3
+    }
+  },
+  {
+    "theme": "workflows-and-hierarchy",
+    "slides": [
+      {
+        "type": "process",
+        "layout": "f-swiss-grid-visual",
+        "diagnostics": [],
+        "requested": "f-swiss-grid-visual",
+        "family": "visualization",
+        "native": [
+          {
+            "name": "sf:6d970472-d319-4a3c-8e6e-c0d3ed57f046/edge-intake-check",
+            "kind": "shape",
+            "box": {
+              "x": 2.9208,
+              "y": 2.963,
+              "w": 0.572533333333333,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.572533333333333,
+            "dy": 0
+          },
+          {
+            "name": "sf:6d970472-d319-4a3c-8e6e-c0d3ed57f046/edge-check-release",
+            "kind": "shape",
+            "box": {
+              "x": 5.934133333333332,
+              "y": 2.963,
+              "w": 0.5725333333333334,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.5725333333333334,
+            "dy": 0
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "Input to service",
+        "visualization": {
+          "requested": "horizontal",
+          "resolved": "horizontal",
+          "reasons": []
+        }
+      },
+      {
+        "type": "process",
+        "layout": "f-dispatch-visual",
+        "diagnostics": [],
+        "requested": "f-dispatch-visual",
+        "family": "visualization",
+        "native": [],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "Review field notes",
+        "visualization": {
+          "requested": "vertical",
+          "resolved": "vertical",
+          "reasons": []
+        }
+      },
+      {
+        "type": "process",
+        "layout": "f-obsidian-systems-visual",
+        "diagnostics": [],
+        "requested": "f-obsidian-systems-visual",
+        "family": "visualization",
+        "native": [
+          {
+            "name": "sf:c996c748-c297-40e6-bf61-c730fe75bc10/edge-gate-pass",
+            "kind": "shape",
+            "box": {
+              "x": 2.78,
+              "y": 2.50575,
+              "w": 0.7200000000000002,
+              "h": 0.5457500000000001
+            },
+            "dx": 0.7200000000000002,
+            "dy": -0.5457500000000001
+          },
+          {
+            "name": "sf:c996c748-c297-40e6-bf61-c730fe75bc10/edge-gate-fail",
+            "kind": "shape",
+            "box": {
+              "x": 2.78,
+              "y": 3.0515,
+              "w": 0.7200000000000002,
+              "h": 0.5457499999999998
+            },
+            "dx": 0.7200000000000002,
+            "dy": 0.5457499999999998
+          },
+          {
+            "name": "sf:c996c748-c297-40e6-bf61-c730fe75bc10/edge-pass-publish",
+            "kind": "shape",
+            "box": {
+              "x": 5.78,
+              "y": 2.50575,
+              "w": 0.7199999999999996,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.7199999999999996,
+            "dy": 0
+          },
+          {
+            "name": "sf:c996c748-c297-40e6-bf61-c730fe75bc10/edge-fail-fix",
+            "kind": "shape",
+            "box": {
+              "x": 5.78,
+              "y": 3.59725,
+              "w": 0.7199999999999996,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.7199999999999996,
+            "dy": 0
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "Signal handling",
+        "visualization": {
+          "requested": "workflow",
+          "resolved": "workflow",
+          "reasons": []
+        }
+      },
+      {
+        "type": "process",
+        "layout": "f-studio-pop-visual",
+        "diagnostics": [],
+        "requested": "f-studio-pop-visual",
+        "family": "visualization",
+        "native": [
+          {
+            "name": "sf:3d8b92d2-a1fd-4e6e-8027-56e9d7409dd1/edge-n0-n1",
+            "kind": "shape",
+            "box": {
+              "x": 3.7344,
+              "y": 2.314,
+              "w": 2.5311999999999997,
+              "h": 0.0029500000000000004
+            },
+            "dx": 2.5311999999999997,
+            "dy": 0
+          },
+          {
+            "name": "sf:3d8b92d2-a1fd-4e6e-8027-56e9d7409dd1/edge-n1-n2",
+            "kind": "shape",
+            "box": {
+              "x": 7.5312,
+              "y": 2.668,
+              "w": 0.00904,
+              "h": 0.708
+            },
+            "dx": 0,
+            "dy": 0.708
+          },
+          {
+            "name": "sf:3d8b92d2-a1fd-4e6e-8027-56e9d7409dd1/edge-n2-n3",
+            "kind": "shape",
+            "box": {
+              "x": 3.7344,
+              "y": 3.73,
+              "w": 2.5311999999999997,
+              "h": 0.0029500000000000004
+            },
+            "dx": -2.5311999999999997,
+            "dy": 0
+          },
+          {
+            "name": "sf:3d8b92d2-a1fd-4e6e-8027-56e9d7409dd1/edge-n3-n0",
+            "kind": "shape",
+            "box": {
+              "x": 2.4688,
+              "y": 2.668,
+              "w": 0.00904,
+              "h": 0.708
+            },
+            "dx": 0,
+            "dy": -0.708
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "Print proof cycle",
+        "visualization": {
+          "requested": "cycle",
+          "resolved": "cycle",
+          "reasons": []
+        }
+      },
+      {
+        "type": "process",
+        "layout": "f-obsidian-systems-visual",
+        "diagnostics": [],
+        "requested": "f-obsidian-systems-visual",
+        "family": "visualization",
+        "native": [
+          {
+            "name": "sf:073b4c6a-5c37-4e86-b0eb-1dda061e0b1d/edge-lead-field",
+            "kind": "shape",
+            "box": {
+              "x": 2.75,
+              "y": 2.58835,
+              "w": 2.25,
+              "h": 0.25665
+            },
+            "dx": -2.25,
+            "dy": 0.25665
+          },
+          {
+            "name": "sf:073b4c6a-5c37-4e86-b0eb-1dda061e0b1d/edge-lead-desk",
+            "kind": "shape",
+            "box": {
+              "x": 5,
+              "y": 2.58835,
+              "w": 2.25,
+              "h": 0.25665
+            },
+            "dx": 2.25,
+            "dy": 0.25665
+          },
+          {
+            "name": "sf:073b4c6a-5c37-4e86-b0eb-1dda061e0b1d/edge-field-wk1",
+            "kind": "shape",
+            "box": {
+              "x": 2.75,
+              "y": 3.47335,
+              "w": 0.009000000000000001,
+              "h": 0.25664999999999993
+            },
+            "dx": 0,
+            "dy": 0.25664999999999993
+          },
+          {
+            "name": "sf:073b4c6a-5c37-4e86-b0eb-1dda061e0b1d/edge-desk-wk2",
+            "kind": "shape",
+            "box": {
+              "x": 7.25,
+              "y": 3.47335,
+              "w": 0.009000000000000001,
+              "h": 0.25664999999999993
+            },
+            "dx": 0,
+            "dy": 0.25664999999999993
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "Operations reporting",
+        "visualization": {
+          "requested": "hierarchy",
+          "resolved": "hierarchy",
+          "reasons": []
+        }
+      },
+      {
+        "type": "process",
+        "layout": "f-boardroom-visual",
+        "diagnostics": [
+          {
+            "code": "VISUAL_INELIGIBLE",
+            "message": "The relationships do not form a supported single-root, adjacent-level graph. See the original structured material in the notes.",
+            "slot": "visualization"
+          }
+        ],
+        "requested": "f-boardroom-visual",
+        "family": "visualization",
+        "native": [
+          {
+            "name": "sf:6794bea9-17d4-49a1-a627-7afb22ea0c96/visual-ledger",
+            "kind": "table",
+            "rows": [
+              [
+                "Item",
+                "Role / lane",
+                "Date / detail",
+                "Supplied outgoing links"
+              ],
+              [
+                "Field team",
+                "",
+                "",
+                ""
+              ],
+              [
+                "Service desk",
+                "",
+                "",
+                ""
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "Coverage directory",
+        "visualization": {
+          "requested": "hierarchy",
+          "resolved": "ledger",
+          "reasons": [
+            {
+              "code": "VISUAL_INELIGIBLE",
+              "message": "The relationships do not form a supported single-root, adjacent-level graph."
+            }
+          ]
+        }
+      }
+    ],
+    "bytes": 143548,
+    "charts": 0,
+    "workbooks": 0,
+    "warnings": [
+      {
+        "code": "VISUAL_INELIGIBLE",
+        "slideNumber": 6,
+        "message": "The relationships do not form a supported single-root, adjacent-level graph. See the original structured material in the notes."
+      }
+    ],
+    "source": "visualization-fixtures.csv",
+    "themePin": {
+      "id": "swiss-grid",
+      "version": 2
+    }
+  },
+  {
+    "theme": "timelines-and-infographics",
+    "slides": [
+      {
+        "type": "timeline",
+        "layout": "f-swiss-grid-visual",
+        "diagnostics": [],
+        "requested": "f-swiss-grid-visual",
+        "family": "visualization",
+        "native": [],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "Field milestones",
+        "visualization": {
+          "requested": "timeline",
+          "resolved": "timeline",
+          "reasons": []
+        }
+      },
+      {
+        "type": "timeline",
+        "layout": "f-research-folio-visual",
+        "diagnostics": [],
+        "requested": "f-research-folio-visual",
+        "family": "visualization",
+        "native": [],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "Sampling chronology",
+        "visualization": {
+          "requested": "timeline",
+          "resolved": "timeline",
+          "reasons": []
+        }
+      },
+      {
+        "type": "timeline",
+        "layout": "f-campaign-signal-visual",
+        "diagnostics": [],
+        "requested": "f-campaign-signal-visual",
+        "family": "visualization",
+        "native": [],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "Launch by workstream",
+        "visualization": {
+          "requested": "roadmap",
+          "resolved": "roadmap",
+          "reasons": []
+        }
+      },
+      {
+        "type": "process",
+        "layout": "f-research-folio-visual",
+        "diagnostics": [],
+        "requested": "f-research-folio-visual",
+        "family": "visualization",
+        "native": [],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "Evidence and limits",
+        "visualization": {
+          "requested": "facts",
+          "resolved": "facts",
+          "reasons": []
+        }
+      }
+    ],
+    "bytes": 105290,
+    "charts": 0,
+    "workbooks": 0,
+    "warnings": [],
+    "source": "visualization-fixtures.csv",
+    "themePin": {
+      "id": "swiss-grid",
+      "version": 2
+    }
+  },
+  {
+    "theme": "funnels-and-matrices",
+    "slides": [
+      {
+        "type": "chart",
+        "layout": "f-campaign-signal-visual",
+        "diagnostics": [],
+        "requested": "f-campaign-signal-visual",
+        "family": "visualization",
+        "native": [],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "From entry to retention",
+        "visualization": {
+          "requested": "funnel",
+          "resolved": "funnel",
+          "reasons": []
+        }
+      },
+      {
+        "type": "chart",
+        "layout": "f-campaign-signal-visual",
+        "diagnostics": [
+          {
+            "code": "VISUAL_FALLBACK",
+            "message": "Independent bars: funnel cohort/order was not verified.",
+            "slot": "visualization"
+          }
+        ],
+        "requested": "f-campaign-signal-visual",
+        "family": "visualization",
+        "native": [],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "Independent campaign counts",
+        "visualization": {
+          "requested": "funnel",
+          "resolved": "labeled-values",
+          "reasons": [
+            {
+              "code": "VISUAL_FALLBACK",
+              "message": "Independent bars: funnel cohort/order was not verified."
+            }
+          ]
+        }
+      },
+      {
+        "type": "comparison",
+        "layout": "f-studio-pop-visual",
+        "diagnostics": [],
+        "requested": "f-studio-pop-visual",
+        "family": "visualization",
+        "native": [],
+        "citation": "Source: visualization-fixtures.csv · Row 2",
+        "title": "Edition planning",
+        "visualization": {
+          "requested": "swot",
+          "resolved": "swot",
+          "reasons": []
+        }
+      },
+      {
+        "type": "comparison",
+        "layout": "e-atelier-matrix",
+        "diagnostics": [],
+        "requested": "e-atelier-matrix",
+        "family": "matrix",
+        "native": [
+          {
+            "name": "sf:3474d68b-6b29-476c-9e83-8663e8a562f7/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Attribute",
+                "Terra",
+                "Forma"
+              ],
+              [
+                "Finish",
+                "Matte",
+                "Gloss"
+              ],
+              [
+                "Height (cm)",
+                "22.5",
+                "18"
+              ],
+              [
+                "Batch",
+                "A01",
+                "C02"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Specimen notes"
+      },
+      {
+        "type": "comparison",
+        "layout": "e-boardroom-matrix",
+        "diagnostics": [],
+        "requested": "e-boardroom-matrix",
+        "family": "matrix",
+        "native": [
+          {
+            "name": "sf:3b6b6ce8-aaf2-4bda-9346-61be032bd190/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Impact / likelihood",
+                "Low",
+                "High"
+              ],
+              [
+                "Low",
+                "Schedule change",
+                "Late intake"
+              ],
+              [
+                "High",
+                "Depot closure",
+                "Staffing gap"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: visualization-fixtures.csv · Visualization fixtures · +1 in notes",
+        "title": "Operating-risk grid"
+      }
+    ],
+    "bytes": 150144,
+    "charts": 0,
+    "workbooks": 0,
+    "warnings": [
+      {
+        "code": "VISUAL_FALLBACK",
+        "slideNumber": 2,
+        "message": "Independent bars: funnel cohort/order was not verified."
+      }
+    ],
+    "source": "visualization-fixtures.csv",
+    "themePin": {
+      "id": "campaign-signal",
+      "version": 2
+    }
+  }
+]

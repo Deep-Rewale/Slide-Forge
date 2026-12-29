@@ -1,0 +1,535 @@
+{
+  "id": "09-data-heavy",
+  "title": "Harbor Fulfillment — throughput and service mix",
+  "theme": "minimal",
+  "mode": "mock-planned",
+  "presentationId": "6b11439d1cbe195cc604ebf7",
+  "planVersion": 1,
+  "sourceFormats": [
+    "txt",
+    "xlsx"
+  ],
+  "planningMs": 169,
+  "exportMs": 447,
+  "planBytes": 14029,
+  "bytes": 233213,
+  "slides": 12,
+  "charts": 2,
+  "workbooks": 2,
+  "pictures": 0,
+  "notes": 12,
+  "tables": 0,
+  "duplicateObjectIds": [],
+  "warnings": [],
+  "types": [
+    "title",
+    "agenda",
+    "executive-summary",
+    "chart",
+    "text",
+    "metric",
+    "text",
+    "chart",
+    "metric",
+    "text",
+    "text",
+    "conclusion"
+  ],
+  "slideTitles": [
+    "Harbor Fulfillment — throughput and service mix",
+    "Agenda",
+    "Executive summary",
+    "Observed figures",
+    "Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exceptio",
+    "Observed figure 5",
+    "Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exceptio",
+    "Observed figures",
+    "Observed figure 3",
+    "The Q4 sample includes 16 hubs. Throughput is recorded as completed orders; minu",
+    "Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exceptio",
+    "Conclusion"
+  ],
+  "plan": {
+    "title": "Harbor Fulfillment — throughput and service mix",
+    "subtitle": "For Planning analysts",
+    "objective": "Distinguish volume, handling duration, and on-time performance across hubs.",
+    "audience": "Planning analysts",
+    "estimatedSlideCount": 12,
+    "themeHints": [
+      "source-cited claims",
+      "clear structure"
+    ],
+    "slides": [
+      {
+        "slideNumber": 1,
+        "type": "title",
+        "title": "Harbor Fulfillment — throughput and service mix",
+        "subtitle": "For Planning analysts",
+        "keyPoints": [],
+        "bodyContent": "",
+        "visualRecommendation": "Clean opening slide with the presentation title and objective.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Open the deck for Planning analysts and state the objective: Distinguish volume, handling duration, and on-time performance across hubs."
+      },
+      {
+        "slideNumber": 2,
+        "type": "agenda",
+        "title": "Agenda",
+        "subtitle": "",
+        "keyPoints": [
+          "The Q4 sample includes 16 hubs. Throughput is recorded as completed orders; minutes per order excludes planned downtime.",
+          "On-time service and exception rate are separate measures and must not be added to volume or minutes.",
+          "Match weekly staffing changes to demand by hub and verify whether savings persist after seasonal peaks."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Numbered agenda list of the sections to come.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11439c1cbe195cc604ebf5",
+            "fileName": "09-data-heavy-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf5",
+            "fileName": "09-data-heavy-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf5",
+            "fileName": "09-data-heavy-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          }
+        ],
+        "speakerNotes": "Talk through: The Q4 sample includes 16 hubs. Throughput is recorded as completed orders; minutes per order excludes planned downtime.; On-time service and exception rate are separate measures and must not be added to volume or minutes."
+      },
+      {
+        "slideNumber": 3,
+        "type": "executive-summary",
+        "title": "Executive summary",
+        "subtitle": "",
+        "keyPoints": [
+          "row 2: Hub 01 | 1800 | 1920 | 1850 | 2085 | 11 | 91 | 2 | 380",
+          "row 3: Hub 02 | 1887 | 1985 | 1929 | 2146 | 12 | 92 | 3 | 397"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Summary slide with the most important takeaways.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11439c1cbe195cc604ebf6",
+            "fileName": "09-data-heavy-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A1",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A1",
+            "sheet": "Quarterly figures",
+            "cell": "A1"
+          }
+        ],
+        "speakerNotes": "Talk through: row 2: Hub 01 | 1800 | 1920 | 1850 | 2085 | 11 | 91 | 2 | 380; row 3: Hub 02 | 1887 | 1985 | 1929 | 2146 | 12 | 92 | 3 | 397"
+      },
+      {
+        "slideNumber": 4,
+        "type": "chart",
+        "title": "Observed figures",
+        "subtitle": "",
+        "keyPoints": [
+          "The Q4 sample includes 16 hubs. Throughput is recorded as completed orders; minutes per order excludes planned downtime.",
+          "On-time service and exception rate are separate measures and must not be added to volume or minutes.",
+          "Match weekly staffing changes to demand by hub and verify whether savings persist after seasonal peaks."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Chart slide (bar) driven by the cited figures.",
+        "chartRecommendation": {
+          "chartType": "bar",
+          "description": "Compare the numeric values recorded in the source material."
+        },
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11439c1cbe195cc604ebf5",
+            "fileName": "09-data-heavy-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf5",
+            "fileName": "09-data-heavy-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf5",
+            "fileName": "09-data-heavy-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          }
+        ],
+        "speakerNotes": "Talk through: The Q4 sample includes 16 hubs. Throughput is recorded as completed orders; minutes per order excludes planned downtime.; On-time service and exception rate are separate measures and must not be added to volume or minutes."
+      },
+      {
+        "slideNumber": 5,
+        "type": "text",
+        "title": "Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exceptio",
+        "subtitle": "",
+        "keyPoints": [
+          "Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exception % Staff hours",
+          "Hub 01 1800 1920 1850 2085 11 91 2 380",
+          "Hub 02 1887 1985 1929 2146 12 92 3 397"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Content slide with cited bullet points.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11439c1cbe195cc604ebf6",
+            "fileName": "09-data-heavy-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A1",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A1",
+            "sheet": "Quarterly figures",
+            "cell": "A1"
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf6",
+            "fileName": "09-data-heavy-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A2",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A2",
+            "sheet": "Quarterly figures",
+            "cell": "A2"
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf6",
+            "fileName": "09-data-heavy-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A3",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A3",
+            "sheet": "Quarterly figures",
+            "cell": "A3"
+          }
+        ],
+        "speakerNotes": "Talk through: Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exception % Staff hours; Hub 01 1800 1920 1850 2085 11 91 2 380"
+      },
+      {
+        "slideNumber": 6,
+        "type": "metric",
+        "title": "Observed figure 5",
+        "subtitle": "",
+        "keyPoints": [
+          "The Q4 sample includes 16 hubs. Throughput is recorded as completed orders; minutes per order excludes planned downtime.",
+          "On-time service and exception rate are separate measures and must not be added to volume or minutes.",
+          "Match weekly staffing changes to demand by hub and verify whether savings persist after seasonal peaks."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Large-number metric slide with the cited value.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11439c1cbe195cc604ebf5",
+            "fileName": "09-data-heavy-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf5",
+            "fileName": "09-data-heavy-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf5",
+            "fileName": "09-data-heavy-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf6",
+            "fileName": "09-data-heavy-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A4",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A4",
+            "sheet": "Quarterly figures",
+            "cell": "A4"
+          }
+        ],
+        "speakerNotes": "Talk through: The Q4 sample includes 16 hubs. Throughput is recorded as completed orders; minutes per order excludes planned downtime.; On-time service and exception rate are separate measures and must not be added to volume or minutes."
+      },
+      {
+        "slideNumber": 7,
+        "type": "text",
+        "title": "Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exceptio",
+        "subtitle": "",
+        "keyPoints": [
+          "Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exception % Staff hours",
+          "Hub 01 1800 1920 1850 2085 11 91 2 380",
+          "Hub 02 1887 1985 1929 2146 12 92 3 397"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Content slide with cited bullet points.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11439c1cbe195cc604ebf6",
+            "fileName": "09-data-heavy-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A1",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A1",
+            "sheet": "Quarterly figures",
+            "cell": "A1"
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf6",
+            "fileName": "09-data-heavy-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A2",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A2",
+            "sheet": "Quarterly figures",
+            "cell": "A2"
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf6",
+            "fileName": "09-data-heavy-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A3",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A3",
+            "sheet": "Quarterly figures",
+            "cell": "A3"
+          }
+        ],
+        "speakerNotes": "Talk through: Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exception % Staff hours; Hub 01 1800 1920 1850 2085 11 91 2 380"
+      },
+      {
+        "slideNumber": 8,
+        "type": "chart",
+        "title": "Observed figures",
+        "subtitle": "",
+        "keyPoints": [
+          "The Q4 sample includes 16 hubs. Throughput is recorded as completed orders; minutes per order excludes planned downtime.",
+          "On-time service and exception rate are separate measures and must not be added to volume or minutes.",
+          "Match weekly staffing changes to demand by hub and verify whether savings persist after seasonal peaks."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Chart slide (bar) driven by the cited figures.",
+        "chartRecommendation": {
+          "chartType": "bar",
+          "description": "Compare the numeric values recorded in the source material."
+        },
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11439c1cbe195cc604ebf5",
+            "fileName": "09-data-heavy-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf5",
+            "fileName": "09-data-heavy-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf5",
+            "fileName": "09-data-heavy-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          }
+        ],
+        "speakerNotes": "Talk through: The Q4 sample includes 16 hubs. Throughput is recorded as completed orders; minutes per order excludes planned downtime.; On-time service and exception rate are separate measures and must not be added to volume or minutes."
+      },
+      {
+        "slideNumber": 9,
+        "type": "metric",
+        "title": "Observed figure 3",
+        "subtitle": "",
+        "keyPoints": [
+          "Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exception % Staff hours",
+          "Hub 01 1800 1920 1850 2085 11 91 2 380",
+          "Hub 02 1887 1985 1929 2146 12 92 3 397"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Large-number metric slide with the cited value.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11439c1cbe195cc604ebf6",
+            "fileName": "09-data-heavy-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A1",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A1",
+            "sheet": "Quarterly figures",
+            "cell": "A1"
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf6",
+            "fileName": "09-data-heavy-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A2",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A2",
+            "sheet": "Quarterly figures",
+            "cell": "A2"
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf6",
+            "fileName": "09-data-heavy-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A3",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A3",
+            "sheet": "Quarterly figures",
+            "cell": "A3"
+          }
+        ],
+        "speakerNotes": "Talk through: Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exception % Staff hours; Hub 01 1800 1920 1850 2085 11 91 2 380"
+      },
+      {
+        "slideNumber": 10,
+        "type": "text",
+        "title": "The Q4 sample includes 16 hubs. Throughput is recorded as completed orders; minu",
+        "subtitle": "",
+        "keyPoints": [
+          "The Q4 sample includes 16 hubs. Throughput is recorded as completed orders; minutes per order excludes planned downtime.",
+          "On-time service and exception rate are separate measures and must not be added to volume or minutes.",
+          "Match weekly staffing changes to demand by hub and verify whether savings persist after seasonal peaks."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Content slide with cited bullet points.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11439c1cbe195cc604ebf5",
+            "fileName": "09-data-heavy-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf5",
+            "fileName": "09-data-heavy-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf5",
+            "fileName": "09-data-heavy-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          }
+        ],
+        "speakerNotes": "Talk through: The Q4 sample includes 16 hubs. Throughput is recorded as completed orders; minutes per order excludes planned downtime.; On-time service and exception rate are separate measures and must not be added to volume or minutes."
+      },
+      {
+        "slideNumber": 11,
+        "type": "text",
+        "title": "Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exceptio",
+        "subtitle": "",
+        "keyPoints": [
+          "Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exception % Staff hours",
+          "Hub 01 1800 1920 1850 2085 11 91 2 380",
+          "Hub 02 1887 1985 1929 2146 12 92 3 397"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Content slide with cited bullet points.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11439c1cbe195cc604ebf6",
+            "fileName": "09-data-heavy-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A1",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A1",
+            "sheet": "Quarterly figures",
+            "cell": "A1"
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf6",
+            "fileName": "09-data-heavy-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A2",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A2",
+            "sheet": "Quarterly figures",
+            "cell": "A2"
+          },
+          {
+            "fileId": "6b11439c1cbe195cc604ebf6",
+            "fileName": "09-data-heavy-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A3",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A3",
+            "sheet": "Quarterly figures",
+            "cell": "A3"
+          }
+        ],
+        "speakerNotes": "Talk through: Hub Orders W1 Orders W2 Orders W3 Orders W4 Minutes per order On-time % Exception % Staff hours; Hub 01 1800 1920 1850 2085 11 91 2 380"
+      },
+      {
+        "slideNumber": 12,
+        "type": "conclusion",
+        "title": "Conclusion",
+        "subtitle": "",
+        "keyPoints": [
+          "row 2: Hub 01 | 1800 | 1920 | 1850 | 2085 | 11 | 91 | 2 | 380",
+          "row 3: Hub 02 | 1887 | 1985 | 1929 | 2146 | 12 | 92 | 3 | 397"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Closing slide restating the conclusion and next steps.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11439c1cbe195cc604ebf6",
+            "fileName": "09-data-heavy-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A1",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A1",
+            "sheet": "Quarterly figures",
+            "cell": "A1"
+          }
+        ],
+        "speakerNotes": "Wrap up with the conclusion and open the floor for questions."
+      }
+    ]
+  }
+}

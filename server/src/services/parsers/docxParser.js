@@ -49,15 +49,21 @@ function readTable(tableNode) {
 export default {
   id: 'docx',
 
-  async parse({ filePath }) {
+  async parse({ filePath, pictures }) {
+    const captured = new Map();
     const { value: html, messages } = await mammoth.convertToHtml(
       { path: filePath },
       {
+        externalFileAccess: false,
+        styleMap: ['p[style-name=\'Caption\'] => p.sf-source-caption:fresh'],
         convertImage: mammoth.images.imgElement(async (image) => {
           const buffer = await image.read();
           // Metadata rides in the src marker so image position (HTML order)
           // and image details can never drift apart.
-          return { src: `${IMAGE_MARKER}${image.contentType}|${buffer.length}` };
+          const marker = `${IMAGE_MARKER}${image.contentType}|${buffer.length}|${captured.size}`;
+          const entry = pictures?.room() && await pictures.add(buffer, image.contentType);
+          if (pictures) captured.set(marker, entry || null);
+          return { src: marker };
         }),
       },
     );
@@ -69,20 +75,28 @@ export default {
     let paragraphIndex = 0;
     let truncated = false;
 
-    const makeImage = (imgNode, index) => ({
-      name: '',
-      alt: cleanText(imgNode.getAttribute('alt') || '').slice(0, 200),
-      ...readImageMarker(imgNode.getAttribute('src')),
-      source: src.docx(index),
-    });
+    const makeImage = (imgNode, index, captionNode) => {
+      const marker = imgNode.getAttribute('src');
+      const alt = cleanText(imgNode.getAttribute('alt') || '').slice(0, 200);
+      const asset = captured.get(marker);
+      // An explicitly styled, adjacent caption on a paragraph with a single
+      // picture is evidence. Arbitrary nearby prose is not a caption.
+      if (asset && !asset.locator) {
+        asset.locator = { kind: 'docx', paragraphIndex: index, imageIndex: images.length };
+        asset.alt = alt;
+        if (captionNode?.classList.contains('sf-source-caption')) asset.caption = clampText(cleanText(captionNode.text), 240);
+      }
+      return { name: '', alt, ...readImageMarker(marker), source: src.docx(index) };
+    };
 
     const recordImages = (node, index) => {
-      for (const img of asArray(node.querySelectorAll('img'))) {
+      const items = asArray(node.querySelectorAll('img'));
+      for (const img of items) {
         if (images.length >= EXTRACTION_LIMITS.maxImages) {
           truncated = true;
           break;
         }
-        images.push(makeImage(img, index));
+        images.push(makeImage(img, index, items.length === 1 ? node.nextElementSibling : null));
       }
     };
 
@@ -145,7 +159,7 @@ export default {
 
         if (tag === 'img') {
           const index = paragraphIndex++;
-          if (images.length < EXTRACTION_LIMITS.maxImages) images.push(makeImage(child, index));
+          if (images.length < EXTRACTION_LIMITS.maxImages) images.push(makeImage(child, index, child.nextElementSibling));
           else truncated = true;
           continue;
         }

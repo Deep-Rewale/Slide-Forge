@@ -1,0 +1,549 @@
+{
+  "matrix": [
+    {
+      "key": "home-light-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 5423,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 252,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "home-dark-1440",
+      "width": 1440,
+      "scroll": 1440,
+      "body": 5423,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 252,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "home-light-390",
+      "width": 390,
+      "scroll": 390,
+      "body": 5317,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 248,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "depth": 1,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "depth",
+            "where": "page",
+            "what": "Fewer than eight likely sections. Count each form, gallery or comparison once. Exclude credits. Which question is unanswered?"
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "home-dark-390",
+      "width": 390,
+      "scroll": 390,
+      "body": 5317,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 248,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "depth": 1,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "depth",
+            "where": "page",
+            "what": "Fewer than eight likely sections. Count each form, gallery or comparison once. Exclude credits. Which question is unanswered?"
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "home-light-768",
+      "width": 768,
+      "scroll": 768,
+      "body": 5646,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 300,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "depth": 1,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "depth",
+            "where": "page",
+            "what": "Fewer than eight likely sections. Count each form, gallery or comparison once. Exclude credits. Which question is unanswered?"
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "home-dark-768",
+      "width": 768,
+      "scroll": 768,
+      "body": 5646,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 300,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "depth": 1,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "depth",
+            "where": "page",
+            "what": "Fewer than eight likely sections. Count each form, gallery or comparison once. Exclude credits. Which question is unanswered?"
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "home-light-1280",
+      "width": 1280,
+      "scroll": 1280,
+      "body": 5055,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 172,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "home-dark-1280",
+      "width": 1280,
+      "scroll": 1280,
+      "body": 5055,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 172,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "home-light-1024",
+      "width": 1024,
+      "scroll": 1024,
+      "body": 4469,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 164,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "depth": 1,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "depth",
+            "where": "page",
+            "what": "Fewer than eight likely sections. Count each form, gallery or comparison once. Exclude credits. Which question is unanswered?"
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "home-dark-1024",
+      "width": 1024,
+      "scroll": 1024,
+      "body": 4469,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 164,
+      "issues": [],
+      "taste": {
+        "counts": {
+          "mono-label": 2,
+          "depth": 1,
+          "weight": 1
+        },
+        "findings": [
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#example-decks > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "mono-label",
+            "where": "#examples > div:nth-of-type(3) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "what": "Replace uppercase mono labels with normal text."
+          },
+          {
+            "level": "review",
+            "code": "depth",
+            "where": "page",
+            "what": "Fewer than eight likely sections. Count each form, gallery or comparison once. Exclude credits. Which question is unanswered?"
+          },
+          {
+            "level": "review",
+            "code": "weight",
+            "where": "page",
+            "what": "6.6 MB measured. Defer secondary media. Use srcset and open originals on demand."
+          }
+        ]
+      }
+    },
+    {
+      "key": "home-light-320",
+      "width": 320,
+      "scroll": 320,
+      "body": 5307,
+      "bg": "rgb(255, 255, 255)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 204,
+      "issues": []
+    },
+    {
+      "key": "home-dark-320",
+      "width": 320,
+      "scroll": 320,
+      "body": 5307,
+      "bg": "rgb(13, 13, 13)",
+      "font": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+      "lines": 2,
+      "paint": 204,
+      "issues": []
+    }
+  ],
+  "scans": [
+    {
+      "name": "home-light-1440",
+      "problems": []
+    },
+    {
+      "name": "home-dark-1440",
+      "problems": []
+    },
+    {
+      "name": "workflow-understand-dark-1440",
+      "problems": []
+    },
+    {
+      "name": "workflow-create-dark-1440",
+      "problems": []
+    },
+    {
+      "name": "workflow-export-dark-1440",
+      "problems": []
+    },
+    {
+      "name": "workflow-understand-light-1440",
+      "problems": []
+    },
+    {
+      "name": "workflow-create-light-1440",
+      "problems": []
+    },
+    {
+      "name": "workflow-export-light-1440",
+      "problems": []
+    },
+    {
+      "name": "source review 1440",
+      "problems": []
+    },
+    {
+      "name": "gallery 1440",
+      "problems": []
+    },
+    {
+      "name": "home-light-390",
+      "problems": []
+    },
+    {
+      "name": "home-dark-390",
+      "problems": []
+    },
+    {
+      "name": "workflow-understand-dark-390",
+      "problems": []
+    },
+    {
+      "name": "workflow-create-dark-390",
+      "problems": []
+    },
+    {
+      "name": "workflow-export-dark-390",
+      "problems": []
+    },
+    {
+      "name": "workflow-understand-light-390",
+      "problems": []
+    },
+    {
+      "name": "workflow-create-light-390",
+      "problems": []
+    },
+    {
+      "name": "workflow-export-light-390",
+      "problems": []
+    },
+    {
+      "name": "source review 390",
+      "problems": []
+    },
+    {
+      "name": "gallery 390",
+      "problems": []
+    },
+    {
+      "name": "home-light-768",
+      "problems": []
+    },
+    {
+      "name": "home-dark-768",
+      "problems": []
+    }
+  ],
+  "interactions": [
+    "workflow-upload-dark-1440",
+    "workflow-understand-dark-1440",
+    "workflow-create-dark-1440",
+    "workflow-export-dark-1440",
+    "workflow-upload-light-1440",
+    "workflow-understand-light-1440",
+    "workflow-create-light-1440",
+    "workflow-export-light-1440",
+    "review and gallery 1440",
+    "workflow-upload-dark-390",
+    "workflow-understand-dark-390",
+    "workflow-create-dark-390",
+    "workflow-export-dark-390",
+    "workflow-upload-light-390",
+    "workflow-understand-light-390",
+    "workflow-create-light-390",
+    "workflow-export-light-390",
+    "review and gallery 390"
+  ],
+  "errors": []
+}

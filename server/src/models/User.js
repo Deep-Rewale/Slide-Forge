@@ -1,5 +1,17 @@
 import mongoose from 'mongoose';
 import { USER_ROLES } from '../config/constants.js';
+import { googleSubjectPattern } from '../validators/authSchemas.js';
+
+const googleIdentitySchema = new mongoose.Schema({
+  sub: { type: String, required: true, match: googleSubjectPattern },
+  linkedAt: { type: Date, required: true },
+  emailVerifiedAt: { type: Date, required: true },
+}, { _id: false });
+
+const googleLinkSessionSchema = new mongoose.Schema({
+  id: { type: String, required: true },
+  passwordDigest: { type: String, required: true },
+}, { _id: false });
 
 const userSchema = new mongoose.Schema(
   {
@@ -22,9 +34,13 @@ const userSchema = new mongoose.Schema(
     // Selected explicitly (`.select('+passwordHash')`) so it never leaks by accident.
     passwordHash: {
       type: String,
-      required: true,
+      required() {
+        return !this.google?.sub || !this.google?.emailVerifiedAt || !this.google?.linkedAt;
+      },
       select: false,
     },
+    google: { type: googleIdentitySchema, select: false },
+    googleLinkSession: { type: googleLinkSessionSchema, select: false },
     avatar: {
       type: String,
       default: null,
@@ -37,5 +53,11 @@ const userSchema = new mongoose.Schema(
   },
   { timestamps: true },
 );
+
+userSchema.index({ 'google.sub': 1 }, {
+  name: 'user_google_subject_unique',
+  unique: true,
+  partialFilterExpression: { 'google.sub': { $type: 'string' } },
+});
 
 export default mongoose.model('User', userSchema);

@@ -1,0 +1,745 @@
+{
+  "method": "Chromium against the Vite production build, fulfilled locally in a Playwright context on localhost:5173. Unique static assets only: gzipSync HTML, JS and CSS, file sizes for WebP and WOFF2. No API, headers or latency simulation. Timings are local single observations.",
+  "errors": [],
+  "runs": [
+    {
+      "width": 1440,
+      "height": 900,
+      "reduce": false,
+      "localMs": {
+        "open": 356,
+        "available": 3867,
+        "firstContent": 168
+      },
+      "initial": {
+        "html": 672,
+        "js": 153769,
+        "css": 19026,
+        "woff2": 184076,
+        "webp": 110892,
+        "total": 468435
+      },
+      "initialFiles": [
+        {
+          "file": "index.html",
+          "type": "html",
+          "size": 672
+        },
+        {
+          "file": "assets/index-CcZEzUzZ.js",
+          "type": "js",
+          "size": 76058
+        },
+        {
+          "file": "assets/rolldown-runtime-XKyaHtl9.js",
+          "type": "js",
+          "size": 429
+        },
+        {
+          "file": "assets/jsx-runtime-C3cWAN_r.js",
+          "type": "js",
+          "size": 3114
+        },
+        {
+          "file": "assets/chunk-YDNE64FV-Czown_xi.js",
+          "type": "js",
+          "size": 30578
+        },
+        {
+          "file": "assets/StudioIcon-S0De0dGD.js",
+          "type": "js",
+          "size": 991
+        },
+        {
+          "file": "assets/api-5nFkUfxw.js",
+          "type": "js",
+          "size": 21616
+        },
+        {
+          "file": "assets/index-CRQchMbQ.css",
+          "type": "css",
+          "size": 11344
+        },
+        {
+          "file": "assets/LandingPage-CZ_0OjA2.js",
+          "type": "js",
+          "size": 14657
+        },
+        {
+          "file": "assets/useDocumentTitle-CX7EnuAl.js",
+          "type": "js",
+          "size": 237
+        },
+        {
+          "file": "assets/LandingPage-D6hBQawx.css",
+          "type": "css",
+          "size": 7455
+        },
+        {
+          "file": "assets/geist-latin-BgDaEnEv.woff2",
+          "type": "woff2",
+          "size": 29400
+        },
+        {
+          "file": "assets/architecture-QRmKwj5z.webp",
+          "type": "webp",
+          "size": 99738
+        },
+        {
+          "file": "assets/bricolage-grotesque-latin-C5Lc8Qmc.woff2",
+          "type": "woff2",
+          "size": 131548
+        },
+        {
+          "file": "assets/geist-mono-latin-XN7g48iV.woff2",
+          "type": "woff2",
+          "size": 23128
+        },
+        {
+          "file": "theme-previews/research-folio/cover.webp",
+          "type": "webp",
+          "size": 11154
+        },
+        {
+          "file": "assets/landingScroll-Oe0xVutB.js",
+          "type": "js",
+          "size": 6089
+        },
+        {
+          "file": "assets/landingScroll-fOJvfYOR.css",
+          "type": "css",
+          "size": 227
+        }
+      ],
+      "backgrounds": [
+        [
+          "body",
+          "rgb(255, 255, 255)",
+          "rgb(13, 13, 13)",
+          "rgb(13, 13, 13)"
+        ],
+        [
+          ".forge-hero-copy p",
+          "rgba(0, 0, 0, 0)",
+          "rgb(100, 100, 100)",
+          "rgb(100, 100, 100)"
+        ],
+        [
+          ".forge-primary",
+          "rgb(13, 13, 13)",
+          "rgb(255, 255, 255)",
+          "rgb(255, 255, 255)"
+        ],
+        [
+          ".forge-secondary",
+          "rgb(255, 255, 255)",
+          "rgb(13, 13, 13)",
+          "rgb(205, 205, 205)"
+        ],
+        [
+          ".forge-header",
+          "rgb(255, 255, 255)",
+          "rgb(13, 13, 13)",
+          "rgb(229, 229, 229)"
+        ],
+        [
+          "#walk-preview",
+          "rgb(247, 247, 247)",
+          "rgb(13, 13, 13)",
+          "rgb(13, 13, 13)"
+        ]
+      ],
+      "afterWalkthrough": {
+        "html": 672,
+        "js": 153769,
+        "css": 19026,
+        "woff2": 184076,
+        "webp": 110892,
+        "total": 468435
+      },
+      "walkthroughGraphics": [],
+      "tabHeights": [
+        616,
+        616,
+        616,
+        616
+      ],
+      "system": true,
+      "afterInteraction": {
+        "html": 672,
+        "js": 274928,
+        "css": 19026,
+        "woff2": 184076,
+        "webp": 148014,
+        "total": 626716
+      },
+      "added": [
+        {
+          "file": "assets/deckRibbonRenderer-CXA0bg9_.js",
+          "type": "js",
+          "size": 119045
+        },
+        {
+          "file": "theme-previews/swiss-grid/text.webp",
+          "type": "webp",
+          "size": 11064
+        },
+        {
+          "file": "theme-previews/studio-pop/conclusion.webp",
+          "type": "webp",
+          "size": 12962
+        },
+        {
+          "file": "theme-previews/data-intelligence/evidence.webp",
+          "type": "webp",
+          "size": 13096
+        },
+        {
+          "file": "assets/axonRenderer-Cvq2CK0V.js",
+          "type": "js",
+          "size": 2114
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "reduce": false,
+      "localMs": {
+        "open": 201,
+        "available": 1026,
+        "firstContent": 80
+      },
+      "initial": {
+        "html": 672,
+        "js": 147680,
+        "css": 18799,
+        "woff2": 184076,
+        "webp": 110892,
+        "total": 462119
+      },
+      "initialFiles": [
+        {
+          "file": "index.html",
+          "type": "html",
+          "size": 672
+        },
+        {
+          "file": "assets/index-CcZEzUzZ.js",
+          "type": "js",
+          "size": 76058
+        },
+        {
+          "file": "assets/rolldown-runtime-XKyaHtl9.js",
+          "type": "js",
+          "size": 429
+        },
+        {
+          "file": "assets/jsx-runtime-C3cWAN_r.js",
+          "type": "js",
+          "size": 3114
+        },
+        {
+          "file": "assets/chunk-YDNE64FV-Czown_xi.js",
+          "type": "js",
+          "size": 30578
+        },
+        {
+          "file": "assets/StudioIcon-S0De0dGD.js",
+          "type": "js",
+          "size": 991
+        },
+        {
+          "file": "assets/api-5nFkUfxw.js",
+          "type": "js",
+          "size": 21616
+        },
+        {
+          "file": "assets/index-CRQchMbQ.css",
+          "type": "css",
+          "size": 11344
+        },
+        {
+          "file": "assets/LandingPage-CZ_0OjA2.js",
+          "type": "js",
+          "size": 14657
+        },
+        {
+          "file": "assets/useDocumentTitle-CX7EnuAl.js",
+          "type": "js",
+          "size": 237
+        },
+        {
+          "file": "assets/LandingPage-D6hBQawx.css",
+          "type": "css",
+          "size": 7455
+        },
+        {
+          "file": "assets/geist-latin-BgDaEnEv.woff2",
+          "type": "woff2",
+          "size": 29400
+        },
+        {
+          "file": "assets/architecture-QRmKwj5z.webp",
+          "type": "webp",
+          "size": 99738
+        },
+        {
+          "file": "assets/bricolage-grotesque-latin-C5Lc8Qmc.woff2",
+          "type": "woff2",
+          "size": 131548
+        },
+        {
+          "file": "assets/geist-mono-latin-XN7g48iV.woff2",
+          "type": "woff2",
+          "size": 23128
+        },
+        {
+          "file": "theme-previews/research-folio/cover.webp",
+          "type": "webp",
+          "size": 11154
+        }
+      ],
+      "backgrounds": [
+        [
+          "body",
+          "rgb(255, 255, 255)",
+          "rgb(13, 13, 13)",
+          "rgb(13, 13, 13)"
+        ],
+        [
+          ".forge-hero-copy p",
+          "rgba(0, 0, 0, 0)",
+          "rgb(100, 100, 100)",
+          "rgb(100, 100, 100)"
+        ],
+        [
+          ".forge-primary",
+          "rgb(13, 13, 13)",
+          "rgb(255, 255, 255)",
+          "rgb(255, 255, 255)"
+        ],
+        [
+          ".forge-secondary",
+          "rgb(255, 255, 255)",
+          "rgb(13, 13, 13)",
+          "rgb(205, 205, 205)"
+        ],
+        [
+          ".forge-header",
+          "rgb(255, 255, 255)",
+          "rgb(13, 13, 13)",
+          "rgb(229, 229, 229)"
+        ],
+        [
+          "#walk-preview",
+          "rgb(247, 247, 247)",
+          "rgb(13, 13, 13)",
+          "rgb(13, 13, 13)"
+        ]
+      ],
+      "afterWalkthrough": {
+        "html": 672,
+        "js": 147680,
+        "css": 18799,
+        "woff2": 184076,
+        "webp": 110892,
+        "total": 462119
+      },
+      "walkthroughGraphics": [],
+      "tabHeights": [
+        810,
+        810,
+        810,
+        810
+      ],
+      "system": true,
+      "afterInteraction": {
+        "html": 672,
+        "js": 266725,
+        "css": 18799,
+        "woff2": 184076,
+        "webp": 148014,
+        "total": 618286
+      },
+      "added": [
+        {
+          "file": "assets/deckRibbonRenderer-CXA0bg9_.js",
+          "type": "js",
+          "size": 119045
+        },
+        {
+          "file": "theme-previews/swiss-grid/text.webp",
+          "type": "webp",
+          "size": 11064
+        },
+        {
+          "file": "theme-previews/studio-pop/conclusion.webp",
+          "type": "webp",
+          "size": 12962
+        },
+        {
+          "file": "theme-previews/data-intelligence/evidence.webp",
+          "type": "webp",
+          "size": 13096
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "reduce": true,
+      "localMs": {
+        "available": 103,
+        "firstContent": 80
+      },
+      "initial": {
+        "html": 672,
+        "js": 147680,
+        "css": 18799,
+        "woff2": 184076,
+        "webp": 110892,
+        "total": 462119
+      },
+      "initialFiles": [
+        {
+          "file": "index.html",
+          "type": "html",
+          "size": 672
+        },
+        {
+          "file": "assets/index-CcZEzUzZ.js",
+          "type": "js",
+          "size": 76058
+        },
+        {
+          "file": "assets/rolldown-runtime-XKyaHtl9.js",
+          "type": "js",
+          "size": 429
+        },
+        {
+          "file": "assets/jsx-runtime-C3cWAN_r.js",
+          "type": "js",
+          "size": 3114
+        },
+        {
+          "file": "assets/chunk-YDNE64FV-Czown_xi.js",
+          "type": "js",
+          "size": 30578
+        },
+        {
+          "file": "assets/StudioIcon-S0De0dGD.js",
+          "type": "js",
+          "size": 991
+        },
+        {
+          "file": "assets/api-5nFkUfxw.js",
+          "type": "js",
+          "size": 21616
+        },
+        {
+          "file": "assets/index-CRQchMbQ.css",
+          "type": "css",
+          "size": 11344
+        },
+        {
+          "file": "assets/LandingPage-CZ_0OjA2.js",
+          "type": "js",
+          "size": 14657
+        },
+        {
+          "file": "assets/useDocumentTitle-CX7EnuAl.js",
+          "type": "js",
+          "size": 237
+        },
+        {
+          "file": "assets/LandingPage-D6hBQawx.css",
+          "type": "css",
+          "size": 7455
+        },
+        {
+          "file": "assets/geist-latin-BgDaEnEv.woff2",
+          "type": "woff2",
+          "size": 29400
+        },
+        {
+          "file": "assets/architecture-QRmKwj5z.webp",
+          "type": "webp",
+          "size": 99738
+        },
+        {
+          "file": "assets/bricolage-grotesque-latin-C5Lc8Qmc.woff2",
+          "type": "woff2",
+          "size": 131548
+        },
+        {
+          "file": "assets/geist-mono-latin-XN7g48iV.woff2",
+          "type": "woff2",
+          "size": 23128
+        },
+        {
+          "file": "theme-previews/research-folio/cover.webp",
+          "type": "webp",
+          "size": 11154
+        }
+      ],
+      "backgrounds": [
+        [
+          "body",
+          "rgb(255, 255, 255)",
+          "rgb(13, 13, 13)",
+          "rgb(13, 13, 13)"
+        ],
+        [
+          ".forge-hero-copy p",
+          "rgba(0, 0, 0, 0)",
+          "rgb(100, 100, 100)",
+          "rgb(100, 100, 100)"
+        ],
+        [
+          ".forge-primary",
+          "rgb(13, 13, 13)",
+          "rgb(255, 255, 255)",
+          "rgb(255, 255, 255)"
+        ],
+        [
+          ".forge-secondary",
+          "rgb(255, 255, 255)",
+          "rgb(13, 13, 13)",
+          "rgb(205, 205, 205)"
+        ],
+        [
+          ".forge-header",
+          "rgb(255, 255, 255)",
+          "rgb(13, 13, 13)",
+          "rgb(229, 229, 229)"
+        ],
+        [
+          "#walk-preview",
+          "rgb(247, 247, 247)",
+          "rgb(13, 13, 13)",
+          "rgb(13, 13, 13)"
+        ]
+      ],
+      "afterWalkthrough": {
+        "html": 672,
+        "js": 147680,
+        "css": 18799,
+        "woff2": 184076,
+        "webp": 110892,
+        "total": 462119
+      },
+      "walkthroughGraphics": [],
+      "tabHeights": [
+        616,
+        616,
+        616,
+        616
+      ],
+      "system": true,
+      "afterInteraction": {
+        "html": 672,
+        "js": 147680,
+        "css": 18799,
+        "woff2": 184076,
+        "webp": 148014,
+        "total": 499241
+      },
+      "added": [
+        {
+          "file": "theme-previews/swiss-grid/text.webp",
+          "type": "webp",
+          "size": 11064
+        },
+        {
+          "file": "theme-previews/studio-pop/conclusion.webp",
+          "type": "webp",
+          "size": 12962
+        },
+        {
+          "file": "theme-previews/data-intelligence/evidence.webp",
+          "type": "webp",
+          "size": 13096
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "reduce": true,
+      "localMs": {
+        "available": 118,
+        "firstContent": 84
+      },
+      "initial": {
+        "html": 672,
+        "js": 147680,
+        "css": 18799,
+        "woff2": 184076,
+        "webp": 110892,
+        "total": 462119
+      },
+      "initialFiles": [
+        {
+          "file": "index.html",
+          "type": "html",
+          "size": 672
+        },
+        {
+          "file": "assets/index-CcZEzUzZ.js",
+          "type": "js",
+          "size": 76058
+        },
+        {
+          "file": "assets/rolldown-runtime-XKyaHtl9.js",
+          "type": "js",
+          "size": 429
+        },
+        {
+          "file": "assets/jsx-runtime-C3cWAN_r.js",
+          "type": "js",
+          "size": 3114
+        },
+        {
+          "file": "assets/chunk-YDNE64FV-Czown_xi.js",
+          "type": "js",
+          "size": 30578
+        },
+        {
+          "file": "assets/StudioIcon-S0De0dGD.js",
+          "type": "js",
+          "size": 991
+        },
+        {
+          "file": "assets/api-5nFkUfxw.js",
+          "type": "js",
+          "size": 21616
+        },
+        {
+          "file": "assets/index-CRQchMbQ.css",
+          "type": "css",
+          "size": 11344
+        },
+        {
+          "file": "assets/LandingPage-CZ_0OjA2.js",
+          "type": "js",
+          "size": 14657
+        },
+        {
+          "file": "assets/useDocumentTitle-CX7EnuAl.js",
+          "type": "js",
+          "size": 237
+        },
+        {
+          "file": "assets/LandingPage-D6hBQawx.css",
+          "type": "css",
+          "size": 7455
+        },
+        {
+          "file": "assets/geist-latin-BgDaEnEv.woff2",
+          "type": "woff2",
+          "size": 29400
+        },
+        {
+          "file": "assets/architecture-QRmKwj5z.webp",
+          "type": "webp",
+          "size": 99738
+        },
+        {
+          "file": "assets/bricolage-grotesque-latin-C5Lc8Qmc.woff2",
+          "type": "woff2",
+          "size": 131548
+        },
+        {
+          "file": "assets/geist-mono-latin-XN7g48iV.woff2",
+          "type": "woff2",
+          "size": 23128
+        },
+        {
+          "file": "theme-previews/research-folio/cover.webp",
+          "type": "webp",
+          "size": 11154
+        }
+      ],
+      "backgrounds": [
+        [
+          "body",
+          "rgb(255, 255, 255)",
+          "rgb(13, 13, 13)",
+          "rgb(13, 13, 13)"
+        ],
+        [
+          ".forge-hero-copy p",
+          "rgba(0, 0, 0, 0)",
+          "rgb(100, 100, 100)",
+          "rgb(100, 100, 100)"
+        ],
+        [
+          ".forge-primary",
+          "rgb(13, 13, 13)",
+          "rgb(255, 255, 255)",
+          "rgb(255, 255, 255)"
+        ],
+        [
+          ".forge-secondary",
+          "rgb(255, 255, 255)",
+          "rgb(13, 13, 13)",
+          "rgb(205, 205, 205)"
+        ],
+        [
+          ".forge-header",
+          "rgb(255, 255, 255)",
+          "rgb(13, 13, 13)",
+          "rgb(229, 229, 229)"
+        ],
+        [
+          "#walk-preview",
+          "rgb(247, 247, 247)",
+          "rgb(13, 13, 13)",
+          "rgb(13, 13, 13)"
+        ]
+      ],
+      "afterWalkthrough": {
+        "html": 672,
+        "js": 147680,
+        "css": 18799,
+        "woff2": 184076,
+        "webp": 110892,
+        "total": 462119
+      },
+      "walkthroughGraphics": [],
+      "tabHeights": [
+        810,
+        810,
+        810,
+        810
+      ],
+      "system": true,
+      "afterInteraction": {
+        "html": 672,
+        "js": 147680,
+        "css": 18799,
+        "woff2": 184076,
+        "webp": 148014,
+        "total": 499241
+      },
+      "added": [
+        {
+          "file": "theme-previews/swiss-grid/text.webp",
+          "type": "webp",
+          "size": 11064
+        },
+        {
+          "file": "theme-previews/studio-pop/conclusion.webp",
+          "type": "webp",
+          "size": 12962
+        },
+        {
+          "file": "theme-previews/data-intelligence/evidence.webp",
+          "type": "webp",
+          "size": 13096
+        }
+      ]
+    }
+  ]
+}

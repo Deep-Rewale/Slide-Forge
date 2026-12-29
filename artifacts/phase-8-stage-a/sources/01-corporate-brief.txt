@@ -1,0 +1,4 @@
+Northwind Service Group ended Q3 with $18.4M in recognized revenue, up from $17.1M in Q2.
+The Northeast recovered after opening a second consolidation window; on-time delivery reached 97.8%.
+The Southwest has the most urgent capacity risk. Two overtime shifts were needed each week in September.
+Approve a four-week load-balancing trial before committing to an additional permanent depot.

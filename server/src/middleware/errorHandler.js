@@ -50,7 +50,7 @@ function normalizeError(error) {
   }
 
   if (error?.type === 'entity.too.large') {
-    return ApiError.badRequest('Request body is too large.');
+    return ApiError.payloadTooLarge('Request body is too large.');
   }
 
   return null;

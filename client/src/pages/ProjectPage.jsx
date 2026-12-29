@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import useAsync from '../hooks/useAsync.js';
 import useDocumentTitle from '../hooks/useDocumentTitle.js';
 import api from '../services/api.js';
@@ -8,10 +8,12 @@ import * as fileService from '../services/file.service.js';
 import * as presentationService from '../services/presentation.service.js';
 import Alert from '../components/ui/Alert.jsx';
 import Badge from '../components/ui/Badge.jsx';
-import Button, { ButtonLink } from '../components/ui/Button.jsx';
+import Button from '../components/ui/Button.jsx';
 import Card from '../components/ui/Card.jsx';
 import EmptyState from '../components/ui/EmptyState.jsx';
 import Spinner from '../components/ui/Spinner.jsx';
+import StudioIcon from '../components/ui/StudioIcon.jsx';
+import TabHighlight from '../components/ui/TabHighlight.jsx';
 import UploadDropzone from '../components/files/UploadDropzone.jsx';
 import FileRow from '../components/files/FileRow.jsx';
 import DocumentInspector from '../components/files/DocumentInspector.jsx';
@@ -23,7 +25,10 @@ const POLL_INTERVAL_MS = 900;
 
 export default function ProjectPage() {
   const { projectId } = useParams();
+  return <ProjectWorkspace key={projectId} projectId={projectId} />;
+}
 
+function ProjectWorkspace({ projectId }) {
   // Stable callbacks: useAsync re-runs when its function identity changes,
   // so an inline arrow here would fetch on every render.
   const fetchProject = useCallback(() => projectService.get(projectId), [projectId]);
@@ -55,11 +60,37 @@ export default function ProjectPage() {
   const [pendingDeleteId, setPendingDeleteId] = useState(null);
   const [deleting, setDeleting] = useState(false);
   const [inspecting, setInspecting] = useState(null);
+  const [area, setArea] = useState('sources');
+  const previewTitle = useRef(null);
+  const inspectTrigger = useRef(null);
 
   // --- Presentations -------------------------------------------------------
   // Seed from the project payload, then keep in sync with planning events.
   const [presentations, setPresentations] = useState([]);
   const [planningOpen, setPlanningOpen] = useState(false);
+
+  function startPlanning() {
+    setArea('presentations');
+    setPlanningOpen(true);
+  }
+
+  function inspectFile(file, trigger) {
+    inspectTrigger.current = trigger;
+    setInspecting(file);
+  }
+
+  function closeInspector() {
+    setInspecting(null);
+    // The file shelf is hidden while inspecting on narrow screens.
+    requestAnimationFrame(() => inspectTrigger.current?.focus());
+  }
+
+  useEffect(() => {
+    if (inspecting && window.matchMedia('(max-width: 767px)').matches) {
+      previewTitle.current?.focus({ preventScroll: true });
+      previewTitle.current?.scrollIntoView({ block: 'start', behavior: 'instant' });
+    }
+  }, [inspecting]);
 
   useEffect(() => {
     if (projectQuery.data?.presentations) setPresentations(projectQuery.data.presentations);
@@ -227,27 +258,18 @@ export default function ProjectPage() {
   const activeCount = files.filter((file) => ACTIVE_STATUSES.has(file.processingStatus)).length;
 
   return (
-    <div className="space-y-8">
-      {/* Header */}
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+    <div className="studio-page studio-project">
+      <div className="studio-heading">
         <div className="min-w-0">
-          <Link
-            to="/dashboard"
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-ink-400 transition-colors hover:text-ink-700"
-          >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="h-3.5 w-3.5">
-              <path d="m14 6-6 6 6 6" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-            Projects
-          </Link>
-          <h1 className="mt-2 truncate text-3xl font-semibold tracking-tight text-ink-950">
+          <p className="studio-label"><StudioIcon name="projects" size={15} /> Project workspace</p>
+          <h1>
             {projectQuery.isLoading ? 'Project…' : project?.name || 'Project'}
           </h1>
           {project?.description ? (
             <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-500">{project.description}</p>
           ) : null}
         </div>
-        <div className="flex shrink-0 items-center gap-3">
+        <div className="flex flex-wrap items-center gap-3">
           {filesQuery.isLoading ? (
             <Spinner size="sm" />
           ) : (
@@ -256,17 +278,33 @@ export default function ProjectPage() {
               {processedCount ? ` • ${processedCount} processed` : ''}
             </span>
           )}
-          <ButtonLink to="/dashboard" variant="secondary" size="sm">
-            New project
-          </ButtonLink>
+          <Button className="studio-primary-action" disabled={!processedCount || planningOpen} onClick={startPlanning}>
+            <StudioIcon name="spark" size={16} /> Plan a presentation
+          </Button>
         </div>
       </div>
 
-      {/* Upload */}
-      <Card className="p-5 sm:p-6">
+      {projectQuery.isError && <Alert tone="error" className="mb-3" title="Could not load the project">
+        {projectQuery.error.message} <Button size="sm" variant="ghost" onClick={() => projectQuery.execute()}>Try again</Button>
+      </Alert>}
+      {actionError && <Alert tone="error" className="mb-3" title="Action failed">{actionError}</Alert>}
+      <nav className="studio-workspace-tabs studio-segmented" aria-label="Project area">
+        <button type="button" aria-pressed={area === 'sources'} onClick={() => setArea('sources')}>
+          {area === 'sources' && <TabHighlight group="project-area" />}
+          <StudioIcon name="file" size={16} /> Source files <span className="studio-tab-count">{files.length}</span>
+        </button>
+        <button type="button" aria-pressed={area === 'presentations'} onClick={() => setArea('presentations')}>
+          {area === 'presentations' && <TabHighlight group="project-area" />}
+          <StudioIcon name="slides" size={16} /> Presentations <span className="studio-tab-count">{presentations.length}</span>
+        </button>
+      </nav>
+
+      <div className="studio-sources-layout" data-preview={Boolean(inspecting)} hidden={area !== 'sources'}>
+      <div className="studio-source-bin">
+      <section className="studio-ingest">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h2 className="text-base font-semibold text-ink-950">Add source files</h2>
+            <h2 className="studio-module-title mt-1">Add source files</h2>
             <p className="mt-1 text-sm text-ink-500">
               PDF, Word, Excel, CSV, PowerPoint, text and images — extracted and verified against
               their source.
@@ -300,30 +338,26 @@ export default function ProjectPage() {
               </div>
               <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-ink-100">
                 <div
-                  className="h-full rounded-full bg-ember-600 transition-[width] duration-200"
+                   role="progressbar"
+                   aria-label="File upload"
+                   aria-valuenow={Math.round(uploadState.progress * 100)}
+                   className="h-full rounded-full bg-ember-600 transition-[width] duration-(--motion-state) ease-(--motion-ease)"
                   style={{ width: `${Math.max(4, Math.round(uploadState.progress * 100))}%` }}
                 />
               </div>
             </div>
           ) : null}
         </UploadDropzone>
-      </Card>
-
-      {/* Errors from list/actions */}
-      {actionError ? (
-        <Alert tone="error" title="Action failed">
-          {actionError}
-        </Alert>
-      ) : null}
+      </section>
 
       {/* File list */}
-      <section>
+      <section className="studio-file-list">
         <div className="mb-3 flex items-center justify-between">
-          <h2 className="text-base font-semibold text-ink-950">Files</h2>
+          <h2 className="text-base font-semibold text-ink-950">Source library <span className="studio-tab-count">{files.length}</span></h2>
           {activeCount ? <span className="text-xs text-ink-400">Updating…</span> : null}
         </div>
 
-        {filesQuery.isLoading ? (
+        {filesQuery.isLoading && !files.length ? (
           <Card className="p-5">
             <div className="animate-pulse space-y-3">
               <div className="h-4 w-1/3 rounded bg-ink-100" />
@@ -351,46 +385,54 @@ export default function ProjectPage() {
             description="Drop a PDF, document, spreadsheet or image above to extract its structure. Each file's text, tables and source references will be listed here."
           />
         ) : (
-          <Card className="divide-y divide-ink-100 p-0">
-            <ul>
+          <div>
+            <ul className="divide-y divide-ink-100">
               {files.map((file) => (
                 <FileRow
                   key={file.id}
                   file={file}
                   pendingDeleteId={pendingDeleteId}
                   deleting={deleting}
-                  onInspect={setInspecting}
+                  selected={inspecting?.id === file.id}
+                  onInspect={inspectFile}
                   onRetry={handleRetry}
                   onDelete={handleDelete}
                 />
               ))}
             </ul>
-          </Card>
+          </div>
         )}
       </section>
+      </div>
+      <section className="studio-evidence" aria-labelledby="evidence-title">
+        <header className="studio-evidence-label">
+          <h2 id="evidence-title" ref={previewTitle} tabIndex={-1}><StudioIcon name="file" size={16} /> Source evidence</h2>
+          <span className="studio-label">Read-only</span>
+        </header>
+        {inspecting ? <DocumentInspector key={inspecting.id} file={inspecting} onClose={closeInspector} />
+          : <div className="studio-evidence-empty">
+            <svg viewBox="0 0 160 110" fill="none" aria-hidden="true">
+              <path d="M12 24h78v58H12zM24 14h78v58H24zM36 4h70l17 17v57H36zM106 4v19h17M48 30h42m-42 12h57m-57 12h29" stroke="currentColor" />
+              <path d="M71 83h55m-7-7 7 7-7 7M125 83h20" stroke="currentColor" strokeDasharray="3 3" />
+            </svg>
+            <h3>Open a source to inspect it</h3>
+            <p>Extracted text, tables, images and references appear here when you inspect a processed file.</p>
+          </div>}
+      </section>
+      </div>
 
-      {/* Presentation planning */}
-      <section>
+      <section className="studio-plans" hidden={area !== 'presentations'}>
         <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h2 className="text-base font-semibold text-ink-950">Presentation plan</h2>
+            <h2 className="studio-module-title mt-1">Presentation plan</h2>
             <p className="mt-1 text-sm text-ink-500">
               Select processed source files and let the AI draft a sourced slide outline.
             </p>
           </div>
-          {planningOpen ? null : (
-            <Button
-              size="sm"
-              disabled={processedCount === 0}
-              onClick={() => setPlanningOpen(true)}
-            >
-              Plan a presentation
-            </Button>
-          )}
         </div>
 
         {planningOpen ? (
-          <Card className="mb-4 p-5">
+          <Card className="studio-planning-card motion-enter mb-4 p-5">
             <PlanningForm
               projectId={projectId}
               files={files}
@@ -415,20 +457,15 @@ export default function ProjectPage() {
                 ? 'Process at least one source file, then plan a presentation from its content.'
                 : 'Plan a presentation from your processed source files — every slide keeps its source references.'
             }
-            action={
-              processedCount > 0 ? (
-                <Button size="sm" onClick={() => setPlanningOpen(true)}>
-                  Plan a presentation
-                </Button>
-              ) : null
-            }
+            action={!processedCount && <Button variant="secondary" size="sm" onClick={() => setArea('sources')}>Open source files</Button>}
           />
         ) : (
           <div className="space-y-4">
-            {presentations.map((presentation) => (
+            {presentations.map((presentation, index) => (
               <PresentationCard
                 key={presentation.id}
                 presentation={presentation}
+                initiallyExpanded={index === 0}
                 onChanged={handlePlanChanged}
                 onDeleted={handlePlanDeleted}
               />
@@ -437,10 +474,6 @@ export default function ProjectPage() {
         )}
       </section>
 
-      {/* Inspector */}
-      {inspecting ? (
-        <DocumentInspector file={inspecting} onClose={() => setInspecting(null)} />
-      ) : null}
     </div>
   );
 }

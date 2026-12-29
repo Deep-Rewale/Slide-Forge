@@ -1,0 +1,301 @@
+{
+  "id": "08-text-heavy",
+  "title": "Continuity tabletop — incident playbook brief",
+  "theme": "professional",
+  "mode": "mock-planned",
+  "presentationId": "6b11439a1cbe195cc604ebf4",
+  "planVersion": 0,
+  "sourceFormats": [
+    "txt"
+  ],
+  "planningMs": 21,
+  "exportMs": 449,
+  "planBytes": 11645,
+  "bytes": 112232,
+  "slides": 7,
+  "charts": 0,
+  "workbooks": 0,
+  "pictures": 0,
+  "notes": 7,
+  "tables": 0,
+  "duplicateObjectIds": [],
+  "warnings": [],
+  "types": [
+    "title",
+    "agenda",
+    "executive-summary",
+    "text",
+    "text",
+    "text",
+    "conclusion"
+  ],
+  "slideTitles": [
+    "Continuity tabletop — incident playbook brief",
+    "Agenda",
+    "Executive summary",
+    "When dispatch loses its normal routing service, the duty manager opens the conti",
+    "When dispatch loses its normal routing service, the duty manager opens the conti",
+    "When dispatch loses its normal routing service, the duty manager opens the conti",
+    "Conclusion"
+  ],
+  "plan": {
+    "title": "Continuity tabletop — incident playbook brief",
+    "subtitle": "For Distribution duty managers",
+    "objective": "Turn a dense operating playbook into a briefing with responsibilities and handoffs.",
+    "audience": "Distribution duty managers",
+    "estimatedSlideCount": 7,
+    "themeHints": [
+      "source-cited claims",
+      "clear structure"
+    ],
+    "slides": [
+      {
+        "slideNumber": 1,
+        "type": "title",
+        "title": "Continuity tabletop — incident playbook brief",
+        "subtitle": "For Distribution duty managers",
+        "keyPoints": [],
+        "bodyContent": "",
+        "visualRecommendation": "Clean opening slide with the presentation title and objective.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Open the deck for Distribution duty managers and state the objective: Turn a dense operating playbook into a briefing with responsibilities and handoffs."
+      },
+      {
+        "slideNumber": 2,
+        "type": "agenda",
+        "title": "Agenda",
+        "subtitle": "",
+        "keyPoints": [
+          "When dispatch loses its normal routing service, the duty manager opens the continuity log, confirms that the outage affects more than one station, and sends a short acknowledgment to the warehouse lead. Unverified downstream reports should be recorded separately from confirmed failures.",
+          "The warehouse lead maintains the priority queue with the dispatch supervisor. Do not move a pending delivery into the confirmed queue unless a carrier has acknowledged the destination, the handoff window, and any cold-storage or safety handling instructions.",
+          "The customer desk publishes one approved status notice per update interval. The notice names the affected service, says which deliveries are still being processed, and gives the next time the team expects to publish a verified update."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Numbered agenda list of the sections to come.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143991cbe195cc604ebf3",
+            "fileName": "08-text-heavy-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b1143991cbe195cc604ebf3",
+            "fileName": "08-text-heavy-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b1143991cbe195cc604ebf3",
+            "fileName": "08-text-heavy-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          }
+        ],
+        "speakerNotes": "Talk through: When dispatch loses its normal routing service, the duty manager opens the continuity log, confirms that the outage affects more than one station, and sends a short acknowledgment to the warehouse lead. Unverified downstream reports should be recorded separately from confirmed failures.; The warehouse lead maintains the priority queue with the dispatch supervisor. Do not move a pending delivery into the confirmed queue unless a carrier has acknowledged the destination, the handoff window, and any cold-storage or safety handling instructions."
+      },
+      {
+        "slideNumber": 3,
+        "type": "executive-summary",
+        "title": "Executive summary",
+        "subtitle": "",
+        "keyPoints": [
+          "The customer desk publishes one approved status notice per update interval. The notice names the affected service, says which deliveries are still being processed, and gives the next time the team expects to publish a verified update.",
+          "Once regular routing is available, the duty manager compares the continuity log with the system of record, reconciles open queue entries, checks for duplicate assignments, and records unresolved issues before closing the event."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Summary slide with the most important takeaways.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143991cbe195cc604ebf3",
+            "fileName": "08-text-heavy-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          },
+          {
+            "fileId": "6b1143991cbe195cc604ebf3",
+            "fileName": "08-text-heavy-brief.txt",
+            "refKey": "txt:l4",
+            "format": "txt",
+            "label": "Line 4",
+            "line": 4
+          }
+        ],
+        "speakerNotes": "Talk through: The customer desk publishes one approved status notice per update interval. The notice names the affected service, says which deliveries are still being processed, and gives the next time the team expects to publish a verified update.; Once regular routing is available, the duty manager compares the continuity log with the system of record, reconciles open queue entries, checks for duplicate assignments, and records unresolved issues before closing the event."
+      },
+      {
+        "slideNumber": 4,
+        "type": "text",
+        "title": "When dispatch loses its normal routing service, the duty manager opens the conti",
+        "subtitle": "",
+        "keyPoints": [
+          "When dispatch loses its normal routing service, the duty manager opens the continuity log, confirms that the outage affects more than one station, and sends a short acknowledgment to the warehouse lead. Unverified downstream reports should be recorded separately from confirmed failures.",
+          "The warehouse lead maintains the priority queue with the dispatch supervisor. Do not move a pending delivery into the confirmed queue unless a carrier has acknowledged the destination, the handoff window, and any cold-storage or safety handling instructions.",
+          "The customer desk publishes one approved status notice per update interval. The notice names the affected service, says which deliveries are still being processed, and gives the next time the team expects to publish a verified update."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Content slide with cited bullet points.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143991cbe195cc604ebf3",
+            "fileName": "08-text-heavy-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b1143991cbe195cc604ebf3",
+            "fileName": "08-text-heavy-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b1143991cbe195cc604ebf3",
+            "fileName": "08-text-heavy-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          }
+        ],
+        "speakerNotes": "Talk through: When dispatch loses its normal routing service, the duty manager opens the continuity log, confirms that the outage affects more than one station, and sends a short acknowledgment to the warehouse lead. Unverified downstream reports should be recorded separately from confirmed failures.; The warehouse lead maintains the priority queue with the dispatch supervisor. Do not move a pending delivery into the confirmed queue unless a carrier has acknowledged the destination, the handoff window, and any cold-storage or safety handling instructions."
+      },
+      {
+        "slideNumber": 5,
+        "type": "text",
+        "title": "When dispatch loses its normal routing service, the duty manager opens the conti",
+        "subtitle": "",
+        "keyPoints": [
+          "When dispatch loses its normal routing service, the duty manager opens the continuity log, confirms that the outage affects more than one station, and sends a short acknowledgment to the warehouse lead. Unverified downstream reports should be recorded separately from confirmed failures.",
+          "The warehouse lead maintains the priority queue with the dispatch supervisor. Do not move a pending delivery into the confirmed queue unless a carrier has acknowledged the destination, the handoff window, and any cold-storage or safety handling instructions.",
+          "The customer desk publishes one approved status notice per update interval. The notice names the affected service, says which deliveries are still being processed, and gives the next time the team expects to publish a verified update."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Content slide with cited bullet points.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143991cbe195cc604ebf3",
+            "fileName": "08-text-heavy-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b1143991cbe195cc604ebf3",
+            "fileName": "08-text-heavy-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b1143991cbe195cc604ebf3",
+            "fileName": "08-text-heavy-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          }
+        ],
+        "speakerNotes": "Talk through: When dispatch loses its normal routing service, the duty manager opens the continuity log, confirms that the outage affects more than one station, and sends a short acknowledgment to the warehouse lead. Unverified downstream reports should be recorded separately from confirmed failures.; The warehouse lead maintains the priority queue with the dispatch supervisor. Do not move a pending delivery into the confirmed queue unless a carrier has acknowledged the destination, the handoff window, and any cold-storage or safety handling instructions."
+      },
+      {
+        "slideNumber": 6,
+        "type": "text",
+        "title": "When dispatch loses its normal routing service, the duty manager opens the conti",
+        "subtitle": "",
+        "keyPoints": [
+          "When dispatch loses its normal routing service, the duty manager opens the continuity log, confirms that the outage affects more than one station, and sends a short acknowledgment to the warehouse lead. Unverified downstream reports should be recorded separately from confirmed failures.",
+          "The warehouse lead maintains the priority queue with the dispatch supervisor. Do not move a pending delivery into the confirmed queue unless a carrier has acknowledged the destination, the handoff window, and any cold-storage or safety handling instructions.",
+          "The customer desk publishes one approved status notice per update interval. The notice names the affected service, says which deliveries are still being processed, and gives the next time the team expects to publish a verified update."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Content slide with cited bullet points.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143991cbe195cc604ebf3",
+            "fileName": "08-text-heavy-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b1143991cbe195cc604ebf3",
+            "fileName": "08-text-heavy-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b1143991cbe195cc604ebf3",
+            "fileName": "08-text-heavy-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          }
+        ],
+        "speakerNotes": "Talk through: When dispatch loses its normal routing service, the duty manager opens the continuity log, confirms that the outage affects more than one station, and sends a short acknowledgment to the warehouse lead. Unverified downstream reports should be recorded separately from confirmed failures.; The warehouse lead maintains the priority queue with the dispatch supervisor. Do not move a pending delivery into the confirmed queue unless a carrier has acknowledged the destination, the handoff window, and any cold-storage or safety handling instructions."
+      },
+      {
+        "slideNumber": 7,
+        "type": "conclusion",
+        "title": "Conclusion",
+        "subtitle": "",
+        "keyPoints": [
+          "The customer desk publishes one approved status notice per update interval. The notice names the affected service, says which deliveries are still being processed, and gives the next time the team expects to publish a verified update.",
+          "Once regular routing is available, the duty manager compares the continuity log with the system of record, reconciles open queue entries, checks for duplicate assignments, and records unresolved issues before closing the event."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Closing slide restating the conclusion and next steps.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143991cbe195cc604ebf3",
+            "fileName": "08-text-heavy-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          },
+          {
+            "fileId": "6b1143991cbe195cc604ebf3",
+            "fileName": "08-text-heavy-brief.txt",
+            "refKey": "txt:l4",
+            "format": "txt",
+            "label": "Line 4",
+            "line": 4
+          }
+        ],
+        "speakerNotes": "Wrap up with the conclusion and open the floor for questions."
+      }
+    ]
+  }
+}

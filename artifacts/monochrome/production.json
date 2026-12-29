@@ -1,0 +1,131 @@
+{
+  "method": "Chromium on localhost:5173/dashboard. Built Vite dist static assets in this tab only, existing authenticated API. gzipSync for HTML, JS and CSS; WOFF2 and WebP at file size; excludes API responses and headers.",
+  "home": {
+    "html": 672,
+    "js": 145355,
+    "css": 16560,
+    "woff2": 184076,
+    "webp": 50110,
+    "totalBytes": 396773
+  },
+  "initialFiles": [
+    {
+      "file": "index.html",
+      "type": "html",
+      "bytes": 672
+    },
+    {
+      "file": "assets/index-CcZEzUzZ.js",
+      "type": "js",
+      "bytes": 76058
+    },
+    {
+      "file": "assets/rolldown-runtime-XKyaHtl9.js",
+      "type": "js",
+      "bytes": 429
+    },
+    {
+      "file": "assets/jsx-runtime-C3cWAN_r.js",
+      "type": "js",
+      "bytes": 3114
+    },
+    {
+      "file": "assets/chunk-YDNE64FV-Czown_xi.js",
+      "type": "js",
+      "bytes": 30578
+    },
+    {
+      "file": "assets/StudioIcon-S0De0dGD.js",
+      "type": "js",
+      "bytes": 991
+    },
+    {
+      "file": "assets/api-5nFkUfxw.js",
+      "type": "js",
+      "bytes": 21616
+    },
+    {
+      "file": "assets/index-CRQchMbQ.css",
+      "type": "css",
+      "bytes": 11344
+    },
+    {
+      "file": "assets/geist-latin-BgDaEnEv.woff2",
+      "type": "woff2",
+      "bytes": 29400
+    },
+    {
+      "file": "assets/DashboardPage-BmooBR2U.js",
+      "type": "js",
+      "bytes": 8813
+    },
+    {
+      "file": "assets/presentation.service-D2JtWpIc.js",
+      "type": "js",
+      "bytes": 1568
+    },
+    {
+      "file": "assets/useDocumentTitle-CX7EnuAl.js",
+      "type": "js",
+      "bytes": 237
+    },
+    {
+      "file": "assets/UploadDropzone-BOLp4ojM.js",
+      "type": "js",
+      "bytes": 1951
+    },
+    {
+      "file": "assets/DashboardPage-kj9F75uM.css",
+      "type": "css",
+      "bytes": 5216
+    },
+    {
+      "file": "assets/bricolage-grotesque-latin-C5Lc8Qmc.woff2",
+      "type": "woff2",
+      "bytes": 131548
+    },
+    {
+      "file": "assets/geist-mono-latin-XN7g48iV.woff2",
+      "type": "woff2",
+      "bytes": 23128
+    },
+    {
+      "file": "theme-previews/cinematic/cover.webp",
+      "type": "webp",
+      "bytes": 12988
+    },
+    {
+      "file": "theme-previews/swiss-grid/text.webp",
+      "type": "webp",
+      "bytes": 11064
+    },
+    {
+      "file": "theme-previews/studio-pop/conclusion.webp",
+      "type": "webp",
+      "bytes": 12962
+    },
+    {
+      "file": "theme-previews/data-intelligence/evidence.webp",
+      "type": "webp",
+      "bytes": 13096
+    }
+  ],
+  "modes": {
+    "Light": [
+      "#F7F7F5",
+      "#FFFFFF",
+      "#0D0D0D",
+      "#646464",
+      "#E5E5E5"
+    ],
+    "Dark": [
+      "#0D0D0D",
+      "#181818",
+      "#F7F7F5",
+      "#A1A1A1",
+      "#303030"
+    ]
+  },
+  "gallery": 14,
+  "errors": []
+}

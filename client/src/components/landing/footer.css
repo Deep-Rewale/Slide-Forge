@@ -1,0 +1,130 @@
+/* Hallmark · SlideForge · Landscape footer · component */
+/* The meadow fades in below the links without cutting off the foreground. */
+.forge-footer {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "links" "photo";
+  background: var(--color-ink-50);
+  color: var(--color-ink-950);
+}
+
+.forge-footer-landscape {
+  grid-area: photo;
+  pointer-events: none;
+  margin-block-start: clamp(-5rem, -4vw, -1rem);
+  /* Carry the dark fade through the bright sky, leaving the meadow intact. */
+  mask-image: linear-gradient(
+    transparent 5%,
+    light-dark(color-mix(in srgb, currentColor 39%, transparent), color-mix(in srgb, currentColor 4%, transparent)) 14%,
+    light-dark(currentColor, color-mix(in srgb, currentColor 18%, transparent)) 28%,
+    light-dark(currentColor, color-mix(in srgb, currentColor 46%, transparent)) 42%,
+    light-dark(currentColor, color-mix(in srgb, currentColor 79%, transparent)) 56%,
+    currentColor 72%
+  );
+}
+
+.forge-footer-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: saturate(.72);
+}
+
+.forge-footer-main {
+  grid-area: links;
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
+  align-items: start;
+  gap: clamp(2.25rem, 7vw, 7rem);
+  padding-block: clamp(2.25rem, 3.5vw, 3.5rem) .75rem;
+}
+
+.forge-footer-brand > a {
+  gap: .55rem;
+  min-height: 2.75rem;
+  width: fit-content;
+}
+
+.forge-footer-brand > a span {
+  font-size: clamp(1.75rem, 2.5vw, 2.25rem);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.forge-footer-brand p {
+  max-width: 31ch;
+  margin-top: .75rem;
+  color: var(--color-ink-700);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.forge-footer-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem clamp(1rem, 3vw, 2.5rem);
+}
+
+.forge-footer-links h2 {
+  margin: .65rem 0 .5rem;
+  font: 580 1rem/1.4 var(--font-sans);
+}
+
+.forge-footer :is(.forge-footer-links, .forge-footer-bottom) a {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 2.75rem;
+  color: var(--color-ink-700);
+  font-size: .9375rem;
+  text-wrap: pretty;
+}
+
+.forge-footer :is(.forge-footer-links, .forge-footer-bottom) a:is(:hover, :focus-visible) {
+  color: var(--color-ink-950);
+}
+
+.forge-footer-bottom {
+  grid-area: photo;
+  align-self: end;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem;
+  color-scheme: dark;
+  color: var(--color-ink-700);
+  font-size: .875rem;
+  padding-block: .5rem 1.25rem;
+}
+
+.forge-footer-bottom :is(p, a) {
+  padding-inline: .75rem;
+  border-radius: 2rem;
+  background: color-mix(in srgb, var(--color-paper) 86%, transparent);
+}
+
+.forge-footer-bottom p {
+  padding-block: .5rem;
+}
+
+@media (max-width: 820px) {
+  .forge-footer-main { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 540px) {
+  .forge-footer-main { gap: 1.5rem; }
+  .forge-footer-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .forge-footer-links > :last-child { grid-column: 1 / -1; }
+  .forge-footer-links > :last-child ul { display: flex; flex-wrap: wrap; column-gap: 1.5rem; }
+  .forge-footer-bottom { padding-bottom: 1rem; }
+}
+
+@media (forced-colors: active) {
+  .forge-footer-landscape { display: none; }
+}

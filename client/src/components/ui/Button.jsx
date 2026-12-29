@@ -2,11 +2,11 @@ import { Link } from 'react-router-dom';
 import Spinner from './Spinner.jsx';
 
 const VARIANTS = {
-  primary: 'bg-ember-700 text-white hover:bg-ember-800 active:bg-ember-900 shadow-sm',
-  secondary: 'bg-white text-ink-900 border border-ink-200 hover:border-ink-300 hover:bg-ink-50',
-  dark: 'bg-ink-950 text-white hover:bg-ink-800 active:bg-ink-900',
+  primary: 'bg-brand text-brand-ink hover:bg-brand-strong',
+  secondary: 'bg-raised text-ink-900 border border-ink-200 hover:border-ink-300 hover:bg-ink-50',
+  dark: 'bg-paper text-ink-900 border border-ink-200 hover:bg-raised',
   ghost: 'text-ink-600 hover:text-ink-900 hover:bg-ink-100',
-  danger: 'bg-white text-ember-700 border border-ember-200 hover:bg-ember-50',
+  danger: 'bg-panel text-danger-text border border-danger-line hover:bg-danger-surface',
 };
 
 const SIZES = {
@@ -18,8 +18,8 @@ const SIZES = {
 /** Shared class builder so links and buttons stay visually identical. */
 export function buttonClasses({ variant = 'primary', size = 'md', className = '' } = {}) {
   return [
-    'inline-flex items-center justify-center rounded-lg font-semibold',
-    'transition-colors duration-150',
+    'inline-flex items-center justify-center rounded-md font-semibold',
+    'motion-press',
     'disabled:cursor-not-allowed disabled:opacity-60',
     VARIANTS[variant],
     SIZES[size],
@@ -46,7 +46,7 @@ export default function Button({
       className={buttonClasses({ variant, size, className })}
       {...props}
     >
-      {loading ? <Spinner size="sm" tone="invert" /> : null}
+      {loading ? <Spinner size="sm" tone="current" /> : null}
       {children}
     </button>
   );

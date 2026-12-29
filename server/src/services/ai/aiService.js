@@ -55,6 +55,9 @@ export async function completeStructured({
   label,
   signal,
   maxAttempts = PLANNING_LIMITS.maxAttemptsPerCall,
+  maxOutputTokens,
+  maxResponseBytes = Infinity,
+  guardPrompt,
 }) {
   let attemptUser = user;
   let lastProblem = '';
@@ -63,11 +66,13 @@ export async function completeStructured({
   for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
     if (signal?.aborted) throw ApiError.serviceUnavailable('The AI operation was canceled or exceeded its deadline.');
     // Provider/transport failures propagate immediately as ApiError.
-    const completion = await provider.complete({ system, user: attemptUser, signal });
+    guardPrompt?.(system, attemptUser);
+    const completion = await provider.complete({ system, user: attemptUser, signal, maxOutputTokens });
     if (completion?.usage) usage.push(completion.usage);
     const raw = typeof completion === 'string' ? completion : completion?.text;
 
     try {
+      if (Buffer.byteLength(String(raw ?? '')) > maxResponseBytes) throw new RangeError();
       const parsed = parseJson(raw);
       const result = schema.safeParse(parsed);
       if (result.success) {
@@ -81,7 +86,8 @@ export async function completeStructured({
         .map((issue) => `${issue.path.join('.') || '(root)'}: ${issue.code}`)
         .join('; ');
     } catch (error) {
-      lastProblem = error instanceof SyntaxError ? 'invalid JSON syntax' : 'response contained no JSON object';
+      lastProblem = error instanceof RangeError ? 'response exceeds its size limit'
+        : error instanceof SyntaxError ? 'invalid JSON syntax' : 'response contained no JSON object';
     }
 
     logger.warn('ai.structured_response_rejected', { label, attempt });

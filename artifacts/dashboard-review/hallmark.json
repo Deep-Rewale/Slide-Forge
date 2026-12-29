@@ -1,0 +1,66 @@
+[
+  {
+    "gate": "58",
+    "grade": "WARN",
+    "evidence": "[1440px] 84 words on one screen (from y=0)",
+    "fix": "Close to the 80-word screen budget",
+    "file": "http://localhost:5173/dashboard",
+    "line": 1
+  },
+  {
+    "gate": "59",
+    "grade": "REFLEX",
+    "evidence": "[1440px] smallest gap between sections is 44px (gaps: 44)",
+    "fix": "120px or more between sections, by the --section-gap steps",
+    "file": "http://localhost:5173/dashboard",
+    "line": 1
+  },
+  {
+    "gate": "77",
+    "grade": "WARN",
+    "evidence": "[1440px] 2 sections, hero and footer included",
+    "fix": "A landing strip, not a page: six to nine sections, five on a thin prompt (layout.md § 3)",
+    "file": "http://localhost:5173/dashboard",
+    "line": 1
+  },
+  {
+    "gate": "44c",
+    "grade": "REFLEX",
+    "evidence": "[1440px] hero ends at 388px of a 900px screen",
+    "fix": "Fill the first screen with the visual or the headline, not with copy",
+    "file": "http://localhost:5173/dashboard",
+    "line": 1
+  },
+  {
+    "gate": "44c",
+    "grade": "REFLEX",
+    "evidence": "[1440px] hero visual centre is 86px from the text block centre",
+    "fix": "Align the visual beside the text",
+    "file": "http://localhost:5173/dashboard",
+    "line": 1
+  },
+  {
+    "gate": "44c",
+    "grade": "REFLEX",
+    "evidence": "[1440px] hero text ends 315px short of its visual",
+    "fix": "Widen the text column or bring the visual in: the text and the visual stand 48 to 120px apart (layout.md § 6)",
+    "file": "http://localhost:5173/dashboard",
+    "line": 1
+  },
+  {
+    "gate": "78",
+    "grade": "REFLEX",
+    "evidence": "[1440px] section heads render at 24px under a 41px hero head",
+    "fix": "h2 at --text-section (about 52px at 1440), item titles at --text-title (layout.md § 2)",
+    "file": "http://localhost:5173/dashboard",
+    "line": 1
+  },
+  {
+    "gate": "39b",
+    "grade": "REFLEX",
+    "evidence": "[1440px] control height outside 32 to 52px: div.studio-dropzone 200px, button 99px, button 99px",
+    "fix": "Marketing controls stand 44 to 52px; app UI 32 to 40px with a 44px hit target",
+    "file": "http://localhost:5173/dashboard",
+    "line": 1
+  }
+]

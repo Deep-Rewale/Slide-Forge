@@ -1,0 +1,65 @@
+[
+  {
+    "action": "Entered viewport",
+    "time": 0.22,
+    "paused": false,
+    "active": "Upload your files",
+    "second": 0.09
+  },
+  {
+    "action": "Pause",
+    "time": 3.87,
+    "paused": true,
+    "active": "Upload your files",
+    "second": 4.41
+  },
+  {
+    "action": "Select analysis while paused",
+    "time": 6.41,
+    "paused": true,
+    "active": "AI analyzes your content",
+    "second": 5.78
+  },
+  {
+    "action": "Play",
+    "time": 7.16,
+    "paused": false,
+    "active": "AI analyzes your content",
+    "second": 6.58
+  },
+  {
+    "action": "Automatic transition to editing",
+    "time": 17.92,
+    "paused": false,
+    "active": "Make it yours",
+    "second": 17.34
+  },
+  {
+    "action": "Tab, End, Enter",
+    "time": 28.41,
+    "paused": true,
+    "active": "Export and present",
+    "second": 23.27
+  },
+  {
+    "action": "Export confirmation",
+    "time": 32.13,
+    "paused": false,
+    "active": "Export and present",
+    "second": 27.03
+  },
+  {
+    "action": "Seek to editing during playback",
+    "time": 17.98,
+    "paused": false,
+    "active": "Make it yours",
+    "second": 29.06
+  },
+  {
+    "action": "Paused in dark mode",
+    "time": 22.35,
+    "paused": true,
+    "active": "Make it yours",
+    "second": 34.46
+  }
+]

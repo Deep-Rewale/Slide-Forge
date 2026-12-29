@@ -12,10 +12,16 @@ export default function ProtectedRoute({ children }) {
   const { status } = useAuth();
   const location = useLocation();
 
-  if (status === 'loading') return <FullScreenLoader label="Checking your session…" />;
+  if (status === 'loading') return <FullScreenLoader workspace label="Checking your session…" />;
 
   if (status === 'guest') {
-    return <Navigate to="/login" replace state={{ from: `${location.pathname}${location.search}` }} />;
+    const query = new URLSearchParams(location.search);
+    const googleLink = query.has('googleLink');
+    if (googleLink) query.delete('googleLink');
+    const remaining = query.toString();
+    const search = googleLink ? (remaining ? `?${remaining}` : '') : location.search;
+    return <Navigate to={googleLink ? '/login?google=session_expired' : '/login'} replace
+      state={{ from: `${location.pathname}${search}` }} />;
   }
 
   return children;

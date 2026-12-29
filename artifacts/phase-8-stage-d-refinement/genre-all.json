@@ -1,0 +1,1047 @@
+[
+  {
+    "theme": "boardroom-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "boardroom-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "boardroom-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "boardroom-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "boardroom-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "boardroom-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "boardroom-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "boardroom-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "boardroom-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "boardroom-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "boardroom-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "boardroom-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "boardroom-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "boardroom-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "boardroom-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "boardroom-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 539304,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      61,
+      67,
+      71,
+      78
+    ],
+    "source": "boardroom-synthetic.csv",
+    "themePin": {
+      "id": "boardroom",
+      "version": 2
+    }
+  },
+  {
+    "theme": "swiss-grid-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "swiss-grid-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "swiss-grid-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "swiss-grid-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "swiss-grid-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "swiss-grid-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "swiss-grid-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "swiss-grid-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "swiss-grid-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "swiss-grid-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "swiss-grid-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "swiss-grid-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "swiss-grid-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "swiss-grid-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "swiss-grid-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "swiss-grid-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 508013,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      12,
+      17,
+      19,
+      24
+    ],
+    "source": "swiss-grid-synthetic.csv",
+    "themePin": {
+      "id": "swiss-grid",
+      "version": 2
+    }
+  },
+  {
+    "theme": "data-intelligence-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "data-intelligence-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "data-intelligence-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "data-intelligence-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "data-intelligence-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "data-intelligence-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "data-intelligence-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "data-intelligence-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "data-intelligence-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "data-intelligence-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "data-intelligence-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "data-intelligence-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "data-intelligence-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "data-intelligence-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "data-intelligence-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "data-intelligence-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 774202,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      13,
+      15,
+      17,
+      18
+    ],
+    "source": "data-intelligence-synthetic.csv",
+    "themePin": {
+      "id": "data-intelligence",
+      "version": 3
+    }
+  },
+  {
+    "theme": "cinematic-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "cinematic-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "cinematic-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "cinematic-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "cinematic-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "cinematic-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "cinematic-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "cinematic-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "cinematic-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "cinematic-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "cinematic-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "cinematic-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "cinematic-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "cinematic-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "cinematic-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "cinematic-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 1481452,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "source": "cinematic-synthetic.csv",
+    "themePin": {
+      "id": "cinematic",
+      "version": 3
+    }
+  },
+  {
+    "theme": "venture-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "venture-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "venture-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "venture-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "venture-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "venture-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "venture-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "venture-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "venture-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "venture-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "venture-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "venture-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "venture-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "venture-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "venture-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "venture-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 539209,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      3,
+      5,
+      8,
+      12
+    ],
+    "source": "venture-synthetic.csv",
+    "themePin": {
+      "id": "venture",
+      "version": 2
+    }
+  },
+  {
+    "theme": "dispatch-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "dispatch-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "dispatch-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "dispatch-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "dispatch-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "dispatch-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "dispatch-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "dispatch-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "dispatch-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "dispatch-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "dispatch-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "dispatch-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "dispatch-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "dispatch-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "dispatch-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "dispatch-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 2356552,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      8,
+      12,
+      19,
+      23
+    ],
+    "source": "dispatch-synthetic.csv",
+    "themePin": {
+      "id": "dispatch",
+      "version": 2
+    }
+  },
+  {
+    "theme": "research-folio-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "research-folio-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "research-folio-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "research-folio-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "research-folio-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "research-folio-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "research-folio-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "research-folio-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "research-folio-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "research-folio-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "research-folio-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "research-folio-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "research-folio-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "research-folio-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "research-folio-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "research-folio-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 1621638,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      14,
+      17,
+      20,
+      24
+    ],
+    "source": "research-folio-synthetic.csv",
+    "themePin": {
+      "id": "research-folio",
+      "version": 2
+    }
+  },
+  {
+    "theme": "obsidian-systems-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "obsidian-systems-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "obsidian-systems-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "obsidian-systems-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "obsidian-systems-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "obsidian-systems-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "obsidian-systems-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "obsidian-systems-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "obsidian-systems-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "obsidian-systems-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "obsidian-systems-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "obsidian-systems-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "obsidian-systems-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "obsidian-systems-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "obsidian-systems-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "obsidian-systems-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 284764,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      31,
+      43,
+      47,
+      63
+    ],
+    "source": "obsidian-systems-synthetic.csv",
+    "themePin": {
+      "id": "obsidian-systems",
+      "version": 2
+    }
+  },
+  {
+    "theme": "studio-pop-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "studio-pop-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "studio-pop-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "studio-pop-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "studio-pop-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "studio-pop-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "studio-pop-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "studio-pop-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "studio-pop-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "studio-pop-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "studio-pop-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "studio-pop-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "studio-pop-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "studio-pop-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "studio-pop-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "studio-pop-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 288127,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      3,
+      5,
+      7,
+      9
+    ],
+    "source": "studio-pop-synthetic.csv",
+    "themePin": {
+      "id": "studio-pop",
+      "version": 2
+    }
+  },
+  {
+    "theme": "atelier-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "atelier-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "atelier-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "atelier-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "atelier-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "atelier-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "atelier-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "atelier-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "atelier-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "atelier-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "atelier-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "atelier-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "atelier-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "atelier-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "atelier-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "atelier-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 1698913,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      5,
+      6,
+      8,
+      10
+    ],
+    "source": "atelier-synthetic.csv",
+    "themePin": {
+      "id": "atelier",
+      "version": 2
+    }
+  },
+  {
+    "theme": "campaign-signal-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "campaign-signal-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "campaign-signal-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "campaign-signal-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "campaign-signal-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "campaign-signal-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "campaign-signal-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "campaign-signal-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "campaign-signal-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "campaign-signal-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "campaign-signal-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "campaign-signal-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "campaign-signal-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "campaign-signal-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "campaign-signal-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "campaign-signal-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 283329,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      19,
+      26,
+      33,
+      41
+    ],
+    "source": "campaign-signal-synthetic.csv",
+    "themePin": {
+      "id": "campaign-signal",
+      "version": 2
+    }
+  }
+]

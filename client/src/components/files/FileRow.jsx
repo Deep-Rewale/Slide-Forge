@@ -29,7 +29,7 @@ function StatusIndicator({ file }) {
   }
 
   if (file.processingStatus === 'failed') {
-    return <Badge tone="ember">{meta.label}</Badge>;
+    return <Badge tone="error">{meta.label}</Badge>;
   }
 
   return <Badge tone="neutral">{meta.label}</Badge>;
@@ -44,6 +44,7 @@ export default function FileRow({
   file,
   pendingDeleteId,
   deleting,
+  selected,
   onInspect,
   onRetry,
   onDelete,
@@ -52,10 +53,10 @@ export default function FileRow({
   const confirming = pendingDeleteId === file.id;
 
   return (
-    <li className="flex flex-col gap-3 px-4 py-3.5 sm:flex-row sm:items-center sm:gap-4">
+    <li className="studio-source-row" data-selected={selected}>
       {/* Identity */}
       <div className="flex min-w-0 flex-1 items-center gap-3">
-        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-ink-100 bg-ink-50 text-[10px] font-bold uppercase tracking-wide text-ink-500">
+        <span className="studio-file-glyph uppercase">
           {kind === 'jpeg' ? 'img' : kind}
         </span>
         <div className="min-w-0">
@@ -69,14 +70,14 @@ export default function FileRow({
       </div>
 
       {/* Status */}
-      <div className="flex shrink-0 items-center gap-3 sm:w-40 sm:justify-end">
-        <StatusIndicator file={file} />
+      <div className="studio-source-status" aria-live="polite">
+        <span key={file.processingStatus} className="motion-status inline-flex"><StatusIndicator file={file} /></span>
       </div>
 
       {/* Actions */}
-      <div className="flex shrink-0 flex-wrap items-center gap-2 sm:justify-end">
+      <div className="studio-source-actions">
         {file.processingStatus === 'processed' ? (
-          <Button size="sm" variant="secondary" onClick={() => onInspect(file)}>
+          <Button size="sm" variant="secondary" onClick={(event) => onInspect(file, event.currentTarget)}>
             Inspect
           </Button>
         ) : null}
@@ -107,7 +108,7 @@ export default function FileRow({
 
       {/* Failure detail — the server message is already user-safe. */}
       {file.processingStatus === 'failed' && file.processingError ? (
-        <p className="text-xs leading-relaxed text-ember-700 sm:basis-full">{file.processingError}</p>
+        <p className="col-span-full text-xs leading-relaxed text-danger-text">{file.processingError}</p>
       ) : null}
     </li>
   );

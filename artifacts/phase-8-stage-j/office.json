@@ -1,0 +1,319 @@
+﻿{
+    "application":  "16.0",
+    "build":  "16.0.20326.20468",
+    "width":  1920,
+    "decks":  [
+                  {
+                      "name":  "boardroom",
+                      "count":  6,
+                      "charts":  1,
+                      "tables":  0,
+                      "pictures":  1,
+                      "connectors":  2,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "image",
+                                            "chart-grouped-column",
+                                            "connector"
+                                        ]
+                  },
+                  {
+                      "name":  "automatic-draft",
+                      "count":  7,
+                      "charts":  1,
+                      "tables":  0,
+                      "pictures":  0,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart-column"
+                                        ]
+                  },
+                  {
+                      "name":  "obsidian-systems",
+                      "count":  6,
+                      "charts":  1,
+                      "tables":  0,
+                      "pictures":  1,
+                      "connectors":  2,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "image",
+                                            "chart-line",
+                                            "connector"
+                                        ]
+                  },
+                  {
+                      "name":  "venture",
+                      "count":  7,
+                      "charts":  1,
+                      "tables":  0,
+                      "pictures":  1,
+                      "connectors":  2,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "image",
+                                            "chart-line",
+                                            "connector"
+                                        ]
+                  },
+                  {
+                      "name":  "dispatch",
+                      "count":  6,
+                      "charts":  1,
+                      "tables":  0,
+                      "pictures":  1,
+                      "connectors":  2,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "image",
+                                            "chart-line",
+                                            "connector"
+                                        ]
+                  },
+                  {
+                      "name":  "data-intelligence",
+                      "count":  7,
+                      "charts":  1,
+                      "tables":  1,
+                      "pictures":  1,
+                      "connectors":  2,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart-grouped-column",
+                                            "table",
+                                            "connector",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "studio-pop",
+                      "count":  6,
+                      "charts":  1,
+                      "tables":  0,
+                      "pictures":  1,
+                      "connectors":  2,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "image",
+                                            "chart-bar",
+                                            "connector"
+                                        ]
+                  },
+                  {
+                      "name":  "research-folio",
+                      "count":  7,
+                      "charts":  1,
+                      "tables":  1,
+                      "pictures":  1,
+                      "connectors":  2,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart-line",
+                                            "table",
+                                            "connector",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "cinematic",
+                      "count":  6,
+                      "charts":  1,
+                      "tables":  0,
+                      "pictures":  3,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "shape",
+                                            "title",
+                                            "chart-bar"
+                                        ]
+                  },
+                  {
+                      "name":  "swiss-grid",
+                      "count":  6,
+                      "charts":  1,
+                      "tables":  0,
+                      "pictures":  1,
+                      "connectors":  2,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "image",
+                                            "chart-line",
+                                            "connector"
+                                        ]
+                  },
+                  {
+                      "name":  "atelier",
+                      "count":  6,
+                      "charts":  1,
+                      "tables":  0,
+                      "pictures":  3,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "shape",
+                                            "title",
+                                            "chart-bar"
+                                        ]
+                  },
+                  {
+                      "name":  "campaign-signal",
+                      "count":  6,
+                      "charts":  1,
+                      "tables":  0,
+                      "pictures":  1,
+                      "connectors":  2,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "image",
+                                            "chart-bar",
+                                            "connector"
+                                        ]
+                  },
+                  {
+                      "name":  "professional",
+                      "count":  7,
+                      "charts":  1,
+                      "tables":  1,
+                      "pictures":  1,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "title",
+                                            "chart-legacy",
+                                            "table",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "minimal",
+                      "count":  7,
+                      "charts":  1,
+                      "tables":  1,
+                      "pictures":  1,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "title",
+                                            "chart-legacy",
+                                            "table",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "dark",
+                      "count":  7,
+                      "charts":  1,
+                      "tables":  1,
+                      "pictures":  1,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "title",
+                                            "chart-legacy",
+                                            "table",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "same-content-bookends",
+                      "count":  22,
+                      "charts":  0,
+                      "tables":  0,
+                      "pictures":  0,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title"
+                                        ]
+                  }
+              ]
+}

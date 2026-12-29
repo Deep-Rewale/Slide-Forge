@@ -1,0 +1,87 @@
+{
+  "sizes": [],
+  "scans": [],
+  "motion": [
+    {
+      "w": 1440,
+      "h": 900,
+      "sizes": [
+        1440,
+        812,
+        812
+      ],
+      "alignment": 0,
+      "backgroundScroll": 0,
+      "returnTop": 219.859375,
+      "skip": true
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "sizes": [
+        768,
+        946,
+        946
+      ],
+      "alignment": 0,
+      "backgroundScroll": 0,
+      "returnTop": 179.453125,
+      "skip": true
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "sizes": [
+        390,
+        766,
+        766
+      ],
+      "alignment": 0,
+      "backgroundScroll": 0,
+      "returnTop": 246.03125,
+      "skip": true
+    },
+    {
+      "w": 760,
+      "h": 610,
+      "sizes": [
+        760,
+        532,
+        887
+      ],
+      "alignment": 0,
+      "backgroundScroll": 0,
+      "returnTop": 153.171875,
+      "skip": true
+    },
+    {
+      "w": 1366,
+      "h": 720,
+      "sizes": [
+        1366,
+        632,
+        685
+      ],
+      "alignment": 0,
+      "backgroundScroll": 0,
+      "returnTop": 167.46875,
+      "skip": true
+    },
+    {
+      "w": 320,
+      "h": 568,
+      "sizes": [
+        320,
+        490,
+        564
+      ],
+      "alignment": 0,
+      "backgroundScroll": 0,
+      "returnTop": 153.09375,
+      "skip": true
+    }
+  ],
+  "slideChanges": [],
+  "taste": [],
+  "errors": []
+}

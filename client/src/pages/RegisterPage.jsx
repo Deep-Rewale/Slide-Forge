@@ -4,8 +4,11 @@ import { useAuth } from '../hooks/useAuth.js';
 import useDocumentTitle from '../hooks/useDocumentTitle.js';
 import { fieldErrorsFrom } from '../services/api.js';
 import Input from '../components/ui/Input.jsx';
+import PasswordField from '../components/ui/PasswordField.jsx';
 import Button from '../components/ui/Button.jsx';
 import Alert from '../components/ui/Alert.jsx';
+import GoogleSignIn from '../components/auth/GoogleSignIn.jsx';
+import { useAuthSubmission } from '../hooks/useGoogleAuth.js';
 
 export default function RegisterPage() {
   useDocumentTitle('Create account');
@@ -17,7 +20,8 @@ export default function RegisterPage() {
   const [values, setValues] = useState({ name: '', email: '', password: '' });
   const [fieldErrors, setFieldErrors] = useState({});
   const [formError, setFormError] = useState(null);
-  const [submitting, setSubmitting] = useState(false);
+  const flow = useAuthSubmission('register', redirectTo);
+  const submitting = Boolean(flow.pending);
 
   if (isAuthenticated) return <Navigate to={redirectTo} replace />;
 
@@ -37,13 +41,14 @@ export default function RegisterPage() {
 
   async function handleSubmit(event) {
     event.preventDefault();
+    if (submitting) return;
     setFormError(null);
 
     const errors = validate();
     setFieldErrors(errors);
     if (Object.keys(errors).length) return;
 
-    setSubmitting(true);
+    if (!flow.begin('password')) return;
     try {
       await register({
         name: values.name.trim(),
@@ -55,19 +60,21 @@ export default function RegisterPage() {
       const details = fieldErrorsFrom(error);
       if (Object.keys(details).length) setFieldErrors(details);
       setFormError(error.message);
-      setSubmitting(false);
+      flow.finish();
     }
   }
 
   return (
-    <div className="rounded-2xl border border-ink-100 bg-white p-6 shadow-[0_24px_60px_-40px_rgba(10,13,18,0.4)] sm:p-8">
+    <div className="motion-enter auth-fields">
       <div className="mb-7">
-        <h1 className="text-2xl font-semibold text-ink-950">Create your account</h1>
+        <p className="studio-label">Set up your studio</p>
+        <h1>Create your account</h1>
         <p className="mt-1.5 text-sm text-ink-500">Start turning files into presentations.</p>
       </div>
 
-      <form onSubmit={handleSubmit} noValidate className="space-y-4">
-        {formError ? <Alert tone="error">{formError}</Alert> : null}
+      <GoogleSignIn flow={flow} />
+      <form onSubmit={handleSubmit} noValidate aria-busy={submitting} className="space-y-4">
+        {formError && !flow.googleMessage && flow.pending !== 'google' ? <Alert tone="error">{formError}</Alert> : null}
 
         <Input
           label="Name"
@@ -93,10 +100,7 @@ export default function RegisterPage() {
           disabled={submitting}
         />
 
-        <Input
-          label="Password"
-          type="password"
-          name="password"
+        <PasswordField
           autoComplete="new-password"
           placeholder="At least 8 characters"
           hint="Use at least 8 characters."
@@ -106,14 +110,14 @@ export default function RegisterPage() {
           disabled={submitting}
         />
 
-        <Button type="submit" loading={submitting} className="w-full" size="md">
-          {submitting ? 'Creating account…' : 'Create account'}
+        <Button type="submit" loading={flow.pending === 'password'} disabled={submitting} className="auth-submit" size="md">
+          {flow.pending === 'password' ? 'Creating account…' : 'Create account'}
         </Button>
       </form>
 
       <p className="mt-6 text-center text-sm text-ink-500">
         Already have an account?{' '}
-        <Link to="/login" className="font-semibold text-ember-700 hover:text-ember-800">
+        <Link to="/login" state={location.state} className="font-semibold text-ember-700 hover:text-ember-800">
           Sign in
         </Link>
       </p>

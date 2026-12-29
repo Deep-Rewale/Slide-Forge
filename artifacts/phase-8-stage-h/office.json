@@ -1,0 +1,146 @@
+﻿{
+    "application":  "16.0",
+    "build":  "16.0.20326.20440",
+    "width":  960,
+    "decks":  [
+                  {
+                      "name":  "corporate-standard",
+                      "count":  4,
+                      "charts":  0,
+                      "tables":  0,
+                      "pictures":  0,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  "title"
+                  },
+                  {
+                      "name":  "corporate-automatic",
+                      "count":  4,
+                      "charts":  0,
+                      "tables":  0,
+                      "pictures":  0,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title"
+                                        ]
+                  },
+                  {
+                      "name":  "financial-automatic",
+                      "count":  6,
+                      "charts":  1,
+                      "tables":  0,
+                      "pictures":  0,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart-grouped-column"
+                                        ]
+                  },
+                  {
+                      "name":  "research-preferred",
+                      "count":  4,
+                      "charts":  0,
+                      "tables":  0,
+                      "pictures":  0,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title"
+                                        ]
+                  },
+                  {
+                      "name":  "product-automatic",
+                      "count":  4,
+                      "charts":  0,
+                      "tables":  0,
+                      "pictures":  2,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "review-before",
+                      "count":  6,
+                      "charts":  0,
+                      "tables":  1,
+                      "pictures":  0,
+                      "connectors":  2,
+                      "inspectedWorkbooks":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "table",
+                                            "shape",
+                                            "title"
+                                        ]
+                  },
+                  {
+                      "name":  "review-after",
+                      "count":  6,
+                      "charts":  1,
+                      "tables":  0,
+                      "pictures":  1,
+                      "connectors":  2,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "chart-column",
+                                            "shape",
+                                            "title",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "provider-fallback",
+                      "count":  6,
+                      "charts":  0,
+                      "tables":  2,
+                      "pictures":  0,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "table"
+                                        ]
+                  }
+              ]
+}

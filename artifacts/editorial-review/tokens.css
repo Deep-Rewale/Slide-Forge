@@ -1,0 +1,78 @@
+/* Hallmark direction: custom, app screen, one lead action, real slide art.
+   Critique: strip tinted chrome; keep contrast and character in the work. */
+
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("./assets/instrument-serif.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("./assets/space-grotesk.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Google Sans";
+  src: url("./assets/google-sans.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+  --ink: #0d0d0d;
+  --white: #fff;
+  --scrim: #0009;
+  --google-light-fill: #fff;
+  --google-light-edge: #747775;
+  --google-light-ink: #1f1f1f;
+  --google-dark-fill: #131314;
+  --google-dark-edge: #8e918f;
+  --google-dark-ink: #e3e3e3;
+  --rail-width: 220px;
+  --radius-control: 8px;
+  --radius-surface: 16px;
+  --touch: 44px;
+  --fast: .14s;
+  --enter: .24s;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --sans: "Space Grotesk", system-ui, sans-serif;
+  --serif: "Instrument Serif", Georgia, serif;
+  --mono: ui-monospace, Consolas, monospace;
+  --google-font: "Google Sans", Arial, sans-serif;
+}
+
+:root[data-resolved-theme="light"], [data-sample-theme="light"] { color-scheme: light; }
+:root[data-resolved-theme="dark"], [data-sample-theme="dark"] { color-scheme: dark; }
+
+:root, [data-sample-theme] {
+  --page: light-dark(#fff, #0d0d0d);
+  --subtle: light-dark(#f7f7f5, #171717);
+  --surface: light-dark(#fff, #181818);
+  --surface-alt: light-dark(#f0f0ed, #222);
+  --surface-hover: light-dark(#e8e8e4, #303030);
+  --text: light-dark(#0d0d0d, #f7f7f5);
+  --text-secondary: light-dark(#646464, #a1a1a1);
+  --text-muted: light-dark(#6b6b6b, #949494);
+  --border: light-dark(#e5e5e5, #303030);
+  --control-edge: light-dark(#858585, #737373);
+  --focus: light-dark(#454545, #d4d4d4);
+  --primary: light-dark(#0d0d0d, #f7f7f5);
+  --primary-hover: light-dark(#313131, #dadad6);
+  --primary-ink: light-dark(#fff, #0d0d0d);
+  --shadow: 0 14px 48px light-dark(#0002, #0009);
+  --shadow-card: 0 2px 10px light-dark(#1616120e, #0003);
+  --canvas: light-dark(#f0f0ed, #101010);
+  --notice: light-dark(#214e78, #a6cbe9);
+  --notice-bg: light-dark(#eaf2fa, #192936);
+  --success: light-dark(#176044, #a6dbc0);
+  --success-bg: light-dark(#eaf4ee, #1b2c24);
+  --warning: light-dark(#754811, #e5c48c);
+  --warning-bg: light-dark(#f7eeda, #362b19);
+  --danger: light-dark(#a22628, #ffbdbb);
+  --danger-bg: light-dark(#f9eded, #362020);
+  --google-fill: light-dark(var(--google-light-fill), var(--google-dark-fill));
+  --google-edge: light-dark(var(--google-light-edge), var(--google-dark-edge));
+  --google-ink: light-dark(var(--google-light-ink), var(--google-dark-ink));
+}

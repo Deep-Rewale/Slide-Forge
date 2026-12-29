@@ -26,6 +26,19 @@ function columnWeights(header, rows, columnCount) {
   return weights;
 }
 
+/** Geometry and type size shared with pre-export review. */
+export function measureTable({ header = [], rows = [], box, maxRows = 18, maxColumns = 10 }) {
+  const columnCount = rows.reduce((count, row) => Math.max(count, row.length), Math.max(header.length, 1));
+  const minColumn = 0.65;
+  const columns = Math.min(columnCount, maxColumns, Math.max(1, Math.floor(box.w / minColumn)));
+  const headerHeight = 0.34;
+  // Reserve a row for the summary when any source rows have to be cut.
+  const budget = Math.max(1, Math.floor((box.h - headerHeight) / 0.26));
+  const rowLimit = Math.min(Math.max(1, maxRows), Math.max(1, budget - 1));
+  const fontSize = columns > 7 ? 8.5 : columns > 5 ? 9.5 : 10;
+  return { columnCount, columns, minColumn, headerHeight, rowLimit, fontSize };
+}
+
 /**
  * Place a table inside `box`.
  *
@@ -48,9 +61,8 @@ export function addTableElement(slide, spec) {
     warn = () => {},
   } = spec;
 
-  const columnCount = Math.max(header.length, ...rows.map((row) => row.length), 1);
-  const minColumn = 0.65;
-  const columns = Math.min(columnCount, maxColumns, Math.max(1, Math.floor(box.w / minColumn)));
+  const { columnCount, columns, minColumn, headerHeight, rowLimit, fontSize } =
+    measureTable({ header, rows, box, maxRows, maxColumns });
   const split = columnCount > columns;
   const keptColumns = Array.from({ length: columns }, (_, index) => String(header[index] ?? `Column ${index + 1}`));
 
@@ -60,12 +72,6 @@ export function addTableElement(slide, spec) {
       `Table has ${columnCount} columns; the first ${columns} are shown on the slide and the rest remain in the source file.`,
     );
   }
-
-  const headerHeight = 0.34;
-  // Reserve a row for the "more rows" note when we have to cut data.
-  const budget = Math.max(1, Math.floor((box.h - headerHeight) / 0.26));
-  const dataBudget = Math.max(1, budget - 1);
-  const rowLimit = Math.min(Math.max(1, maxRows), dataBudget);
 
   const truncated = rows.length > rowLimit;
   const keptRows = rows.slice(0, rowLimit).map((row) =>
@@ -98,8 +104,6 @@ export function addTableElement(slide, spec) {
   const usable = Math.max(box.w - minColumn * columns, 0);
   const colW = weights.map((weight) => minColumn + (weight / totalWeight) * usable);
 
-  // Compact tables need a smaller face; wide tables shrink further.
-  const fontSize = columns > 7 ? 8.5 : columns > 5 ? 9.5 : 10;
   let shortened = false;
   function fitCell(text, width, font) {
     const fitted = truncate(text, charsPerLine(width * 0.84, fontSize, font));

@@ -1,0 +1,944 @@
+[
+  {
+    "width": 1440,
+    "section": [
+      80,
+      0,
+      1280,
+      1452
+    ],
+    "title": [
+      112,
+      128,
+      597.48,
+      96
+    ],
+    "titleSize": "48px",
+    "action": [
+      1173.91,
+      228,
+      154.09,
+      40
+    ],
+    "cards": [
+      {
+        "rect": [
+          112,
+          332,
+          696,
+          480
+        ],
+        "title": [
+          152,
+          372,
+          616,
+          36
+        ],
+        "description": [
+          152,
+          416,
+          448,
+          52
+        ],
+        "image": [
+          112,
+          449.7,
+          695.98,
+          362.3
+        ],
+        "radius": "32px",
+        "titleSize": "30px",
+        "descSize": "16px",
+        "alt": "Breathe In",
+        "natural": 1460,
+        "over": 18.296875,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          840,
+          332,
+          488,
+          480
+        ],
+        "title": [
+          880,
+          372,
+          408,
+          36
+        ],
+        "description": [
+          880,
+          416,
+          408,
+          26
+        ],
+        "image": [
+          862.95,
+          332,
+          442.09,
+          480
+        ],
+        "radius": "32px",
+        "titleSize": "30px",
+        "descSize": "16px",
+        "alt": "Clock Me",
+        "natural": 700,
+        "over": 110,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          112,
+          844,
+          488,
+          480
+        ],
+        "title": [
+          152,
+          884,
+          408,
+          36
+        ],
+        "description": [
+          152,
+          928,
+          408,
+          26
+        ],
+        "image": [
+          134.95,
+          844,
+          442.09,
+          480
+        ],
+        "radius": "32px",
+        "titleSize": "30px",
+        "descSize": "16px",
+        "alt": "Stream Co",
+        "natural": 700,
+        "over": 110,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          632,
+          844,
+          696,
+          480
+        ],
+        "title": [
+          672,
+          884,
+          616,
+          36
+        ],
+        "description": [
+          672,
+          928,
+          448,
+          52
+        ],
+        "image": [
+          632,
+          961.7,
+          695.98,
+          362.3
+        ],
+        "radius": "32px",
+        "titleSize": "30px",
+        "descSize": "16px",
+        "alt": "Nirvanous",
+        "natural": 1460,
+        "over": 18.296875,
+        "overflow": 0
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 1280,
+    "section": [
+      0,
+      0,
+      1280,
+      1452
+    ],
+    "title": [
+      32,
+      128,
+      597.48,
+      96
+    ],
+    "titleSize": "48px",
+    "action": [
+      1093.91,
+      228,
+      154.09,
+      40
+    ],
+    "cards": [
+      {
+        "rect": [
+          32,
+          332,
+          696,
+          480
+        ],
+        "title": [
+          72,
+          372,
+          616,
+          36
+        ],
+        "description": [
+          72,
+          416,
+          448,
+          52
+        ],
+        "image": [
+          32,
+          449.7,
+          695.98,
+          362.3
+        ],
+        "radius": "32px",
+        "titleSize": "30px",
+        "descSize": "16px",
+        "alt": "Breathe In",
+        "natural": 1460,
+        "over": 18.296875,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          760,
+          332,
+          488,
+          480
+        ],
+        "title": [
+          800,
+          372,
+          408,
+          36
+        ],
+        "description": [
+          800,
+          416,
+          408,
+          26
+        ],
+        "image": [
+          782.95,
+          332,
+          442.09,
+          480
+        ],
+        "radius": "32px",
+        "titleSize": "30px",
+        "descSize": "16px",
+        "alt": "Clock Me",
+        "natural": 700,
+        "over": 110,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          32,
+          844,
+          488,
+          480
+        ],
+        "title": [
+          72,
+          884,
+          408,
+          36
+        ],
+        "description": [
+          72,
+          928,
+          408,
+          26
+        ],
+        "image": [
+          54.95,
+          844,
+          442.09,
+          480
+        ],
+        "radius": "32px",
+        "titleSize": "30px",
+        "descSize": "16px",
+        "alt": "Stream Co",
+        "natural": 700,
+        "over": 110,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          552,
+          844,
+          696,
+          480
+        ],
+        "title": [
+          592,
+          884,
+          616,
+          36
+        ],
+        "description": [
+          592,
+          928,
+          448,
+          52
+        ],
+        "image": [
+          552,
+          961.7,
+          695.98,
+          362.3
+        ],
+        "radius": "32px",
+        "titleSize": "30px",
+        "descSize": "16px",
+        "alt": "Nirvanous",
+        "natural": 1460,
+        "over": 18.296875,
+        "overflow": 0
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 1024,
+    "section": [
+      0,
+      0,
+      1024,
+      1452
+    ],
+    "title": [
+      32,
+      128,
+      597.48,
+      96
+    ],
+    "titleSize": "48px",
+    "action": [
+      837.91,
+      228,
+      154.09,
+      40
+    ],
+    "cards": [
+      {
+        "rect": [
+          32,
+          332,
+          546.66,
+          480
+        ],
+        "title": [
+          72,
+          372,
+          466.66,
+          36
+        ],
+        "description": [
+          72,
+          416,
+          448,
+          52
+        ],
+        "image": [
+          32.02,
+          527.45,
+          546.63,
+          284.55
+        ],
+        "radius": "32px",
+        "titleSize": "30px",
+        "descSize": "16px",
+        "alt": "Breathe In",
+        "natural": 1460,
+        "over": -59.453125,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          610.66,
+          332,
+          381.34,
+          480
+        ],
+        "title": [
+          650.66,
+          372,
+          301.34,
+          36
+        ],
+        "description": [
+          650.66,
+          416,
+          301.34,
+          52
+        ],
+        "image": [
+          610.66,
+          397.98,
+          381.33,
+          414.02
+        ],
+        "radius": "32px",
+        "titleSize": "30px",
+        "descSize": "16px",
+        "alt": "Clock Me",
+        "natural": 700,
+        "over": 70.015625,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          32,
+          844,
+          381.33,
+          480
+        ],
+        "title": [
+          72,
+          884,
+          301.33,
+          36
+        ],
+        "description": [
+          72,
+          928,
+          301.33,
+          52
+        ],
+        "image": [
+          32,
+          910,
+          381.31,
+          414
+        ],
+        "radius": "32px",
+        "titleSize": "30px",
+        "descSize": "16px",
+        "alt": "Stream Co",
+        "natural": 700,
+        "over": 70,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          445.33,
+          844,
+          546.67,
+          480
+        ],
+        "title": [
+          485.33,
+          884,
+          466.67,
+          36
+        ],
+        "description": [
+          485.33,
+          928,
+          448,
+          52
+        ],
+        "image": [
+          445.33,
+          1039.44,
+          546.66,
+          284.56
+        ],
+        "radius": "32px",
+        "titleSize": "30px",
+        "descSize": "16px",
+        "alt": "Nirvanous",
+        "natural": 1460,
+        "over": -59.4375,
+        "overflow": 0
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 768,
+    "section": [
+      0,
+      0,
+      768,
+      1396
+    ],
+    "title": [
+      24,
+      128,
+      541.91,
+      80
+    ],
+    "titleSize": "36px",
+    "action": [
+      589.91,
+      240,
+      154.09,
+      40
+    ],
+    "cards": [
+      {
+        "rect": [
+          24,
+          344,
+          410,
+          450
+        ],
+        "title": [
+          64,
+          384,
+          330,
+          36
+        ],
+        "description": [
+          64,
+          428,
+          330,
+          52
+        ],
+        "image": [
+          24,
+          580.58,
+          409.98,
+          213.42
+        ],
+        "radius": "32px",
+        "titleSize": "30px",
+        "descSize": "16px",
+        "alt": "Breathe In",
+        "natural": 1460,
+        "over": -100.578125,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          458,
+          344,
+          286,
+          450
+        ],
+        "title": [
+          498,
+          384,
+          206,
+          36
+        ],
+        "description": [
+          498,
+          428,
+          206,
+          52
+        ],
+        "image": [
+          458,
+          483.5,
+          285.98,
+          310.5
+        ],
+        "radius": "32px",
+        "titleSize": "30px",
+        "descSize": "16px",
+        "alt": "Clock Me",
+        "natural": 700,
+        "over": -3.5,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          24,
+          818,
+          286,
+          450
+        ],
+        "title": [
+          64,
+          858,
+          206,
+          36
+        ],
+        "description": [
+          64,
+          902,
+          206,
+          52
+        ],
+        "image": [
+          24,
+          957.5,
+          285.98,
+          310.5
+        ],
+        "radius": "32px",
+        "titleSize": "30px",
+        "descSize": "16px",
+        "alt": "Stream Co",
+        "natural": 700,
+        "over": -3.5,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          334,
+          818,
+          410,
+          450
+        ],
+        "title": [
+          374,
+          858,
+          330,
+          36
+        ],
+        "description": [
+          374,
+          902,
+          330,
+          52
+        ],
+        "image": [
+          334,
+          1054.58,
+          409.98,
+          213.42
+        ],
+        "radius": "32px",
+        "titleSize": "30px",
+        "descSize": "16px",
+        "alt": "Nirvanous",
+        "natural": 1460,
+        "over": -100.578125,
+        "overflow": 0
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "section": [
+      0,
+      0,
+      390,
+      2048
+    ],
+    "title": [
+      16,
+      96,
+      358,
+      72
+    ],
+    "titleSize": "30px",
+    "action": [
+      16,
+      256,
+      154.09,
+      40
+    ],
+    "cards": [
+      {
+        "rect": [
+          16,
+          360,
+          358,
+          380
+        ],
+        "title": [
+          48,
+          392,
+          294,
+          32
+        ],
+        "description": [
+          48,
+          432,
+          294,
+          45.5
+        ],
+        "image": [
+          16.02,
+          553.66,
+          357.97,
+          186.34
+        ],
+        "radius": "32px",
+        "titleSize": "24px",
+        "descSize": "14px",
+        "alt": "Breathe In",
+        "natural": 1460,
+        "over": -76.15625,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          16,
+          764,
+          358,
+          380
+        ],
+        "title": [
+          48,
+          796,
+          294,
+          32
+        ],
+        "description": [
+          48,
+          836,
+          294,
+          45.5
+        ],
+        "image": [
+          20,
+          764,
+          350,
+          380
+        ],
+        "radius": "32px",
+        "titleSize": "24px",
+        "descSize": "14px",
+        "alt": "Clock Me",
+        "natural": 700,
+        "over": 117.5,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          16,
+          1168,
+          358,
+          380
+        ],
+        "title": [
+          48,
+          1200,
+          294,
+          32
+        ],
+        "description": [
+          48,
+          1240,
+          294,
+          45.5
+        ],
+        "image": [
+          20,
+          1168,
+          350,
+          380
+        ],
+        "radius": "32px",
+        "titleSize": "24px",
+        "descSize": "14px",
+        "alt": "Stream Co",
+        "natural": 700,
+        "over": 117.5,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          16,
+          1572,
+          358,
+          380
+        ],
+        "title": [
+          48,
+          1604,
+          294,
+          32
+        ],
+        "description": [
+          48,
+          1644,
+          294,
+          45.5
+        ],
+        "image": [
+          16.02,
+          1765.66,
+          357.97,
+          186.34
+        ],
+        "radius": "32px",
+        "titleSize": "24px",
+        "descSize": "14px",
+        "alt": "Nirvanous",
+        "natural": 1460,
+        "over": -76.15625,
+        "overflow": 0
+      }
+    ],
+    "overflow": 0
+  },
+  {
+    "width": 320,
+    "section": [
+      0,
+      0,
+      320,
+      2084
+    ],
+    "title": [
+      16,
+      96,
+      288,
+      108
+    ],
+    "titleSize": "30px",
+    "action": [
+      16,
+      292,
+      154.09,
+      40
+    ],
+    "cards": [
+      {
+        "rect": [
+          16,
+          396,
+          288,
+          380
+        ],
+        "title": [
+          48,
+          428,
+          224,
+          32
+        ],
+        "description": [
+          48,
+          468,
+          224,
+          68.25
+        ],
+        "image": [
+          16.02,
+          626.09,
+          287.97,
+          149.91
+        ],
+        "radius": "32px",
+        "titleSize": "24px",
+        "descSize": "14px",
+        "alt": "Breathe In",
+        "natural": 1460,
+        "over": -89.84375,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          16,
+          800,
+          288,
+          380
+        ],
+        "title": [
+          48,
+          832,
+          224,
+          32
+        ],
+        "description": [
+          48,
+          872,
+          224,
+          45.5
+        ],
+        "image": [
+          16,
+          867.33,
+          287.98,
+          312.67
+        ],
+        "radius": "32px",
+        "titleSize": "24px",
+        "descSize": "14px",
+        "alt": "Clock Me",
+        "natural": 700,
+        "over": 50.171875,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          16,
+          1204,
+          288,
+          380
+        ],
+        "title": [
+          48,
+          1236,
+          224,
+          32
+        ],
+        "description": [
+          48,
+          1276,
+          224,
+          45.5
+        ],
+        "image": [
+          16,
+          1271.33,
+          287.98,
+          312.67
+        ],
+        "radius": "32px",
+        "titleSize": "24px",
+        "descSize": "14px",
+        "alt": "Stream Co",
+        "natural": 700,
+        "over": 50.171875,
+        "overflow": 0
+      },
+      {
+        "rect": [
+          16,
+          1608,
+          288,
+          380
+        ],
+        "title": [
+          48,
+          1640,
+          224,
+          32
+        ],
+        "description": [
+          48,
+          1680,
+          224,
+          68.25
+        ],
+        "image": [
+          16.02,
+          1838.09,
+          287.97,
+          149.91
+        ],
+        "radius": "32px",
+        "titleSize": "24px",
+        "descSize": "14px",
+        "alt": "Nirvanous",
+        "natural": 1460,
+        "over": -89.84375,
+        "overflow": 0
+      }
+    ],
+    "overflow": 0
+  }
+]

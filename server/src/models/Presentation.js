@@ -96,6 +96,60 @@ const presentationSchema = new mongoose.Schema(
       default: null,
     },
     planVersion: { type: Number, default: 0, min: 0 },
+    // Bounded private snapshots. Co-located so preserving the previous plan
+    // and restoring another can commit atomically on standalone MongoDB.
+    versionHistory: { type: [mongoose.Schema.Types.Mixed], default: undefined, select: false },
+    exportJob: { type: mongoose.Schema.Types.Mixed, select: false },
+    exportArtifact: { type: mongoose.Schema.Types.Mixed, select: false },
+    // Optional Stage B report. The quality service validates it and checks freshness on read.
+    qualityReport: { type: mongoose.Schema.Types.Mixed, select: false },
+    // Bumped before a referenced extraction is replaced/deleted so a fix CAS
+    // cannot race an ordinary source mutation on standalone MongoDB.
+    qualitySourceEpoch: { type: Number, select: false },
+    /**
+     * Phase 7 quality-analysis job state (Stage C). Separate from `status`/
+     * `work` so planning, rendering and quality never claim each other.
+     * `qualityStatus`: none | queued | processing | complete | failed.
+     * `qualityJob` keeps the requested identity for deduplication; `qualityWork`
+     * is the durable-work lease. Only these fields plus `qualityReport` are
+     * ever written by quality analysis.
+     */
+    qualityStatus: {
+      type: String,
+      enum: ['none', 'queued', 'processing', 'complete', 'failed'],
+      default: 'none',
+    },
+    /** User-safe quality failure message; never a stack or path. */
+    qualityError: { type: String, default: null },
+    /** `{ identity, queuedAt }` — the revision identity this job was queued for. */
+    qualityJob: { type: mongoose.Schema.Types.Mixed, default: null },
+    qualityWork: {
+      type: new mongoose.Schema({ availableAt: Date, token: String, attempts: Number }, { _id: false }),
+      default: undefined,
+    },
+    critiqueStatus: { type: String, enum: ['queued', 'processing', 'complete', 'failed', 'stale'], select: false },
+    critiqueJob: { type: mongoose.Schema.Types.Mixed, select: false },
+    critiqueError: { type: String, select: false },
+    critiqueReport: { type: mongoose.Schema.Types.Mixed, select: false },
+    critiqueWork: {
+      type: new mongoose.Schema({ availableAt: Date, token: String, attempts: Number }, { _id: false }),
+      select: false,
+    },
+    refinementStatus: { type: String, enum: ['queued', 'processing', 'ready', 'failed', 'stale', 'expired', 'applied', 'rejected'], select: false },
+    refinementJob: { type: mongoose.Schema.Types.Mixed, select: false },
+    refinementError: { type: String, select: false },
+    refinementProposal: { type: mongoose.Schema.Types.Mixed, select: false },
+    designRequest: { type: mongoose.Schema.Types.Mixed, select: false },
+    designResult: { type: mongoose.Schema.Types.Mixed },
+    designStatus: { type: String, enum: ['queued', 'processing', 'ready', 'failed', 'stale', 'expired', 'applied', 'rejected'], select: false },
+    designJob: { type: mongoose.Schema.Types.Mixed, select: false },
+    designProposal: { type: mongoose.Schema.Types.Mixed, select: false },
+    designError: { type: String, select: false },
+    designWork: { type: mongoose.Schema.Types.Mixed, select: false },
+    refinementWork: {
+      type: new mongoose.Schema({ availableAt: Date, token: String, attempts: Number }, { _id: false }),
+      select: false,
+    },
     generatedPlanVersion: { type: Number, default: null, min: 0 },
     slides: [
       {
@@ -186,6 +240,10 @@ const presentationSchema = new mongoose.Schema(
 );
 
 presentationSchema.index({ status: 1, 'work.availableAt': 1 });
+presentationSchema.index({ qualityStatus: 1, 'qualityWork.availableAt': 1 });
+presentationSchema.index({ critiqueStatus: 1, 'critiqueWork.availableAt': 1 });
+presentationSchema.index({ refinementStatus: 1, 'refinementWork.availableAt': 1 });
+presentationSchema.index({ designStatus: 1, 'designWork.availableAt': 1 });
 presentationSchema.index({ generatedFilePath: 1 });
 
 export default mongoose.model('Presentation', presentationSchema);

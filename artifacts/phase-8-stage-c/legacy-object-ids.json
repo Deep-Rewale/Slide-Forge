@@ -1,0 +1,55 @@
+{
+  "part": "ppt/slides/slide5.xml",
+  "before": [
+    {
+      "id": 1,
+      "name": ""
+    },
+    {
+      "id": 2,
+      "name": "Text 0"
+    },
+    {
+      "id": 3,
+      "name": "Shape 1"
+    },
+    {
+      "id": 6,
+      "name": "Table 0"
+    },
+    {
+      "id": 5,
+      "name": "Shape 2"
+    },
+    {
+      "id": 6,
+      "name": "Text 3"
+    }
+  ],
+  "after": [
+    {
+      "id": 1,
+      "name": ""
+    },
+    {
+      "id": 2,
+      "name": "Text 0"
+    },
+    {
+      "id": 3,
+      "name": "Shape 1"
+    },
+    {
+      "id": 7,
+      "name": "Table 0"
+    },
+    {
+      "id": 5,
+      "name": "Shape 2"
+    },
+    {
+      "id": 6,
+      "name": "Text 3"
+    }
+  ]
+}

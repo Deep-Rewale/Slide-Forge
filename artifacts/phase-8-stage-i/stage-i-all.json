@@ -1,0 +1,679 @@
+[
+  {
+    "theme": "standard-dark",
+    "slides": [
+      {
+        "title": "The workbench pilot",
+        "type": "title",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "Service closer to home",
+        "type": "text",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "Regional repair counts",
+        "type": "chart",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "Portable repair lamp",
+        "type": "image",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "Expand the pilot",
+        "type": "conclusion",
+        "native": [],
+        "credits": []
+      }
+    ],
+    "metrics": {
+      "exportMs": 1094,
+      "pptxBytes": 167020
+    },
+    "export": {
+      "jobId": "f067b6a9-a1e1-4859-88e4-b7b506c78679",
+      "presentationId": "6b2b92be32dd8fa44792b06e",
+      "planVersion": 2,
+      "snapshotHash": "92ad873ec0a8d4764c3ceaf6788f78c26b9a29ed224116a67fcc53ba3fa4823f",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2b92be32dd8fa44792b06b",
+          "documentId": "6b2b92be8fb93ba90a27ef72",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T09:22:06.750Z"
+        },
+        {
+          "fileId": "6b2b92be32dd8fa44792b06c",
+          "documentId": "6b2b92be32dd8fa44792b06d",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T09:22:06.853Z"
+        }
+      ],
+      "theme": "dark",
+      "rendererVersion": "1.0.0",
+      "artifactId": "d65c7267-cbfb-4ed9-8620-7bdbb2c75ef4",
+      "generatedAt": "2026-12-23T09:22:09.745Z",
+      "sha256": "0afcf778443799e9278f449309f56cfdd741a87b816da0296b6ad3e4bca8a3c1"
+    }
+  },
+  {
+    "theme": "preferred-research",
+    "slides": [
+      {
+        "title": "Research field survey",
+        "type": "title",
+        "layout": {
+          "id": "e-research-folio-reading",
+          "version": 1
+        },
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "Executive summary",
+        "type": "executive-summary",
+        "layout": {
+          "id": "e-research-folio-register",
+          "version": 1
+        },
+        "native": [],
+        "tokens": [
+          {
+            "name": "sf:b3243b9f-4ec9-49a4-87f5-931a7848b359/eyebrow",
+            "face": "IBM Plex Mono",
+            "color": "2D5B80"
+          },
+          {
+            "name": "sf:b3243b9f-4ec9-49a4-87f5-931a7848b359/title",
+            "face": "Source Serif 4 28pt",
+            "color": "222C34"
+          }
+        ],
+        "citation": "Source: specimen-record.docx · Paragraph 2 · +1 in notes",
+        "credits": []
+      },
+      {
+        "title": "Observed figure 1",
+        "type": "metric",
+        "layout": {
+          "id": "e-research-folio-reading",
+          "version": 1
+        },
+        "native": [],
+        "tokens": [
+          {
+            "name": "sf:ee10b04d-9eeb-424e-836a-509f7d9c5458/eyebrow",
+            "face": "IBM Plex Mono",
+            "color": "2D5B80"
+          },
+          {
+            "name": "sf:ee10b04d-9eeb-424e-836a-509f7d9c5458/title",
+            "face": "Source Serif 4 28pt",
+            "color": "222C34"
+          }
+        ],
+        "citation": "Source: specimen-record.docx · Paragraph 1 · +2 in notes",
+        "credits": []
+      },
+      {
+        "title": "Conclusion",
+        "type": "conclusion",
+        "layout": {
+          "id": "e-research-folio-register",
+          "version": 1
+        },
+        "native": [],
+        "tokens": [
+          {
+            "name": "sf:ca70d217-ec60-416b-8466-10187cd13375/eyebrow",
+            "face": "IBM Plex Mono",
+            "color": "2D5B80"
+          },
+          {
+            "name": "sf:ca70d217-ec60-416b-8466-10187cd13375/title",
+            "face": "Source Serif 4 28pt",
+            "color": "222C34"
+          }
+        ],
+        "citation": "Source: specimen-record.docx · Paragraph 2 · +1 in notes",
+        "credits": []
+      }
+    ],
+    "metrics": {
+      "exportMs": 749,
+      "pptxBytes": 77735
+    },
+    "export": {
+      "jobId": "d3f92a1b-e774-4c53-b7ae-d51e917ab993",
+      "presentationId": "6b2b92c532dd8fa44792b06f",
+      "planVersion": 0,
+      "snapshotHash": "2212be05b8ddec5890a05a418cbaf7429e2e0201381c98923697e1d7732c0682",
+      "versionId": "6b80ba78-3e28-43eb-bd96-1e15224d1e25",
+      "sourceRevisions": [
+        {
+          "fileId": "6b2b92be32dd8fa44792b06b",
+          "documentId": "6b2b92be8fb93ba90a27ef72",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T09:22:06.750Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "0f31e50c833bff291efa428d8981039a707f1127d93a87377aa1bf2ab0f1749d",
+      "artifactId": "dc2e71e2-0a1c-4ca9-92c4-5bfa4c915d01",
+      "generatedAt": "2026-12-23T09:22:13.864Z",
+      "sha256": "0c5bb415bb6333a4f9501972b6ab4652e0a3d96331140986208ac33f47ff756a"
+    }
+  },
+  {
+    "theme": "automatic-premium",
+    "slides": [
+      {
+        "title": "Workbench product catalogue",
+        "type": "title",
+        "layout": {
+          "id": "e-atelier-statement",
+          "version": 1
+        },
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "Executive summary",
+        "type": "executive-summary",
+        "layout": {
+          "id": "g-atelier-exhibit",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:de8280f5-c4a0-499f-8c0a-3d9b0317f921/hero",
+            "kind": "image",
+            "box": {
+              "x": 6.794201904761905,
+              "y": 2.05,
+              "w": 1.7904761904761906,
+              "h": 2.35
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 1.7904761904761906,
+              "h": 2.35
+            },
+            "alt": "Brass lamp on a blue board.",
+            "ref": {
+              "fileId": "6b2b92be32dd8fa44792b06b",
+              "id": "30e1c4a50ba49ebe5cdf101876ee692b",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: specimen-record.docx · Paragraph 2 · +1 in notes",
+        "credits": [
+          {
+            "name": "sf:de8280f5-c4a0-499f-8c0a-3d9b0317f921/credit",
+            "text": "Figure 1. Prototype lamp on the workbench. · specimen-record.docx · paragraph 2"
+          }
+        ]
+      },
+      {
+        "title": "Observed figure 1",
+        "type": "metric",
+        "layout": {
+          "id": "e-atelier-reading",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: specimen-record.docx · Paragraph 1 · +2 in notes",
+        "credits": []
+      },
+      {
+        "title": "Conclusion",
+        "type": "conclusion",
+        "layout": {
+          "id": "e-atelier-figure",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:28c99f9c-2822-4e6a-89f6-6677c3810858/hero",
+            "kind": "image",
+            "box": {
+              "x": 5.361161904761905,
+              "y": 0.56,
+              "w": 3.070476190476191,
+              "h": 4.03
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 3.070476190476191,
+              "h": 4.03
+            },
+            "alt": "Brass lamp on a blue board.",
+            "ref": {
+              "fileId": "6b2b92be32dd8fa44792b06b",
+              "id": "30e1c4a50ba49ebe5cdf101876ee692b",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: specimen-record.docx · Paragraph 2 · +1 in notes",
+        "credits": [
+          {
+            "name": "sf:28c99f9c-2822-4e6a-89f6-6677c3810858/credit",
+            "text": "specimen-record.docx · paragraph 2"
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "exportMs": 846,
+      "pptxBytes": 122897
+    },
+    "export": {
+      "jobId": "51ab2e16-0f22-489c-961e-6cd7d92aa455",
+      "presentationId": "6b2b92c732dd8fa44792b070",
+      "planVersion": 0,
+      "snapshotHash": "65f842656d5a4913363bb8c6561802870de1510151efaffa83c208f0292aecf8",
+      "versionId": "b3962888-659c-46fd-a108-b11268d665e0",
+      "sourceRevisions": [
+        {
+          "fileId": "6b2b92be32dd8fa44792b06b",
+          "documentId": "6b2b92be8fb93ba90a27ef72",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T09:22:06.750Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "c1675bfe61893e3cbc21b17cca17c6b18c921e760aa0ca1447d1a75acca69f44",
+      "artifactId": "75b61039-120d-4fe3-9b88-222b043387b7",
+      "generatedAt": "2026-12-23T09:22:16.587Z",
+      "sha256": "234fe9f4a6e8bdc5fd1cb0893faff5092481acccb103817c057a62cd864bd797"
+    }
+  },
+  {
+    "theme": "native-before",
+    "slides": [
+      {
+        "title": "About the inspection",
+        "type": "text",
+        "layout": {
+          "id": "e-boardroom-reading",
+          "version": 1
+        },
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "Regional sales",
+        "type": "chart",
+        "layout": {
+          "id": "e-boardroom-plot",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:2c183f5b-6634-41b5-b9e0-ab9611490ee4/chart",
+            "kind": "chart",
+            "categories": [
+              "North",
+              "South"
+            ],
+            "series": [
+              {
+                "name": "Revenue",
+                "values": [
+                  120,
+                  95
+                ]
+              }
+            ],
+            "chartType": "column"
+          }
+        ],
+        "citation": "Source: revenue.csv · Revenue · +1 in notes",
+        "credits": []
+      },
+      {
+        "title": "Inspection counts",
+        "type": "table",
+        "layout": {
+          "id": "e-boardroom-ledger",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:1d8b8202-370d-4def-ba5a-0c537b275f48/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Region",
+                "Count"
+              ],
+              [
+                "North",
+                "3"
+              ],
+              [
+                "South",
+                "2"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: revenue.csv · Row 2",
+        "credits": []
+      },
+      {
+        "title": "Input to service",
+        "type": "process",
+        "layout": {
+          "id": "f-swiss-grid-visual",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:62b5cf2b-a647-46ef-b075-34a5ef555521/edge-intake-check",
+            "kind": "shape",
+            "box": {
+              "x": 2.9208,
+              "y": 2.963,
+              "w": 0.572533333333333,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.572533333333333,
+            "dy": 0
+          },
+          {
+            "name": "sf:62b5cf2b-a647-46ef-b075-34a5ef555521/edge-check-release",
+            "kind": "shape",
+            "box": {
+              "x": 5.934133333333332,
+              "y": 2.963,
+              "w": 0.5725333333333334,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.5725333333333334,
+            "dy": 0
+          }
+        ],
+        "citation": "Source: revenue.csv · Row 2",
+        "credits": []
+      },
+      {
+        "title": "Workbench specimen",
+        "type": "image",
+        "layout": {
+          "id": "e-boardroom-figure",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:86c54d2e-5d78-4b7f-9678-f9cf39a91932/hero",
+            "kind": "image",
+            "box": {
+              "x": 1.8702180952380951,
+              "y": 0.56,
+              "w": 3.070476190476191,
+              "h": 4.03
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 3.070476190476191,
+              "h": 4.03
+            },
+            "alt": "Workbench lamp",
+            "ref": {
+              "fileId": "6b2b92be32dd8fa44792b06b",
+              "id": "30e1c4a50ba49ebe5cdf101876ee692b",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: specimen-record.docx · Paragraph 2",
+        "credits": [
+          {
+            "name": "sf:86c54d2e-5d78-4b7f-9678-f9cf39a91932/credit",
+            "text": "specimen-record.docx · paragraph 2"
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "exportMs": 848,
+      "pptxBytes": 168621
+    },
+    "export": {
+      "jobId": "88c4fd10-f2fb-481c-9fcc-194efae70a8f",
+      "presentationId": "6b2b92c932dd8fa44792b073",
+      "planVersion": 1,
+      "snapshotHash": "c5e96cef0ddd1a6b4ff0b51747bba2460ab7de683b9191f375bc0422cb7125e2",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2b92be32dd8fa44792b06b",
+          "documentId": "6b2b92be8fb93ba90a27ef72",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T09:22:06.750Z"
+        },
+        {
+          "fileId": "6b2b92c932dd8fa44792b071",
+          "documentId": "6b2b92c932dd8fa44792b072",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T09:22:17.758Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "5729b041ddb91a6da5c0324424f75050462ad8cfaf9d0fdd5c859a7520a8732c",
+      "artifactId": "7ac814c3-ff52-4b7f-bec2-92bd35621554",
+      "generatedAt": "2026-12-23T09:22:18.582Z",
+      "sha256": "de2a3077b4c72182105e3328cbd367201d7123624797d4a2939cae19b33d410d"
+    }
+  },
+  {
+    "theme": "native-customized",
+    "slides": [
+      {
+        "title": "About the inspection",
+        "type": "text",
+        "layout": {
+          "id": "e-swiss-grid-article",
+          "version": 1
+        },
+        "native": [],
+        "tokens": [
+          {
+            "name": "sf:3cfe7737-fccd-4eb2-baa3-2af21f1eb225/eyebrow",
+            "face": "Consolas",
+            "color": "545454"
+          },
+          {
+            "name": "sf:3cfe7737-fccd-4eb2-baa3-2af21f1eb225/title",
+            "face": "Arial",
+            "color": "151515"
+          }
+        ],
+        "credits": []
+      },
+      {
+        "title": "Regional sales",
+        "type": "chart",
+        "layout": {
+          "id": "e-swiss-grid-plot",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:2c183f5b-6634-41b5-b9e0-ab9611490ee4/chart",
+            "kind": "chart",
+            "categories": [
+              "North",
+              "South"
+            ],
+            "series": [
+              {
+                "name": "Revenue",
+                "values": [
+                  120,
+                  95
+                ]
+              }
+            ],
+            "chartType": "column"
+          }
+        ],
+        "citation": "Source: revenue.csv · Revenue · +1 in notes",
+        "credits": []
+      },
+      {
+        "title": "Inspection counts",
+        "type": "table",
+        "layout": {
+          "id": "e-swiss-grid-ledger",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:1d8b8202-370d-4def-ba5a-0c537b275f48/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Region",
+                "Count"
+              ],
+              [
+                "North",
+                "3"
+              ],
+              [
+                "South",
+                "2"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: revenue.csv · Row 2",
+        "credits": []
+      },
+      {
+        "title": "Input to service",
+        "type": "process",
+        "layout": {
+          "id": "f-swiss-grid-visual",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:62b5cf2b-a647-46ef-b075-34a5ef555521/edge-intake-check",
+            "kind": "shape",
+            "box": {
+              "x": 2.9208,
+              "y": 2.963,
+              "w": 0.572533333333333,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.572533333333333,
+            "dy": 0
+          },
+          {
+            "name": "sf:62b5cf2b-a647-46ef-b075-34a5ef555521/edge-check-release",
+            "kind": "shape",
+            "box": {
+              "x": 5.934133333333332,
+              "y": 2.963,
+              "w": 0.5725333333333334,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.5725333333333334,
+            "dy": 0
+          }
+        ],
+        "citation": "Source: revenue.csv · Row 2",
+        "credits": []
+      },
+      {
+        "title": "Workbench specimen",
+        "type": "image",
+        "layout": {
+          "id": "e-swiss-grid-figure",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:86c54d2e-5d78-4b7f-9678-f9cf39a91932/hero",
+            "kind": "image",
+            "box": {
+              "x": 1.5258380952380952,
+              "y": 0.56,
+              "w": 3.070476190476191,
+              "h": 4.03
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 3.070476190476191,
+              "h": 4.03
+            },
+            "alt": "Workbench lamp",
+            "ref": {
+              "fileId": "6b2b92be32dd8fa44792b06b",
+              "id": "30e1c4a50ba49ebe5cdf101876ee692b",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: specimen-record.docx · Paragraph 2",
+        "credits": [
+          {
+            "name": "sf:86c54d2e-5d78-4b7f-9678-f9cf39a91932/credit",
+            "text": "specimen-record.docx · paragraph 2"
+          }
+        ]
+      }
+    ],
+    "metrics": {
+      "exportMs": 992,
+      "pptxBytes": 169430
+    },
+    "export": {
+      "jobId": "1ccb6bcd-e833-49b6-88d0-f4683da7b5f4",
+      "presentationId": "6b2b92c932dd8fa44792b073",
+      "planVersion": 6,
+      "snapshotHash": "fe92871645a5c064a31372d3d2ec97f45d5594d26dc76a50f8bdf25ad9ecab4b",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2b92be32dd8fa44792b06b",
+          "documentId": "6b2b92be8fb93ba90a27ef72",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T09:22:06.750Z"
+        },
+        {
+          "fileId": "6b2b92c932dd8fa44792b071",
+          "documentId": "6b2b92c932dd8fa44792b072",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T09:22:17.758Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "f74a310b82d21f95c5795f8da68636ef85f1f2ad48992adb549d0fa3df4a179c",
+      "artifactId": "a1507ef7-5672-4e0d-88d2-8eb6b4b5958c",
+      "generatedAt": "2026-12-23T09:22:28.250Z",
+      "sha256": "25193a9f8ecf09ec3f9aea7d274f82e45e22059643a6f105feb27c21045cee0f"
+    }
+  }
+]

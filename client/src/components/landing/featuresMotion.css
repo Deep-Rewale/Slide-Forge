@@ -1,0 +1,87 @@
+/* Hallmark · SlideForge · Features motion · component */
+/* Reveal the existing grid and keep the pointer light behind its copy and artwork. */
+.forge-features {
+  --feature-glare-core: light-dark(
+    color-mix(in srgb, var(--color-paper) 85%, transparent),
+    color-mix(in srgb, var(--color-ink-950) 23%, transparent)
+  );
+  --feature-glare-foil: light-dark(
+    color-mix(in srgb, var(--color-paper) 55%, transparent),
+    color-mix(in srgb, var(--color-ink-950) 14%, transparent)
+  );
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes forge-features-reveal {
+    from { opacity: .38; translate: 0 var(--feature-reveal-lift, 2.75rem); }
+    to { opacity: 1; translate: 0 0; }
+  }
+
+  .forge-features-intro { --feature-reveal-lift: 1.5rem; }
+  .forge-features-intro[data-feature-enter]:not(:focus-within),
+  .forge-feature-card[data-feature-enter]:not(:focus-within) .forge-feature-panel {
+    animation: forge-features-reveal 560ms var(--motion-ease) backwards;
+  }
+
+  @supports (view-timeline-name: --feature-card) and (animation-range: cover 4% cover 48%) {
+    .forge-features-intro:not(:focus-within) {
+      animation: forge-features-reveal 1ms linear both;
+      animation-timeline: view(block);
+      animation-range: cover 0% cover 30%;
+    }
+
+    .forge-feature-card { view-timeline-name: --feature-card; }
+
+    .forge-feature-card:not(:focus-within) .forge-feature-panel {
+      animation: forge-features-reveal 1ms linear both;
+      animation-timeline: --feature-card;
+      animation-range: cover var(--feature-reveal-start, 4%) cover var(--feature-reveal-end, 48%);
+    }
+
+    @media (min-width: 48rem) {
+      .forge-feature-card:nth-child(even) {
+        --feature-reveal-start: 9%;
+        --feature-reveal-end: 53%;
+      }
+    }
+  }
+}
+
+@media (any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  .forge-feature-panel {
+    isolation: isolate;
+    transition: transform var(--motion-enter) var(--motion-ease);
+  }
+
+  .forge-feature-panel::before,
+  .forge-feature-panel::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0;
+    translate: var(--feature-glare-x, 0%) var(--feature-glare-y, 0%);
+    transition: opacity var(--motion-state) var(--motion-ease);
+  }
+
+  .forge-feature-panel::before {
+    background: radial-gradient(ellipse closest-side, var(--feature-glare-core), transparent);
+  }
+
+  .forge-feature-panel::after {
+    background: radial-gradient(ellipse closest-side, var(--feature-glare-foil), transparent);
+    rotate: -28deg;
+    scale: 1.2 .55;
+  }
+
+  .forge-feature-card[data-glare]:hover:not(:focus-within) .forge-feature-panel {
+    transform: perspective(1050px) rotateX(var(--feature-tilt-x)) rotateY(var(--feature-tilt-y));
+    transition-duration: 100ms;
+  }
+
+  .forge-feature-card[data-glare]:hover:not(:focus-within) .forge-feature-panel::before,
+  .forge-feature-card[data-glare]:hover:not(:focus-within) .forge-feature-panel::after {
+    opacity: 1;
+  }
+}

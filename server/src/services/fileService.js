@@ -15,12 +15,14 @@ import mongoose from 'mongoose';
 import Project from '../models/Project.js';
 import UploadedFile from '../models/UploadedFile.js';
 import DocumentContent from '../models/DocumentContent.js';
+import Presentation from '../models/Presentation.js';
 import ApiError from '../utils/ApiError.js';
 import logger from '../utils/logger.js';
 import { LIMITS } from '../config/constants.js';
 import storageService from './storageService.js';
 import documentParserService from './documentParserService.js';
 import { createWorkQueue, newWork } from './durableWork.js';
+import { deleteVisualCatalog, publishVisualCatalog } from './visualAssets/catalogService.js';
 
 function discardStaged(records) {
   return Promise.all(
@@ -30,12 +32,28 @@ function discardStaged(records) {
   );
 }
 
+function fenceSourceChange(file) {
+  return Presentation.updateMany({ project: file.project, sourceFiles: file._id },
+    { $inc: { qualitySourceEpoch: 1 } }, { timestamps: false });
+}
+
 /** Delete a stored file plus its database record. */
 async function destroyFile(file) {
   const deleted = await UploadedFile.deleteOne({ _id: file._id, processingStatus: { $ne: 'processing' } });
   if (!deleted.deletedCount) throw ApiError.conflict('This file is being processed. Try again when it finishes.');
+  // A fix now sees a missing file or loses its CAS before the extraction changes.
+  await fenceSourceChange(file);
   await DocumentContent.deleteOne({ file: file._id });
+  await deleteVisualCatalog(file);
   await storageService.remove(file.storagePath);
+  // Stage G objects may contain a literal copy of the deleted source image.
+  // Revoke the saved artifact and remove its bytes, even after subsequent plan edits.
+  const affected = { project: file.project, 'exportArtifact.visualSourceFiles': String(file._id), generatedFilePath: { $type: 'string' } };
+  for await (const row of Presentation.find(affected).select('generatedFilePath').lean().cursor()) {
+    const cleared = await Presentation.updateOne({ ...affected, _id: row._id, generatedFilePath: row.generatedFilePath },
+      { $set: { generatedFilePath: null } }, { timestamps: false });
+    if (cleared.modifiedCount) await storageService.remove(row.generatedFilePath);
+  }
 }
 
 /** A project that exists and belongs to the user — 404 otherwise. */
@@ -125,6 +143,10 @@ async function processFile(file, filter) {
     return;
   }
   if (!await UploadedFile.exists(filter)) return;
+  await publishVisualCatalog(file, result);
+  if (!await UploadedFile.exists(filter)) return;
+  // The file is marked processing before this revision changes.
+  await fenceSourceChange(file);
   const document = await DocumentContent.findOneAndUpdate(
     {
       file: file._id,
@@ -275,6 +297,7 @@ export async function reprocessFile(userId, fileId) {
   ).lean();
 
   if (!updated) throw ApiError.conflict('The file changed. Please try again.');
+  await fenceSourceChange(file);
   startProcessing();
 
   return updated;

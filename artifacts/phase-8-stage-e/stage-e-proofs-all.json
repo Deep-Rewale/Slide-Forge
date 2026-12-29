@@ -1,0 +1,1043 @@
+[
+  {
+    "theme": "family-atlas",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "e-boardroom-statement",
+        "diagnostics": [],
+        "requested": "e-boardroom-statement",
+        "family": "statement",
+        "native": []
+      },
+      {
+        "type": "text",
+        "layout": "e-boardroom-article",
+        "diagnostics": [],
+        "requested": "e-boardroom-article",
+        "family": "article",
+        "native": []
+      },
+      {
+        "type": "text",
+        "layout": "e-boardroom-columns",
+        "diagnostics": [],
+        "requested": "e-boardroom-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-dispatch-quote",
+        "diagnostics": [],
+        "requested": "e-dispatch-quote",
+        "family": "quote",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-boardroom-figure",
+        "diagnostics": [],
+        "requested": "e-boardroom-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:9601520e-0be0-46e9-8cc2-ad8be4a9b84b/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "layout": "e-atelier-portrait",
+        "diagnostics": [],
+        "requested": "e-atelier-portrait",
+        "family": "portrait",
+        "native": [
+          {
+            "name": "sf:4a0c3a37-f3f2-418e-b981-daeee8c73858/hero",
+            "kind": "image",
+            "asset": "terra"
+          }
+        ]
+      },
+      {
+        "type": "title",
+        "layout": "e-cinematic-reveal",
+        "diagnostics": [],
+        "requested": "e-cinematic-reveal",
+        "family": "reveal",
+        "native": [
+          {
+            "name": "sf:e50392a4-17cf-4330-abc5-d30b42c9d2eb/hero",
+            "kind": "image",
+            "asset": "halo"
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "layout": "e-research-folio-diptych",
+        "diagnostics": [],
+        "requested": "e-research-folio-diptych",
+        "family": "diptych",
+        "native": [
+          {
+            "name": "sf:db5a0ecd-00f4-48ad-a8b4-57a5705e61e0/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          },
+          {
+            "name": "sf:db5a0ecd-00f4-48ad-a8b4-57a5705e61e0/hero-secondary",
+            "kind": "image",
+            "asset": "repair-lamp-mono"
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "layout": "e-boardroom-product",
+        "diagnostics": [],
+        "requested": "e-boardroom-product",
+        "family": "product",
+        "native": [
+          {
+            "name": "sf:97f2d645-5eef-49db-8491-1753230e3369/hero",
+            "kind": "image",
+            "asset": "repair-lamp"
+          },
+          {
+            "name": "sf:97f2d645-5eef-49db-8491-1753230e3369/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "text",
+        "layout": "e-venture-case",
+        "diagnostics": [],
+        "requested": "e-venture-case",
+        "family": "case",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-boardroom-pair",
+        "diagnostics": [],
+        "requested": "e-boardroom-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "comparison",
+        "layout": "e-boardroom-options",
+        "diagnostics": [],
+        "requested": "e-boardroom-options",
+        "family": "options",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "comparison",
+        "layout": "e-boardroom-matrix",
+        "diagnostics": [],
+        "requested": "e-boardroom-matrix",
+        "family": "matrix",
+        "native": [
+          {
+            "name": "sf:436b3ceb-4360-441c-bee7-18a9cb57f002/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "metric",
+        "layout": "e-boardroom-measure",
+        "diagnostics": [],
+        "requested": "e-boardroom-measure",
+        "family": "measure",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-boardroom-strip",
+        "diagnostics": [],
+        "requested": "e-boardroom-strip",
+        "family": "strip",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-boardroom-plot",
+        "diagnostics": [],
+        "requested": "e-boardroom-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:2f327ec8-1007-4bb0-b455-a3164cd4c96e/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Repair rate",
+                "values": [
+                  38,
+                  45,
+                  54,
+                  62
+                ]
+              }
+            ],
+            "categories": [
+              "W1",
+              "W2",
+              "W3",
+              "W4"
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "chart",
+        "layout": "e-data-intelligence-dashboard",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-dashboard",
+        "family": "dashboard",
+        "native": [
+          {
+            "name": "sf:4aefc06b-16fd-4f71-8c44-53f6254fba13/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Repair rate",
+                "values": [
+                  38,
+                  45,
+                  54,
+                  62
+                ]
+              }
+            ],
+            "categories": [
+              "W1",
+              "W2",
+              "W3",
+              "W4"
+            ]
+          },
+          {
+            "name": "sf:4aefc06b-16fd-4f71-8c44-53f6254fba13/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "chart",
+        "layout": "e-data-intelligence-evidence",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-evidence",
+        "family": "evidence",
+        "native": [
+          {
+            "name": "sf:0b5873e3-6417-4d45-8f29-86a8d3266b42/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Repair rate",
+                "values": [
+                  38,
+                  45,
+                  54,
+                  62
+                ]
+              }
+            ],
+            "categories": [
+              "W1",
+              "W2",
+              "W3",
+              "W4"
+            ]
+          },
+          {
+            "name": "sf:0b5873e3-6417-4d45-8f29-86a8d3266b42/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-swiss-grid-sequence",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-swiss-grid-rail",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-rail",
+        "family": "rail",
+        "native": []
+      },
+      {
+        "type": "timeline",
+        "layout": "e-swiss-grid-alternating",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-alternating",
+        "family": "alternating",
+        "native": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "e-boardroom-register",
+        "diagnostics": [],
+        "requested": "e-boardroom-register",
+        "family": "register",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-boardroom-reading",
+        "diagnostics": [],
+        "requested": "e-boardroom-reading",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "appendix",
+        "layout": "e-boardroom-ledger",
+        "diagnostics": [],
+        "requested": "e-boardroom-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:1237a8ef-c1d0-4af6-a094-48cd59ab0514/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      }
+    ],
+    "bytes": 2664491,
+    "charts": 3,
+    "workbooks": 3,
+    "warnings": [],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "boardroom",
+      "version": 2
+    }
+  },
+  {
+    "theme": "dense-original",
+    "slides": [
+      {
+        "type": "text",
+        "layout": "e-boardroom-article",
+        "diagnostics": [
+          {
+            "code": "TEXT_OVERFLOW",
+            "message": "This text cannot fit at the approved type floor. Full text stays in notes.",
+            "slot": "bodyContent"
+          }
+        ],
+        "requested": "e-boardroom-article",
+        "family": "article",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "table",
+        "layout": "e-boardroom-ledger",
+        "diagnostics": [
+          {
+            "code": "LEDGER_OVERFLOW",
+            "message": "The ledger cannot fit at the evidence type floor. A continuation may be available.",
+            "slot": "table"
+          }
+        ],
+        "requested": "e-boardroom-ledger",
+        "family": "ledger",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-boardroom-ledger",
+        "diagnostics": [
+          {
+            "code": "COMPOSITION_FALLBACK",
+            "message": "Showing Full-width native ledger because Plot and interpretation rail cannot show the saved content in its protected regions."
+          },
+          {
+            "code": "MIXED_UNITS",
+            "message": "Unlike units are kept separate in a ledger.",
+            "slot": "chart"
+          }
+        ],
+        "requested": "e-boardroom-plot",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:be761014-ed2c-44f0-8993-f3ecb9f812f5/alternate-table",
+            "kind": "table",
+            "rows": [
+              [
+                "Category",
+                "Repair rate (%)",
+                "Visits (count)"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "text",
+        "layout": "e-boardroom-reading",
+        "diagnostics": [],
+        "requested": "e-boardroom-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "text",
+        "layout": "e-boardroom-reading",
+        "diagnostics": [],
+        "requested": "e-boardroom-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "text",
+        "layout": "e-boardroom-reading",
+        "diagnostics": [],
+        "requested": "e-boardroom-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "text",
+        "layout": "e-boardroom-reading",
+        "diagnostics": [],
+        "requested": "e-boardroom-reading",
+        "family": "reading",
+        "native": []
+      }
+    ],
+    "bytes": 130192,
+    "charts": 0,
+    "workbooks": 0,
+    "warnings": [
+      {
+        "code": "TEXT_OVERFLOW",
+        "slideNumber": 1,
+        "message": "This text cannot fit at the approved type floor. Full text stays in notes."
+      },
+      {
+        "code": "LEDGER_OVERFLOW",
+        "slideNumber": 2,
+        "message": "The ledger cannot fit at the evidence type floor. A continuation may be available."
+      },
+      {
+        "code": "COMPOSITION_FALLBACK",
+        "slideNumber": 3,
+        "message": "Showing Full-width native ledger because Plot and interpretation rail cannot show the saved content in its protected regions."
+      },
+      {
+        "code": "MIXED_UNITS",
+        "slideNumber": 3,
+        "message": "Unlike units are kept separate in a ledger."
+      }
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "boardroom",
+      "version": 2
+    }
+  },
+  {
+    "theme": "dense-continuation",
+    "slides": [
+      {
+        "type": "text",
+        "layout": "e-boardroom-reading",
+        "diagnostics": [],
+        "requested": "e-boardroom-reading",
+        "family": "reading",
+        "page": {
+          "root": "95cde135-87ab-435f-99af-1ca6a5dce715",
+          "index": 1,
+          "total": 3
+        },
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-boardroom-reading",
+        "diagnostics": [],
+        "requested": "e-boardroom-reading",
+        "family": "reading",
+        "page": {
+          "root": "95cde135-87ab-435f-99af-1ca6a5dce715",
+          "index": 2,
+          "total": 3
+        },
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-boardroom-reading",
+        "diagnostics": [],
+        "requested": "e-boardroom-reading",
+        "family": "reading",
+        "page": {
+          "root": "95cde135-87ab-435f-99af-1ca6a5dce715",
+          "index": 3,
+          "total": 3
+        },
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "table",
+        "layout": "e-boardroom-ledger",
+        "diagnostics": [],
+        "requested": "e-boardroom-ledger",
+        "family": "ledger",
+        "page": {
+          "root": "1a84052c-b017-4a36-84c8-f7fbb11b2909",
+          "index": 1,
+          "total": 3
+        },
+        "native": [
+          {
+            "name": "sf:1a84052c-b017-4a36-84c8-f7fbb11b2909/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "R1",
+                "38",
+                "20"
+              ],
+              [
+                "R2",
+                "39",
+                "—"
+              ],
+              [
+                "R3",
+                "40",
+                "22"
+              ],
+              [
+                "R4",
+                "41",
+                "—"
+              ],
+              [
+                "R5",
+                "42",
+                "24"
+              ],
+              [
+                "R6",
+                "43",
+                "—"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "table",
+        "layout": "e-boardroom-ledger",
+        "diagnostics": [],
+        "requested": "e-boardroom-ledger",
+        "family": "ledger",
+        "page": {
+          "root": "1a84052c-b017-4a36-84c8-f7fbb11b2909",
+          "index": 2,
+          "total": 3
+        },
+        "native": [
+          {
+            "name": "sf:6b5bacf8-1bb9-44b8-a00e-7b4b3b6ca733/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "R7",
+                "44",
+                "26"
+              ],
+              [
+                "R8",
+                "45",
+                "—"
+              ],
+              [
+                "R9",
+                "46",
+                "28"
+              ],
+              [
+                "R10",
+                "47",
+                "—"
+              ],
+              [
+                "R11",
+                "48",
+                "30"
+              ],
+              [
+                "R12",
+                "49",
+                "—"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "table",
+        "layout": "e-boardroom-ledger",
+        "diagnostics": [],
+        "requested": "e-boardroom-ledger",
+        "family": "ledger",
+        "page": {
+          "root": "1a84052c-b017-4a36-84c8-f7fbb11b2909",
+          "index": 3,
+          "total": 3
+        },
+        "native": [
+          {
+            "name": "sf:0a530fb5-160f-403a-bd1a-97a779df02ea/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Week",
+                "Repair rate (%)",
+                "Visits"
+              ],
+              [
+                "R13",
+                "50",
+                "32"
+              ],
+              [
+                "R14",
+                "51",
+                "—"
+              ],
+              [
+                "R15",
+                "52",
+                "34"
+              ],
+              [
+                "R16",
+                "53",
+                "—"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-boardroom-ledger",
+        "diagnostics": [
+          {
+            "code": "COMPOSITION_FALLBACK",
+            "message": "Showing Full-width native ledger because Plot and interpretation rail cannot show the saved content in its protected regions."
+          },
+          {
+            "code": "MIXED_UNITS",
+            "message": "Unlike units are kept separate in a ledger.",
+            "slot": "chart"
+          }
+        ],
+        "requested": "e-boardroom-plot",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:bf6323ed-be94-49d9-ab1f-a695d5ed1388/alternate-table",
+            "kind": "table",
+            "rows": [
+              [
+                "Category",
+                "Repair rate (%)",
+                "Visits (count)"
+              ],
+              [
+                "W1",
+                "38",
+                "20"
+              ],
+              [
+                "W2",
+                "45",
+                "25"
+              ],
+              [
+                "W3",
+                "54",
+                "35"
+              ],
+              [
+                "W4",
+                "62",
+                "50"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "text",
+        "layout": "e-boardroom-reading",
+        "diagnostics": [],
+        "requested": "e-boardroom-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "text",
+        "layout": "e-boardroom-reading",
+        "diagnostics": [],
+        "requested": "e-boardroom-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "text",
+        "layout": "e-boardroom-reading",
+        "diagnostics": [],
+        "requested": "e-boardroom-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "text",
+        "layout": "e-boardroom-reading",
+        "diagnostics": [],
+        "requested": "e-boardroom-reading",
+        "family": "reading",
+        "native": []
+      }
+    ],
+    "bytes": 269144,
+    "charts": 0,
+    "workbooks": 0,
+    "warnings": [
+      {
+        "code": "COMPOSITION_FALLBACK",
+        "slideNumber": 7,
+        "message": "Showing Full-width native ledger because Plot and interpretation rail cannot show the saved content in its protected regions."
+      },
+      {
+        "code": "MIXED_UNITS",
+        "slideNumber": 7,
+        "message": "Unlike units are kept separate in a ledger."
+      }
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "boardroom",
+      "version": 2
+    }
+  },
+  {
+    "theme": "composition-fallbacks",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "e-cinematic-reading",
+        "diagnostics": [
+          {
+            "code": "COMPOSITION_FALLBACK",
+            "message": "Showing Wide reading and reflow because Protected full-bleed scene cannot show the saved content in its protected regions."
+          },
+          {
+            "code": "MISSING_ASSET",
+            "message": "This composition requires one approved picture."
+          }
+        ],
+        "requested": "e-cinematic-reveal",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "chart",
+        "layout": "e-boardroom-ledger",
+        "diagnostics": [
+          {
+            "code": "COMPOSITION_FALLBACK",
+            "message": "Showing Full-width native ledger because Plot and interpretation rail cannot show the saved content in its protected regions."
+          },
+          {
+            "code": "UNSUPPORTED_CHART",
+            "message": "This chart form is not enabled in the premium path. See the source values.",
+            "slot": "chart"
+          }
+        ],
+        "requested": "e-boardroom-plot",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:848ad761-492a-4052-8439-0f4ff6be7737/alternate-table",
+            "kind": "table",
+            "rows": [
+              [
+                "Category",
+                "X value",
+                "Repair rate (%)"
+              ],
+              [
+                "W1",
+                "1",
+                "38"
+              ],
+              [
+                "W2",
+                "2",
+                "45"
+              ],
+              [
+                "W3",
+                "4",
+                "54"
+              ],
+              [
+                "W4",
+                "8",
+                "62"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: pilot-log.csv · Pilot log · +1 in notes"
+      },
+      {
+        "type": "comparison",
+        "layout": "e-boardroom-reading",
+        "diagnostics": [
+          {
+            "code": "COMPOSITION_FALLBACK",
+            "message": "Showing Wide reading and reflow because Matched alternatives cannot show the saved content in its protected regions."
+          },
+          {
+            "code": "MISSING_STRUCTURE",
+            "message": "Provide two labeled options or an explicit before/after pair."
+          }
+        ],
+        "requested": "e-boardroom-pair",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: pilot-log.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-boardroom-article",
+        "diagnostics": [
+          {
+            "code": "INCOMPATIBLE_OVERRIDE",
+            "message": "Saved position retained; it does not fit this protected region.",
+            "slot": "title"
+          }
+        ],
+        "requested": "e-boardroom-article",
+        "family": "article",
+        "native": []
+      }
+    ],
+    "bytes": 102765,
+    "charts": 0,
+    "workbooks": 0,
+    "warnings": [
+      {
+        "code": "COMPOSITION_FALLBACK",
+        "slideNumber": 1,
+        "message": "Showing Wide reading and reflow because Protected full-bleed scene cannot show the saved content in its protected regions."
+      },
+      {
+        "code": "MISSING_ASSET",
+        "slideNumber": 1,
+        "message": "This composition requires one approved picture."
+      },
+      {
+        "code": "COMPOSITION_FALLBACK",
+        "slideNumber": 2,
+        "message": "Showing Full-width native ledger because Plot and interpretation rail cannot show the saved content in its protected regions."
+      },
+      {
+        "code": "UNSUPPORTED_CHART",
+        "slideNumber": 2,
+        "message": "This chart form is not enabled in the premium path. See the source values."
+      },
+      {
+        "code": "COMPOSITION_FALLBACK",
+        "slideNumber": 3,
+        "message": "Showing Wide reading and reflow because Matched alternatives cannot show the saved content in its protected regions."
+      },
+      {
+        "code": "MISSING_STRUCTURE",
+        "slideNumber": 3,
+        "message": "Provide two labeled options or an explicit before/after pair."
+      },
+      {
+        "code": "INCOMPATIBLE_OVERRIDE",
+        "slideNumber": 4,
+        "message": "Saved position retained; it does not fit this protected region."
+      }
+    ],
+    "source": "pilot-log.csv",
+    "themePin": {
+      "id": "cinematic",
+      "version": 3
+    }
+  }
+]

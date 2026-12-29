@@ -1,4 +1,67 @@
 @import "tailwindcss";
+@import "./studio.css";
+
+@font-face {
+  font-family: "Geist";
+  src: url("./assets/fonts/geist-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("./assets/fonts/bricolage-grotesque-latin.woff2") format("woff2");
+  font-weight: 200 800;
+  font-stretch: 75% 100%;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("./assets/fonts/geist-mono-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --motion-fast: 120ms;
+  --motion-state: 180ms;
+  --motion-enter: 240ms;
+  --motion-ease: cubic-bezier(.22, 1, .36, 1);
+  --focus-mark: inset 0 -3px currentColor;
+  --shadow-menu: 0 8px 28px #00000014, 0 1px 4px #00000009;
+  --shadow-dialog: 0 18px 72px #0003;
+  --veil: #0008;
+  --warning-surface: light-dark(#fff7e7, #2e2518);
+  --warning-text: light-dark(#784600, #f1d196);
+  --info-surface: light-dark(#edf4ff, #202b43);
+  --info-text: light-dark(#25467a, #bdd2ff);
+}
+
+html[data-appearance="dark"] { color-scheme: dark; }
+.motion-input:focus { box-shadow: var(--focus-mark); }
+@media (prefers-color-scheme: dark) {
+  html[data-appearance="system"] { color-scheme: dark; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .motion-press { transition: color var(--motion-fast), background-color var(--motion-fast), border-color var(--motion-fast), scale var(--motion-fast) var(--motion-ease); }
+  .motion-press:not(:disabled):active { scale: .985; }
+  .motion-input { transition: border-color var(--motion-fast); }
+  .motion-enter { animation: surface-arrival var(--motion-enter) var(--motion-ease) backwards; }
+  .motion-drop-icon { transition: translate var(--motion-state) var(--motion-ease), color var(--motion-fast); }
+  [data-dragging="true"] .motion-drop-icon { translate: 0 4px; color: var(--color-ember-700); }
+  .motion-drop-icon path:first-child { transition: translate var(--motion-state) var(--motion-ease); }
+  [data-dragging="true"] .motion-drop-icon path:first-child { translate: 0 3px; }
+  .motion-document { animation: document-arrival var(--motion-enter) var(--motion-ease) backwards; }
+  .motion-status { animation: status-arrival var(--motion-state) var(--motion-ease) backwards; }
+  .motion-source { animation: source-arrival var(--motion-enter) var(--motion-ease) backwards; }
+
+  @keyframes surface-arrival { from { opacity: .7; translate: 0 6px; } }
+  @keyframes document-arrival { from { opacity: .72; translate: 18px 0; } }
+  @keyframes status-arrival { from { opacity: .6; scale: .96; } }
+  @keyframes source-arrival { from { background-color: var(--color-ember-100); } }
+}
 
 /* ---------------------------------------------------------------------------
    SlideForge design tokens.
@@ -6,49 +69,58 @@
    reference utilities, never raw hex values.
    --------------------------------------------------------------------------- */
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-display: "Sora", "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", "Geist", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  /* Warm off-white page */
-  --color-paper: #fbfaf9;
+  --color-paper: light-dark(#fff, #0d0d0d);
+  --color-panel: light-dark(#fff, #181818);
+  --color-raised: light-dark(#fff, #222);
+  --color-brand: light-dark(#0d0d0d, #f7f7f5);
+  --color-brand-strong: light-dark(#303030, #ddd);
+  --color-brand-ink: light-dark(#fff, #0d0d0d);
+  --color-danger-surface: light-dark(#fff4f4, #301f29);
+  --color-danger-line: light-dark(#e9b0b7, #69414f);
+  --color-danger-text: light-dark(#a51e29, #ffc0cd);
 
-  /* Near-black type scale */
-  --color-ink-50: #f6f7f9;
-  --color-ink-100: #e7e9ee;
-  --color-ink-200: #ced2db;
-  --color-ink-300: #a8aebd;
-  --color-ink-400: #79808f;
-  --color-ink-500: #5a6272;
-  --color-ink-600: #444b5a;
-  --color-ink-700: #2b313d;
-  --color-ink-800: #1a1f29;
-  --color-ink-900: #10141b;
-  --color-ink-950: #0a0d12;
+  /* The ink scale runs from structural surfaces and rules to foreground text. */
+  --color-ink-50: light-dark(#f7f7f7, #202020);
+  --color-ink-100: light-dark(#e5e5e5, #303030);
+  --color-ink-200: light-dark(#cdcdcd, #484848);
+  --color-ink-300: light-dark(#888, #858585);
+  --color-ink-400: light-dark(#646464, #a1a1a1);
+  --color-ink-500: var(--color-ink-400);
+  --color-ink-600: light-dark(#505050, #bbb);
+  --color-ink-700: light-dark(#333, #ddd);
+  --color-ink-800: light-dark(#222, #eee);
+  --color-ink-900: var(--color-brand);
+  --color-ink-950: var(--color-brand);
 
-  /* Single accent — "ember". Deep enough for white text on CTAs. */
-  --color-ember-50: #fff5ee;
-  --color-ember-100: #ffe8d9;
-  --color-ember-200: #ffcfb3;
-  --color-ember-300: #ffb085;
-  --color-ember-400: #fc7a3d;
-  --color-ember-500: #f4571a;
-  --color-ember-600: #e53f0f;
-  --color-ember-700: #be2f0c;
-  --color-ember-800: #972812;
-  --color-ember-900: #7b2412;
+  /* Keep existing interaction utilities on the same neutral scale. */
+  --color-ember-50: var(--color-ink-50);
+  --color-ember-100: var(--color-ink-100);
+  --color-ember-200: var(--color-ink-200);
+  --color-ember-300: var(--color-ink-300);
+  --color-ember-400: var(--color-ink-400);
+  --color-ember-500: var(--color-ink-600);
+  --color-ember-600: var(--color-brand);
+  --color-ember-700: var(--color-brand);
+  --color-ember-800: var(--color-brand);
+  --color-ember-900: var(--color-brand);
 
-  /* Status */
-  --color-success-50: #ecfdf3;
-  --color-success-600: #17803d;
-  --color-success-700: #116531;
+  --color-success-50: light-dark(#ecfaf2, #172a27);
+  --color-success-600: light-dark(#116342, #6bd9b1);
+  --color-success-700: light-dark(#116342, #a5e5ce);
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
+    color-scheme: light;
   }
+
+  html, body { overflow-x: clip; }
 
   body {
     background-color: var(--color-paper);
@@ -77,10 +149,14 @@
     color: var(--color-ink-950);
   }
 
-  :focus-visible {
-    outline: 2px solid var(--color-ember-600);
-    outline-offset: 2px;
-    border-radius: 4px;
+  :focus-visible { outline: none; }
+  :focus-visible:not([tabindex="-1"]) { box-shadow: var(--focus-mark); }
+
+  @media (forced-colors: active) {
+    :focus-visible {
+      outline: 2px solid Highlight;
+      outline-offset: 2px;
+    }
   }
 
   input,
@@ -89,6 +165,8 @@
   button {
     font-family: inherit;
   }
+
+  button:not(:disabled), summary { cursor: pointer; }
 
   @media (prefers-reduced-motion: reduce) {
     html {
@@ -100,7 +178,7 @@
     *::after {
       animation-duration: 0.01ms !important;
       animation-iteration-count: 1 !important;
-      transition-duration: 0.01ms !important;
+      transition-duration: 0s !important;
     }
   }
 }

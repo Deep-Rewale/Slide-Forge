@@ -5,6 +5,7 @@ import { presentationPlanSchema } from '../services/ai/schemas/presentationPlanS
 import { THEME_IDS } from '../services/presentation/pptx/pptxTheme.js';
 import { constrainBox, EDITABLE_TEXT } from '../services/presentation/planEditing.js';
 import { SUPPORTED_CHART_TYPES } from '../services/presentation/pptx/elements/chartElement.js';
+import { slideDesignSchema, validateDesignIdentities, validateSlideDesign } from '../services/presentation/design/designPins.js';
 
 const baseSlide = presentationPlanSchema.shape.slides.element;
 export const citationPair = baseSlide.shape.sourceReferences.unwrap().element;
@@ -17,8 +18,13 @@ const point = z.number().min(0).max(1);
 const placement = z.object({
   x: point, y: point, w: point, h: point,
   align: z.enum(['left', 'center', 'right']).default('left'),
-}).strict().transform((value) => ({ ...constrainBox(value), align: value.align }));
+}).strict();
 export const textPlacementSchema = z.partialRecord(z.enum(EDITABLE_TEXT), placement);
+export function normalizeLegacyPlacement(slide) {
+  if (slide.design || !slide.textPlacement) return slide;
+  return { ...slide, textPlacement: Object.fromEntries(Object.entries(slide.textPlacement).map(([field, value]) =>
+    [field, { ...constrainBox(value), align: value.align }])) };
+}
 
 export const gridSourceSchema = z.object({
   fileId: z.string().regex(/^[a-f\d]{24}$/i),
@@ -61,12 +67,18 @@ export const editedSlideSchema = baseSlide.extend({
   chartData: chartDataSchema.optional(),
   tableData: tableDataSchema.optional(),
   textPlacement: textPlacementSchema.optional(),
-}).strict();
+  design: slideDesignSchema.optional(),
+}).strict().overwrite(normalizeLegacyPlacement);
 
 export const editedPlanSchema = presentationPlanSchema.extend({
   title: z.string().max(200).refine((title) => Boolean(title.trim()), 'Enter a presentation title.'),
   slides: z.array(editedSlideSchema).min(1).max(EDITOR_LIMITS.slides),
-}).strict();
+}).strict().superRefine((plan, ctx) => {
+  validateDesignIdentities(plan, ctx);
+  plan.slides.forEach((slide, index) => validateSlideDesign(slide, {
+    addIssue: (issue) => ctx.addIssue({ ...issue, path: ['slides', index, ...issue.path] }),
+  }));
+});
 export const editorThemeSchema = z.enum(THEME_IDS);
 export const planVersionSchema = z.number().int().min(0).max(Number.MAX_SAFE_INTEGER);
 export const slideAssetsSchema = z.object({

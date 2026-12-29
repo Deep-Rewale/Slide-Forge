@@ -7,8 +7,7 @@ import ApiError from '../utils/ApiError.js';
  * params. On success the parsed (and coerced) value replaces the original so
  * downstream code only ever sees validated data.
  *
- * Note: `req.query` is a getter in Express 5, so this middleware only supports
- * `body` and `params`.
+ * `req.query` is a getter in Express 5; parsed query data lives separately.
  */
 export default function validate(schema, source = 'body') {
   return (req, res, next) => {
@@ -20,7 +19,8 @@ export default function validate(schema, source = 'body') {
       }));
       return next(ApiError.validation('Please correct the highlighted fields', details));
     }
-    req[source] = result.data;
+    if (source === 'query') req.validatedQuery = result.data;
+    else req[source] = result.data;
     return next();
   };
 }

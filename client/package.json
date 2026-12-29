@@ -6,19 +6,38 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:auth-ui": "node --test test/auth-google-ui.test.mjs",
+    "test:quality": "node --test test/quality-workspace.test.mjs test/quality-fixes.test.mjs test/quality-critique.test.mjs test/quality-refinement.test.mjs",
+    "test:homepage": "node --test test/homepage.test.mjs",
+    "test:stage-h": "node --test test/version-history.test.mjs",
+    "test:stage-c": "node --test test/stage-c-design.test.mjs",
+    "test:stage-d": "node --test test/stage-d-review.test.mjs",
+    "test:stage-h-design": "node --test test/stage-h-design-review.test.mjs",
+    "test:stage-i-design": "node --test test/stage-i-design.test.mjs",
+    "test:stage-j": "node --test test/stage-j-release.test.mjs",
+    "test:stage-h:live": "node --test test/stage-h-live.test.mjs",
+    "test:stage-i:live": "node --test test/stage-i-live.test.mjs"
   },
   "dependencies": {
     "axios": "^1.21.1",
     "framer-motion": "^14.14.0",
+    "lenis": "1.3.29",
+    "lucide-react": "^1.96.0",
+    "motion": "^14.14.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.6"
+    "react-router-dom": "^7.18.6",
+    "three": "0.170.0"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
+    "playwright": "^1.65.1",
     "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
     "vite": "^8.3.8"
   }
 }

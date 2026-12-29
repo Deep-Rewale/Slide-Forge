@@ -23,6 +23,18 @@ export function constrainBox({ x, y, w, h }) {
   };
 }
 
+/** Resolved placements use their specific protected region in normalized coordinates. */
+export function constrainPlacement(box, region) {
+  if (!region) return constrainBox(box);
+  const w = Math.min(region.w, Math.max(0.08, box.w));
+  const h = Math.min(region.h, Math.max(0.035, box.h));
+  return {
+    x: Math.min(region.x + region.w - w, Math.max(region.x, box.x)),
+    y: Math.min(region.y + region.h - h, Math.max(region.y, box.y)),
+    w, h,
+  };
+}
+
 export function textPlacement(entry, field, defaultBox) {
   const placement = entry.textPlacement?.[field];
   if (!placement) return { box: defaultBox };

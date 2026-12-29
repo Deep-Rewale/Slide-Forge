@@ -4,7 +4,6 @@
  */
 export default function sanitizeUser(user) {
   if (!user) return null;
-  const raw = typeof user.toObject === 'function' ? user.toObject() : { ...user };
-  const { _id, id, passwordHash, __v, ...safe } = raw;
-  return { id: String(_id ?? id ?? ''), ...safe };
+  const { _id, id, name, email, avatar, role, createdAt, updatedAt } = user;
+  return { id: String(_id ?? id ?? ''), name, email, avatar, role, createdAt, updatedAt };
 }

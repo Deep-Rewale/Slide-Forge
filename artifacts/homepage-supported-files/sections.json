@@ -1,0 +1,590 @@
+[
+  {
+    "width": 1440,
+    "mode": "light",
+    "previousHeight": 169.71875,
+    "height": 252.015625,
+    "sectionShift": 82.296875,
+    "sections": [
+      {
+        "section": ".forge-header",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": ".forge-hero",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": "#how-it-works",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#features",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#examples",
+        "elements": 21,
+        "matched": true
+      },
+      {
+        "section": "#faq",
+        "elements": 20,
+        "matched": true
+      },
+      {
+        "section": ".forge-closing",
+        "elements": 4,
+        "matched": true
+      },
+      {
+        "section": ".forge-footer",
+        "elements": 13,
+        "matched": true
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "mode": "dark",
+    "previousHeight": 169.71875,
+    "height": 252.015625,
+    "sectionShift": 82.296875,
+    "sections": [
+      {
+        "section": ".forge-header",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": ".forge-hero",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": "#how-it-works",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#features",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#examples",
+        "elements": 21,
+        "matched": true
+      },
+      {
+        "section": "#faq",
+        "elements": 20,
+        "matched": true
+      },
+      {
+        "section": ".forge-closing",
+        "elements": 4,
+        "matched": true
+      },
+      {
+        "section": ".forge-footer",
+        "elements": 13,
+        "matched": true
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "mode": "light",
+    "previousHeight": 169.71875,
+    "height": 235.140625,
+    "sectionShift": 65.421875,
+    "sections": [
+      {
+        "section": ".forge-header",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": ".forge-hero",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": "#how-it-works",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#features",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#examples",
+        "elements": 21,
+        "matched": true
+      },
+      {
+        "section": "#faq",
+        "elements": 20,
+        "matched": true
+      },
+      {
+        "section": ".forge-closing",
+        "elements": 4,
+        "matched": true
+      },
+      {
+        "section": ".forge-footer",
+        "elements": 13,
+        "matched": true
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "mode": "dark",
+    "previousHeight": 169.71875,
+    "height": 235.140625,
+    "sectionShift": 65.421875,
+    "sections": [
+      {
+        "section": ".forge-header",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": ".forge-hero",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": "#how-it-works",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#features",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#examples",
+        "elements": 21,
+        "matched": true
+      },
+      {
+        "section": "#faq",
+        "elements": 20,
+        "matched": true
+      },
+      {
+        "section": ".forge-closing",
+        "elements": 4,
+        "matched": true
+      },
+      {
+        "section": ".forge-footer",
+        "elements": 13,
+        "matched": true
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "mode": "light",
+    "previousHeight": 212.90625,
+    "height": 230.984375,
+    "sectionShift": 18.078125,
+    "sections": [
+      {
+        "section": ".forge-header",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": ".forge-hero",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": "#how-it-works",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#features",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#examples",
+        "elements": 21,
+        "matched": true
+      },
+      {
+        "section": "#faq",
+        "elements": 20,
+        "matched": true
+      },
+      {
+        "section": ".forge-closing",
+        "elements": 4,
+        "matched": true
+      },
+      {
+        "section": ".forge-footer",
+        "elements": 13,
+        "matched": true
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "mode": "dark",
+    "previousHeight": 212.90625,
+    "height": 230.984375,
+    "sectionShift": 18.078125,
+    "sections": [
+      {
+        "section": ".forge-header",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": ".forge-hero",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": "#how-it-works",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#features",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#examples",
+        "elements": 21,
+        "matched": true
+      },
+      {
+        "section": "#faq",
+        "elements": 20,
+        "matched": true
+      },
+      {
+        "section": ".forge-closing",
+        "elements": 4,
+        "matched": true
+      },
+      {
+        "section": ".forge-footer",
+        "elements": 13,
+        "matched": true
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "mode": "light",
+    "previousHeight": 250.71875,
+    "height": 230.984375,
+    "sectionShift": -19.734375,
+    "sections": [
+      {
+        "section": ".forge-header",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": ".forge-hero",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": "#how-it-works",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#features",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#examples",
+        "elements": 21,
+        "matched": true
+      },
+      {
+        "section": "#faq",
+        "elements": 20,
+        "matched": true
+      },
+      {
+        "section": ".forge-closing",
+        "elements": 4,
+        "matched": true
+      },
+      {
+        "section": ".forge-footer",
+        "elements": 13,
+        "matched": true
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "mode": "dark",
+    "previousHeight": 250.71875,
+    "height": 230.984375,
+    "sectionShift": -19.734375,
+    "sections": [
+      {
+        "section": ".forge-header",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": ".forge-hero",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": "#how-it-works",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#features",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#examples",
+        "elements": 21,
+        "matched": true
+      },
+      {
+        "section": "#faq",
+        "elements": 20,
+        "matched": true
+      },
+      {
+        "section": ".forge-closing",
+        "elements": 4,
+        "matched": true
+      },
+      {
+        "section": ".forge-footer",
+        "elements": 13,
+        "matched": true
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "mode": "light",
+    "previousHeight": 348.90625,
+    "height": 344.921875,
+    "sectionShift": -3.984375,
+    "sections": [
+      {
+        "section": ".forge-header",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": ".forge-hero",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": "#how-it-works",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#features",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#examples",
+        "elements": 21,
+        "matched": true
+      },
+      {
+        "section": "#faq",
+        "elements": 20,
+        "matched": true
+      },
+      {
+        "section": ".forge-closing",
+        "elements": 4,
+        "matched": true
+      },
+      {
+        "section": ".forge-footer",
+        "elements": 13,
+        "matched": true
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "mode": "dark",
+    "previousHeight": 348.90625,
+    "height": 344.921875,
+    "sectionShift": -3.984375,
+    "sections": [
+      {
+        "section": ".forge-header",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": ".forge-hero",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": "#how-it-works",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#features",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#examples",
+        "elements": 21,
+        "matched": true
+      },
+      {
+        "section": "#faq",
+        "elements": 20,
+        "matched": true
+      },
+      {
+        "section": ".forge-closing",
+        "elements": 4,
+        "matched": true
+      },
+      {
+        "section": ".forge-footer",
+        "elements": 13,
+        "matched": true
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "mode": "light",
+    "previousHeight": 348.90625,
+    "height": 327.859375,
+    "sectionShift": -21.046875,
+    "sections": [
+      {
+        "section": ".forge-header",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": ".forge-hero",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": "#how-it-works",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#features",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#examples",
+        "elements": 21,
+        "matched": true
+      },
+      {
+        "section": "#faq",
+        "elements": 20,
+        "matched": true
+      },
+      {
+        "section": ".forge-closing",
+        "elements": 4,
+        "matched": true
+      },
+      {
+        "section": ".forge-footer",
+        "elements": 13,
+        "matched": true
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "mode": "dark",
+    "previousHeight": 348.90625,
+    "height": 327.859375,
+    "sectionShift": -21.046875,
+    "sections": [
+      {
+        "section": ".forge-header",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": ".forge-hero",
+        "elements": 10,
+        "matched": true
+      },
+      {
+        "section": "#how-it-works",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#features",
+        "elements": 14,
+        "matched": true
+      },
+      {
+        "section": "#examples",
+        "elements": 21,
+        "matched": true
+      },
+      {
+        "section": "#faq",
+        "elements": 20,
+        "matched": true
+      },
+      {
+        "section": ".forge-closing",
+        "elements": 4,
+        "matched": true
+      },
+      {
+        "section": ".forge-footer",
+        "elements": 13,
+        "matched": true
+      }
+    ]
+  }
+]

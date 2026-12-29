@@ -5,6 +5,7 @@ import Alert from '../ui/Alert.jsx';
 import Badge from '../ui/Badge.jsx';
 import Button from '../ui/Button.jsx';
 import Spinner from '../ui/Spinner.jsx';
+import TabHighlight from '../ui/TabHighlight.jsx';
 import formatBytes from '../../utils/formatBytes.js';
 import { labelFor, kindOf } from '../../utils/fileKind.js';
 import { statusMeta } from '../../utils/fileStatus.js';
@@ -35,7 +36,7 @@ function PreviewNote({ preview }) {
 function SourceChip({ source }) {
   if (!source) return null;
   return (
-    <span className="ml-2 inline-flex shrink-0 items-center rounded-full border border-ink-100 bg-ink-50 px-2 py-0.5 font-mono text-[10px] text-ink-500">
+    <span className="motion-source ml-2 inline-flex shrink-0 items-center rounded-full border border-ink-100 bg-ink-50 px-2 py-0.5 font-mono text-[10px] text-ink-500">
       {source.label || source.format}
     </span>
   );
@@ -177,7 +178,7 @@ function ImagesTab({ doc }) {
             {image.contentType ? <Badge tone="neutral">{image.contentType}</Badge> : null}
             <SourceChip source={image.source} />
           </div>
-          <dl className="mt-3 grid grid-cols-2 gap-x-6 gap-y-2 text-xs sm:grid-cols-3">
+          <dl className="mt-3 grid grid-cols-2 gap-x-6 gap-y-2 text-xs @md:grid-cols-3">
             {image.width ? (
               <div>
                 <dt className="text-ink-400">Dimensions</dt>
@@ -227,7 +228,7 @@ function SourcesTab({ doc }) {
       </p>
       <ul className="divide-y divide-ink-100 rounded-lg border border-ink-100">
         {doc.sourceReferences.map((reference, index) => (
-          <li key={index} className="flex items-center justify-between gap-3 px-3.5 py-2.5">
+          <li key={index} className="flex items-center justify-between gap-3 px-3.5 py-2.5 transition-colors hover:bg-ember-50">
             <span className="text-sm text-ink-700">{reference.label || reference.format}</span>
             <span className="font-mono text-[10px] uppercase tracking-wide text-ink-400">
               {reference.format}
@@ -247,7 +248,7 @@ function DetailsTab({ doc, file }) {
     <div className="space-y-6">
       <section>
         <h4 className="mb-2 text-sm font-semibold text-ink-900">Extraction totals</h4>
-        <dl className="grid grid-cols-2 gap-x-6 gap-y-2.5 text-xs sm:grid-cols-3">
+          <dl className="grid grid-cols-2 gap-x-6 gap-y-2.5 text-xs @md:grid-cols-3">
           {[
             ['Text blocks', stats.textBlockCount],
             ['Sections', stats.sectionCount],
@@ -274,10 +275,10 @@ function DetailsTab({ doc, file }) {
       {metadataEntries.length ? (
         <section>
           <h4 className="mb-2 text-sm font-semibold text-ink-900">File metadata</h4>
-          <dl className="grid grid-cols-1 gap-x-6 gap-y-2.5 text-xs sm:grid-cols-2">
+          <dl className="grid grid-cols-1 gap-x-6 gap-y-2.5 text-xs @2xl:grid-cols-2">
             {metadataEntries.map(([key, value]) => (
               <div key={key} className="flex min-w-0 gap-3">
-                <dt className="w-32 shrink-0 text-ink-400">{key}</dt>
+                <dt className="w-32 max-w-[45%] shrink-0 text-ink-400">{key}</dt>
                 <dd className="min-w-0 flex-1 break-words font-medium text-ink-700">
                   {typeof value === 'object' ? JSON.stringify(value) : String(value)}
                 </dd>
@@ -289,7 +290,7 @@ function DetailsTab({ doc, file }) {
 
       <section>
         <h4 className="mb-2 text-sm font-semibold text-ink-900">File</h4>
-        <dl className="grid grid-cols-1 gap-x-6 gap-y-2.5 text-xs sm:grid-cols-2">
+        <dl className="grid grid-cols-1 gap-x-6 gap-y-2.5 text-xs @2xl:grid-cols-2">
           {[
             ['Name', file.originalName],
             ['Type', `${labelFor(kindOf(file.originalName))} (.${kindOf(file.originalName)})`],
@@ -297,7 +298,7 @@ function DetailsTab({ doc, file }) {
             ['Parser', file.parserType || '—'],
           ].map(([term, value]) => (
             <div key={term} className="flex min-w-0 gap-3">
-              <dt className="w-32 shrink-0 text-ink-400">{term}</dt>
+              <dt className="w-32 max-w-[45%] shrink-0 text-ink-400">{term}</dt>
               <dd className="min-w-0 flex-1 break-words font-medium text-ink-700">{value}</dd>
             </div>
           ))}
@@ -336,15 +337,7 @@ export default function DocumentInspector({ file, onClose }) {
   const loadedFile = contentQuery.data?.file;
 
   return (
-    <div className="fixed inset-0 z-50 flex justify-end" role="dialog" aria-modal="true" aria-label="Document inspector">
-      <button
-        type="button"
-        aria-label="Close inspector"
-        className="absolute inset-0 bg-ink-950/40"
-        onClick={onClose}
-      />
-
-      <div className="relative flex h-full w-full max-w-3xl flex-col bg-white shadow-2xl">
+    <section className="studio-document motion-document min-w-0" aria-label="Document inspector">
         {/* Header */}
         <header className="flex items-start justify-between gap-4 border-b border-ink-100 px-5 py-4 sm:px-6">
           <div className="min-w-0">
@@ -376,36 +369,32 @@ export default function DocumentInspector({ file, onClose }) {
         </header>
 
         {/* Tabs */}
-        <nav className="flex gap-1 overflow-x-auto border-b border-ink-100 px-3 sm:px-5" aria-label="Document sections">
+        <nav className="studio-reader-tabs studio-segmented" aria-label="Document sections">
           {TABS.map((item) => (
             <button
               key={item.id}
               type="button"
               onClick={() => setTab(item.id)}
-              className={[
-                'shrink-0 border-b-2 px-3 py-2.5 text-sm font-medium transition-colors',
-                tab === item.id
-                  ? 'border-ember-700 text-ink-950'
-                  : 'border-transparent text-ink-500 hover:text-ink-800',
-              ].join(' ')}
+              aria-pressed={tab === item.id}
             >
+              {tab === item.id && <TabHighlight group="document-sections" />}
               {item.label}
             </button>
           ))}
         </nav>
 
         {/* Body */}
-        <div className="flex-1 overflow-y-auto px-5 py-5 sm:px-6">
+        <div className="studio-document-page" key={tab}>
           {contentQuery.isLoading ? (
             <div className="flex h-48 items-center justify-center gap-2 text-sm text-ink-500">
               <Spinner size="sm" /> Loading extracted content…
             </div>
           ) : contentQuery.isError ? (
             <Alert tone="error" title="Could not load content">
-              {contentQuery.error.message}
+              {contentQuery.error.message} <Button onClick={() => contentQuery.execute()} size="sm" variant="ghost">Try again</Button>
             </Alert>
           ) : doc ? (
-            <>
+            <div key={`${file.id}:${tab}`} className="motion-enter">
               <PreviewNote preview={doc.preview} />
               {tab === 'text' ? <TextBlocks document={doc} /> : null}
               {tab === 'tables' ? <TablesTab doc={doc} /> : null}
@@ -413,7 +402,7 @@ export default function DocumentInspector({ file, onClose }) {
               {tab === 'images' ? <ImagesTab doc={doc} /> : null}
               {tab === 'sources' ? <SourcesTab doc={doc} /> : null}
               {tab === 'details' ? <DetailsTab doc={doc} file={loadedFile || file} /> : null}
-            </>
+            </div>
           ) : null}
         </div>
 
@@ -426,7 +415,6 @@ export default function DocumentInspector({ file, onClose }) {
             Close
           </Button>
         </footer>
-      </div>
-    </div>
+    </section>
   );
 }

@@ -1,0 +1,51 @@
+﻿{
+    "application":  "16.0",
+    "build":  "16.0.20326.20318",
+    "decks":  [
+                  {
+                      "name":  "venture",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true
+                  },
+                  {
+                      "name":  "dispatch",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  3,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true
+                  },
+                  {
+                      "name":  "research-folio",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true
+                  },
+                  {
+                      "name":  "obsidian-systems",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true
+                  }
+              ],
+    "editsReopened":  false
+}

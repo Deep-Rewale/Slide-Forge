@@ -1,0 +1,26 @@
+
+> slideforge-client@0.1.0 test:stage-h
+> node --test test/version-history.test.mjs
+
+TAP version 13
+# Subtest: mobile checkpoint preview is read-only and confirmed restore is one undoable edit
+ok 1 - mobile checkpoint preview is read-only and confirmed restore is one undoable edit
+  ---
+  duration_ms: 5393.4086
+  type: 'test'
+  ...
+# Subtest: named checkpoint and export details are advisory; competing save stops automatic download
+ok 2 - named checkpoint and export details are advisory; competing save stops automatic download
+  ---
+  duration_ms: 2419.7792
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8947.1391

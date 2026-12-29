@@ -1,0 +1,5788 @@
+{
+  "layouts": [
+    {
+      "id": "light-1280",
+      "width": 1280,
+      "height": 800,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        1280,
+        1452
+      ],
+      "title": [
+        32,
+        128,
+        566.39,
+        96
+      ],
+      "titleSize": "48px",
+      "action": [
+        1095.44,
+        228,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            32,
+            332,
+            696,
+            480
+          ],
+          "title": [
+            72,
+            372,
+            616,
+            36
+          ],
+          "description": [
+            72,
+            416,
+            448,
+            52
+          ],
+          "image": [
+            219.92,
+            575.69,
+            508.08,
+            236.31
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -107.6875,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            760,
+            332,
+            488,
+            480
+          ],
+          "title": [
+            800,
+            372,
+            408,
+            36
+          ],
+          "description": [
+            800,
+            416,
+            408,
+            52
+          ],
+          "image": [
+            884,
+            548,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -80,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            32,
+            844,
+            488,
+            480
+          ],
+          "title": [
+            72,
+            884,
+            408,
+            72
+          ],
+          "description": [
+            72,
+            964,
+            408,
+            52
+          ],
+          "image": [
+            156,
+            1060,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -44,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            552,
+            844,
+            696,
+            480
+          ],
+          "title": [
+            592,
+            884,
+            616,
+            36
+          ],
+          "description": [
+            592,
+            928,
+            448,
+            52
+          ],
+          "image": [
+            739.92,
+            1087.69,
+            508.08,
+            236.31
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -107.6875,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "light-1024",
+      "width": 1024,
+      "height": 840,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        1024,
+        1452
+      ],
+      "title": [
+        32,
+        128,
+        566.39,
+        96
+      ],
+      "titleSize": "48px",
+      "action": [
+        839.44,
+        228,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            32,
+            332,
+            546.66,
+            480
+          ],
+          "title": [
+            72,
+            372,
+            466.66,
+            36
+          ],
+          "description": [
+            72,
+            416,
+            448,
+            52
+          ],
+          "image": [
+            179.61,
+            626.41,
+            399.05,
+            185.59
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -158.40625,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            610.66,
+            332,
+            381.34,
+            480
+          ],
+          "title": [
+            650.66,
+            372,
+            301.34,
+            72
+          ],
+          "description": [
+            650.66,
+            452,
+            301.34,
+            52
+          ],
+          "image": [
+            698.36,
+            585.5,
+            205.92,
+            226.5
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -81.5,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            32,
+            844,
+            381.33,
+            480
+          ],
+          "title": [
+            72,
+            884,
+            301.33,
+            108
+          ],
+          "description": [
+            72,
+            1000,
+            301.33,
+            52
+          ],
+          "image": [
+            119.7,
+            1097.52,
+            205.91,
+            226.48
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -45.515625,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            445.33,
+            844,
+            546.67,
+            480
+          ],
+          "title": [
+            485.33,
+            884,
+            466.67,
+            36
+          ],
+          "description": [
+            485.33,
+            928,
+            448,
+            52
+          ],
+          "image": [
+            592.94,
+            1138.39,
+            399.06,
+            185.61
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -158.390625,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "light-1440",
+      "width": 1440,
+      "height": 900,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        1440,
+        1452
+      ],
+      "title": [
+        112,
+        128,
+        566.39,
+        96
+      ],
+      "titleSize": "48px",
+      "action": [
+        1175.44,
+        228,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            112,
+            332,
+            696,
+            480
+          ],
+          "title": [
+            152,
+            372,
+            616,
+            36
+          ],
+          "description": [
+            152,
+            416,
+            448,
+            52
+          ],
+          "image": [
+            299.92,
+            575.69,
+            508.08,
+            236.31
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -107.6875,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            840,
+            332,
+            488,
+            480
+          ],
+          "title": [
+            880,
+            372,
+            408,
+            36
+          ],
+          "description": [
+            880,
+            416,
+            408,
+            52
+          ],
+          "image": [
+            964,
+            548,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -80,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            112,
+            844,
+            488,
+            480
+          ],
+          "title": [
+            152,
+            884,
+            408,
+            72
+          ],
+          "description": [
+            152,
+            964,
+            408,
+            52
+          ],
+          "image": [
+            236,
+            1060,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -44,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            632,
+            844,
+            696,
+            480
+          ],
+          "title": [
+            672,
+            884,
+            616,
+            36
+          ],
+          "description": [
+            672,
+            928,
+            448,
+            52
+          ],
+          "image": [
+            819.92,
+            1087.69,
+            508.08,
+            236.31
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -107.6875,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-1024",
+      "width": 1024,
+      "height": 840,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        1024,
+        1452
+      ],
+      "title": [
+        32,
+        128,
+        566.39,
+        96
+      ],
+      "titleSize": "48px",
+      "action": [
+        839.44,
+        228,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            32,
+            332,
+            546.66,
+            480
+          ],
+          "title": [
+            72,
+            372,
+            466.66,
+            36
+          ],
+          "description": [
+            72,
+            416,
+            448,
+            52
+          ],
+          "image": [
+            179.61,
+            626.41,
+            399.05,
+            185.59
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -158.40625,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            610.66,
+            332,
+            381.34,
+            480
+          ],
+          "title": [
+            650.66,
+            372,
+            301.34,
+            72
+          ],
+          "description": [
+            650.66,
+            452,
+            301.34,
+            52
+          ],
+          "image": [
+            698.36,
+            585.5,
+            205.92,
+            226.5
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -81.5,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            32,
+            844,
+            381.33,
+            480
+          ],
+          "title": [
+            72,
+            884,
+            301.33,
+            108
+          ],
+          "description": [
+            72,
+            1000,
+            301.33,
+            52
+          ],
+          "image": [
+            119.7,
+            1097.52,
+            205.91,
+            226.48
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -45.515625,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            445.33,
+            844,
+            546.67,
+            480
+          ],
+          "title": [
+            485.33,
+            884,
+            466.67,
+            36
+          ],
+          "description": [
+            485.33,
+            928,
+            448,
+            52
+          ],
+          "image": [
+            592.94,
+            1138.39,
+            399.06,
+            185.61
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -158.390625,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-1280",
+      "width": 1280,
+      "height": 800,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        1280,
+        1452
+      ],
+      "title": [
+        32,
+        128,
+        566.39,
+        96
+      ],
+      "titleSize": "48px",
+      "action": [
+        1095.44,
+        228,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            32,
+            332,
+            696,
+            480
+          ],
+          "title": [
+            72,
+            372,
+            616,
+            36
+          ],
+          "description": [
+            72,
+            416,
+            448,
+            52
+          ],
+          "image": [
+            219.92,
+            575.69,
+            508.08,
+            236.31
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -107.6875,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            760,
+            332,
+            488,
+            480
+          ],
+          "title": [
+            800,
+            372,
+            408,
+            36
+          ],
+          "description": [
+            800,
+            416,
+            408,
+            52
+          ],
+          "image": [
+            884,
+            548,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -80,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            32,
+            844,
+            488,
+            480
+          ],
+          "title": [
+            72,
+            884,
+            408,
+            72
+          ],
+          "description": [
+            72,
+            964,
+            408,
+            52
+          ],
+          "image": [
+            156,
+            1060,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -44,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            552,
+            844,
+            696,
+            480
+          ],
+          "title": [
+            592,
+            884,
+            616,
+            36
+          ],
+          "description": [
+            592,
+            928,
+            448,
+            52
+          ],
+          "image": [
+            739.92,
+            1087.69,
+            508.08,
+            236.31
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -107.6875,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-1440",
+      "width": 1440,
+      "height": 900,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        1440,
+        1452
+      ],
+      "title": [
+        112,
+        128,
+        566.39,
+        96
+      ],
+      "titleSize": "48px",
+      "action": [
+        1175.44,
+        228,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            112,
+            332,
+            696,
+            480
+          ],
+          "title": [
+            152,
+            372,
+            616,
+            36
+          ],
+          "description": [
+            152,
+            416,
+            448,
+            52
+          ],
+          "image": [
+            299.92,
+            575.69,
+            508.08,
+            236.31
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -107.6875,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            840,
+            332,
+            488,
+            480
+          ],
+          "title": [
+            880,
+            372,
+            408,
+            36
+          ],
+          "description": [
+            880,
+            416,
+            408,
+            52
+          ],
+          "image": [
+            964,
+            548,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -80,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            112,
+            844,
+            488,
+            480
+          ],
+          "title": [
+            152,
+            884,
+            408,
+            72
+          ],
+          "description": [
+            152,
+            964,
+            408,
+            52
+          ],
+          "image": [
+            236,
+            1060,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -44,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            632,
+            844,
+            696,
+            480
+          ],
+          "title": [
+            672,
+            884,
+            616,
+            36
+          ],
+          "description": [
+            672,
+            928,
+            448,
+            52
+          ],
+          "image": [
+            819.92,
+            1087.69,
+            508.08,
+            236.31
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -107.6875,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "light-320",
+      "width": 320,
+      "height": 780,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        320,
+        2048
+      ],
+      "title": [
+        16,
+        96,
+        288,
+        72
+      ],
+      "titleSize": "30px",
+      "action": [
+        16,
+        256,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            16,
+            360,
+            288,
+            380
+          ],
+          "title": [
+            48,
+            392,
+            224,
+            32
+          ],
+          "description": [
+            48,
+            432,
+            224,
+            68.25
+          ],
+          "image": [
+            73.61,
+            632.84,
+            230.39,
+            107.16
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -132.59375,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            764,
+            288,
+            380
+          ],
+          "title": [
+            48,
+            796,
+            224,
+            64
+          ],
+          "description": [
+            48,
+            868,
+            224,
+            68.25
+          ],
+          "image": [
+            82.23,
+            972.94,
+            155.52,
+            171.06
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -36.6875,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1168,
+            288,
+            380
+          ],
+          "title": [
+            48,
+            1200,
+            224,
+            96
+          ],
+          "description": [
+            48,
+            1304,
+            224,
+            68.25
+          ],
+          "image": [
+            82.23,
+            1392.25,
+            155.52,
+            171.06
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -20,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1572,
+            288,
+            380
+          ],
+          "title": [
+            48,
+            1604,
+            224,
+            64
+          ],
+          "description": [
+            48,
+            1676,
+            224,
+            68.25
+          ],
+          "image": [
+            73.61,
+            1844.84,
+            230.39,
+            107.16
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -100.59375,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "light-390",
+      "width": 390,
+      "height": 844,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        390,
+        2048
+      ],
+      "title": [
+        16,
+        96,
+        358,
+        72
+      ],
+      "titleSize": "30px",
+      "action": [
+        16,
+        256,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            16,
+            360,
+            358,
+            380
+          ],
+          "title": [
+            48,
+            392,
+            294,
+            32
+          ],
+          "description": [
+            48,
+            432,
+            294,
+            45.5
+          ],
+          "image": [
+            87.61,
+            606.8,
+            286.39,
+            133.2
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -129.296875,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            764,
+            358,
+            380
+          ],
+          "title": [
+            48,
+            796,
+            294,
+            32
+          ],
+          "description": [
+            48,
+            836,
+            294,
+            45.5
+          ],
+          "image": [
+            98.34,
+            931.36,
+            193.31,
+            212.64
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -49.859375,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1168,
+            358,
+            380
+          ],
+          "title": [
+            48,
+            1200,
+            294,
+            64
+          ],
+          "description": [
+            48,
+            1272,
+            294,
+            45.5
+          ],
+          "image": [
+            98.34,
+            1337.5,
+            193.31,
+            212.64
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -20,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1572,
+            358,
+            380
+          ],
+          "title": [
+            48,
+            1604,
+            294,
+            32
+          ],
+          "description": [
+            48,
+            1644,
+            294,
+            68.25
+          ],
+          "image": [
+            87.61,
+            1818.8,
+            286.39,
+            133.2
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -106.546875,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "light-768",
+      "width": 768,
+      "height": 1024,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        768,
+        1396
+      ],
+      "title": [
+        24,
+        128,
+        543.44,
+        80
+      ],
+      "titleSize": "36px",
+      "action": [
+        591.44,
+        240,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            24,
+            344,
+            410,
+            450
+          ],
+          "title": [
+            64,
+            384,
+            330,
+            36
+          ],
+          "description": [
+            64,
+            428,
+            330,
+            52
+          ],
+          "image": [
+            106,
+            641.45,
+            328,
+            152.55
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -161.453125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            458,
+            344,
+            286,
+            450
+          ],
+          "title": [
+            498,
+            384,
+            206,
+            72
+          ],
+          "description": [
+            498,
+            464,
+            206,
+            104
+          ],
+          "image": [
+            523.78,
+            624.13,
+            154.44,
+            169.88
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -56.125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            24,
+            818,
+            286,
+            450
+          ],
+          "title": [
+            64,
+            858,
+            206,
+            108
+          ],
+          "description": [
+            64,
+            974,
+            206,
+            78
+          ],
+          "image": [
+            89.78,
+            1098.13,
+            154.44,
+            169.88
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -46.125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            334,
+            818,
+            410,
+            450
+          ],
+          "title": [
+            374,
+            858,
+            330,
+            72
+          ],
+          "description": [
+            374,
+            938,
+            330,
+            78
+          ],
+          "image": [
+            416,
+            1115.45,
+            328,
+            152.55
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -99.453125,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-320",
+      "width": 320,
+      "height": 780,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        320,
+        2048
+      ],
+      "title": [
+        16,
+        96,
+        288,
+        72
+      ],
+      "titleSize": "30px",
+      "action": [
+        16,
+        256,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            16,
+            360,
+            288,
+            380
+          ],
+          "title": [
+            48,
+            392,
+            224,
+            32
+          ],
+          "description": [
+            48,
+            432,
+            224,
+            68.25
+          ],
+          "image": [
+            73.61,
+            632.84,
+            230.39,
+            107.16
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -132.59375,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            764,
+            288,
+            380
+          ],
+          "title": [
+            48,
+            796,
+            224,
+            64
+          ],
+          "description": [
+            48,
+            868,
+            224,
+            68.25
+          ],
+          "image": [
+            82.23,
+            972.94,
+            155.52,
+            171.06
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -36.6875,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1168,
+            288,
+            380
+          ],
+          "title": [
+            48,
+            1200,
+            224,
+            96
+          ],
+          "description": [
+            48,
+            1304,
+            224,
+            68.25
+          ],
+          "image": [
+            82.23,
+            1392.25,
+            155.52,
+            171.06
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -20,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1572,
+            288,
+            380
+          ],
+          "title": [
+            48,
+            1604,
+            224,
+            64
+          ],
+          "description": [
+            48,
+            1676,
+            224,
+            68.25
+          ],
+          "image": [
+            73.61,
+            1844.84,
+            230.39,
+            107.16
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -100.59375,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-390",
+      "width": 390,
+      "height": 844,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        390,
+        2048
+      ],
+      "title": [
+        16,
+        96,
+        358,
+        72
+      ],
+      "titleSize": "30px",
+      "action": [
+        16,
+        256,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            16,
+            360,
+            358,
+            380
+          ],
+          "title": [
+            48,
+            392,
+            294,
+            32
+          ],
+          "description": [
+            48,
+            432,
+            294,
+            45.5
+          ],
+          "image": [
+            87.61,
+            606.8,
+            286.39,
+            133.2
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -129.296875,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            764,
+            358,
+            380
+          ],
+          "title": [
+            48,
+            796,
+            294,
+            32
+          ],
+          "description": [
+            48,
+            836,
+            294,
+            45.5
+          ],
+          "image": [
+            98.34,
+            931.36,
+            193.31,
+            212.64
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -49.859375,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1168,
+            358,
+            380
+          ],
+          "title": [
+            48,
+            1200,
+            294,
+            64
+          ],
+          "description": [
+            48,
+            1272,
+            294,
+            45.5
+          ],
+          "image": [
+            98.34,
+            1337.5,
+            193.31,
+            212.64
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -20,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1572,
+            358,
+            380
+          ],
+          "title": [
+            48,
+            1604,
+            294,
+            32
+          ],
+          "description": [
+            48,
+            1644,
+            294,
+            68.25
+          ],
+          "image": [
+            87.61,
+            1818.8,
+            286.39,
+            133.2
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -106.546875,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-768",
+      "width": 768,
+      "height": 1024,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        768,
+        1396
+      ],
+      "title": [
+        24,
+        128,
+        543.44,
+        80
+      ],
+      "titleSize": "36px",
+      "action": [
+        591.44,
+        240,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            24,
+            344,
+            410,
+            450
+          ],
+          "title": [
+            64,
+            384,
+            330,
+            36
+          ],
+          "description": [
+            64,
+            428,
+            330,
+            52
+          ],
+          "image": [
+            106,
+            641.45,
+            328,
+            152.55
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -161.453125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            458,
+            344,
+            286,
+            450
+          ],
+          "title": [
+            498,
+            384,
+            206,
+            72
+          ],
+          "description": [
+            498,
+            464,
+            206,
+            104
+          ],
+          "image": [
+            523.78,
+            624.13,
+            154.44,
+            169.88
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -56.125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            24,
+            818,
+            286,
+            450
+          ],
+          "title": [
+            64,
+            858,
+            206,
+            108
+          ],
+          "description": [
+            64,
+            974,
+            206,
+            78
+          ],
+          "image": [
+            89.78,
+            1098.13,
+            154.44,
+            169.88
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -46.125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            334,
+            818,
+            410,
+            450
+          ],
+          "title": [
+            374,
+            858,
+            330,
+            72
+          ],
+          "description": [
+            374,
+            938,
+            330,
+            78
+          ],
+          "image": [
+            416,
+            1115.45,
+            328,
+            152.55
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -99.453125,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "light-430",
+      "width": 430,
+      "height": 932,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        430,
+        2048
+      ],
+      "title": [
+        16,
+        96,
+        398,
+        72
+      ],
+      "titleSize": "30px",
+      "action": [
+        16,
+        256,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            16,
+            360,
+            398,
+            380
+          ],
+          "title": [
+            48,
+            392,
+            334,
+            32
+          ],
+          "description": [
+            48,
+            432,
+            334,
+            45.5
+          ],
+          "image": [
+            95.61,
+            591.92,
+            318.39,
+            148.08
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -114.421875,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            764,
+            398,
+            380
+          ],
+          "title": [
+            48,
+            796,
+            334,
+            32
+          ],
+          "description": [
+            48,
+            836,
+            334,
+            45.5
+          ],
+          "image": [
+            107.55,
+            907.61,
+            214.91,
+            236.39
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -26.109375,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1168,
+            398,
+            380
+          ],
+          "title": [
+            48,
+            1200,
+            334,
+            64
+          ],
+          "description": [
+            48,
+            1272,
+            334,
+            45.5
+          ],
+          "image": [
+            107.55,
+            1337.5,
+            214.91,
+            236.39
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -20,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1572,
+            398,
+            380
+          ],
+          "title": [
+            48,
+            1604,
+            334,
+            32
+          ],
+          "description": [
+            48,
+            1644,
+            334,
+            45.5
+          ],
+          "image": [
+            95.61,
+            1803.92,
+            318.39,
+            148.08
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -114.421875,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "light-639",
+      "width": 639,
+      "height": 900,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        639,
+        1988
+      ],
+      "title": [
+        16,
+        96,
+        503.47,
+        36
+      ],
+      "titleSize": "30px",
+      "action": [
+        16,
+        196,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            16,
+            300,
+            607,
+            380
+          ],
+          "title": [
+            48,
+            332,
+            543,
+            32
+          ],
+          "description": [
+            48,
+            372,
+            448,
+            45.5
+          ],
+          "image": [
+            137.41,
+            454.16,
+            485.59,
+            225.84
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -36.65625,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            704,
+            607,
+            380
+          ],
+          "title": [
+            48,
+            736,
+            543,
+            32
+          ],
+          "description": [
+            48,
+            776,
+            448,
+            45.5
+          ],
+          "image": [
+            199.5,
+            841.5,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -20,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1108,
+            607,
+            380
+          ],
+          "title": [
+            48,
+            1140,
+            543,
+            32
+          ],
+          "description": [
+            48,
+            1180,
+            448,
+            22.75
+          ],
+          "image": [
+            199.5,
+            1224,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -21.25,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1512,
+            607,
+            380
+          ],
+          "title": [
+            48,
+            1544,
+            543,
+            32
+          ],
+          "description": [
+            48,
+            1584,
+            448,
+            45.5
+          ],
+          "image": [
+            137.41,
+            1666.16,
+            485.59,
+            225.84
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -36.65625,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "light-375",
+      "width": 375,
+      "height": 812,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        375,
+        2048
+      ],
+      "title": [
+        16,
+        96,
+        343,
+        72
+      ],
+      "titleSize": "30px",
+      "action": [
+        16,
+        256,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            16,
+            360,
+            343,
+            380
+          ],
+          "title": [
+            48,
+            392,
+            279,
+            32
+          ],
+          "description": [
+            48,
+            432,
+            279,
+            45.5
+          ],
+          "image": [
+            84.61,
+            612.39,
+            274.39,
+            127.61
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -134.890625,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            764,
+            343,
+            380
+          ],
+          "title": [
+            48,
+            796,
+            279,
+            32
+          ],
+          "description": [
+            48,
+            836,
+            279,
+            45.5
+          ],
+          "image": [
+            94.89,
+            940.27,
+            185.22,
+            203.73
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -58.765625,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1168,
+            343,
+            380
+          ],
+          "title": [
+            48,
+            1200,
+            279,
+            64
+          ],
+          "description": [
+            48,
+            1272,
+            279,
+            45.5
+          ],
+          "image": [
+            94.89,
+            1344.27,
+            185.22,
+            203.73
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -26.765625,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1572,
+            343,
+            380
+          ],
+          "title": [
+            48,
+            1604,
+            279,
+            32
+          ],
+          "description": [
+            48,
+            1644,
+            279,
+            68.25
+          ],
+          "image": [
+            84.61,
+            1824.39,
+            274.39,
+            127.61
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -112.140625,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-430",
+      "width": 430,
+      "height": 932,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        430,
+        2048
+      ],
+      "title": [
+        16,
+        96,
+        398,
+        72
+      ],
+      "titleSize": "30px",
+      "action": [
+        16,
+        256,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            16,
+            360,
+            398,
+            380
+          ],
+          "title": [
+            48,
+            392,
+            334,
+            32
+          ],
+          "description": [
+            48,
+            432,
+            334,
+            45.5
+          ],
+          "image": [
+            95.61,
+            591.92,
+            318.39,
+            148.08
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -114.421875,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            764,
+            398,
+            380
+          ],
+          "title": [
+            48,
+            796,
+            334,
+            32
+          ],
+          "description": [
+            48,
+            836,
+            334,
+            45.5
+          ],
+          "image": [
+            107.55,
+            907.61,
+            214.91,
+            236.39
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -26.109375,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1168,
+            398,
+            380
+          ],
+          "title": [
+            48,
+            1200,
+            334,
+            64
+          ],
+          "description": [
+            48,
+            1272,
+            334,
+            45.5
+          ],
+          "image": [
+            107.55,
+            1337.5,
+            214.91,
+            236.39
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -20,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1572,
+            398,
+            380
+          ],
+          "title": [
+            48,
+            1604,
+            334,
+            32
+          ],
+          "description": [
+            48,
+            1644,
+            334,
+            45.5
+          ],
+          "image": [
+            95.61,
+            1803.92,
+            318.39,
+            148.08
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -114.421875,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-639",
+      "width": 639,
+      "height": 900,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        639,
+        1988
+      ],
+      "title": [
+        16,
+        96,
+        503.47,
+        36
+      ],
+      "titleSize": "30px",
+      "action": [
+        16,
+        196,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            16,
+            300,
+            607,
+            380
+          ],
+          "title": [
+            48,
+            332,
+            543,
+            32
+          ],
+          "description": [
+            48,
+            372,
+            448,
+            45.5
+          ],
+          "image": [
+            137.41,
+            454.16,
+            485.59,
+            225.84
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -36.65625,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            704,
+            607,
+            380
+          ],
+          "title": [
+            48,
+            736,
+            543,
+            32
+          ],
+          "description": [
+            48,
+            776,
+            448,
+            45.5
+          ],
+          "image": [
+            199.5,
+            841.5,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -20,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1108,
+            607,
+            380
+          ],
+          "title": [
+            48,
+            1140,
+            543,
+            32
+          ],
+          "description": [
+            48,
+            1180,
+            448,
+            22.75
+          ],
+          "image": [
+            199.5,
+            1224,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -21.25,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1512,
+            607,
+            380
+          ],
+          "title": [
+            48,
+            1544,
+            543,
+            32
+          ],
+          "description": [
+            48,
+            1584,
+            448,
+            45.5
+          ],
+          "image": [
+            137.41,
+            1666.16,
+            485.59,
+            225.84
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -36.65625,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-375",
+      "width": 375,
+      "height": 812,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        375,
+        2048
+      ],
+      "title": [
+        16,
+        96,
+        343,
+        72
+      ],
+      "titleSize": "30px",
+      "action": [
+        16,
+        256,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            16,
+            360,
+            343,
+            380
+          ],
+          "title": [
+            48,
+            392,
+            279,
+            32
+          ],
+          "description": [
+            48,
+            432,
+            279,
+            45.5
+          ],
+          "image": [
+            84.61,
+            612.39,
+            274.39,
+            127.61
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -134.890625,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            764,
+            343,
+            380
+          ],
+          "title": [
+            48,
+            796,
+            279,
+            32
+          ],
+          "description": [
+            48,
+            836,
+            279,
+            45.5
+          ],
+          "image": [
+            94.89,
+            940.27,
+            185.22,
+            203.73
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -58.765625,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1168,
+            343,
+            380
+          ],
+          "title": [
+            48,
+            1200,
+            279,
+            64
+          ],
+          "description": [
+            48,
+            1272,
+            279,
+            45.5
+          ],
+          "image": [
+            94.89,
+            1344.27,
+            185.22,
+            203.73
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -26.765625,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            16,
+            1572,
+            343,
+            380
+          ],
+          "title": [
+            48,
+            1604,
+            279,
+            32
+          ],
+          "description": [
+            48,
+            1644,
+            279,
+            68.25
+          ],
+          "image": [
+            84.61,
+            1824.39,
+            274.39,
+            127.61
+          ],
+          "radius": "32px",
+          "titleSize": "24px",
+          "descSize": "14px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -112.140625,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "light-640",
+      "width": 640,
+      "height": 900,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        640,
+        2380
+      ],
+      "title": [
+        24,
+        128,
+        566.39,
+        80
+      ],
+      "titleSize": "36px",
+      "action": [
+        24,
+        276,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            24,
+            380,
+            592,
+            450
+          ],
+          "title": [
+            64,
+            420,
+            512,
+            36
+          ],
+          "description": [
+            64,
+            464,
+            448,
+            52
+          ],
+          "image": [
+            142.41,
+            609.73,
+            473.59,
+            220.27
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -93.734375,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            24,
+            854,
+            592,
+            450
+          ],
+          "title": [
+            64,
+            894,
+            512,
+            36
+          ],
+          "description": [
+            64,
+            938,
+            448,
+            52
+          ],
+          "image": [
+            200,
+            1040,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -50,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            24,
+            1328,
+            592,
+            450
+          ],
+          "title": [
+            64,
+            1368,
+            512,
+            36
+          ],
+          "description": [
+            64,
+            1412,
+            448,
+            52
+          ],
+          "image": [
+            200,
+            1514,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -50,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            24,
+            1802,
+            592,
+            450
+          ],
+          "title": [
+            64,
+            1842,
+            512,
+            36
+          ],
+          "description": [
+            64,
+            1886,
+            448,
+            52
+          ],
+          "image": [
+            142.41,
+            2031.73,
+            473.59,
+            220.27
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -93.734375,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "light-800",
+      "width": 800,
+      "height": 1100,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        800,
+        1396
+      ],
+      "title": [
+        40,
+        128,
+        543.44,
+        80
+      ],
+      "titleSize": "36px",
+      "action": [
+        607.44,
+        240,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            40,
+            344,
+            410,
+            450
+          ],
+          "title": [
+            80,
+            384,
+            330,
+            36
+          ],
+          "description": [
+            80,
+            428,
+            330,
+            52
+          ],
+          "image": [
+            122,
+            641.45,
+            328,
+            152.55
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -161.453125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            474,
+            344,
+            286,
+            450
+          ],
+          "title": [
+            514,
+            384,
+            206,
+            72
+          ],
+          "description": [
+            514,
+            464,
+            206,
+            104
+          ],
+          "image": [
+            539.78,
+            624.13,
+            154.44,
+            169.88
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -56.125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            40,
+            818,
+            286,
+            450
+          ],
+          "title": [
+            80,
+            858,
+            206,
+            108
+          ],
+          "description": [
+            80,
+            974,
+            206,
+            78
+          ],
+          "image": [
+            105.78,
+            1098.13,
+            154.44,
+            169.88
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -46.125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            350,
+            818,
+            410,
+            450
+          ],
+          "title": [
+            390,
+            858,
+            330,
+            72
+          ],
+          "description": [
+            390,
+            938,
+            330,
+            78
+          ],
+          "image": [
+            432,
+            1115.45,
+            328,
+            152.55
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -99.453125,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-640",
+      "width": 640,
+      "height": 900,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        640,
+        2380
+      ],
+      "title": [
+        24,
+        128,
+        566.39,
+        80
+      ],
+      "titleSize": "36px",
+      "action": [
+        24,
+        276,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            24,
+            380,
+            592,
+            450
+          ],
+          "title": [
+            64,
+            420,
+            512,
+            36
+          ],
+          "description": [
+            64,
+            464,
+            448,
+            52
+          ],
+          "image": [
+            142.41,
+            609.73,
+            473.59,
+            220.27
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -93.734375,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            24,
+            854,
+            592,
+            450
+          ],
+          "title": [
+            64,
+            894,
+            512,
+            36
+          ],
+          "description": [
+            64,
+            938,
+            448,
+            52
+          ],
+          "image": [
+            200,
+            1040,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -50,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            24,
+            1328,
+            592,
+            450
+          ],
+          "title": [
+            64,
+            1368,
+            512,
+            36
+          ],
+          "description": [
+            64,
+            1412,
+            448,
+            52
+          ],
+          "image": [
+            200,
+            1514,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -50,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            24,
+            1802,
+            592,
+            450
+          ],
+          "title": [
+            64,
+            1842,
+            512,
+            36
+          ],
+          "description": [
+            64,
+            1886,
+            448,
+            52
+          ],
+          "image": [
+            142.41,
+            2031.73,
+            473.59,
+            220.27
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -93.734375,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "light-767",
+      "width": 767,
+      "height": 900,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        767,
+        2380
+      ],
+      "title": [
+        87.5,
+        128,
+        566.39,
+        80
+      ],
+      "titleSize": "36px",
+      "action": [
+        87.5,
+        276,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            87.5,
+            380,
+            592,
+            450
+          ],
+          "title": [
+            127.5,
+            420,
+            512,
+            36
+          ],
+          "description": [
+            127.5,
+            464,
+            448,
+            52
+          ],
+          "image": [
+            205.91,
+            609.73,
+            473.59,
+            220.27
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -93.734375,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            87.5,
+            854,
+            592,
+            450
+          ],
+          "title": [
+            127.5,
+            894,
+            512,
+            36
+          ],
+          "description": [
+            127.5,
+            938,
+            448,
+            52
+          ],
+          "image": [
+            263.5,
+            1040,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -50,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            87.5,
+            1328,
+            592,
+            450
+          ],
+          "title": [
+            127.5,
+            1368,
+            512,
+            36
+          ],
+          "description": [
+            127.5,
+            1412,
+            448,
+            52
+          ],
+          "image": [
+            263.5,
+            1514,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -50,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            87.5,
+            1802,
+            592,
+            450
+          ],
+          "title": [
+            127.5,
+            1842,
+            512,
+            36
+          ],
+          "description": [
+            127.5,
+            1886,
+            448,
+            52
+          ],
+          "image": [
+            205.91,
+            2031.73,
+            473.59,
+            220.27
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -93.734375,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-800",
+      "width": 800,
+      "height": 1100,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        800,
+        1396
+      ],
+      "title": [
+        40,
+        128,
+        543.44,
+        80
+      ],
+      "titleSize": "36px",
+      "action": [
+        607.44,
+        240,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            40,
+            344,
+            410,
+            450
+          ],
+          "title": [
+            80,
+            384,
+            330,
+            36
+          ],
+          "description": [
+            80,
+            428,
+            330,
+            52
+          ],
+          "image": [
+            122,
+            641.45,
+            328,
+            152.55
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -161.453125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            474,
+            344,
+            286,
+            450
+          ],
+          "title": [
+            514,
+            384,
+            206,
+            72
+          ],
+          "description": [
+            514,
+            464,
+            206,
+            104
+          ],
+          "image": [
+            539.78,
+            624.13,
+            154.44,
+            169.88
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -56.125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            40,
+            818,
+            286,
+            450
+          ],
+          "title": [
+            80,
+            858,
+            206,
+            108
+          ],
+          "description": [
+            80,
+            974,
+            206,
+            78
+          ],
+          "image": [
+            105.78,
+            1098.13,
+            154.44,
+            169.88
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -46.125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            350,
+            818,
+            410,
+            450
+          ],
+          "title": [
+            390,
+            858,
+            330,
+            72
+          ],
+          "description": [
+            390,
+            938,
+            330,
+            78
+          ],
+          "image": [
+            432,
+            1115.45,
+            328,
+            152.55
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -99.453125,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-767",
+      "width": 767,
+      "height": 900,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        767,
+        2380
+      ],
+      "title": [
+        87.5,
+        128,
+        566.39,
+        80
+      ],
+      "titleSize": "36px",
+      "action": [
+        87.5,
+        276,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            87.5,
+            380,
+            592,
+            450
+          ],
+          "title": [
+            127.5,
+            420,
+            512,
+            36
+          ],
+          "description": [
+            127.5,
+            464,
+            448,
+            52
+          ],
+          "image": [
+            205.91,
+            609.73,
+            473.59,
+            220.27
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -93.734375,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            87.5,
+            854,
+            592,
+            450
+          ],
+          "title": [
+            127.5,
+            894,
+            512,
+            36
+          ],
+          "description": [
+            127.5,
+            938,
+            448,
+            52
+          ],
+          "image": [
+            263.5,
+            1040,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -50,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            87.5,
+            1328,
+            592,
+            450
+          ],
+          "title": [
+            127.5,
+            1368,
+            512,
+            36
+          ],
+          "description": [
+            127.5,
+            1412,
+            448,
+            52
+          ],
+          "image": [
+            263.5,
+            1514,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -50,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            87.5,
+            1802,
+            592,
+            450
+          ],
+          "title": [
+            127.5,
+            1842,
+            512,
+            36
+          ],
+          "description": [
+            127.5,
+            1886,
+            448,
+            52
+          ],
+          "image": [
+            205.91,
+            2031.73,
+            473.59,
+            220.27
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -93.734375,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "light-1240",
+      "width": 1240,
+      "height": 920,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        1240,
+        1452
+      ],
+      "title": [
+        140,
+        128,
+        566.39,
+        96
+      ],
+      "titleSize": "48px",
+      "action": [
+        947.44,
+        228,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            140,
+            332,
+            546.66,
+            480
+          ],
+          "title": [
+            180,
+            372,
+            466.66,
+            36
+          ],
+          "description": [
+            180,
+            416,
+            448,
+            52
+          ],
+          "image": [
+            287.61,
+            626.41,
+            399.05,
+            185.59
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -158.40625,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            718.66,
+            332,
+            381.34,
+            480
+          ],
+          "title": [
+            758.66,
+            372,
+            301.34,
+            72
+          ],
+          "description": [
+            758.66,
+            452,
+            301.34,
+            52
+          ],
+          "image": [
+            806.36,
+            585.5,
+            205.92,
+            226.5
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -81.5,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            140,
+            844,
+            381.33,
+            480
+          ],
+          "title": [
+            180,
+            884,
+            301.33,
+            108
+          ],
+          "description": [
+            180,
+            1000,
+            301.33,
+            52
+          ],
+          "image": [
+            227.7,
+            1097.52,
+            205.91,
+            226.48
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -45.515625,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            553.33,
+            844,
+            546.67,
+            480
+          ],
+          "title": [
+            593.33,
+            884,
+            466.67,
+            36
+          ],
+          "description": [
+            593.33,
+            928,
+            448,
+            52
+          ],
+          "image": [
+            700.94,
+            1138.39,
+            399.06,
+            185.61
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -158.390625,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "light-940",
+      "width": 940,
+      "height": 980,
+      "initial": [
+        "http://127.0.0.1:53148/assets/capability-editor-DAMmre7X.webp",
+        "http://127.0.0.1:53148/assets/capability-sources-dB5HiK0C.webp",
+        "http://127.0.0.1:53148/assets/capability-plan-C3g2eqtA.webp",
+        "http://127.0.0.1:53148/assets/capability-review-CoocE_4D.webp"
+      ],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        940,
+        1396
+      ],
+      "title": [
+        110,
+        128,
+        543.44,
+        80
+      ],
+      "titleSize": "36px",
+      "action": [
+        677.44,
+        240,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            110,
+            344,
+            410,
+            450
+          ],
+          "title": [
+            150,
+            384,
+            330,
+            36
+          ],
+          "description": [
+            150,
+            428,
+            330,
+            52
+          ],
+          "image": [
+            192,
+            641.45,
+            328,
+            152.55
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -161.453125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            544,
+            344,
+            286,
+            450
+          ],
+          "title": [
+            584,
+            384,
+            206,
+            72
+          ],
+          "description": [
+            584,
+            464,
+            206,
+            104
+          ],
+          "image": [
+            609.78,
+            624.13,
+            154.44,
+            169.88
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -56.125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            110,
+            818,
+            286,
+            450
+          ],
+          "title": [
+            150,
+            858,
+            206,
+            108
+          ],
+          "description": [
+            150,
+            974,
+            206,
+            78
+          ],
+          "image": [
+            175.78,
+            1098.13,
+            154.44,
+            169.88
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -46.125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            420,
+            818,
+            410,
+            450
+          ],
+          "title": [
+            460,
+            858,
+            330,
+            72
+          ],
+          "description": [
+            460,
+            938,
+            330,
+            78
+          ],
+          "image": [
+            502,
+            1115.45,
+            328,
+            152.55
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -99.453125,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-1240",
+      "width": 1240,
+      "height": 920,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        1240,
+        1452
+      ],
+      "title": [
+        140,
+        128,
+        566.39,
+        96
+      ],
+      "titleSize": "48px",
+      "action": [
+        947.44,
+        228,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            140,
+            332,
+            546.66,
+            480
+          ],
+          "title": [
+            180,
+            372,
+            466.66,
+            36
+          ],
+          "description": [
+            180,
+            416,
+            448,
+            52
+          ],
+          "image": [
+            287.61,
+            626.41,
+            399.05,
+            185.59
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -158.40625,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            718.66,
+            332,
+            381.34,
+            480
+          ],
+          "title": [
+            758.66,
+            372,
+            301.34,
+            72
+          ],
+          "description": [
+            758.66,
+            452,
+            301.34,
+            52
+          ],
+          "image": [
+            806.36,
+            585.5,
+            205.92,
+            226.5
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -81.5,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            140,
+            844,
+            381.33,
+            480
+          ],
+          "title": [
+            180,
+            884,
+            301.33,
+            108
+          ],
+          "description": [
+            180,
+            1000,
+            301.33,
+            52
+          ],
+          "image": [
+            227.7,
+            1097.52,
+            205.91,
+            226.48
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -45.515625,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            553.33,
+            844,
+            546.67,
+            480
+          ],
+          "title": [
+            593.33,
+            884,
+            466.67,
+            36
+          ],
+          "description": [
+            593.33,
+            928,
+            448,
+            52
+          ],
+          "image": [
+            700.94,
+            1138.39,
+            399.06,
+            185.61
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -158.390625,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "light-1023",
+      "width": 1023,
+      "height": 850,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        1023,
+        1396
+      ],
+      "title": [
+        151.5,
+        128,
+        543.44,
+        80
+      ],
+      "titleSize": "36px",
+      "action": [
+        718.94,
+        240,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            151.5,
+            344,
+            410,
+            450
+          ],
+          "title": [
+            191.5,
+            384,
+            330,
+            36
+          ],
+          "description": [
+            191.5,
+            428,
+            330,
+            52
+          ],
+          "image": [
+            233.5,
+            641.45,
+            328,
+            152.55
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -161.453125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            585.5,
+            344,
+            286,
+            450
+          ],
+          "title": [
+            625.5,
+            384,
+            206,
+            72
+          ],
+          "description": [
+            625.5,
+            464,
+            206,
+            104
+          ],
+          "image": [
+            651.28,
+            624.13,
+            154.44,
+            169.88
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -56.125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            151.5,
+            818,
+            286,
+            450
+          ],
+          "title": [
+            191.5,
+            858,
+            206,
+            108
+          ],
+          "description": [
+            191.5,
+            974,
+            206,
+            78
+          ],
+          "image": [
+            217.28,
+            1098.13,
+            154.44,
+            169.88
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -46.125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            461.5,
+            818,
+            410,
+            450
+          ],
+          "title": [
+            501.5,
+            858,
+            330,
+            72
+          ],
+          "description": [
+            501.5,
+            938,
+            330,
+            78
+          ],
+          "image": [
+            543.5,
+            1115.45,
+            328,
+            152.55
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -99.453125,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-940",
+      "width": 940,
+      "height": 980,
+      "initial": [
+        "http://127.0.0.1:53148/assets/capability-editor-DAMmre7X.webp",
+        "http://127.0.0.1:53148/assets/capability-sources-dB5HiK0C.webp",
+        "http://127.0.0.1:53148/assets/capability-plan-C3g2eqtA.webp",
+        "http://127.0.0.1:53148/assets/capability-review-CoocE_4D.webp"
+      ],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        940,
+        1396
+      ],
+      "title": [
+        110,
+        128,
+        543.44,
+        80
+      ],
+      "titleSize": "36px",
+      "action": [
+        677.44,
+        240,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            110,
+            344,
+            410,
+            450
+          ],
+          "title": [
+            150,
+            384,
+            330,
+            36
+          ],
+          "description": [
+            150,
+            428,
+            330,
+            52
+          ],
+          "image": [
+            192,
+            641.45,
+            328,
+            152.55
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -161.453125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            544,
+            344,
+            286,
+            450
+          ],
+          "title": [
+            584,
+            384,
+            206,
+            72
+          ],
+          "description": [
+            584,
+            464,
+            206,
+            104
+          ],
+          "image": [
+            609.78,
+            624.13,
+            154.44,
+            169.88
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -56.125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            110,
+            818,
+            286,
+            450
+          ],
+          "title": [
+            150,
+            858,
+            206,
+            108
+          ],
+          "description": [
+            150,
+            974,
+            206,
+            78
+          ],
+          "image": [
+            175.78,
+            1098.13,
+            154.44,
+            169.88
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -46.125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            420,
+            818,
+            410,
+            450
+          ],
+          "title": [
+            460,
+            858,
+            330,
+            72
+          ],
+          "description": [
+            460,
+            938,
+            330,
+            78
+          ],
+          "image": [
+            502,
+            1115.45,
+            328,
+            152.55
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -99.453125,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-1023",
+      "width": 1023,
+      "height": 850,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        1023,
+        1396
+      ],
+      "title": [
+        151.5,
+        128,
+        543.44,
+        80
+      ],
+      "titleSize": "36px",
+      "action": [
+        718.94,
+        240,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            151.5,
+            344,
+            410,
+            450
+          ],
+          "title": [
+            191.5,
+            384,
+            330,
+            36
+          ],
+          "description": [
+            191.5,
+            428,
+            330,
+            52
+          ],
+          "image": [
+            233.5,
+            641.45,
+            328,
+            152.55
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -161.453125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            585.5,
+            344,
+            286,
+            450
+          ],
+          "title": [
+            625.5,
+            384,
+            206,
+            72
+          ],
+          "description": [
+            625.5,
+            464,
+            206,
+            104
+          ],
+          "image": [
+            651.28,
+            624.13,
+            154.44,
+            169.88
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -56.125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            151.5,
+            818,
+            286,
+            450
+          ],
+          "title": [
+            191.5,
+            858,
+            206,
+            108
+          ],
+          "description": [
+            191.5,
+            974,
+            206,
+            78
+          ],
+          "image": [
+            217.28,
+            1098.13,
+            154.44,
+            169.88
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -46.125,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            461.5,
+            818,
+            410,
+            450
+          ],
+          "title": [
+            501.5,
+            858,
+            330,
+            72
+          ],
+          "description": [
+            501.5,
+            938,
+            330,
+            78
+          ],
+          "image": [
+            543.5,
+            1115.45,
+            328,
+            152.55
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -99.453125,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "light-1920",
+      "width": 1920,
+      "height": 1080,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        1920,
+        1452
+      ],
+      "title": [
+        224,
+        128,
+        566.39,
+        96
+      ],
+      "titleSize": "48px",
+      "action": [
+        1543.44,
+        228,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            224,
+            332,
+            845.33,
+            480
+          ],
+          "title": [
+            264,
+            372,
+            765.33,
+            36
+          ],
+          "description": [
+            264,
+            416,
+            448,
+            52
+          ],
+          "image": [
+            452.25,
+            525,
+            617.08,
+            287
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -57,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            1101.33,
+            332,
+            594.67,
+            480
+          ],
+          "title": [
+            1141.33,
+            372,
+            514.67,
+            36
+          ],
+          "description": [
+            1141.33,
+            416,
+            448,
+            52
+          ],
+          "image": [
+            1278.66,
+            548,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -80,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            224,
+            844,
+            594.66,
+            480
+          ],
+          "title": [
+            264,
+            884,
+            514.66,
+            36
+          ],
+          "description": [
+            264,
+            928,
+            448,
+            52
+          ],
+          "image": [
+            401.33,
+            1060,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -80,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            850.66,
+            844,
+            845.34,
+            480
+          ],
+          "title": [
+            890.66,
+            884,
+            765.34,
+            36
+          ],
+          "description": [
+            890.66,
+            928,
+            448,
+            52
+          ],
+          "image": [
+            1078.91,
+            1036.98,
+            617.09,
+            287.02
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -56.984375,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "light-1536",
+      "width": 1536,
+      "height": 960,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        1536,
+        1452
+      ],
+      "title": [
+        32,
+        128,
+        566.39,
+        96
+      ],
+      "titleSize": "48px",
+      "action": [
+        1351.44,
+        228,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            32,
+            332,
+            845.33,
+            480
+          ],
+          "title": [
+            72,
+            372,
+            765.33,
+            36
+          ],
+          "description": [
+            72,
+            416,
+            448,
+            52
+          ],
+          "image": [
+            260.25,
+            525,
+            617.08,
+            287
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -57,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            909.33,
+            332,
+            594.67,
+            480
+          ],
+          "title": [
+            949.33,
+            372,
+            514.67,
+            36
+          ],
+          "description": [
+            949.33,
+            416,
+            448,
+            52
+          ],
+          "image": [
+            1086.66,
+            548,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -80,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            32,
+            844,
+            594.66,
+            480
+          ],
+          "title": [
+            72,
+            884,
+            514.66,
+            36
+          ],
+          "description": [
+            72,
+            928,
+            448,
+            52
+          ],
+          "image": [
+            209.33,
+            1060,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -80,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            658.66,
+            844,
+            845.34,
+            480
+          ],
+          "title": [
+            698.66,
+            884,
+            765.34,
+            36
+          ],
+          "description": [
+            698.66,
+            928,
+            448,
+            52
+          ],
+          "image": [
+            886.91,
+            1036.98,
+            617.09,
+            287.02
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -56.984375,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-1920",
+      "width": 1920,
+      "height": 1080,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        1920,
+        1452
+      ],
+      "title": [
+        224,
+        128,
+        566.39,
+        96
+      ],
+      "titleSize": "48px",
+      "action": [
+        1543.44,
+        228,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            224,
+            332,
+            845.33,
+            480
+          ],
+          "title": [
+            264,
+            372,
+            765.33,
+            36
+          ],
+          "description": [
+            264,
+            416,
+            448,
+            52
+          ],
+          "image": [
+            452.25,
+            525,
+            617.08,
+            287
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -57,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            1101.33,
+            332,
+            594.67,
+            480
+          ],
+          "title": [
+            1141.33,
+            372,
+            514.67,
+            36
+          ],
+          "description": [
+            1141.33,
+            416,
+            448,
+            52
+          ],
+          "image": [
+            1278.66,
+            548,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -80,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            224,
+            844,
+            594.66,
+            480
+          ],
+          "title": [
+            264,
+            884,
+            514.66,
+            36
+          ],
+          "description": [
+            264,
+            928,
+            448,
+            52
+          ],
+          "image": [
+            401.33,
+            1060,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -80,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            850.66,
+            844,
+            845.34,
+            480
+          ],
+          "title": [
+            890.66,
+            884,
+            765.34,
+            36
+          ],
+          "description": [
+            890.66,
+            928,
+            448,
+            52
+          ],
+          "image": [
+            1078.91,
+            1036.98,
+            617.09,
+            287.02
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -56.984375,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "id": "dark-1536",
+      "width": 1536,
+      "height": 960,
+      "initial": [],
+      "shift": 0,
+      "section": [
+        0,
+        0,
+        1536,
+        1452
+      ],
+      "title": [
+        32,
+        128,
+        566.39,
+        96
+      ],
+      "titleSize": "48px",
+      "action": [
+        1351.44,
+        228,
+        152.56,
+        40
+      ],
+      "cards": [
+        {
+          "rect": [
+            32,
+            332,
+            845.33,
+            480
+          ],
+          "title": [
+            72,
+            372,
+            765.33,
+            36
+          ],
+          "description": [
+            72,
+            416,
+            448,
+            52
+          ],
+          "image": [
+            260.25,
+            525,
+            617.08,
+            287
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The Alpine summer cover in the editor, with the Cinematic theme and layout controls open.",
+          "natural": 1472,
+          "over": -57,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            909.33,
+            332,
+            594.67,
+            480
+          ],
+          "title": [
+            949.33,
+            372,
+            514.67,
+            36
+          ],
+          "description": [
+            949.33,
+            416,
+            448,
+            52
+          ],
+          "image": [
+            1086.66,
+            548,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The source inspector shows monthly guest counts and nights from Bookings.xlsx.",
+          "natural": 808,
+          "over": -80,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            32,
+            844,
+            594.66,
+            480
+          ],
+          "title": [
+            72,
+            884,
+            514.66,
+            36
+          ],
+          "description": [
+            72,
+            928,
+            448,
+            52
+          ],
+          "image": [
+            209.33,
+            1060,
+            240,
+            264
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The five-slide outline for Alpine summer cites pages of the summer brief.",
+          "natural": 808,
+          "over": -80,
+          "overflow": 0
+        },
+        {
+          "rect": [
+            658.66,
+            844,
+            845.34,
+            480
+          ],
+          "title": [
+            698.66,
+            884,
+            765.34,
+            36
+          ],
+          "description": [
+            698.66,
+            928,
+            448,
+            52
+          ],
+          "image": [
+            886.91,
+            1036.98,
+            617.09,
+            287.02
+          ],
+          "radius": "32px",
+          "titleSize": "30px",
+          "descSize": "16px",
+          "alt": "The finished sunset slide beside the Quality report for all five slides and the Export PowerPoint command.",
+          "natural": 1472,
+          "over": -56.984375,
+          "overflow": 0
+        }
+      ],
+      "overflow": 0
+    }
+  ],
+  "errors": [],
+  "comparisons": [
+    {
+      "id": "light-1280",
+      "approvedRows": 1674,
+      "oldRows": 1674,
+      "diff": 0
+    },
+    {
+      "id": "light-1440",
+      "approvedRows": 1814,
+      "oldRows": 1814,
+      "diff": 0
+    },
+    {
+      "id": "light-1024",
+      "approvedRows": 1504,
+      "oldRows": 1504,
+      "diff": 0
+    },
+    {
+      "id": "dark-1024",
+      "approvedRows": 1504,
+      "oldRows": 1504,
+      "diff": 0
+    },
+    {
+      "id": "dark-1280",
+      "approvedRows": 1674,
+      "oldRows": 1674,
+      "diff": 0
+    },
+    {
+      "id": "dark-1440",
+      "approvedRows": 1814,
+      "oldRows": 1814,
+      "diff": 0
+    },
+    {
+      "id": "light-320",
+      "approvedRows": 1951,
+      "oldRows": 1951,
+      "diff": 0
+    },
+    {
+      "id": "light-390",
+      "approvedRows": 1993,
+      "oldRows": 1993,
+      "diff": 0
+    },
+    {
+      "id": "light-768",
+      "approvedRows": 1859,
+      "oldRows": 1859,
+      "diff": 0
+    },
+    {
+      "id": "dark-320",
+      "approvedRows": 1951,
+      "oldRows": 1951,
+      "diff": 0
+    },
+    {
+      "id": "dark-390",
+      "approvedRows": 1993,
+      "oldRows": 1993,
+      "diff": 0
+    },
+    {
+      "id": "dark-768",
+      "approvedRows": 1859,
+      "oldRows": 1859,
+      "diff": 0
+    }
+  ],
+  "checks": [
+    {
+      "id": "light-1280",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-1024",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-1440",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1280",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1024",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1440",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-320",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-390",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-768",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-320",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-390",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-768",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-430",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-639",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-375",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-430",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-639",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-375",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-640",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-800",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-640",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-800",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-767",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-767",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-1240",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-940",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1240",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-1023",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-940",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1023",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-1920",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-1536",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1920",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1536",
+      "passes": 12,
+      "violations": [],
+      "incomplete": []
+    }
+  ],
+  "taste": [
+    {
+      "id": "light-1440",
+      "findings": []
+    },
+    {
+      "id": "dark-1440",
+      "findings": []
+    },
+    {
+      "id": "light-390",
+      "findings": []
+    },
+    {
+      "id": "dark-390",
+      "findings": []
+    }
+  ],
+  "browser": "159.0.8154.6"
+}

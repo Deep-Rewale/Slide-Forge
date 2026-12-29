@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>SlideForge: Editorial Monochrome Review</title>
+  <script>
+    let theme = 'light';
+    try {
+      const saved = localStorage.getItem('slideforge-white-review-theme');
+      if (['light', 'dark', 'system'].includes(saved)) theme = saved;
+    } catch { /* The white default remains available without storage. */ }
+    document.documentElement.dataset.theme = theme;
+    document.documentElement.dataset.resolvedTheme = theme === 'system'
+      ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+      : theme;
+  </script>
+  <link rel="stylesheet" href="./tokens.css">
+  <link rel="stylesheet" href="./review.css">
+  <script type="module" src="./review.js"></script>
+</head>
+<body>
+  <a class="skip" href="#review-stage">Skip to preview</a>
+  <header class="review-header">
+    <div class="review-top">
+      <div class="review-brand"><span class="review-mark" aria-hidden="true"></span><span>SlideForge</span><span class="review-divider"></span><span class="review-label">Design review</span></div>
+      <div class="review-settings">
+        <label for="preview-layout"><span>Preview width</span><select id="preview-layout" aria-label="Preview width"><option value="auto">Auto width</option><option value="desktop">Desktop</option><option value="mobile">Mobile · 390px</option></select></label>
+        <label for="preview-theme"><span>Color mode</span><select id="preview-theme" aria-label="Color mode"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+      </div>
+    </div>
+    <div class="review-switch">
+      <nav id="review-nav" aria-label="Review screens">
+        <a href="#studio" data-screen="studio">A. Signal Studio</a>
+        <a href="#atelier" data-screen="atelier">B. Presentation Atelier</a>
+        <a href="#adaptive" data-screen="adaptive">C. Adaptive Workspace</a>
+        <a href="#home" data-screen="home">Homepage</a>
+        <a href="#auth" data-screen="auth">Authentication</a>
+        <a href="#editor" data-screen="editor">Editor</a>
+        <a href="#components" data-screen="components">Components</a>
+        <a href="#recovery" data-screen="recovery">404 preview</a>
+        <a href="#compare" data-screen="compare">Before &amp; after</a>
+      </nav>
+    </div>
+  </header>
+  <main id="review-stage" tabindex="-1">
+    <div id="stage"></div>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-heading">
+      <h2 id="dialog-title"></h2>
+      <button type="button" class="button ghost dialog-close" aria-label="Close dialog">Close</button>
+    </div>
+    <div id="dialog-content"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-atomic="true"></div>
+  <noscript>This review uses JavaScript for concept selection and sample interactions. The current SlideForge application is separate.</noscript>
+</body>
+</html>

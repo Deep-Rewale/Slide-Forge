@@ -12,7 +12,7 @@ const STATUS_META = {
   draft: { label: 'Draft', tone: 'neutral' },
   analyzing: { label: 'Analyzing', tone: 'ember', busy: true },
   planned: { label: 'Planned', tone: 'success' },
-  failed: { label: 'Failed', tone: 'ember' },
+  failed: { label: 'Failed', tone: 'error' },
   generating: { label: 'Rendering', tone: 'ember', busy: true },
   generated: { label: 'Generated', tone: 'success' },
 };
@@ -132,11 +132,11 @@ function GenerationDetails({ generation }) {
  * runs, the error + retry path on failure, the full outline once planned,
  * and the Phase 4 PowerPoint flow — Generate → Generating → Download.
  */
-export default function PresentationCard({ presentation, onChanged, onDeleted }) {
+export default function PresentationCard({ presentation, onChanged, onDeleted, initiallyExpanded = true }) {
   const [actionError, setActionError] = useState(null);
   const [busy, setBusy] = useState(false);
   const [downloading, setDownloading] = useState(false);
-  const [expanded, setExpanded] = useState(true);
+  const [expanded, setExpanded] = useState(initiallyExpanded);
 
   const meta = statusMeta(presentation.status);
   const generation = presentation.generation || {};
@@ -146,6 +146,7 @@ export default function PresentationCard({ presentation, onChanged, onDeleted })
   const canGenerate =
     Boolean(presentation.plan) &&
     (presentation.status === 'planned' ||
+      (presentation.status === 'generated' && generation.stale) ||
       (presentation.status === 'failed' && generation.status === 'failed'));
 
   async function run(action) {
@@ -169,7 +170,7 @@ export default function PresentationCard({ presentation, onChanged, onDeleted })
 
   async function handleGenerate() {
     await run(async () => {
-      const updated = await presentationService.generate(presentation.id);
+      const updated = await presentationService.generate(presentation.id, presentation.planVersion);
       onChanged(updated);
     });
   }
@@ -178,9 +179,12 @@ export default function PresentationCard({ presentation, onChanged, onDeleted })
     setActionError(null);
     setDownloading(true);
     try {
-      await presentationService.download(presentation.id);
+      await presentationService.download(presentation.id, presentation.planVersion, generation.artifact?.jobId);
     } catch (error) {
       setActionError(error.message);
+      if ([404, 409, 503].includes(error.status)) {
+        try { onChanged(await presentationService.get(presentation.id)); } catch { /* Keep the download error. */ }
+      }
     } finally {
       setDownloading(false);
     }
@@ -206,22 +210,26 @@ export default function PresentationCard({ presentation, onChanged, onDeleted })
   }
 
   return (
-    <Card className="p-4 sm:p-5">
+    <Card className="studio-presentation-card p-4 sm:p-5">
       {/* Header */}
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-2">
-            <h3 className="truncate text-sm font-semibold text-ink-950" title={presentation.title}>
+            <h3 className="break-words font-display text-lg font-semibold text-ink-950" title={presentation.title}>
               {presentation.plan ? (
                 <Link className="hover:text-ember-700 hover:underline" to={`/presentations/${presentation.id}`}>
                   {presentation.title}
                 </Link>
               ) : presentation.title}
             </h3>
-            <Badge tone={meta.tone}>
-              {meta.busy ? <Spinner size="sm" /> : null}
-              {meta.label}
-            </Badge>
+            <span className="inline-flex" aria-live="polite">
+              <span key={presentation.status} className="motion-status inline-flex">
+                <Badge tone={meta.tone}>
+                  {meta.busy ? <Spinner size="sm" /> : null}
+                  {meta.label}
+                </Badge>
+              </span>
+            </span>
             {slideCount ? (
               <Badge tone="neutral">{slideCount} slides</Badge>
             ) : null}
@@ -235,9 +243,9 @@ export default function PresentationCard({ presentation, onChanged, onDeleted })
         </div>
 
         <div className="flex min-w-0 flex-wrap items-center gap-2">
-          {presentation.plan ? (
+          {presentation.plan || presentation.status === 'failed' && !generationFailed ? (
             <ButtonLink size="sm" variant="secondary" to={`/presentations/${presentation.id}`}>
-              Preview &amp; Edit
+              {presentation.plan ? 'Preview & Edit' : 'Version history'}
             </ButtonLink>
           ) : null}
           {canGenerate ? (
@@ -248,7 +256,7 @@ export default function PresentationCard({ presentation, onChanged, onDeleted })
               disabled={meta.busy}
               onClick={handleGenerate}
             >
-              Generate PowerPoint
+              {generation.stale ? 'Regenerate PowerPoint' : 'Generate PowerPoint'}
             </Button>
           ) : null}
           {hasFile ? (
@@ -256,13 +264,13 @@ export default function PresentationCard({ presentation, onChanged, onDeleted })
               Download PowerPoint
             </Button>
           ) : null}
-          {hasFile ? (
+          {hasFile || generation.stale && presentation.status !== 'generating' ? (
             <Button size="sm" variant="ghost" disabled={busy || downloading} onClick={handleRemoveGenerated}>
               Remove PowerPoint
             </Button>
           ) : null}
           {presentation.plan ? (
-            <Button size="sm" variant="ghost" onClick={() => setExpanded((value) => !value)}>
+            <Button size="sm" variant="ghost" aria-expanded={expanded} onClick={() => setExpanded((value) => !value)}>
               {expanded ? 'Hide outline' : 'Show outline'}
             </Button>
           ) : null}
@@ -290,7 +298,7 @@ export default function PresentationCard({ presentation, onChanged, onDeleted })
       {/* Status body */}
       <div className="mt-3">
         {presentation.status === 'analyzing' ? (
-          <div className="flex items-center gap-3 rounded-lg border border-ink-100 bg-ink-50 px-4 py-3.5">
+          <div className="studio-job-notice motion-status">
             <Spinner size="sm" />
             <div>
               <p className="text-sm font-medium text-ink-800">Analyzing source documents…</p>
@@ -302,7 +310,7 @@ export default function PresentationCard({ presentation, onChanged, onDeleted })
         ) : null}
 
         {presentation.status === 'generating' ? (
-          <div className="flex items-center gap-3 rounded-lg border border-ink-100 bg-ink-50 px-4 py-3.5">
+          <div className="studio-job-notice motion-status">
             <Spinner size="sm" />
             <div>
               <p className="text-sm font-medium text-ink-800">Generating PowerPoint…</p>

@@ -1,0 +1,155 @@
+{
+  "which": "after",
+  "width": 1440,
+  "height": 900,
+  "browser": "159.0.8154.6",
+  "initial": [],
+  "requests": [
+    "alpine-recovery-Bnam4zWS.mp4",
+    "alpine-recovery-CU_ADMIj.webp"
+  ],
+  "responses": [
+    [
+      206,
+      "bytes 0-4255576/4255577",
+      "4255577"
+    ],
+    [
+      200,
+      null,
+      "92320"
+    ]
+  ],
+  "errors": [],
+  "changes": [
+    {
+      "ms": 0.1,
+      "time": 0,
+      "step": 1,
+      "hash": ""
+    },
+    {
+      "ms": 6440,
+      "time": 6.406,
+      "step": 2,
+      "hash": ""
+    },
+    {
+      "ms": 17539.6,
+      "time": 17.5057,
+      "step": 3,
+      "hash": ""
+    },
+    {
+      "ms": 28438.5,
+      "time": 28.4046,
+      "step": 4,
+      "hash": ""
+    },
+    {
+      "ms": 34556.9,
+      "time": 0,
+      "step": 1,
+      "hash": ""
+    }
+  ],
+  "events": [
+    {
+      "name": "play",
+      "ms": 12,
+      "time": 0,
+      "step": 1,
+      "hash": ""
+    },
+    {
+      "name": "waiting",
+      "ms": 12,
+      "time": 0,
+      "step": 1,
+      "hash": ""
+    },
+    {
+      "name": "loadedmetadata",
+      "ms": 17.2,
+      "time": 0,
+      "step": 1,
+      "hash": ""
+    },
+    {
+      "name": "loadeddata",
+      "ms": 36.5,
+      "time": 0.0027,
+      "step": 1,
+      "hash": ""
+    },
+    {
+      "name": "canplay",
+      "ms": 36.6,
+      "time": 0.0027,
+      "step": 1,
+      "hash": ""
+    },
+    {
+      "name": "playing",
+      "ms": 36.6,
+      "time": 0.0028,
+      "step": 1,
+      "hash": ""
+    },
+    {
+      "name": "seeking",
+      "ms": 34547,
+      "time": 0,
+      "step": 4,
+      "hash": ""
+    },
+    {
+      "name": "waiting",
+      "ms": 34547,
+      "time": 0,
+      "step": 4,
+      "hash": ""
+    },
+    {
+      "name": "seeked",
+      "ms": 34557.5,
+      "time": 0.0002,
+      "step": 1,
+      "hash": ""
+    },
+    {
+      "name": "canplay",
+      "ms": 34557.5,
+      "time": 0.0002,
+      "step": 1,
+      "hash": ""
+    },
+    {
+      "name": "playing",
+      "ms": 34557.6,
+      "time": 0.0002,
+      "step": 1,
+      "hash": ""
+    }
+  ],
+  "firstFrame": 37.1,
+  "maxGap": 83.40000000000146,
+  "frames": 1044,
+  "totalFrames": 1049,
+  "dropped": 1,
+  "shifts": [
+    0.00005848942928026406,
+    0.00005788644547325103,
+    0.00013736496913580246
+  ],
+  "duration": 34.5,
+  "dimensions": [
+    1600,
+    900
+  ],
+  "heightDelta": 0,
+  "inline": true,
+  "muted": true,
+  "loop": true,
+  "pausedOffscreen": true
+}

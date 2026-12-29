@@ -1,0 +1,338 @@
+[
+  {
+    "theme": "venture",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "venture-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "venture-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "venture-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "venture-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "venture-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "venture-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "venture-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "venture-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "venture-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "venture-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "venture-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "venture-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "venture-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "venture-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "venture-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 681905,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": []
+  },
+  {
+    "theme": "dispatch",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "dispatch-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "dispatch-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "dispatch-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "dispatch-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "dispatch-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "dispatch-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "dispatch-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "dispatch-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "dispatch-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "dispatch-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "dispatch-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "dispatch-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "dispatch-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "dispatch-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "dispatch-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 1490076,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": []
+  },
+  {
+    "theme": "research-folio",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "research-folio-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "research-folio-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "research-folio-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "research-folio-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "research-folio-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "research-folio-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "research-folio-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "research-folio-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "research-folio-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "research-folio-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "research-folio-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "research-folio-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "research-folio-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "research-folio-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "research-folio-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 679282,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": []
+  },
+  {
+    "theme": "obsidian-systems",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "obsidian-systems-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "obsidian-systems-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "obsidian-systems-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "obsidian-systems-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "obsidian-systems-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "obsidian-systems-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "obsidian-systems-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "obsidian-systems-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "obsidian-systems-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "obsidian-systems-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "obsidian-systems-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "obsidian-systems-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "obsidian-systems-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "obsidian-systems-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "obsidian-systems-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 682648,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": []
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "scans": [
+    {
+      "label": "inspector-text-1440",
+      "problems": [],
+      "overflow": 0
+    },
+    {
+      "label": "inspector-sources-1440",
+      "problems": [],
+      "overflow": 0
+    },
+    {
+      "label": "inspector-details-1440",
+      "problems": [],
+      "overflow": 0
+    },
+    {
+      "label": "inspector-text-768",
+      "problems": [],
+      "overflow": 0
+    },
+    {
+      "label": "inspector-sources-768",
+      "problems": [],
+      "overflow": 0
+    },
+    {
+      "label": "inspector-details-768",
+      "problems": [],
+      "overflow": 0
+    },
+    {
+      "label": "inspector-text-390",
+      "problems": [],
+      "overflow": 0
+    },
+    {
+      "label": "inspector-sources-390",
+      "problems": [],
+      "overflow": 0
+    },
+    {
+      "label": "inspector-details-390",
+      "problems": [],
+      "overflow": 0
+    },
+    {
+      "label": "inspector-text-320",
+      "problems": [],
+      "overflow": 0
+    },
+    {
+      "label": "inspector-sources-320",
+      "problems": [],
+      "overflow": 0
+    },
+    {
+      "label": "inspector-details-320",
+      "problems": [],
+      "overflow": 0
+    }
+  ],
+  "errors": [],
+  "returned": [
+    1440,
+    768,
+    390,
+    320
+  ]
+}

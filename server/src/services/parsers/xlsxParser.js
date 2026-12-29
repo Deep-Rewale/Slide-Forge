@@ -38,7 +38,7 @@ export function cellToText(value) {
 export default {
   id: 'xlsx',
 
-  async parse({ filePath }) {
+  async parse({ filePath, pictures }) {
     const workbook = new ExcelJS.Workbook();
     await workbook.xlsx.readFile(filePath);
 
@@ -50,6 +50,17 @@ export default {
       if (sheets.length >= EXTRACTION_LIMITS.maxSheets) {
         truncated = true;
         break;
+      }
+      if (pictures) for (const [index, image] of worksheet.getImages().entries()) {
+        if (!pictures.room()) break;
+        const media = workbook.getImage(image.imageId);
+        const kind = String(media?.extension).toLowerCase();
+        const { nativeCol, nativeRow } = image.range?.tl ?? {};
+        if (media?.buffer && ['png', 'jpeg', 'jpg', 'webp'].includes(kind)) {
+          await pictures.add(media.buffer, `image/${kind === 'jpg' ? 'jpeg' : kind}`, {
+            locator: { kind: 'xlsx', sheet: worksheet.name, imageIndex: index, row: nativeRow + 1, column: nativeCol + 1 },
+          });
+        }
       }
 
       const maxRows = Math.min(worksheet.rowCount || 0, EXTRACTION_LIMITS.maxTableRows);

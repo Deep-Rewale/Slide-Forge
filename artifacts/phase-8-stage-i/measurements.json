@@ -1,0 +1,16 @@
+{
+  "galleryFirstPreviewMs": 77,
+  "preferredPlanningMs": 203,
+  "mockPlanningMs": 195,
+  "layoutPreviewMs": 869,
+  "variationPreviewMs": 839,
+  "themePreviewMs": 972,
+  "deck60": {
+    "previewMs": 589,
+    "acceptedMs": 189,
+    "planBytes": 33897,
+    "requestBytes": 64,
+    "checkpointPlanBytes": 33777
+  },
+  "peakNodeMiB": 388
+}

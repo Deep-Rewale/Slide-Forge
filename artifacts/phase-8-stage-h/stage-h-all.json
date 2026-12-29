@@ -1,0 +1,2513 @@
+[
+  {
+    "theme": "corporate-standard",
+    "slides": [
+      {
+        "title": "Corporate decision briefing",
+        "type": "title",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "Executive summary",
+        "type": "executive-summary",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "The operations committee reviewed field capacity and service performance.",
+        "type": "text",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "Conclusion",
+        "type": "conclusion",
+        "native": [],
+        "credits": []
+      }
+    ],
+    "recommendation": {
+      "mode": "standard"
+    },
+    "metrics": {
+      "exportMs": 609,
+      "layoutsMs": 0.62,
+      "planBytes": 3256,
+      "pptxBytes": 76665,
+      "peakProcessMiB": 353
+    },
+    "export": {
+      "sha256": "ba688ae9a54fd1cdd21e13baaff1ad443c0121c6f4ab13cbde5ee540f4890474",
+      "planVersion": 0,
+      "charts": 0
+    }
+  },
+  {
+    "theme": "corporate-automatic",
+    "slides": [
+      {
+        "title": "Corporate decision briefing",
+        "type": "title",
+        "layout": "e-boardroom-statement",
+        "theme": "boardroom",
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Executive summary",
+        "type": "executive-summary",
+        "layout": "e-boardroom-rail",
+        "theme": "boardroom",
+        "native": [],
+        "citation": "Source: operating-report.txt · Line 2 · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "The operations committee reviewed field capacity and service performance.",
+        "type": "text",
+        "layout": "e-boardroom-columns",
+        "theme": "boardroom",
+        "native": [],
+        "citation": "Source: operating-report.txt · Line 1 · +2 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Conclusion",
+        "type": "conclusion",
+        "layout": "e-boardroom-statement",
+        "theme": "boardroom",
+        "native": [],
+        "citation": "Source: operating-report.txt · Line 2 · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "recommendation": {
+      "version": "design-1",
+      "brief": {
+        "supplied": {
+          "visualPreference": "balanced",
+          "length": 4
+        },
+        "defaults": {
+          "purpose": "inform",
+          "tone": "neutral",
+          "density": "balanced",
+          "visualPreference": "balanced",
+          "allowSourcePictures": true
+        },
+        "observed": {
+          "title": "Corporate decision briefing",
+          "slides": 4,
+          "types": {
+            "title": 1,
+            "executive-summary": 1,
+            "text": 1,
+            "conclusion": 1
+          },
+          "sourcePictures": 0,
+          "citations": 3,
+          "evidence": 0
+        }
+      },
+      "inferredPurpose": "decide",
+      "theme": "boardroom",
+      "themeReason": "purpose",
+      "pinnedThemes": [],
+      "themeOptions": [
+        {
+          "id": "boardroom",
+          "version": 2,
+          "name": "Boardroom",
+          "purpose": "Board decisions, operating reports and strategic proposals.",
+          "wordsPerSlide": 85,
+          "tableRows": 6,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "swiss-grid",
+          "version": 2,
+          "name": "Swiss Grid",
+          "purpose": "Modular professional briefings and technical explanations.",
+          "wordsPerSlide": 75,
+          "tableRows": 7,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "data-intelligence",
+          "version": 3,
+          "name": "Data Intelligence",
+          "purpose": "Quantitative readouts, operations and financial evidence.",
+          "wordsPerSlide": 65,
+          "tableRows": 8,
+          "pictureTreatments": 3
+        },
+        {
+          "id": "cinematic",
+          "version": 3,
+          "name": "Cinematic",
+          "purpose": "Product reveals, keynotes and deliberate intertitles.",
+          "wordsPerSlide": 30,
+          "tableRows": 6,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "venture",
+          "version": 2,
+          "name": "Venture",
+          "purpose": "Investor presentations, product pitches and explicit asks.",
+          "wordsPerSlide": 55,
+          "tableRows": 6,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "dispatch",
+          "version": 2,
+          "name": "Dispatch",
+          "purpose": "Editorial case studies, policy narratives and feature reporting.",
+          "wordsPerSlide": 85,
+          "tableRows": 7,
+          "pictureTreatments": 5
+        },
+        {
+          "id": "research-folio",
+          "version": 2,
+          "name": "Research Folio",
+          "purpose": "Research questions, methods, evidence and limitations.",
+          "wordsPerSlide": 95,
+          "tableRows": 8,
+          "pictureTreatments": 5
+        },
+        {
+          "id": "obsidian-systems",
+          "version": 2,
+          "name": "Obsidian Systems",
+          "purpose": "Technical capabilities, architecture and implementation.",
+          "wordsPerSlide": 70,
+          "tableRows": 7,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "studio-pop",
+          "version": 2,
+          "name": "Studio Pop",
+          "purpose": "Creative proposals, portfolio stories and design specimens.",
+          "wordsPerSlide": 65,
+          "tableRows": 6,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "atelier",
+          "version": 2,
+          "name": "Atelier",
+          "purpose": "Object-led luxury presentations, crafted products and hospitality.",
+          "wordsPerSlide": 52,
+          "tableRows": 5,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "campaign-signal",
+          "version": 2,
+          "name": "Campaign Signal",
+          "purpose": "Campaign launches, channel reports and next experiments.",
+          "wordsPerSlide": 78,
+          "tableRows": 6,
+          "pictureTreatments": 5
+        }
+      ],
+      "mode": "mock",
+      "provider": {
+        "id": "mock",
+        "model": "mock-1"
+      },
+      "signals": [],
+      "remainingSignals": [],
+      "diagnostics": [],
+      "changes": [
+        {
+          "slideNumber": 1,
+          "slideId": "d81c316f-6840-4697-838d-306d5e36d1b7",
+          "candidate": "c1",
+          "layout": "Display statement",
+          "layoutPin": {
+            "id": "e-boardroom-statement",
+            "version": 1
+          },
+          "rhythm": "statement",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 2,
+          "slideId": "adfd9e69-53b5-4430-8b57-4237b7d4d1eb",
+          "candidate": "c2",
+          "layout": "Vertical register",
+          "layoutPin": {
+            "id": "e-boardroom-rail",
+            "version": 1
+          },
+          "rhythm": "sequence-vertical",
+          "explanation": "Varies the composition where adjacent slides allow it."
+        },
+        {
+          "slideNumber": 3,
+          "slideId": "c05ca7a7-5255-4834-81b4-391341489878",
+          "candidate": "c1",
+          "layout": "Three-part editorial spread",
+          "layoutPin": {
+            "id": "e-boardroom-columns",
+            "version": 1
+          },
+          "rhythm": "three-regions",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 4,
+          "slideId": "425ebdd6-732b-492a-8d86-0f9efe55c420",
+          "candidate": "c1",
+          "layout": "Display statement",
+          "layoutPin": {
+            "id": "e-boardroom-statement",
+            "version": 1
+          },
+          "rhythm": "statement",
+          "explanation": "Fits the saved content in the eligible composition."
+        }
+      ],
+      "metrics": {
+        "calls": 2,
+        "inputBytes": 5811,
+        "outputBytes": 287,
+        "candidateCount": 12,
+        "candidateMs": 14.5,
+        "validationMs": 10.6,
+        "elapsedMs": 28
+      }
+    },
+    "metrics": {
+      "planningMs": 93,
+      "exportMs": 606,
+      "layoutsMs": 7.03,
+      "planBytes": 3937,
+      "pptxBytes": 89079,
+      "peakProcessMiB": 410
+    },
+    "export": {
+      "sha256": "493f944700b506f894432e9ebee726e9446bf606c9d12e34f0df66e8909101de",
+      "planVersion": 0,
+      "charts": 0
+    }
+  },
+  {
+    "theme": "financial-automatic",
+    "slides": [
+      {
+        "title": "Quarterly financial review",
+        "type": "title",
+        "layout": "e-data-intelligence-reading",
+        "theme": "data-intelligence",
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Agenda",
+        "type": "agenda",
+        "layout": "e-data-intelligence-columns",
+        "theme": "data-intelligence",
+        "native": [],
+        "citation": "Source: operating-budget.xlsx · Sheet \"Operating budget\" · A1 · +2 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Executive summary",
+        "type": "executive-summary",
+        "layout": "e-data-intelligence-rail",
+        "theme": "data-intelligence",
+        "native": [],
+        "citation": "Source: operating-budget.xlsx · Sheet \"Operating budget\" · A1",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Observed figures",
+        "type": "chart",
+        "layout": "e-data-intelligence-plot",
+        "theme": "data-intelligence",
+        "native": [
+          {
+            "name": "sf:95e7a612-2352-4c49-8faf-b03cd76a27ca/chart",
+            "kind": "chart",
+            "categories": [
+              "North",
+              "West",
+              "East",
+              "South"
+            ],
+            "series": [
+              {
+                "name": "Actual (USD)",
+                "values": [
+                  128,
+                  95.75,
+                  0,
+                  85
+                ]
+              },
+              {
+                "name": "Budget (USD)",
+                "values": [
+                  130,
+                  100,
+                  14,
+                  81.5
+                ]
+              }
+            ],
+            "chartType": "grouped-column"
+          }
+        ],
+        "citation": "Source: operating-budget.xlsx · Operating budget · +3 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Office Actual (USD) Budget (USD)",
+        "type": "text",
+        "layout": "e-data-intelligence-columns",
+        "theme": "data-intelligence",
+        "native": [],
+        "citation": "Source: operating-budget.xlsx · Sheet \"Operating budget\" · A1 · +2 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Conclusion",
+        "type": "conclusion",
+        "layout": "e-data-intelligence-rail",
+        "theme": "data-intelligence",
+        "native": [],
+        "citation": "Source: operating-budget.xlsx · Sheet \"Operating budget\" · A1",
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "recommendation": {
+      "version": "design-1",
+      "brief": {
+        "supplied": {
+          "visualPreference": "balanced",
+          "length": 6
+        },
+        "defaults": {
+          "purpose": "inform",
+          "tone": "neutral",
+          "density": "balanced",
+          "visualPreference": "balanced",
+          "allowSourcePictures": true
+        },
+        "observed": {
+          "title": "Quarterly financial review",
+          "slides": 6,
+          "types": {
+            "title": 1,
+            "agenda": 1,
+            "executive-summary": 1,
+            "chart": 1,
+            "text": 1,
+            "conclusion": 1
+          },
+          "sourcePictures": 0,
+          "citations": 5,
+          "evidence": 0
+        }
+      },
+      "inferredPurpose": "report",
+      "theme": "data-intelligence",
+      "themeReason": "purpose",
+      "pinnedThemes": [],
+      "themeOptions": [
+        {
+          "id": "boardroom",
+          "version": 2,
+          "name": "Boardroom",
+          "purpose": "Board decisions, operating reports and strategic proposals.",
+          "wordsPerSlide": 85,
+          "tableRows": 6,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "swiss-grid",
+          "version": 2,
+          "name": "Swiss Grid",
+          "purpose": "Modular professional briefings and technical explanations.",
+          "wordsPerSlide": 75,
+          "tableRows": 7,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "data-intelligence",
+          "version": 3,
+          "name": "Data Intelligence",
+          "purpose": "Quantitative readouts, operations and financial evidence.",
+          "wordsPerSlide": 65,
+          "tableRows": 8,
+          "pictureTreatments": 3
+        },
+        {
+          "id": "cinematic",
+          "version": 3,
+          "name": "Cinematic",
+          "purpose": "Product reveals, keynotes and deliberate intertitles.",
+          "wordsPerSlide": 30,
+          "tableRows": 6,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "venture",
+          "version": 2,
+          "name": "Venture",
+          "purpose": "Investor presentations, product pitches and explicit asks.",
+          "wordsPerSlide": 55,
+          "tableRows": 6,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "dispatch",
+          "version": 2,
+          "name": "Dispatch",
+          "purpose": "Editorial case studies, policy narratives and feature reporting.",
+          "wordsPerSlide": 85,
+          "tableRows": 7,
+          "pictureTreatments": 5
+        },
+        {
+          "id": "research-folio",
+          "version": 2,
+          "name": "Research Folio",
+          "purpose": "Research questions, methods, evidence and limitations.",
+          "wordsPerSlide": 95,
+          "tableRows": 8,
+          "pictureTreatments": 5
+        },
+        {
+          "id": "obsidian-systems",
+          "version": 2,
+          "name": "Obsidian Systems",
+          "purpose": "Technical capabilities, architecture and implementation.",
+          "wordsPerSlide": 70,
+          "tableRows": 7,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "studio-pop",
+          "version": 2,
+          "name": "Studio Pop",
+          "purpose": "Creative proposals, portfolio stories and design specimens.",
+          "wordsPerSlide": 65,
+          "tableRows": 6,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "atelier",
+          "version": 2,
+          "name": "Atelier",
+          "purpose": "Object-led luxury presentations, crafted products and hospitality.",
+          "wordsPerSlide": 52,
+          "tableRows": 5,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "campaign-signal",
+          "version": 2,
+          "name": "Campaign Signal",
+          "purpose": "Campaign launches, channel reports and next experiments.",
+          "wordsPerSlide": 78,
+          "tableRows": 6,
+          "pictureTreatments": 5
+        }
+      ],
+      "mode": "mock",
+      "provider": {
+        "id": "mock",
+        "model": "mock-1"
+      },
+      "signals": [],
+      "remainingSignals": [],
+      "diagnostics": [],
+      "changes": [
+        {
+          "slideNumber": 1,
+          "slideId": "2bc0ea98-84ed-4397-8fb5-871ebed83b6b",
+          "candidate": "c1",
+          "layout": "Wide reading and reflow",
+          "layoutPin": {
+            "id": "e-data-intelligence-reading",
+            "version": 1
+          },
+          "rhythm": "reading",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 2,
+          "slideId": "d4368df6-1a7d-437e-83a2-6f4f58d09002",
+          "candidate": "c1",
+          "layout": "Three-part editorial spread",
+          "layoutPin": {
+            "id": "e-data-intelligence-columns",
+            "version": 1
+          },
+          "rhythm": "three-regions",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 3,
+          "slideId": "a5df0a5f-a802-43e8-81d6-576083acf22b",
+          "candidate": "c1",
+          "layout": "Vertical register",
+          "layoutPin": {
+            "id": "e-data-intelligence-rail",
+            "version": 1
+          },
+          "rhythm": "sequence-vertical",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 4,
+          "slideId": "95e7a612-2352-4c49-8faf-b03cd76a27ca",
+          "candidate": "c1",
+          "layout": "Plot and interpretation rail",
+          "layoutPin": {
+            "id": "e-data-intelligence-plot",
+            "version": 1
+          },
+          "rhythm": "plot-rail",
+          "visual": "grouped-column",
+          "explanation": "Keeps the saved evidence visible in an editable format."
+        },
+        {
+          "slideNumber": 5,
+          "slideId": "7b0e01e8-25ba-4242-85e0-3fa01f7faec7",
+          "candidate": "c1",
+          "layout": "Three-part editorial spread",
+          "layoutPin": {
+            "id": "e-data-intelligence-columns",
+            "version": 1
+          },
+          "rhythm": "three-regions",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 6,
+          "slideId": "d82125e0-251a-4232-8b57-2bd02d39ba08",
+          "candidate": "c1",
+          "layout": "Vertical register",
+          "layoutPin": {
+            "id": "e-data-intelligence-rail",
+            "version": 1
+          },
+          "rhythm": "sequence-vertical",
+          "explanation": "Fits the saved content in the eligible composition."
+        }
+      ],
+      "metrics": {
+        "calls": 2,
+        "inputBytes": 6442,
+        "outputBytes": 391,
+        "candidateCount": 17,
+        "candidateMs": 18.3,
+        "validationMs": 9.8,
+        "elapsedMs": 29
+      }
+    },
+    "metrics": {
+      "planningMs": 96,
+      "exportMs": 592,
+      "layoutsMs": 12.11,
+      "planBytes": 6669,
+      "pptxBytes": 140325,
+      "peakProcessMiB": 420
+    },
+    "export": {
+      "sha256": "c253f958d2ac01765e861b2b90e752a90ee7f53a669818031ff8ae786b11d65d",
+      "planVersion": 0,
+      "charts": 1
+    }
+  },
+  {
+    "theme": "research-preferred",
+    "slides": [
+      {
+        "title": "Research field survey",
+        "type": "title",
+        "layout": "e-research-folio-reading",
+        "theme": "research-folio",
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Executive summary",
+        "type": "executive-summary",
+        "layout": "e-research-folio-rail",
+        "theme": "research-folio",
+        "native": [],
+        "citation": "Source: field-survey.pdf · Page 1 · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "North Quay synthetic field survey",
+        "type": "text",
+        "layout": "e-research-folio-columns",
+        "theme": "research-folio",
+        "native": [],
+        "citation": "Source: field-survey.pdf · Page 2 · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Conclusion",
+        "type": "conclusion",
+        "layout": "e-research-folio-rail",
+        "theme": "research-folio",
+        "native": [],
+        "citation": "Source: field-survey.pdf · Page 1 · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "recommendation": {
+      "version": "design-1",
+      "brief": {
+        "supplied": {
+          "length": 4,
+          "preferredTheme": "research-folio"
+        },
+        "defaults": {
+          "purpose": "inform",
+          "tone": "neutral",
+          "density": "balanced",
+          "visualPreference": "balanced",
+          "allowSourcePictures": true
+        },
+        "observed": {
+          "title": "Research field survey",
+          "slides": 4,
+          "types": {
+            "title": 1,
+            "executive-summary": 1,
+            "text": 1,
+            "conclusion": 1
+          },
+          "sourcePictures": 2,
+          "citations": 3,
+          "evidence": 0
+        }
+      },
+      "inferredPurpose": null,
+      "theme": "research-folio",
+      "themeReason": "explicit",
+      "pinnedThemes": [],
+      "themeOptions": [
+        {
+          "id": "research-folio",
+          "version": 2,
+          "name": "Research Folio",
+          "purpose": "Research questions, methods, evidence and limitations.",
+          "wordsPerSlide": 95,
+          "tableRows": 8,
+          "pictureTreatments": 5
+        }
+      ],
+      "mode": "deterministic",
+      "provider": null,
+      "signals": [],
+      "remainingSignals": [],
+      "diagnostics": [],
+      "changes": [
+        {
+          "slideNumber": 1,
+          "slideId": "826d6cf8-18af-41e0-828f-2003e9cba4c6",
+          "candidate": "c1",
+          "layout": "Wide reading and reflow",
+          "layoutPin": {
+            "id": "e-research-folio-reading",
+            "version": 1
+          },
+          "rhythm": "reading",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 2,
+          "slideId": "930a895c-3c2e-4b15-87ad-ca86e5f46846",
+          "candidate": "c1",
+          "layout": "Vertical register",
+          "layoutPin": {
+            "id": "e-research-folio-rail",
+            "version": 1
+          },
+          "rhythm": "sequence-vertical",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 3,
+          "slideId": "beda1cd6-f446-443c-8805-150720e03c09",
+          "candidate": "c1",
+          "layout": "Three-part editorial spread",
+          "layoutPin": {
+            "id": "e-research-folio-columns",
+            "version": 1
+          },
+          "rhythm": "three-regions",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 4,
+          "slideId": "1f46bb06-5778-44ab-86e9-46972f9ddff5",
+          "candidate": "c1",
+          "layout": "Vertical register",
+          "layoutPin": {
+            "id": "e-research-folio-rail",
+            "version": 1
+          },
+          "rhythm": "sequence-vertical",
+          "explanation": "Fits the saved content in the eligible composition."
+        }
+      ],
+      "metrics": {
+        "calls": 0,
+        "inputBytes": 0,
+        "outputBytes": 0,
+        "candidateCount": 9,
+        "candidateMs": 3.6,
+        "validationMs": 3.2,
+        "elapsedMs": 7
+      }
+    },
+    "metrics": {
+      "planningMs": 59,
+      "exportMs": 595,
+      "layoutsMs": 4.88,
+      "planBytes": 3465,
+      "pptxBytes": 88192,
+      "peakProcessMiB": 427
+    },
+    "export": {
+      "sha256": "81f0b0d76ea089459cb285a5f643464b8bc86f9758f053bbc8613cd2cbca2570",
+      "planVersion": 0,
+      "charts": 0
+    }
+  },
+  {
+    "theme": "product-automatic",
+    "slides": [
+      {
+        "title": "Workbench product catalogue",
+        "type": "title",
+        "layout": "e-atelier-statement",
+        "theme": "atelier",
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Executive summary",
+        "type": "executive-summary",
+        "layout": "g-atelier-exhibit",
+        "theme": "atelier",
+        "native": [
+          {
+            "name": "sf:fbee340c-bf6d-4149-8cbe-dea56b084871/hero",
+            "kind": "image",
+            "box": {
+              "x": 6.794201904761905,
+              "y": 2.05,
+              "w": 1.7904761904761906,
+              "h": 2.35
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 1.7904761904761906,
+              "h": 2.35
+            },
+            "alt": "Brass lamp on a blue board.",
+            "ref": {
+              "fileId": "6b1fa9cef9672207ad5b512b",
+              "id": "3822432aa4225dfa6aca7a473c318795",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: specimen-record.docx · Paragraph 2 · +1 in notes",
+        "credits": [
+          {
+            "name": "sf:fbee340c-bf6d-4149-8cbe-dea56b084871/credit",
+            "text": "Figure 1. Prototype lamp on the workbench. · specimen-record.docx · paragraph 2"
+          }
+        ],
+        "diagnostics": []
+      },
+      {
+        "title": "Observed figure 1",
+        "type": "metric",
+        "layout": "e-atelier-reading",
+        "theme": "atelier",
+        "native": [],
+        "citation": "Source: specimen-record.docx · Paragraph 1 · +2 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Conclusion",
+        "type": "conclusion",
+        "layout": "e-atelier-figure",
+        "theme": "atelier",
+        "native": [
+          {
+            "name": "sf:48138f70-0931-4780-88f8-f616be43ddb9/hero",
+            "kind": "image",
+            "box": {
+              "x": 5.361161904761905,
+              "y": 0.56,
+              "w": 3.070476190476191,
+              "h": 4.03
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 3.070476190476191,
+              "h": 4.03
+            },
+            "alt": "Brass lamp on a blue board.",
+            "ref": {
+              "fileId": "6b1fa9cef9672207ad5b512b",
+              "id": "3822432aa4225dfa6aca7a473c318795",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: specimen-record.docx · Paragraph 2 · +1 in notes",
+        "credits": [
+          {
+            "name": "sf:48138f70-0931-4780-88f8-f616be43ddb9/credit",
+            "text": "specimen-record.docx · paragraph 2"
+          }
+        ],
+        "diagnostics": [
+          {
+            "code": "MEDIA_ATTRIBUTION_IN_NOTES",
+            "message": "This text cannot fit at the approved type floor. Full text stays in notes.",
+            "slot": "credit"
+          }
+        ]
+      }
+    ],
+    "recommendation": {
+      "version": "design-1",
+      "brief": {
+        "supplied": {
+          "visualPreference": "imagery",
+          "length": 4
+        },
+        "defaults": {
+          "purpose": "inform",
+          "tone": "neutral",
+          "density": "balanced",
+          "visualPreference": "balanced",
+          "allowSourcePictures": true
+        },
+        "observed": {
+          "title": "Workbench product catalogue",
+          "slides": 4,
+          "types": {
+            "title": 1,
+            "executive-summary": 1,
+            "metric": 1,
+            "conclusion": 1
+          },
+          "sourcePictures": 2,
+          "citations": 3,
+          "evidence": 0
+        }
+      },
+      "inferredPurpose": "showcase",
+      "theme": "atelier",
+      "themeReason": "purpose",
+      "pinnedThemes": [],
+      "themeOptions": [
+        {
+          "id": "boardroom",
+          "version": 2,
+          "name": "Boardroom",
+          "purpose": "Board decisions, operating reports and strategic proposals.",
+          "wordsPerSlide": 85,
+          "tableRows": 6,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "swiss-grid",
+          "version": 2,
+          "name": "Swiss Grid",
+          "purpose": "Modular professional briefings and technical explanations.",
+          "wordsPerSlide": 75,
+          "tableRows": 7,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "data-intelligence",
+          "version": 3,
+          "name": "Data Intelligence",
+          "purpose": "Quantitative readouts, operations and financial evidence.",
+          "wordsPerSlide": 65,
+          "tableRows": 8,
+          "pictureTreatments": 3
+        },
+        {
+          "id": "cinematic",
+          "version": 3,
+          "name": "Cinematic",
+          "purpose": "Product reveals, keynotes and deliberate intertitles.",
+          "wordsPerSlide": 30,
+          "tableRows": 6,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "venture",
+          "version": 2,
+          "name": "Venture",
+          "purpose": "Investor presentations, product pitches and explicit asks.",
+          "wordsPerSlide": 55,
+          "tableRows": 6,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "dispatch",
+          "version": 2,
+          "name": "Dispatch",
+          "purpose": "Editorial case studies, policy narratives and feature reporting.",
+          "wordsPerSlide": 85,
+          "tableRows": 7,
+          "pictureTreatments": 5
+        },
+        {
+          "id": "research-folio",
+          "version": 2,
+          "name": "Research Folio",
+          "purpose": "Research questions, methods, evidence and limitations.",
+          "wordsPerSlide": 95,
+          "tableRows": 8,
+          "pictureTreatments": 5
+        },
+        {
+          "id": "obsidian-systems",
+          "version": 2,
+          "name": "Obsidian Systems",
+          "purpose": "Technical capabilities, architecture and implementation.",
+          "wordsPerSlide": 70,
+          "tableRows": 7,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "studio-pop",
+          "version": 2,
+          "name": "Studio Pop",
+          "purpose": "Creative proposals, portfolio stories and design specimens.",
+          "wordsPerSlide": 65,
+          "tableRows": 6,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "atelier",
+          "version": 2,
+          "name": "Atelier",
+          "purpose": "Object-led luxury presentations, crafted products and hospitality.",
+          "wordsPerSlide": 52,
+          "tableRows": 5,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "campaign-signal",
+          "version": 2,
+          "name": "Campaign Signal",
+          "purpose": "Campaign launches, channel reports and next experiments.",
+          "wordsPerSlide": 78,
+          "tableRows": 6,
+          "pictureTreatments": 5
+        }
+      ],
+      "mode": "mock",
+      "provider": {
+        "id": "mock",
+        "model": "mock-1"
+      },
+      "signals": [],
+      "remainingSignals": [],
+      "diagnostics": [],
+      "changes": [
+        {
+          "slideNumber": 1,
+          "slideId": "1d728992-41f0-4797-8a3b-1b2c4a09119e",
+          "candidate": "c1",
+          "layout": "Display statement",
+          "layoutPin": {
+            "id": "e-atelier-statement",
+            "version": 1
+          },
+          "rhythm": "statement",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 2,
+          "slideId": "fbee340c-bf6d-4149-8cbe-dea56b084871",
+          "candidate": "c1",
+          "layout": "Source picture and supporting material",
+          "layoutPin": {
+            "id": "g-atelier-exhibit",
+            "version": 1
+          },
+          "rhythm": "image-split",
+          "picture": {
+            "locator": "paragraph 2",
+            "caption": "Figure 1. Prototype lamp on the workbench.",
+            "classification": "document-figure",
+            "size": [
+              800,
+              1050
+            ]
+          },
+          "explanation": "Uses a compatible picture from a cited source."
+        },
+        {
+          "slideNumber": 3,
+          "slideId": "3f79e36c-d3db-459b-83c3-f8c05f0a77fd",
+          "candidate": "c1",
+          "layout": "Wide reading and reflow",
+          "layoutPin": {
+            "id": "e-atelier-reading",
+            "version": 1
+          },
+          "rhythm": "reading",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 4,
+          "slideId": "48138f70-0931-4780-88f8-f616be43ddb9",
+          "candidate": "c1",
+          "layout": "Figure and reading rail",
+          "layoutPin": {
+            "id": "e-atelier-figure",
+            "version": 1
+          },
+          "rhythm": "image-split",
+          "picture": {
+            "locator": "paragraph 2",
+            "caption": "Figure 1. Prototype lamp on the workbench.",
+            "classification": "document-figure",
+            "size": [
+              800,
+              1050
+            ]
+          },
+          "explanation": "Uses a compatible picture from a cited source."
+        }
+      ],
+      "metrics": {
+        "calls": 2,
+        "inputBytes": 6641,
+        "outputBytes": 292,
+        "candidateCount": 14,
+        "candidateMs": 9.7,
+        "validationMs": 4.8,
+        "elapsedMs": 15
+      }
+    },
+    "metrics": {
+      "planningMs": 78,
+      "exportMs": 599,
+      "layoutsMs": 5.68,
+      "planBytes": 4050,
+      "pptxBytes": 122897,
+      "peakProcessMiB": 433
+    },
+    "export": {
+      "sha256": "2822733827bdbd8b63e35d83bf773553b9f2d542a78d36751e356f6dc0b07910",
+      "planVersion": 0,
+      "charts": 0
+    }
+  },
+  {
+    "theme": "startup",
+    "workflowOnly": true,
+    "recommendation": {
+      "version": "design-1",
+      "brief": {
+        "supplied": {
+          "visualPreference": "balanced",
+          "length": 4
+        },
+        "defaults": {
+          "purpose": "inform",
+          "tone": "neutral",
+          "density": "balanced",
+          "visualPreference": "balanced",
+          "allowSourcePictures": true
+        },
+        "observed": {
+          "title": "Startup investor pitch",
+          "slides": 4,
+          "types": {
+            "title": 1,
+            "executive-summary": 1,
+            "text": 1,
+            "conclusion": 1
+          },
+          "sourcePictures": 0,
+          "citations": 3,
+          "evidence": 0
+        }
+      },
+      "inferredPurpose": "persuade",
+      "theme": "venture",
+      "themeReason": "purpose",
+      "pinnedThemes": [],
+      "themeOptions": [
+        {
+          "id": "boardroom",
+          "version": 2,
+          "name": "Boardroom",
+          "purpose": "Board decisions, operating reports and strategic proposals.",
+          "wordsPerSlide": 85,
+          "tableRows": 6,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "swiss-grid",
+          "version": 2,
+          "name": "Swiss Grid",
+          "purpose": "Modular professional briefings and technical explanations.",
+          "wordsPerSlide": 75,
+          "tableRows": 7,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "data-intelligence",
+          "version": 3,
+          "name": "Data Intelligence",
+          "purpose": "Quantitative readouts, operations and financial evidence.",
+          "wordsPerSlide": 65,
+          "tableRows": 8,
+          "pictureTreatments": 3
+        },
+        {
+          "id": "cinematic",
+          "version": 3,
+          "name": "Cinematic",
+          "purpose": "Product reveals, keynotes and deliberate intertitles.",
+          "wordsPerSlide": 30,
+          "tableRows": 6,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "venture",
+          "version": 2,
+          "name": "Venture",
+          "purpose": "Investor presentations, product pitches and explicit asks.",
+          "wordsPerSlide": 55,
+          "tableRows": 6,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "dispatch",
+          "version": 2,
+          "name": "Dispatch",
+          "purpose": "Editorial case studies, policy narratives and feature reporting.",
+          "wordsPerSlide": 85,
+          "tableRows": 7,
+          "pictureTreatments": 5
+        },
+        {
+          "id": "research-folio",
+          "version": 2,
+          "name": "Research Folio",
+          "purpose": "Research questions, methods, evidence and limitations.",
+          "wordsPerSlide": 95,
+          "tableRows": 8,
+          "pictureTreatments": 5
+        },
+        {
+          "id": "obsidian-systems",
+          "version": 2,
+          "name": "Obsidian Systems",
+          "purpose": "Technical capabilities, architecture and implementation.",
+          "wordsPerSlide": 70,
+          "tableRows": 7,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "studio-pop",
+          "version": 2,
+          "name": "Studio Pop",
+          "purpose": "Creative proposals, portfolio stories and design specimens.",
+          "wordsPerSlide": 65,
+          "tableRows": 6,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "atelier",
+          "version": 2,
+          "name": "Atelier",
+          "purpose": "Object-led luxury presentations, crafted products and hospitality.",
+          "wordsPerSlide": 52,
+          "tableRows": 5,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "campaign-signal",
+          "version": 2,
+          "name": "Campaign Signal",
+          "purpose": "Campaign launches, channel reports and next experiments.",
+          "wordsPerSlide": 78,
+          "tableRows": 6,
+          "pictureTreatments": 5
+        }
+      ],
+      "mode": "mock",
+      "provider": {
+        "id": "mock",
+        "model": "mock-1"
+      },
+      "signals": [],
+      "remainingSignals": [],
+      "diagnostics": [],
+      "changes": [
+        {
+          "slideNumber": 1,
+          "slideId": "f1a64f97-6b70-4912-8f3e-8d4dbc744bdc",
+          "candidate": "c1",
+          "layout": "Display statement",
+          "layoutPin": {
+            "id": "e-venture-statement",
+            "version": 1
+          },
+          "rhythm": "statement",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 2,
+          "slideId": "6812c826-f50c-463b-8e2e-8ed7282b1b75",
+          "candidate": "c2",
+          "layout": "Decision and follow-through",
+          "layoutPin": {
+            "id": "e-venture-register",
+            "version": 1
+          },
+          "rhythm": "register",
+          "explanation": "Varies the composition where adjacent slides allow it."
+        },
+        {
+          "slideNumber": 3,
+          "slideId": "d9a31d6f-abf0-4b86-8bd9-24bd2a23d5d9",
+          "candidate": "c1",
+          "layout": "Three-part editorial spread",
+          "layoutPin": {
+            "id": "e-venture-columns",
+            "version": 1
+          },
+          "rhythm": "three-regions",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 4,
+          "slideId": "e181f906-d812-46cc-87f4-d33d40d34fcb",
+          "candidate": "c1",
+          "layout": "Display statement",
+          "layoutPin": {
+            "id": "e-venture-statement",
+            "version": 1
+          },
+          "rhythm": "statement",
+          "explanation": "Fits the saved content in the eligible composition."
+        }
+      ],
+      "metrics": {
+        "calls": 2,
+        "inputBytes": 5589,
+        "outputBytes": 287,
+        "candidateCount": 10,
+        "candidateMs": 4.4,
+        "validationMs": 4.5,
+        "elapsedMs": 9
+      }
+    },
+    "planningMs": 63,
+    "exportMs": 721,
+    "export": {
+      "sha256": "dcd873ca6a55a01b50c0a23c7758e8525251cbd7ce3da11f73bc3583a9b61f59",
+      "slides": 4,
+      "pptxBytes": 84127
+    }
+  },
+  {
+    "theme": "technical",
+    "workflowOnly": true,
+    "recommendation": {
+      "version": "design-1",
+      "brief": {
+        "supplied": {
+          "visualPreference": "balanced",
+          "length": 4
+        },
+        "defaults": {
+          "purpose": "inform",
+          "tone": "neutral",
+          "density": "balanced",
+          "visualPreference": "balanced",
+          "allowSourcePictures": true
+        },
+        "observed": {
+          "title": "Technical architecture briefing",
+          "slides": 4,
+          "types": {
+            "title": 1,
+            "executive-summary": 1,
+            "metric": 1,
+            "conclusion": 1
+          },
+          "sourcePictures": 2,
+          "citations": 3,
+          "evidence": 0
+        }
+      },
+      "inferredPurpose": "teach",
+      "theme": "obsidian-systems",
+      "themeReason": "purpose",
+      "pinnedThemes": [],
+      "themeOptions": [
+        {
+          "id": "boardroom",
+          "version": 2,
+          "name": "Boardroom",
+          "purpose": "Board decisions, operating reports and strategic proposals.",
+          "wordsPerSlide": 85,
+          "tableRows": 6,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "swiss-grid",
+          "version": 2,
+          "name": "Swiss Grid",
+          "purpose": "Modular professional briefings and technical explanations.",
+          "wordsPerSlide": 75,
+          "tableRows": 7,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "data-intelligence",
+          "version": 3,
+          "name": "Data Intelligence",
+          "purpose": "Quantitative readouts, operations and financial evidence.",
+          "wordsPerSlide": 65,
+          "tableRows": 8,
+          "pictureTreatments": 3
+        },
+        {
+          "id": "cinematic",
+          "version": 3,
+          "name": "Cinematic",
+          "purpose": "Product reveals, keynotes and deliberate intertitles.",
+          "wordsPerSlide": 30,
+          "tableRows": 6,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "venture",
+          "version": 2,
+          "name": "Venture",
+          "purpose": "Investor presentations, product pitches and explicit asks.",
+          "wordsPerSlide": 55,
+          "tableRows": 6,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "dispatch",
+          "version": 2,
+          "name": "Dispatch",
+          "purpose": "Editorial case studies, policy narratives and feature reporting.",
+          "wordsPerSlide": 85,
+          "tableRows": 7,
+          "pictureTreatments": 5
+        },
+        {
+          "id": "research-folio",
+          "version": 2,
+          "name": "Research Folio",
+          "purpose": "Research questions, methods, evidence and limitations.",
+          "wordsPerSlide": 95,
+          "tableRows": 8,
+          "pictureTreatments": 5
+        },
+        {
+          "id": "obsidian-systems",
+          "version": 2,
+          "name": "Obsidian Systems",
+          "purpose": "Technical capabilities, architecture and implementation.",
+          "wordsPerSlide": 70,
+          "tableRows": 7,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "studio-pop",
+          "version": 2,
+          "name": "Studio Pop",
+          "purpose": "Creative proposals, portfolio stories and design specimens.",
+          "wordsPerSlide": 65,
+          "tableRows": 6,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "atelier",
+          "version": 2,
+          "name": "Atelier",
+          "purpose": "Object-led luxury presentations, crafted products and hospitality.",
+          "wordsPerSlide": 52,
+          "tableRows": 5,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "campaign-signal",
+          "version": 2,
+          "name": "Campaign Signal",
+          "purpose": "Campaign launches, channel reports and next experiments.",
+          "wordsPerSlide": 78,
+          "tableRows": 6,
+          "pictureTreatments": 5
+        }
+      ],
+      "mode": "mock",
+      "provider": {
+        "id": "mock",
+        "model": "mock-1"
+      },
+      "signals": [],
+      "remainingSignals": [],
+      "diagnostics": [],
+      "changes": [
+        {
+          "slideNumber": 1,
+          "slideId": "d904041f-992a-42b3-82a6-922575a70b1c",
+          "candidate": "c1",
+          "layout": "Display statement",
+          "layoutPin": {
+            "id": "e-obsidian-systems-statement",
+            "version": 1
+          },
+          "rhythm": "statement",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 2,
+          "slideId": "30624fba-4a37-433b-8e20-d16f274b9b66",
+          "candidate": "c2",
+          "layout": "Vertical register",
+          "layoutPin": {
+            "id": "e-obsidian-systems-rail",
+            "version": 1
+          },
+          "rhythm": "sequence-vertical",
+          "explanation": "Varies the composition where adjacent slides allow it."
+        },
+        {
+          "slideNumber": 3,
+          "slideId": "a39350a2-4f6b-4d56-8c3b-bf3f4914637c",
+          "candidate": "c1",
+          "layout": "Wide reading and reflow",
+          "layoutPin": {
+            "id": "e-obsidian-systems-reading",
+            "version": 1
+          },
+          "rhythm": "reading",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 4,
+          "slideId": "34a51859-5a83-4d6b-8bbc-ef3add6ddd9f",
+          "candidate": "c1",
+          "layout": "Display statement",
+          "layoutPin": {
+            "id": "e-obsidian-systems-statement",
+            "version": 1
+          },
+          "rhythm": "statement",
+          "explanation": "Fits the saved content in the eligible composition."
+        }
+      ],
+      "metrics": {
+        "calls": 2,
+        "inputBytes": 5549,
+        "outputBytes": 293,
+        "candidateCount": 11,
+        "candidateMs": 5.5,
+        "validationMs": 4.5,
+        "elapsedMs": 11
+      }
+    },
+    "planningMs": 70,
+    "exportMs": 764,
+    "export": {
+      "sha256": "be2e5af010283edbb8063386402ab1809f6398f9288a80628979a010d41a91fb",
+      "slides": 4,
+      "pptxBytes": 81144
+    }
+  },
+  {
+    "theme": "campaign",
+    "workflowOnly": true,
+    "recommendation": {
+      "version": "design-1",
+      "brief": {
+        "supplied": {
+          "visualPreference": "balanced",
+          "length": 4
+        },
+        "defaults": {
+          "purpose": "inform",
+          "tone": "neutral",
+          "density": "balanced",
+          "visualPreference": "balanced",
+          "allowSourcePictures": true
+        },
+        "observed": {
+          "title": "Campaign creative briefing",
+          "slides": 4,
+          "types": {
+            "title": 1,
+            "executive-summary": 1,
+            "text": 1,
+            "conclusion": 1
+          },
+          "sourcePictures": 0,
+          "citations": 3,
+          "evidence": 0
+        }
+      },
+      "inferredPurpose": "persuade",
+      "theme": "campaign-signal",
+      "themeReason": "purpose",
+      "pinnedThemes": [],
+      "themeOptions": [
+        {
+          "id": "boardroom",
+          "version": 2,
+          "name": "Boardroom",
+          "purpose": "Board decisions, operating reports and strategic proposals.",
+          "wordsPerSlide": 85,
+          "tableRows": 6,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "swiss-grid",
+          "version": 2,
+          "name": "Swiss Grid",
+          "purpose": "Modular professional briefings and technical explanations.",
+          "wordsPerSlide": 75,
+          "tableRows": 7,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "data-intelligence",
+          "version": 3,
+          "name": "Data Intelligence",
+          "purpose": "Quantitative readouts, operations and financial evidence.",
+          "wordsPerSlide": 65,
+          "tableRows": 8,
+          "pictureTreatments": 3
+        },
+        {
+          "id": "cinematic",
+          "version": 3,
+          "name": "Cinematic",
+          "purpose": "Product reveals, keynotes and deliberate intertitles.",
+          "wordsPerSlide": 30,
+          "tableRows": 6,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "venture",
+          "version": 2,
+          "name": "Venture",
+          "purpose": "Investor presentations, product pitches and explicit asks.",
+          "wordsPerSlide": 55,
+          "tableRows": 6,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "dispatch",
+          "version": 2,
+          "name": "Dispatch",
+          "purpose": "Editorial case studies, policy narratives and feature reporting.",
+          "wordsPerSlide": 85,
+          "tableRows": 7,
+          "pictureTreatments": 5
+        },
+        {
+          "id": "research-folio",
+          "version": 2,
+          "name": "Research Folio",
+          "purpose": "Research questions, methods, evidence and limitations.",
+          "wordsPerSlide": 95,
+          "tableRows": 8,
+          "pictureTreatments": 5
+        },
+        {
+          "id": "obsidian-systems",
+          "version": 2,
+          "name": "Obsidian Systems",
+          "purpose": "Technical capabilities, architecture and implementation.",
+          "wordsPerSlide": 70,
+          "tableRows": 7,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "studio-pop",
+          "version": 2,
+          "name": "Studio Pop",
+          "purpose": "Creative proposals, portfolio stories and design specimens.",
+          "wordsPerSlide": 65,
+          "tableRows": 6,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "atelier",
+          "version": 2,
+          "name": "Atelier",
+          "purpose": "Object-led luxury presentations, crafted products and hospitality.",
+          "wordsPerSlide": 52,
+          "tableRows": 5,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "campaign-signal",
+          "version": 2,
+          "name": "Campaign Signal",
+          "purpose": "Campaign launches, channel reports and next experiments.",
+          "wordsPerSlide": 78,
+          "tableRows": 6,
+          "pictureTreatments": 5
+        }
+      ],
+      "mode": "mock",
+      "provider": {
+        "id": "mock",
+        "model": "mock-1"
+      },
+      "signals": [],
+      "remainingSignals": [],
+      "diagnostics": [],
+      "changes": [
+        {
+          "slideNumber": 1,
+          "slideId": "78fc69ff-15cc-4f34-81a8-0a8115ea763c",
+          "candidate": "c1",
+          "layout": "Display statement",
+          "layoutPin": {
+            "id": "e-campaign-signal-statement",
+            "version": 1
+          },
+          "rhythm": "statement",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 2,
+          "slideId": "02a9c222-a189-435e-848a-8077386c0ed1",
+          "candidate": "c2",
+          "layout": "Decision and follow-through",
+          "layoutPin": {
+            "id": "e-campaign-signal-register",
+            "version": 1
+          },
+          "rhythm": "register",
+          "explanation": "Varies the composition where adjacent slides allow it."
+        },
+        {
+          "slideNumber": 3,
+          "slideId": "0e83fd87-613e-406f-81cc-55c10144c1a7",
+          "candidate": "c1",
+          "layout": "Three-part editorial spread",
+          "layoutPin": {
+            "id": "e-campaign-signal-columns",
+            "version": 1
+          },
+          "rhythm": "three-regions",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 4,
+          "slideId": "c0ced578-14c3-4183-8cba-18fff46ffa8b",
+          "candidate": "c1",
+          "layout": "Display statement",
+          "layoutPin": {
+            "id": "e-campaign-signal-statement",
+            "version": 1
+          },
+          "rhythm": "statement",
+          "explanation": "Fits the saved content in the eligible composition."
+        }
+      ],
+      "metrics": {
+        "calls": 2,
+        "inputBytes": 5681,
+        "outputBytes": 295,
+        "candidateCount": 10,
+        "candidateMs": 7.6,
+        "validationMs": 6.6,
+        "elapsedMs": 15
+      }
+    },
+    "planningMs": 75,
+    "exportMs": 739,
+    "export": {
+      "sha256": "8e4fb437db9d7142d87bb5b999c3ce8a540c593609a2721f1403122e4d4c989e",
+      "slides": 4,
+      "pptxBytes": 85331
+    }
+  },
+  {
+    "theme": "review-before",
+    "slides": [
+      {
+        "title": "Regional sales",
+        "type": "chart",
+        "layout": "e-boardroom-ledger",
+        "theme": "boardroom",
+        "native": [
+          {
+            "name": "sf:dd215091-2e66-40dc-98a9-4270f663dda6/alternate-table",
+            "kind": "table",
+            "rows": [
+              [
+                "Category",
+                "Revenue (USD)"
+              ],
+              [
+                "North",
+                "120"
+              ],
+              [
+                "South",
+                "95"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: revenue.csv · Revenue · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Input to service",
+        "type": "process",
+        "layout": "f-swiss-grid-visual",
+        "theme": "swiss-grid",
+        "native": [
+          {
+            "name": "sf:16478ef6-4d1b-41e4-b869-c5c92228db3d/edge-intake-check",
+            "kind": "shape",
+            "box": {
+              "x": 2.9208,
+              "y": 2.963,
+              "w": 0.572533333333333,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.572533333333333,
+            "dy": 0
+          },
+          {
+            "name": "sf:16478ef6-4d1b-41e4-b869-c5c92228db3d/edge-check-release",
+            "kind": "shape",
+            "box": {
+              "x": 5.934133333333332,
+              "y": 2.963,
+              "w": 0.5725333333333334,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.5725333333333334,
+            "dy": 0
+          }
+        ],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Workbench lamp from the source record",
+        "type": "image",
+        "layout": "e-swiss-grid-reading",
+        "theme": "swiss-grid",
+        "native": [],
+        "citation": "Source: specimen-record.docx · Paragraph 2",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Inspection station 1",
+        "type": "text",
+        "layout": "e-boardroom-reading",
+        "theme": "boardroom",
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Inspection station 2",
+        "type": "text",
+        "layout": "e-boardroom-reading",
+        "theme": "boardroom",
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Inspection station 3",
+        "type": "text",
+        "layout": "e-boardroom-reading",
+        "theme": "boardroom",
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "recommendation": {
+      "mode": "manual baseline"
+    },
+    "metrics": {
+      "exportMs": 627,
+      "layoutsMs": 11.5,
+      "planBytes": 4353,
+      "pptxBytes": 111639,
+      "peakProcessMiB": 447
+    },
+    "export": {
+      "sha256": "12a5e0f6ea41bc72f7fbbc74565f44b6f68e36d61730152e0124143e1b0baa32",
+      "planVersion": 1,
+      "charts": 0
+    }
+  },
+  {
+    "theme": "review-after",
+    "slides": [
+      {
+        "title": "Regional sales",
+        "type": "chart",
+        "layout": "e-boardroom-plot",
+        "theme": "boardroom",
+        "native": [
+          {
+            "name": "sf:dd215091-2e66-40dc-98a9-4270f663dda6/chart",
+            "kind": "chart",
+            "categories": [
+              "North",
+              "South"
+            ],
+            "series": [
+              {
+                "name": "Revenue",
+                "values": [
+                  120,
+                  95
+                ]
+              }
+            ],
+            "chartType": "column"
+          }
+        ],
+        "citation": "Source: revenue.csv · Revenue · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Input to service",
+        "type": "process",
+        "layout": "f-swiss-grid-visual",
+        "theme": "swiss-grid",
+        "native": [
+          {
+            "name": "sf:16478ef6-4d1b-41e4-b869-c5c92228db3d/edge-intake-check",
+            "kind": "shape",
+            "box": {
+              "x": 4.954799999999999,
+              "y": 2.69455,
+              "w": 0.00904,
+              "h": 0.15045000000000006
+            },
+            "dx": 0,
+            "dy": 0.15045000000000006
+          },
+          {
+            "name": "sf:16478ef6-4d1b-41e4-b869-c5c92228db3d/edge-check-release",
+            "kind": "shape",
+            "box": {
+              "x": 4.954799999999999,
+              "y": 3.57955,
+              "w": 0.00904,
+              "h": 0.15045000000000014
+            },
+            "dx": 0,
+            "dy": 0.15045000000000014
+          }
+        ],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Workbench lamp from the source record",
+        "type": "image",
+        "layout": "e-swiss-grid-figure",
+        "theme": "swiss-grid",
+        "native": [
+          {
+            "name": "sf:c2bf369e-955e-44e8-8f50-61ad30954ee0/hero",
+            "kind": "image",
+            "box": {
+              "x": 1.4307619047619047,
+              "y": 0.56,
+              "w": 3.070476190476191,
+              "h": 4.03
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 3.070476190476191,
+              "h": 4.03
+            },
+            "alt": "Brass lamp on a blue board.",
+            "ref": {
+              "fileId": "6b1fa9cef9672207ad5b512b",
+              "id": "3822432aa4225dfa6aca7a473c318795",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: specimen-record.docx · Paragraph 2",
+        "credits": [
+          {
+            "name": "sf:c2bf369e-955e-44e8-8f50-61ad30954ee0/credit",
+            "text": "specimen-record.docx · paragraph 2"
+          }
+        ],
+        "diagnostics": [
+          {
+            "code": "MEDIA_ATTRIBUTION_IN_NOTES",
+            "message": "This text cannot fit at the approved type floor. Full text stays in notes.",
+            "slot": "credit"
+          }
+        ]
+      },
+      {
+        "title": "Inspection station 1",
+        "type": "text",
+        "layout": "e-boardroom-article",
+        "theme": "boardroom",
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Inspection station 2",
+        "type": "text",
+        "layout": "e-boardroom-columns",
+        "theme": "boardroom",
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Inspection station 3",
+        "type": "text",
+        "layout": "e-boardroom-article",
+        "theme": "boardroom",
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "recommendation": {
+      "version": "design-1",
+      "brief": {
+        "supplied": {
+          "allowSourcePictures": true
+        },
+        "defaults": {
+          "purpose": "inform",
+          "tone": "neutral",
+          "density": "balanced",
+          "visualPreference": "balanced",
+          "allowSourcePictures": true
+        },
+        "observed": {
+          "title": "Reviewed evidence designs",
+          "slides": 6,
+          "types": {
+            "chart": 1,
+            "process": 1,
+            "image": 1,
+            "text": 3
+          },
+          "sourcePictures": 2,
+          "citations": 2,
+          "evidence": 2
+        }
+      },
+      "inferredPurpose": null,
+      "theme": "boardroom",
+      "themeReason": "explicit",
+      "pinnedThemes": [
+        "boardroom",
+        "swiss-grid"
+      ],
+      "themeOptions": [
+        {
+          "id": "boardroom",
+          "version": 2,
+          "name": "Boardroom",
+          "purpose": "Board decisions, operating reports and strategic proposals.",
+          "wordsPerSlide": 85,
+          "tableRows": 6,
+          "pictureTreatments": 4
+        }
+      ],
+      "mode": "mock",
+      "provider": {
+        "id": "mock",
+        "model": "mock-1"
+      },
+      "signals": [
+        {
+          "kind": "repeated-composition",
+          "from": 3,
+          "to": 6,
+          "rhythm": "reading"
+        }
+      ],
+      "remainingSignals": [],
+      "diagnostics": [],
+      "changes": [
+        {
+          "slideNumber": 1,
+          "slideId": "dd215091-2e66-40dc-98a9-4270f663dda6",
+          "candidate": "c1",
+          "layout": "Plot and interpretation rail",
+          "layoutPin": {
+            "id": "e-boardroom-plot",
+            "version": 1
+          },
+          "rhythm": "plot-rail",
+          "visual": "column",
+          "explanation": "Keeps the saved evidence visible in an editable format."
+        },
+        {
+          "slideNumber": 2,
+          "slideId": "16478ef6-4d1b-41e4-b869-c5c92228db3d",
+          "candidate": "c1",
+          "layout": "Structured visualization",
+          "layoutPin": {
+            "id": "f-swiss-grid-visual",
+            "version": 1
+          },
+          "rhythm": "visualization",
+          "visual": "vertical",
+          "explanation": "Keeps the saved evidence visible in an editable format."
+        },
+        {
+          "slideNumber": 3,
+          "slideId": "c2bf369e-955e-44e8-8f50-61ad30954ee0",
+          "candidate": "c1",
+          "layout": "Figure and reading rail",
+          "layoutPin": {
+            "id": "e-swiss-grid-figure",
+            "version": 1
+          },
+          "rhythm": "image-split",
+          "picture": {
+            "locator": "paragraph 2",
+            "caption": "Figure 1. Prototype lamp on the workbench.",
+            "classification": "document-figure",
+            "size": [
+              800,
+              1050
+            ]
+          },
+          "explanation": "Uses a compatible picture from a cited source."
+        },
+        {
+          "slideNumber": 4,
+          "slideId": "f9bae2f5-4ac5-4208-b8f6-2a7a51ad21e9",
+          "candidate": "c1",
+          "layout": "Article and margin notes",
+          "layoutPin": {
+            "id": "e-boardroom-article",
+            "version": 1
+          },
+          "rhythm": "split-text",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 5,
+          "slideId": "4009bdc0-69aa-4b6e-a6b7-960a9b8a48dd",
+          "candidate": "c2",
+          "layout": "Three-part editorial spread",
+          "layoutPin": {
+            "id": "e-boardroom-columns",
+            "version": 1
+          },
+          "rhythm": "three-regions",
+          "explanation": "Varies the composition where adjacent slides allow it."
+        },
+        {
+          "slideNumber": 6,
+          "slideId": "df8bf761-dd40-4b5d-9b5a-c69680e39c8f",
+          "candidate": "c1",
+          "layout": "Article and margin notes",
+          "layoutPin": {
+            "id": "e-boardroom-article",
+            "version": 1
+          },
+          "rhythm": "split-text",
+          "explanation": "Fits the saved content in the eligible composition."
+        }
+      ],
+      "metrics": {
+        "calls": 1,
+        "inputBytes": 3400,
+        "outputBytes": 324,
+        "candidateCount": 11,
+        "candidateMs": 21.3,
+        "validationMs": 9.9,
+        "elapsedMs": 48
+      }
+    },
+    "metrics": {
+      "exportMs": 667,
+      "layoutsMs": 10.25,
+      "planBytes": 4538,
+      "pptxBytes": 175361,
+      "peakProcessMiB": 471
+    },
+    "export": {
+      "sha256": "cb91989dee8ff7f710052eded52ba1af2d404d78b311d7098059765b50dbae93",
+      "planVersion": 4,
+      "charts": 1
+    }
+  },
+  {
+    "theme": "provider-fallback",
+    "slides": [
+      {
+        "title": "Quarterly review 1",
+        "type": "title",
+        "layout": "e-boardroom-statement",
+        "theme": "boardroom",
+        "native": [],
+        "citation": "Source: revenue.csv · Row 2",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Quarterly review 2",
+        "type": "text",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "Quarterly review 3",
+        "type": "text",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "Quarterly review 4",
+        "type": "chart",
+        "layout": "e-boardroom-ledger",
+        "theme": "boardroom",
+        "native": [
+          {
+            "name": "sf:c815f6a2-59c8-4b87-8917-a9c937b5505d/alternate-table",
+            "kind": "table",
+            "rows": [
+              [
+                "Category",
+                "Revenue (unlabeled)"
+              ],
+              [
+                "North",
+                "120"
+              ],
+              [
+                "South",
+                "95"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: revenue.csv · Revenue · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Quarterly review 5",
+        "type": "table",
+        "layout": "e-boardroom-ledger",
+        "theme": "boardroom",
+        "native": [
+          {
+            "name": "sf:e6a7812b-bf71-426b-8320-b7aa2a69eaf1/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Region",
+                "Revenue"
+              ],
+              [
+                "North",
+                "120"
+              ],
+              [
+                "South",
+                "95"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: revenue.csv · Row 2",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Quarterly review 6",
+        "type": "conclusion",
+        "layout": "e-boardroom-statement",
+        "theme": "boardroom",
+        "native": [],
+        "citation": "Source: revenue.csv · Row 2",
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "recommendation": {
+      "version": "design-1",
+      "brief": {
+        "supplied": {},
+        "defaults": {
+          "purpose": "inform",
+          "tone": "neutral",
+          "density": "balanced",
+          "visualPreference": "balanced",
+          "allowSourcePictures": true
+        },
+        "observed": {
+          "title": "Quarterly review",
+          "slides": 6,
+          "types": {
+            "title": 1,
+            "text": 2,
+            "chart": 1,
+            "table": 1,
+            "conclusion": 1
+          },
+          "sourcePictures": 0,
+          "citations": 6,
+          "evidence": 2
+        }
+      },
+      "inferredPurpose": null,
+      "theme": "boardroom",
+      "themeReason": "default",
+      "pinnedThemes": [],
+      "themeOptions": [
+        {
+          "id": "boardroom",
+          "version": 2,
+          "name": "Boardroom",
+          "purpose": "Board decisions, operating reports and strategic proposals.",
+          "wordsPerSlide": 85,
+          "tableRows": 6,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "swiss-grid",
+          "version": 2,
+          "name": "Swiss Grid",
+          "purpose": "Modular professional briefings and technical explanations.",
+          "wordsPerSlide": 75,
+          "tableRows": 7,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "data-intelligence",
+          "version": 3,
+          "name": "Data Intelligence",
+          "purpose": "Quantitative readouts, operations and financial evidence.",
+          "wordsPerSlide": 65,
+          "tableRows": 8,
+          "pictureTreatments": 3
+        },
+        {
+          "id": "cinematic",
+          "version": 3,
+          "name": "Cinematic",
+          "purpose": "Product reveals, keynotes and deliberate intertitles.",
+          "wordsPerSlide": 30,
+          "tableRows": 6,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "venture",
+          "version": 2,
+          "name": "Venture",
+          "purpose": "Investor presentations, product pitches and explicit asks.",
+          "wordsPerSlide": 55,
+          "tableRows": 6,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "dispatch",
+          "version": 2,
+          "name": "Dispatch",
+          "purpose": "Editorial case studies, policy narratives and feature reporting.",
+          "wordsPerSlide": 85,
+          "tableRows": 7,
+          "pictureTreatments": 5
+        },
+        {
+          "id": "research-folio",
+          "version": 2,
+          "name": "Research Folio",
+          "purpose": "Research questions, methods, evidence and limitations.",
+          "wordsPerSlide": 95,
+          "tableRows": 8,
+          "pictureTreatments": 5
+        },
+        {
+          "id": "obsidian-systems",
+          "version": 2,
+          "name": "Obsidian Systems",
+          "purpose": "Technical capabilities, architecture and implementation.",
+          "wordsPerSlide": 70,
+          "tableRows": 7,
+          "pictureTreatments": 4
+        },
+        {
+          "id": "studio-pop",
+          "version": 2,
+          "name": "Studio Pop",
+          "purpose": "Creative proposals, portfolio stories and design specimens.",
+          "wordsPerSlide": 65,
+          "tableRows": 6,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "atelier",
+          "version": 2,
+          "name": "Atelier",
+          "purpose": "Object-led luxury presentations, crafted products and hospitality.",
+          "wordsPerSlide": 52,
+          "tableRows": 5,
+          "pictureTreatments": 6
+        },
+        {
+          "id": "campaign-signal",
+          "version": 2,
+          "name": "Campaign Signal",
+          "purpose": "Campaign launches, channel reports and next experiments.",
+          "wordsPerSlide": 78,
+          "tableRows": 6,
+          "pictureTreatments": 5
+        }
+      ],
+      "mode": "deterministic",
+      "provider": null,
+      "signals": [],
+      "remainingSignals": [],
+      "diagnostics": [
+        "Design AI did not return usable structured output. Eligible deterministic choices were retained."
+      ],
+      "changes": [
+        {
+          "slideNumber": 1,
+          "slideId": "c722732d-87f2-4a7c-82cd-561cac4de992",
+          "candidate": "c1",
+          "layout": "Display statement",
+          "layoutPin": {
+            "id": "e-boardroom-statement",
+            "version": 1
+          },
+          "rhythm": "statement",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 4,
+          "slideId": "c815f6a2-59c8-4b87-8917-a9c937b5505d",
+          "candidate": "c1",
+          "layout": "Full-width native ledger",
+          "layoutPin": {
+            "id": "e-boardroom-ledger",
+            "version": 1
+          },
+          "rhythm": "ledger",
+          "visual": "ledger",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 5,
+          "slideId": "e6a7812b-bf71-426b-8320-b7aa2a69eaf1",
+          "candidate": "c1",
+          "layout": "Full-width native ledger",
+          "layoutPin": {
+            "id": "e-boardroom-ledger",
+            "version": 1
+          },
+          "rhythm": "ledger",
+          "visual": "ledger",
+          "explanation": "Fits the saved content in the eligible composition."
+        },
+        {
+          "slideNumber": 6,
+          "slideId": "b5a3f168-f08b-45a2-8659-2518de9071c6",
+          "candidate": "c1",
+          "layout": "Display statement",
+          "layoutPin": {
+            "id": "e-boardroom-statement",
+            "version": 1
+          },
+          "rhythm": "statement",
+          "explanation": "Fits the saved content in the eligible composition."
+        }
+      ],
+      "metrics": {
+        "calls": 2,
+        "inputBytes": 5257,
+        "outputBytes": 0,
+        "candidateCount": 6,
+        "candidateMs": 5.6,
+        "validationMs": 3.5,
+        "elapsedMs": 18
+      }
+    },
+    "metrics": {
+      "exportMs": 709,
+      "layoutsMs": 4.22,
+      "planBytes": 3907,
+      "pptxBytes": 115764,
+      "peakProcessMiB": 478
+    },
+    "export": {
+      "sha256": "723784274562691bf3d34ddc23920a9fec19f3c906f6bb8267a7ea31ecc198b8",
+      "planVersion": 1,
+      "charts": 0
+    }
+  }
+]

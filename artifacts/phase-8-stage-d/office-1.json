@@ -1,0 +1,73 @@
+﻿{
+    "application":  "16.0",
+    "build":  "16.0.20326.20318",
+    "decks":  [
+                  {
+                      "name":  "boardroom",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true
+                  },
+                  {
+                      "name":  "swiss-grid",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true
+                  },
+                  {
+                      "name":  "data-intelligence",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  3,
+                      "pictures":  1,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true
+                  },
+                  {
+                      "name":  "cinematic",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  2,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true
+                  },
+                  {
+                      "name":  "legacy-brief",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  0,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true
+                  },
+                  {
+                      "name":  "fallback-proof",
+                      "count":  4,
+                      "charts":  0,
+                      "tables":  1,
+                      "pictures":  0,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true
+                  }
+              ],
+    "editsReopened":  true
+}

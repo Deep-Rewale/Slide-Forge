@@ -1,0 +1,4 @@
+Independent maintenance operators lose billable time to rescheduling, duplicate site visits, and hand-entered job notes.
+RouteKit combines a dispatch timeline with a mobile proof-of-work record for teams that do not have enterprise routing software.
+A 12-week pilot covered 840 visits. Same-day rescheduling fell from 21% to 13% across the participating teams.
+The team seeks $1.8M for 18 months of runway to validate subscriptions and expand from 3 pilot teams to 12.

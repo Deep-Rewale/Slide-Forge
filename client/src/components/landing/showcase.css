@@ -1,0 +1,127 @@
+/* Hallmark · SlideForge · Projection desk · editor preview */
+/* The frame follows scroll; deck changes stay within its edges. */
+.forge-showcase {
+  --showcase-tray: color-mix(in srgb, var(--color-ink-100) 65%, var(--color-paper));
+  --showcase-selected: light-dark(var(--color-paper), var(--color-ink-200));
+  --showcase-shadow: 0 16px 48px -12px color-mix(in srgb, var(--veil) 45%, transparent);
+  --showcase-tab-radius: .55rem;
+  min-width: 0;
+}
+
+.showcase-tabs {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: .125rem;
+  width: max-content;
+  max-width: 100%;
+  margin-inline: auto;
+  padding: .25rem;
+  background: var(--showcase-tray);
+  border-radius: .8rem;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: none;
+  scroll-behavior: auto;
+}
+
+.showcase-tabs button {
+  position: relative;
+  flex: none;
+  min-height: 2.75rem;
+  padding-inline: clamp(.75rem, 1.35vw, 1.25rem);
+  border-radius: var(--showcase-tab-radius);
+  white-space: nowrap;
+  color: var(--color-ink-600);
+  font-size: .875rem;
+  font-weight: 530;
+}
+
+.showcase-tabs button:is(:hover, :active, [aria-selected="true"]) { color: var(--forge-ink); }
+.showcase-tabs button:focus-visible {
+  box-shadow: none;
+  text-decoration: underline 2px;
+  text-underline-offset: .24em;
+}
+
+.showcase-indicator {
+  position: absolute;
+  inset: .25rem auto .25rem 0;
+  width: 8rem;
+  pointer-events: none;
+  transform-origin: left center;
+  border-radius: var(--showcase-tab-radius);
+  background: var(--showcase-selected);
+  box-shadow: var(--shadow-sm);
+}
+
+.showcase-indicator:not([style]) { visibility: hidden; }
+
+.showcase-stage {
+  margin-block-start: clamp(1rem, 2.5vw, 1.5rem);
+  perspective: 1500px;
+  perspective-origin: center 18%;
+}
+
+.showcase-editor {
+  position: relative;
+  aspect-ratio: 1280 / 756;
+  overflow: clip;
+  border-radius: 1rem;
+  background: var(--color-raised);
+  box-shadow: var(--showcase-shadow);
+}
+
+.showcase-panel, .showcase-layer {
+  position: absolute;
+  inset: 0;
+  background: var(--color-raised);
+}
+
+.showcase-layer:is([data-status="loading"], [data-status="error"]) { opacity: 0; }
+.showcase-panel:focus-visible { box-shadow: none; }
+.showcase-layer img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+.showcase-panel:focus-visible::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: .2rem;
+  background: var(--color-brand);
+  box-shadow: 0 -2px var(--color-brand-ink);
+  pointer-events: none;
+}
+
+.showcase-error {
+  position: absolute;
+  inset: auto 1rem 1rem;
+  padding: .6rem 1rem;
+  background: var(--color-panel);
+  border-radius: .35rem;
+  font-size: .85rem;
+}
+
+@media (max-width: 700px) {
+  .showcase-editor { aspect-ratio: 16 / 9; border-radius: .75rem; }
+}
+
+@media (forced-colors: active) {
+  .showcase-tabs button[aria-selected="true"] { forced-color-adjust: none; background: Highlight; color: HighlightText; }
+  .showcase-tabs button[aria-selected="true"]:focus-visible { outline-color: HighlightText; outline-offset: -4px; }
+  .showcase-panel:focus-visible::after { background: Highlight; forced-color-adjust: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .showcase-indicator[style] { transition: transform var(--motion-enter) var(--motion-ease); }
+}
+
+@media (min-width: 761px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {
+  .showcase-editor {
+    --showcase-angle: calc(1 - var(--showcase-progress, 1));
+    transform: rotateX(calc(var(--showcase-angle) * 20deg))
+      scale(calc(1 - var(--showcase-angle) * .04));
+    transform-origin: center top;
+  }
+  .showcase-editor:has(.showcase-panel:focus-visible) { transform: none; }
+}

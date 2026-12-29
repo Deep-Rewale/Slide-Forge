@@ -1,0 +1,389 @@
+{
+  "viewport": [
+    1440,
+    900
+  ],
+  "height": 23499,
+  "fonts": [
+    [
+      "Plus Jakarta Sans",
+      "400"
+    ],
+    [
+      "Plus Jakarta Sans",
+      "500"
+    ],
+    [
+      "Plus Jakarta Sans",
+      "700"
+    ],
+    [
+      "Plus Jakarta Sans",
+      "800"
+    ],
+    [
+      "Display",
+      "500"
+    ],
+    [
+      "Geist",
+      "400"
+    ],
+    [
+      "Geist",
+      "500"
+    ],
+    [
+      "Geist",
+      "600"
+    ],
+    [
+      "Mono",
+      "400 500"
+    ],
+    [
+      "IT",
+      "300 700"
+    ],
+    [
+      "IT",
+      "300 700"
+    ],
+    [
+      "V2Serif",
+      "400"
+    ]
+  ],
+  "blocks": [
+    {
+      "text": "We find you customers,\nand keep them coming back.",
+      "tag": "H1",
+      "layout": "relative",
+      "top": 177,
+      "width": 1126,
+      "height": 283,
+      "font": "V2Serif, Georgia, serif",
+      "weight": "400",
+      "size": "92.16px",
+      "line": "90.3168px",
+      "spacing": "-2.02752px",
+      "color": "rgb(255, 250, 242)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "Ads, websites, CRM and follow-up for business\nowners. One team plans it, films it, builds it an",
+      "tag": "P",
+      "layout": "static",
+      "top": 482,
+      "width": 425,
+      "height": 57,
+      "font": "IT, \"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "weight": "500",
+      "size": "18px",
+      "line": "27px",
+      "spacing": "normal",
+      "color": "rgb(255, 250, 242)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "We build you one loop.",
+      "tag": "H2",
+      "layout": "relative",
+      "top": 258,
+      "width": 802,
+      "height": 101,
+      "font": "V2Serif, Georgia, serif",
+      "weight": "400",
+      "size": "97.92px",
+      "line": "95.9616px",
+      "spacing": "-2.15424px",
+      "color": "rgb(255, 250, 242)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "Get found.\nTurn the click into a customer.\nCatch every enquiry.\nBring them back.",
+      "tag": "H2",
+      "layout": "relative",
+      "top": 396,
+      "width": 346,
+      "height": 192,
+      "font": "V2Serif, Georgia, serif",
+      "weight": "400",
+      "size": "36px",
+      "line": "43.92px",
+      "spacing": "-0.792px",
+      "color": "rgb(255, 250, 242)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "Ads made to bring\nenquiries.",
+      "tag": "H2",
+      "layout": "relative",
+      "top": 255,
+      "width": 513,
+      "height": 122,
+      "font": "V2Serif, Georgia, serif",
+      "weight": "400",
+      "size": "61.92px",
+      "line": "59.4432px",
+      "spacing": "-1.36224px",
+      "color": "rgb(246, 242, 234)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "Ads filmed for the feed, plus Google and\nAI search, aimed at the people ready to\nbuy.",
+      "tag": "P",
+      "layout": "relative",
+      "top": 389,
+      "width": 287,
+      "height": 81,
+      "font": "IT, \"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "weight": "400",
+      "size": "16.56px",
+      "line": "25.668px",
+      "spacing": "normal",
+      "color": "rgb(246, 242, 234)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "One clear next step,\non every phone.",
+      "tag": "H2",
+      "layout": "relative",
+      "top": 255,
+      "width": 513,
+      "height": 122,
+      "font": "V2Serif, Georgia, serif",
+      "weight": "400",
+      "size": "61.92px",
+      "line": "59.4432px",
+      "spacing": "-1.36224px",
+      "color": "rgb(246, 242, 234)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "Your brand shown the way you work in\nperson, fast on every phone, one clear\nnext step.",
+      "tag": "P",
+      "layout": "relative",
+      "top": 389,
+      "width": 300,
+      "height": 81,
+      "font": "IT, \"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "weight": "500",
+      "size": "16.56px",
+      "line": "25.668px",
+      "spacing": "normal",
+      "color": "rgb(246, 242, 234)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "Every enquiry in one place,\nfollowed up on its own.",
+      "tag": "H2",
+      "layout": "relative",
+      "top": 227,
+      "width": 513,
+      "height": 244,
+      "font": "V2Serif, Georgia, serif",
+      "weight": "400",
+      "size": "61.92px",
+      "line": "59.4432px",
+      "spacing": "-1.36224px",
+      "color": "rgb(246, 242, 234)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "Every enquiry lands in one place.\nQuotes, bookings and follow-ups move\non their own.",
+      "tag": "P",
+      "layout": "relative",
+      "top": 483,
+      "width": 287,
+      "height": 81,
+      "font": "IT, \"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "weight": "400",
+      "size": "16.56px",
+      "line": "25.668px",
+      "spacing": "normal",
+      "color": "rgb(246, 242, 234)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "We bring them back\nfor the next visit.",
+      "tag": "H2",
+      "layout": "relative",
+      "top": 275,
+      "width": 513,
+      "height": 122,
+      "font": "V2Serif, Georgia, serif",
+      "weight": "400",
+      "size": "61.92px",
+      "line": "59.4432px",
+      "spacing": "-1.36224px",
+      "color": "rgb(246, 242, 234)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "Reminders, review requests and\nCustomer Loop points with a gift for the\nnext visit, so people w",
+      "tag": "P",
+      "layout": "relative",
+      "top": 408,
+      "width": 287,
+      "height": 108,
+      "font": "IT, \"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "weight": "400",
+      "size": "16.56px",
+      "line": "25.668px",
+      "spacing": "normal",
+      "color": "rgb(246, 242, 234)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "MyTech\nUPGRADE\nEN\nIT\nDE\nRO\nSound off\nStart your upgrade\n↗",
+      "tag": "HEADER",
+      "layout": "fixed",
+      "top": 0,
+      "width": 1440,
+      "height": 76,
+      "font": "IT, \"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "line": "normal",
+      "spacing": "normal",
+      "color": "rgb(246, 242, 234)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "",
+      "tag": "DIV",
+      "layout": "relative",
+      "top": 0,
+      "width": 1440,
+      "height": 14699,
+      "font": "IT, \"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "line": "normal",
+      "spacing": "normal",
+      "color": "rgb(246, 242, 234)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "OR DO IT YOURSELF\n\nCustom\nsoftware.\n\nGloria is our CRM. Maya is your AI revenue layer. Customer",
+      "tag": "SECTION",
+      "layout": "sticky",
+      "top": 14699,
+      "width": 1440,
+      "height": 4596,
+      "font": "IT, \"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "line": "normal",
+      "spacing": "normal",
+      "color": "rgb(22, 17, 14)",
+      "background": "rgb(246, 242, 234)"
+    },
+    {
+      "text": "Custom\nsoftware.",
+      "tag": "H2",
+      "layout": "static",
+      "top": 14839,
+      "width": 1163,
+      "height": 195,
+      "font": "V2Serif, Georgia, serif",
+      "weight": "400",
+      "size": "100.8px",
+      "line": "92.736px",
+      "spacing": "-2.2176px",
+      "color": "rgb(22, 17, 14)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "YOUR NEXT MOVE\n\nDrop us your links. We’ll come back with what we found.\n\nYour website and the p",
+      "tag": "SECTION",
+      "layout": "sticky",
+      "top": 17585,
+      "width": 1440,
+      "height": 1227,
+      "font": "IT, \"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "line": "normal",
+      "spacing": "normal",
+      "color": "rgb(246, 242, 234)",
+      "background": "rgb(16, 12, 10)"
+    },
+    {
+      "text": "Drop us your links. We’ll come back with what we found.",
+      "tag": "H2",
+      "layout": "static",
+      "top": 17745,
+      "width": 638,
+      "height": 331,
+      "font": "V2Serif, Georgia, serif",
+      "weight": "400",
+      "size": "80.64px",
+      "line": "79.0272px",
+      "spacing": "-1.77408px",
+      "color": "rgb(246, 242, 234)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "STRAIGHT ANSWERS\n\nWhat people ask us first\n01\nWhat does MyTech Upgrade do?\n\nWe take a customer ",
+      "tag": "SECTION",
+      "layout": "sticky",
+      "top": 19442,
+      "width": 1440,
+      "height": 900,
+      "font": "IT, \"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "line": "normal",
+      "spacing": "normal",
+      "color": "rgb(22, 17, 14)",
+      "background": "rgb(246, 242, 234)"
+    },
+    {
+      "text": "What people ask us first",
+      "tag": "H2",
+      "layout": "relative",
+      "top": 19621,
+      "width": 887,
+      "height": 75,
+      "font": "V2Serif, Georgia, serif",
+      "weight": "400",
+      "size": "80.64px",
+      "line": "72.576px",
+      "spacing": "-1.77408px",
+      "color": "rgb(22, 17, 14)",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "text": "Your business is next.\nStart your upgrade\n↗\n\nTHROW THE LETTERS · TAP THE ARROW\n\n© MYTECH UPGRAD",
+      "tag": "FOOTER",
+      "layout": "relative",
+      "top": 22599,
+      "width": 1440,
+      "height": 900,
+      "font": "IT, \"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "weight": "400",
+      "size": "16px",
+      "line": "normal",
+      "spacing": "normal",
+      "color": "rgb(246, 242, 234)",
+      "background": "rgb(22, 17, 14)"
+    },
+    {
+      "text": "Your business is next.",
+      "tag": "H2",
+      "layout": "static",
+      "top": 22663,
+      "width": 545,
+      "height": 60,
+      "font": "IT, \"Inter Tight\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "weight": "500",
+      "size": "63.36px",
+      "line": "60.192px",
+      "spacing": "-2.8512px",
+      "color": "rgb(246, 242, 234)",
+      "background": "rgba(0, 0, 0, 0)"
+    }
+  ]
+}

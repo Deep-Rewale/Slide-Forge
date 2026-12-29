@@ -1,0 +1,964 @@
+{
+  "layouts": [
+    {
+      "id": "light-1440",
+      "height": 252,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        7
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "light-768",
+      "height": 231,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        7
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "dark-1440",
+      "height": 252,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        7
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "dark-768",
+      "height": 231,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        7
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "light-320",
+      "height": 328,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        4,
+        3
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "light-390",
+      "height": 345,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        4,
+        3
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "dark-320",
+      "height": 328,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        4,
+        3
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "dark-390",
+      "height": 345,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        4,
+        3
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "light-360",
+      "height": 335,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        4,
+        3
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "light-375",
+      "height": 340,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        4,
+        3
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "dark-360",
+      "height": 335,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        4,
+        3
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "dark-375",
+      "height": 340,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        4,
+        3
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "light-430",
+      "height": 354,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        4,
+        3
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "light-680",
+      "height": 337,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        4,
+        3
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "dark-430",
+      "height": 354,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        4,
+        3
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "dark-680",
+      "height": 337,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        4,
+        3
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "light-681",
+      "height": 231,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        7
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "dark-681",
+      "height": 231,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        7
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "light-820",
+      "height": 231,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        7
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "dark-820",
+      "height": 231,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        7
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "light-1024",
+      "height": 231,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        7
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "dark-1024",
+      "height": 231,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        7
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "light-1279",
+      "height": 235,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        7
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "dark-1279",
+      "height": 235,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        7
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "light-1280",
+      "height": 235,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        7
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "dark-1280",
+      "height": 235,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        7
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "light-1920",
+      "height": 252,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        7
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    },
+    {
+      "id": "dark-1920",
+      "height": 252,
+      "labels": [
+        "PDF",
+        "DOCX",
+        "XLSX",
+        "CSV",
+        "PPTX",
+        "TXT",
+        "Images"
+      ],
+      "rowCounts": [
+        7
+      ],
+      "overlaps": false,
+      "overflow": false,
+      "controls": 0,
+      "animations": 0
+    }
+  ],
+  "accessibility": [
+    {
+      "id": "light-1440",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-768",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1440",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-768",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-320",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-390",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-320",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-390",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-360",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-375",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-360",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-375",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-430",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-680",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-430",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-680",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-681",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-681",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-820",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-820",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-1024",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1024",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-1279",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1279",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-1280",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1280",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "light-1920",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "id": "dark-1920",
+      "passes": 13,
+      "violations": [],
+      "incomplete": []
+    }
+  ],
+  "taste": [
+    {
+      "id": "light-1440",
+      "findings": []
+    },
+    {
+      "id": "light-768",
+      "findings": []
+    },
+    {
+      "id": "dark-1440",
+      "findings": []
+    },
+    {
+      "id": "dark-768",
+      "findings": []
+    },
+    {
+      "id": "light-390",
+      "findings": []
+    },
+    {
+      "id": "dark-390",
+      "findings": []
+    }
+  ],
+  "hover": [
+    {
+      "index": 0,
+      "durations": [
+        240,
+        240,
+        240
+      ],
+      "moved": [
+        0
+      ],
+      "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, 0, -4)",
+      "restored": true,
+      "layoutStable": true
+    },
+    {
+      "index": 1,
+      "durations": [
+        240,
+        240,
+        240
+      ],
+      "moved": [
+        1
+      ],
+      "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, 0, -4)",
+      "restored": true,
+      "layoutStable": true
+    },
+    {
+      "index": 2,
+      "durations": [
+        240,
+        240,
+        240
+      ],
+      "moved": [
+        2
+      ],
+      "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, 0, -4)",
+      "restored": true,
+      "layoutStable": true
+    },
+    {
+      "index": 3,
+      "durations": [
+        240,
+        240,
+        240
+      ],
+      "moved": [
+        3
+      ],
+      "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, 0, -4)",
+      "restored": true,
+      "layoutStable": true
+    },
+    {
+      "index": 4,
+      "durations": [
+        240,
+        240,
+        240
+      ],
+      "moved": [
+        4
+      ],
+      "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, 0, -4)",
+      "restored": true,
+      "layoutStable": true
+    },
+    {
+      "index": 5,
+      "durations": [
+        240,
+        240,
+        240
+      ],
+      "moved": [
+        5
+      ],
+      "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, 0, -4)",
+      "restored": true,
+      "layoutStable": true
+    },
+    {
+      "index": 6,
+      "durations": [
+        240,
+        240,
+        240
+      ],
+      "moved": [
+        6
+      ],
+      "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, 0, -4)",
+      "restored": true,
+      "layoutStable": true
+    }
+  ],
+  "initialMedia": [
+    {
+      "width": 1440,
+      "requests": [
+        "grasslands-Cp4aFgPV.webp"
+      ]
+    },
+    {
+      "width": 768,
+      "requests": [
+        "grasslands-Cp4aFgPV.webp"
+      ]
+    },
+    {
+      "width": 390,
+      "requests": [
+        "grasslands-Cp4aFgPV.webp"
+      ]
+    }
+  ],
+  "errors": [],
+  "reducedMotion": {
+    "transform": "none",
+    "animations": 0
+  },
+  "system-dark": "rgb(51, 53, 57)",
+  "system-light": "rgb(255, 255, 255)",
+  "badges": [
+    [
+      "PDF",
+      [
+        231,
+        0,
+        11
+      ],
+      4.77
+    ],
+    [
+      "DOCX",
+      [
+        21,
+        93,
+        252
+      ],
+      5.25
+    ],
+    [
+      "XLSX",
+      [
+        0,
+        122,
+        85
+      ],
+      5.36
+    ],
+    [
+      "CSV",
+      [
+        0,
+        120,
+        111
+      ],
+      5.36
+    ],
+    [
+      "PPTX",
+      [
+        202,
+        53,
+        0
+      ],
+      5.22
+    ],
+    [
+      "TXT",
+      [
+        69,
+        85,
+        108
+      ],
+      7.58
+    ],
+    [
+      "Images",
+      [
+        127,
+        34,
+        254
+      ],
+      5.89
+    ]
+  ]
+}

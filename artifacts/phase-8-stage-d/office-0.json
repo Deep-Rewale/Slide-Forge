@@ -1,0 +1,163 @@
+﻿{
+    "application":  "16.0",
+    "build":  "16.0.20326.20318",
+    "decks":  [
+                  {
+                      "name":  "boardroom",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true,
+                      "editsReopened":  true
+                  },
+                  {
+                      "name":  "swiss-grid",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true,
+                      "editsReopened":  true
+                  },
+                  {
+                      "name":  "data-intelligence",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  3,
+                      "pictures":  1,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true,
+                      "editsReopened":  true
+                  },
+                  {
+                      "name":  "cinematic",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  3,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true,
+                      "editsReopened":  true
+                  },
+                  {
+                      "name":  "legacy-brief",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  0,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true,
+                      "editsReopened":  false
+                  },
+                  {
+                      "name":  "fallback-proof",
+                      "count":  4,
+                      "charts":  0,
+                      "tables":  1,
+                      "pictures":  0,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true,
+                      "editsReopened":  false
+                  },
+                  {
+                      "name":  "venture",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true,
+                      "editsReopened":  true
+                  },
+                  {
+                      "name":  "dispatch",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  3,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true,
+                      "editsReopened":  true
+                  },
+                  {
+                      "name":  "research-folio",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true,
+                      "editsReopened":  true
+                  },
+                  {
+                      "name":  "obsidian-systems",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true,
+                      "editsReopened":  true
+                  },
+                  {
+                      "name":  "studio-pop",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  3,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true,
+                      "editsReopened":  true
+                  },
+                  {
+                      "name":  "atelier",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  4,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true,
+                      "editsReopened":  true
+                  },
+                  {
+                      "name":  "campaign-signal",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  2,
+                      "outlyingTextBounds":  [
+
+                                             ],
+                      "slideshow":  true,
+                      "editsReopened":  true
+                  }
+              ],
+    "editsReopened":  true
+}

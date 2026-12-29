@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SlideForge | Navbar motion review</title>
+  <style>
+    :root { color-scheme: light; font: 16px/1.5 system-ui, sans-serif; color: #191919; background: #fff; }
+    body { max-width: 1160px; margin: 0 auto; padding: 3% 4% 6%; }
+    h1, h2 { font-weight: 600; letter-spacing: -.035em; line-height: 1.15; }
+    h1 { font-size: clamp(2rem, 4vw, 3.25rem); margin-bottom: .25em; }
+    h2 { margin: 0 0 .5em; font-size: 1.5rem; }
+    p { max-width: 75ch; }
+    a { color: inherit; text-underline-offset: .2em; }
+    section { margin-top: 2em; padding-top: 1.5em; border-top: 1px solid #ddd; }
+    img, video { display: block; max-width: 100%; height: auto; margin-top: 1em; }
+    summary { cursor: pointer; padding: .5em 0; font-weight: 600; }
+    :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    details { margin: .5em 0; }
+    figure { margin: 1em 0; }
+    figcaption { font-size: .95rem; }
+    .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2em; }
+    @media (max-width: 750px) { .pair { display: block; } }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="http://localhost:5173/">Try the live homepage</a>
+    <h1>Navbar motion review</h1>
+    <p>Open a recording to see the production build in motion. For the entrance, open or reload the live homepage at the top of the page.</p>
+    <section>
+      <h2>Theme reveal</h2>
+      <p>Click the sun or moon to switch themes. The circle expands from the icon over 560 ms while the presentation keeps its own colors.</p>
+      <details>
+        <summary>Play light to dark and back</summary>
+        <img src="theme-reveal.webp" width="1160" height="744" alt="The theme changes in an expanding circle around the appearance control, then reverses on a second selection.">
+      </details>
+      <div class="pair">
+        <figure><figcaption>Light to dark, 200 ms</figcaption><img src="reveal-dark.png" alt="A dark circle expands over the pale background."></figure>
+        <figure><figcaption>Dark to light, 200 ms</figcaption><img src="reveal-light.png" alt="A light circle expands over the dark background."></figure>
+      </div>
+    </section>
+    <section>
+      <h2>Controls and scrolling</h2>
+      <details>
+        <summary>Play the entrance, hover, press and release</summary>
+        <img src="navbar.webp" alt="The navbar slides down from above, the labels appear in sequence, the Features link darkens, and Get Started compresses and releases.">
+      </details>
+      <details>
+        <summary>Play mobile opening and dismissal</summary>
+        <img src="mobile-menu.webp" alt="The existing menu and close icons crossfade while the mobile panel opens and closes.">
+      </details>
+      <p>First FAQ jump and return via the logo</p>
+      <video src="anchor-scroll.webm" controls muted playsinline preload="metadata" aria-label="Silent recording of the first FAQ jump and return home"></video>
+      <p>The animated images sample real browser animations at 15–20 ms intervals with pauses between actions. The scrolling video runs in real time.</p>
+    </section>
+    <section>
+      <h2>Before and after</h2>
+      <p>Each pair uses the same viewport, theme and interaction state. The first image is the approved production baseline. The second is the implementation after the animation settles.</p>
+      <details open>
+        <summary>Desktop, 1440 px</summary>
+        <figure><figcaption>Light, before</figcaption><img src="before-light-1440.png" alt="Original light desktop navbar"></figure>
+        <figure><figcaption>Light, after</figcaption><img src="after-light-1440.png" alt="Settled light desktop navbar"></figure>
+        <figure><figcaption>Dark, before</figcaption><img src="before-dark-1440.png" alt="Original dark desktop navbar"></figure>
+        <figure><figcaption>Dark, after</figcaption><img src="after-dark-1440.png" alt="Settled dark desktop navbar"></figure>
+      </details>
+      <details>
+        <summary>Tablet, 768 px</summary>
+        <figure><figcaption>Light, before</figcaption><img src="before-light-768.png" alt="Original light tablet navbar"></figure>
+        <figure><figcaption>Light, after</figcaption><img src="after-light-768.png" alt="Settled light tablet navbar"></figure>
+        <figure><figcaption>Dark, before</figcaption><img src="before-dark-768.png" alt="Original dark tablet navbar"></figure>
+        <figure><figcaption>Dark, after</figcaption><img src="after-dark-768.png" alt="Settled dark tablet navbar"></figure>
+      </details>
+      <details>
+        <summary>Phone, 390 px</summary>
+        <div class="pair">
+          <figure><figcaption>Light, before</figcaption><img src="before-light-390.png" alt="Original light phone navbar"><img src="before-light-390-open.png" alt="Original open light menu"></figure>
+          <figure><figcaption>Light, after</figcaption><img src="after-light-390.png" alt="Settled light phone navbar"><img src="after-light-390-open.png" alt="Settled open light menu"></figure>
+          <figure><figcaption>Dark, before</figcaption><img src="before-dark-390.png" alt="Original dark phone navbar"><img src="before-dark-390-open.png" alt="Original open dark menu"></figure>
+          <figure><figcaption>Dark, after</figcaption><img src="after-dark-390.png" alt="Settled dark phone navbar"><img src="after-dark-390-open.png" alt="Settled open dark menu"></figure>
+        </div>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

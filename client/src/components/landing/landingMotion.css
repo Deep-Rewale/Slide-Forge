@@ -1,0 +1,77 @@
+/* Hallmark · SlideForge · Landing motion · component */
+/* Keep the approved navigation geometry and immediate keyboard focus styles. */
+.forge-nav-appearance svg, .forge-menu-toggle svg {
+  grid-area: 1 / 1;
+  opacity: 0;
+  pointer-events: none;
+}
+.forge-nav-appearance[data-mode="light"] svg:nth-of-type(1),
+.forge-nav-appearance[data-mode="dark"] svg:nth-of-type(2),
+.forge-menu-toggle[aria-expanded="false"] .lucide-menu,
+.forge-menu-toggle[aria-expanded="true"] .lucide-x {
+  opacity: 1;
+}
+
+/* Capture complete palettes, never interpolated foreground/background pairs. */
+html[data-forge-palette] .forge-landing :is(a, button, .transition-colors, .forge-deck-media, .forge-faq-row svg) {
+  transition-duration: 0s !important;
+}
+html[data-forge-reveal]::view-transition { pointer-events: none; }
+html[data-forge-reveal]::view-transition-group(root),
+html[data-forge-reveal]::view-transition-old(root),
+html[data-forge-reveal]::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+@keyframes forge-theme-reveal {
+  from { clip-path: circle(0 at var(--forge-origin)); }
+  to { clip-path: circle(var(--forge-radius) at var(--forge-origin)); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Deck paper must switch with the reel; the spotlight has its own fade. */
+  .forge-landing :is(button, a):where(:not(.forge-deck-card)) {
+    transition: background-color var(--motion-fast), color var(--motion-fast), border-color var(--motion-fast);
+  }
+  .forge-landing .forge-button:active { scale: .985; }
+  .forge-header :is(.forge-nav-links, .forge-mobile-menu) a:not(.forge-button) {
+    transition: color var(--motion-fast) var(--motion-ease);
+  }
+  .forge-landing a:not(:focus-visible) .forge-nav-label::after {
+    transition: transform var(--nav-underline-duration) cubic-bezier(.4, 0, .2, 1);
+  }
+  .forge-header .forge-button {
+    transition: background-color var(--motion-fast) var(--motion-ease), scale var(--motion-state) var(--motion-ease);
+  }
+  .forge-header .forge-button:active { transition-duration: var(--motion-fast); }
+  .forge-header .forge-nav-appearance { transition: background-color var(--motion-fast) var(--motion-ease); }
+  .forge-nav-appearance svg, .forge-menu-toggle svg {
+    transition: opacity var(--motion-fast), transform var(--motion-state) var(--motion-ease);
+  }
+  .forge-nav-appearance:not([data-mode="light"]) svg:nth-of-type(1),
+  .forge-nav-appearance:not([data-mode="dark"]) svg:nth-of-type(2),
+  .forge-menu-toggle[aria-expanded="false"] .lucide-x {
+    transform: rotate(-30deg) scale(.82);
+  }
+  .forge-menu-toggle[aria-expanded="true"] .lucide-menu { transform: rotate(30deg) scale(.82); }
+  html[data-forge-reveal]::view-transition-new(root) {
+    animation: forge-theme-reveal 560ms cubic-bezier(.3, 0, .18, 1) both;
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .forge-formats .file-card, .forge-formats .file-card-banner {
+    transition: transform var(--motion-enter) var(--motion-ease);
+  }
+  .forge-formats .file-card::before {
+    content: "";
+    position: absolute;
+    inset: 30% 8% 0;
+    border-radius: .4rem;
+    box-shadow: 0 9px 12px var(--file-shadow);
+    opacity: 0;
+    transition: opacity var(--motion-enter) var(--motion-ease);
+  }
+  .forge-formats li:hover .file-card { transform: translateY(-4px) rotate(-3deg); }
+  .forge-formats li:hover .file-card::before { opacity: 1; }
+  .forge-formats li:hover .file-card-banner { transform: translate(2px, 1px) rotate(3deg); }
+}

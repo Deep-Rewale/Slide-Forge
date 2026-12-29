@@ -1,0 +1,74 @@
+
+> slideforge-client@0.1.0 test:auth-ui
+> node --test test/auth-google-ui.test.mjs
+
+TAP version 13
+# Subtest: login and registration fit desktop, tablet and mobile; Google is reachable by keyboard
+ok 1 - login and registration fit desktop, tablet and mobile; Google is reachable by keyboard
+  ---
+  duration_ms: 5489.2757
+  type: 'test'
+  ...
+# Subtest: availability hides disabled controls while leaving password registration, login and logout usable
+ok 2 - availability hides disabled controls while leaving password registration, login and logout usable
+  ---
+  duration_ms: 1676.6578
+  type: 'test'
+  ...
+# Subtest: registration and returning login round-trip through the real API and preserve a project destination
+not ok 3 - registration and returning login round-trip through the real API and preserve a project destination
+  ---
+  duration_ms: 13859.5114
+  type: 'test'
+  location: 'C:\\Users\\Welcome\\Downloads\\SlideForge\\client\\test\\auth-google-ui.test.mjs:160:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    locator.waitFor: Timeout 12000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Account', exact: true }) to be visible
+    
+  code: 'ERR_TEST_FAILURE'
+  name: 'TimeoutError'
+  stack: |-
+    workspace (C:\Users\Welcome\Downloads\SlideForge\client\test\auth-google-ui.test.mjs:33:53)
+    TestContext.<anonymous> (C:\Users\Welcome\Downloads\SlideForge\client\test\auth-google-ui.test.mjs:207:9)
+  ...
+# Subtest: pending actions block duplicates; startup errors, cancellation, collisions and expiry are readable
+ok 4 - pending actions block duplicates; startup errors, cancellation, collisions and expiry are readable
+  ---
+  duration_ms: 2125.0218
+  type: 'test'
+  ...
+# Subtest: account settings and linking are keyboard-accessible and use the exact pending ETag and verified email
+ok 5 - account settings and linking are keyboard-accessible and use the exact pending ETag and verified email
+  ---
+  duration_ms: 2084.8303
+  type: 'test'
+  ...
+# Subtest: on mobile, expired confirmations can restart and logout 503 can be retried
+ok 6 - on mobile, expired confirmations can restart and logout 503 can be retried
+  ---
+  duration_ms: 1881.1609
+  type: 'test'
+  ...
+# Subtest: a lost session returns to login without carrying the linking confirmation URL forward
+ok 7 - a lost session returns to login without carrying the linking confirmation URL forward
+  ---
+  duration_ms: 278.8126
+  type: 'test'
+  ...
+# Subtest: a newer password session revokes pending confirmation without signing out the older browser
+ok 8 - a newer password session revokes pending confirmation without signing out the older browser
+  ---
+  duration_ms: 2075.3205
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 7
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 32253.8469

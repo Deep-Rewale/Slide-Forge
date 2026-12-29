@@ -1,0 +1,110 @@
+[
+  {
+    "sameFaqCopy": true,
+    "width": 1440,
+    "theme": "light",
+    "aboveFaq": 4888.96875,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowFaqMatched": true
+  },
+  {
+    "sameFaqCopy": true,
+    "width": 1440,
+    "theme": "dark",
+    "aboveFaq": 4888.96875,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowFaqMatched": true
+  },
+  {
+    "sameFaqCopy": true,
+    "width": 1280,
+    "theme": "light",
+    "aboveFaq": 4601.15625,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowFaqMatched": true
+  },
+  {
+    "sameFaqCopy": true,
+    "width": 1280,
+    "theme": "dark",
+    "aboveFaq": 4601.15625,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowFaqMatched": true
+  },
+  {
+    "sameFaqCopy": true,
+    "width": 1024,
+    "theme": "light",
+    "aboveFaq": 4196.8125,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowFaqMatched": true
+  },
+  {
+    "sameFaqCopy": true,
+    "width": 1024,
+    "theme": "dark",
+    "aboveFaq": 4196.8125,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowFaqMatched": true
+  },
+  {
+    "sameFaqCopy": true,
+    "width": 768,
+    "theme": "light",
+    "aboveFaq": 4672.984375,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowFaqMatched": true
+  },
+  {
+    "sameFaqCopy": true,
+    "width": 768,
+    "theme": "dark",
+    "aboveFaq": 4672.984375,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowFaqMatched": true
+  },
+  {
+    "sameFaqCopy": true,
+    "width": 390,
+    "theme": "light",
+    "aboveFaq": 5134.375,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowFaqMatched": true
+  },
+  {
+    "sameFaqCopy": true,
+    "width": 390,
+    "theme": "dark",
+    "aboveFaq": 5134.375,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowFaqMatched": true
+  },
+  {
+    "sameFaqCopy": true,
+    "width": 320,
+    "theme": "light",
+    "aboveFaq": 5054.078125,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowFaqMatched": true
+  },
+  {
+    "sameFaqCopy": true,
+    "width": 320,
+    "theme": "dark",
+    "aboveFaq": 5054.078125,
+    "positionMatched": true,
+    "changedPixels": 0,
+    "belowFaqMatched": true
+  }
+]

@@ -1,102 +1,143 @@
-import { useState } from 'react';
-import { NavLink, Outlet, useNavigate } from 'react-router-dom';
+import { useEffect, useRef, useState } from 'react';
+import { Link, NavLink, Outlet, useNavigate, useParams } from 'react-router-dom';
 import Logo from '../components/ui/Logo.jsx';
+import Appearance from '../components/ui/Appearance.jsx';
+import StudioIcon from '../components/ui/StudioIcon.jsx';
 import { useAuth } from '../hooks/useAuth.js';
+import { useGoogleAvailability, useOAuthResult } from '../hooks/useGoogleAuth.js';
+import AccountAvatar from '../components/auth/AccountAvatar.jsx';
+import GoogleConnectionDialog from '../components/auth/GoogleConnectionDialog.jsx';
+import Alert from '../components/ui/Alert.jsx';
 
-/** Top bar for the authenticated application area. */
+/** Studio chrome for the project register and source workspace. */
 export default function AppLayout() {
   const { user, logout } = useAuth();
   const navigate = useNavigate();
+  const { projectId } = useParams();
+  const available = useGoogleAvailability();
+  const [googleResult, setGoogleResult] = useOAuthResult('googleLink');
   const [menuOpen, setMenuOpen] = useState(false);
+  const [connectionOpen, setConnectionOpen] = useState(false);
+  const [signingOut, setSigningOut] = useState(false);
+  const [logoutError, setLogoutError] = useState(null);
+  const logoutPending = useRef(false);
+  const account = useRef(null);
+  const accountButton = useRef(null);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    const dismiss = (event) => {
+      if (!account.current?.contains(event.target)) setMenuOpen(false);
+    };
+    document.addEventListener('pointerdown', dismiss);
+    return () => document.removeEventListener('pointerdown', dismiss);
+  }, [menuOpen]);
 
   async function handleLogout() {
-    setMenuOpen(false);
-    await logout();
-    navigate('/', { replace: true });
+    if (logoutPending.current) return;
+    logoutPending.current = true;
+    setSigningOut(true);
+    setLogoutError(null);
+    try {
+      await logout();
+      navigate('/', { replace: true });
+    } catch (error) {
+      setLogoutError(error.status === 503
+        ? 'SlideForge could not finish signing you out. You are still signed in. Please try again.'
+        : 'Could not finish signing out. Please try again.');
+      setMenuOpen(true);
+    } finally {
+      logoutPending.current = false;
+      setSigningOut(false);
+    }
   }
 
-  const initials = (user?.name || '?')
-    .split(' ')
-    .map((part) => part[0])
-    .filter(Boolean)
-    .slice(0, 2)
-    .join('')
-    .toUpperCase();
+  function closeConnection() {
+    setConnectionOpen(false);
+    setGoogleResult(null);
+    accountButton.current?.focus();
+  }
 
-  return (
-    <div className="min-h-screen bg-ink-50/60">
-      <header className="sticky top-0 z-40 border-b border-ink-100 bg-paper/90 backdrop-blur-md">
-        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
-          <div className="flex items-center gap-8">
-            <Logo to="/dashboard" />
-            <nav className="hidden items-center gap-1 md:flex" aria-label="Application">
-              <NavLink
-                to="/dashboard"
-                end
-                className={({ isActive }) =>
-                  `rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
-                    isActive ? 'bg-white text-ink-950 shadow-sm ring-1 ring-ink-100' : 'text-ink-500 hover:text-ink-900'
-                  }`
-                }
-              >
-                Dashboard
-              </NavLink>
-            </nav>
-          </div>
-
-          <div className="relative">
+  const accountControl = (
+          <div className="studio-account" ref={account} onBlur={(event) => {
+            if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setMenuOpen(false);
+          }} onKeyDown={(event) => {
+            if (event.key !== 'Escape' || !menuOpen) return;
+            setMenuOpen(false);
+            accountButton.current?.focus();
+          }}>
             <button
+              ref={accountButton}
               type="button"
               onClick={() => setMenuOpen((open) => !open)}
               aria-expanded={menuOpen}
-              aria-haspopup="menu"
-              className="flex items-center gap-2.5 rounded-full border border-ink-200 bg-white py-1 pl-1 pr-3 transition-colors hover:border-ink-300"
+              aria-controls={menuOpen ? 'studio-account-menu' : undefined}
+              className="studio-account-button motion-press"
             >
-              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-ink-950 text-xs font-semibold text-white">
-                {initials}
-              </span>
-              <span className="hidden max-w-[9rem] truncate text-sm font-medium text-ink-700 sm:block">
-                {user?.name}
-              </span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="h-3.5 w-3.5 text-ink-400">
-                <path d="m6 9 6 6 6-6" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
+              <AccountAvatar name={user?.name} avatar={user?.avatar} />
+              {projectId ? <span className="max-sm:sr-only max-w-[9rem] truncate text-sm font-medium text-ink-700">
+                <span className="sr-only">Account: </span>{user?.name}
+              </span> : <span className="db-account-label font-medium">Account</span>}
+              <StudioIcon name="chevronDown" size={14} />
             </button>
 
-            {menuOpen ? (
-              <>
-                <button
-                  type="button"
-                  aria-label="Close menu"
-                  className="fixed inset-0 z-10 cursor-default"
-                  onClick={() => setMenuOpen(false)}
-                />
-                <div
-                  role="menu"
-                  className="absolute right-0 z-20 mt-2 w-56 overflow-hidden rounded-xl border border-ink-100 bg-white py-1.5 shadow-lg"
-                >
-                  <div className="border-b border-ink-100 px-4 py-2.5">
-                    <p className="truncate text-sm font-semibold text-ink-900">{user?.name}</p>
-                    <p className="truncate text-xs text-ink-400">{user?.email}</p>
-                  </div>
-                  <button
-                    type="button"
-                    role="menuitem"
-                    onClick={handleLogout}
-                    className="w-full px-4 py-2.5 text-left text-sm font-medium text-ink-700 transition-colors hover:bg-ink-50"
-                  >
-                    Sign out
-                  </button>
+            {menuOpen && (
+              <div id="studio-account-menu" className="studio-account-menu motion-enter">
+                <div className="border-b border-ink-100 px-3 py-2.5">
+                  <p className="truncate text-sm font-semibold text-ink-900">{user?.name}</p>
+                  <p className="truncate text-xs text-ink-400">{user?.email}</p>
                 </div>
-              </>
-            ) : null}
+                {available?.googleLogin === true && (
+                  <button type="button" disabled={signingOut} onClick={() => {
+                    // Let the native dialog remember the persistent trigger, not the disappearing menu item.
+                    accountButton.current?.focus({ preventScroll: true });
+                    setMenuOpen(false);
+                    setConnectionOpen(true);
+                  }}>Google connection</button>
+                )}
+                {logoutError && <Alert tone="error" className="m-1">{logoutError}</Alert>}
+                <button type="button" disabled={signingOut} onClick={handleLogout}>
+                  {signingOut ? 'Signing out…' : logoutError ? 'Retry sign out' : 'Sign out'}
+                </button>
+              </div>
+            )}
           </div>
-        </div>
-      </header>
+  );
+  const connection = available?.googleLogin === true && (connectionOpen || googleResult) && (
+    <GoogleConnectionDialog key={user.id} callbackResult={googleResult} onClose={closeConnection} />
+  );
 
-      <main className="mx-auto max-w-6xl px-5 py-8 sm:px-8 sm:py-10">
-        <Outlet context={{ user }} />
-      </main>
+  // The dashboard places the same session controls in its responsive navigation.
+  if (!projectId) return <Outlet context={{ user, accountControl, connection }} />;
+
+  return (
+    <div className="studio-shell">
+      <aside className="studio-rail" aria-label="Workspace navigation">
+        <Logo to="/dashboard" className="studio-rail-mark" />
+        <nav aria-label="Application">
+          <NavLink to="/dashboard" end aria-label="Projects" title="Projects"><StudioIcon name="grid" /></NavLink>
+          <NavLink to={`/projects/${projectId}`} end aria-label="Current project" title="Current project">
+            <StudioIcon name="projects" />
+          </NavLink>
+        </nav>
+        <Link className="studio-rail-footer" to="/" aria-label="Product overview" title="Product overview">
+          <StudioIcon name="external" />
+        </Link>
+      </aside>
+      <div className="studio-shell-body">
+        <header className="studio-topbar">
+          <div className="studio-crumbs">
+            <Logo to="/dashboard" size="sm" className="studio-mobile-logo" />
+            <Link to="/dashboard">Projects</Link>
+            <StudioIcon name="chevron" size={13} />
+            <strong>Source studio</strong>
+          </div>
+          <Appearance />
+          {accountControl}
+        </header>
+        <main className="studio-main"><Outlet context={{ user }} /></main>
+      </div>
+      {connection}
     </div>
   );
 }

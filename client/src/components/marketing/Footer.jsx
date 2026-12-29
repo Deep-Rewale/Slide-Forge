@@ -24,14 +24,14 @@ const LINK_GROUPS = [
 
 export default function Footer() {
   return (
-    <footer className="border-t border-ink-100 bg-white">
+    <footer className="border-t border-ink-100 bg-panel">
       <Container className="py-12 sm:py-16">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-2">
             <Logo />
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-ink-500">
-              Anything in. Presentation out. Turn documents, spreadsheets and images into editable
-              presentations with every claim traced back to its source.
+              Turn documents, spreadsheets and images into editable presentations with source
+              references you can review.
             </p>
             <div className="mt-5 flex flex-wrap gap-1.5">
               {FILE_TYPES.map((type) => (

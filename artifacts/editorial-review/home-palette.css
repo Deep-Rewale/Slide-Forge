@@ -1,0 +1,178 @@
+/* The homepage keeps its existing markup, type, dimensions and breakpoints.
+   Apply color to the interface and decorative layers, never to slide artwork. */
+:root {
+  --review-white: #fff;
+  --review-paper: #f7f8f9;
+  --review-inset: #eff1f3;
+  --review-rule: #dfe2e5;
+  --review-silver: #b9bec5;
+  --review-edge: #7b7e83;
+  --review-muted: #53575e;
+  --review-hover: #303235;
+  --review-ink: #0d0d0d;
+  --review-glow: #16191d10;
+  --review-shade: #16191d20;
+  --review-veil: #ffffffed;
+}
+
+html:has(.forge-landing), body:has(.forge-landing), html .forge-landing {
+  color-scheme: light;
+  background: var(--review-white);
+}
+html .forge-landing {
+  --forge-ink: var(--review-ink);
+  --forge-muted: var(--review-muted);
+  --forge-bright: var(--review-ink);
+  --forge-rule: var(--review-rule);
+  color: var(--forge-ink);
+}
+html .forge-landing :focus-visible { outline-color: var(--review-ink); }
+html .forge-landing .forge-skip { color: var(--review-white); background: var(--review-ink); }
+html .forge-landing .forge-scroll-meter { background: var(--review-ink); }
+html .forge-landing .forge-eyebrow { color: var(--review-muted); }
+
+/* Navigation, hero and original workspace illustration */
+.forge-landing .forge-header[data-scrolled="true"] { background: var(--review-veil); }
+.forge-landing a[aria-label="SlideForge home"] span { color: var(--review-ink); }
+.forge-landing a[aria-label="SlideForge home"] svg path { fill: var(--review-ink); }
+html .forge-landing :is(.forge-nav-links a, .forge-nav-account) { color: var(--review-muted); }
+html .forge-landing :is(.forge-nav-links a, .forge-nav-account):is(:hover, [aria-current]),
+.forge-landing .forge-mobile-menu a:not(.forge-primary):hover { background: var(--review-inset); color: var(--review-ink); }
+.forge-landing :is(.forge-menu-toggle, .forge-mobile-menu) { background: var(--review-white); border-color: var(--review-rule); }
+.forge-landing .forge-mobile-menu { box-shadow: 0 17px 58px var(--review-shade); }
+html .forge-landing :is(.forge-primary, .forge-glass, .forge-opener-skip) {
+  background: var(--review-ink);
+  color: var(--review-white);
+  border-color: var(--review-ink);
+  box-shadow: none;
+}
+html .forge-landing :is(.forge-primary, .forge-glass, .forge-opener-skip):hover {
+  background: var(--review-hover);
+  box-shadow: none;
+  filter: none;
+}
+html .forge-landing :is(.forge-secondary, .forge-white) { color: var(--review-ink); background: var(--review-white); border-color: var(--review-rule); }
+html .forge-landing :is(.forge-secondary, .forge-white):hover { background: var(--review-paper); border-color: var(--review-silver); }
+.forge-landing .forge-hero { background: var(--review-white); }
+.forge-landing .forge-planet { filter: grayscale(1) invert(1); opacity: .46; }
+html .forge-landing .forge-hero h1 span:first-child b { color: var(--review-ink); background: none; }
+.forge-landing .forge-hero-lede p { color: var(--review-muted); }
+.forge-landing .forge-dashboard {
+  background: var(--review-paper);
+  border-color: var(--review-rule);
+  color: var(--review-ink);
+  box-shadow: 0 -5px 47px var(--review-glow), inset 0 1px var(--review-white);
+}
+.forge-landing .forge-dashboard::before {
+  background: linear-gradient(90deg, transparent, var(--review-silver), var(--review-edge), var(--review-silver), transparent);
+  box-shadow: 0 4px 19px var(--review-glow);
+}
+.forge-dashboard :is(.forge-dash-sidebar, .forge-dash-search, .forge-dash-outline li, .forge-dash-bar, .forge-dash-months, .forge-dash-outline > div, .forge-dash-stats span, .forge-dash-stats small) {
+  color: var(--review-muted);
+  border-color: var(--review-rule);
+}
+.forge-dashboard :is(.forge-dash-sidebar > p, .forge-dash-sidebar span, .forge-dash-bar i, .forge-dash-outline > div span),
+.forge-dashboard .forge-dash-outline li::before { color: var(--review-ink); }
+.forge-dashboard .forge-dash-sidebar a:is(:hover, [aria-current]), .forge-dashboard .forge-dash-project { color: var(--review-ink); background: var(--review-inset); }
+.forge-dashboard .forge-dash-status b { background: var(--review-ink); }
+.forge-dashboard :is(.forge-dash-stats div, .forge-dash-chart, .forge-dash-outline) { background: var(--review-white); border-color: var(--review-rule); }
+.forge-dash-chart #forge-chart stop { stop-color: var(--review-silver); }
+.forge-dash-chart svg path[stroke] { stroke: var(--review-edge); }
+.forge-dash-chart svg path:last-child { stroke: var(--review-ink); }
+
+/* Source material and workflow */
+.forge-landing .forge-intro :is(h2, .forge-intro-label) { text-shadow: 0 2px 16px var(--review-white), 0 0 25px var(--review-white); }
+.forge-landing :is(.forge-intro-label, .forge-intro h2 span:nth-child(2)) { color: var(--review-muted); }
+.forge-landing .forge-axon-field, .forge-landing .forge-relay-texture { filter: grayscale(1) invert(1); }
+.forge-landing .forge-intro-label::before, .forge-landing .forge-intro-label::after { background: linear-gradient(90deg, transparent, var(--review-silver)); }
+.forge-landing .forge-formats { background: var(--review-white); }
+.forge-formats :is(.forge-files-track svg, .forge-files-track small, .forge-filter button, .forge-pause-strip) { color: var(--review-muted); }
+.forge-landing .forge-formats :is(.forge-files-track li:hover, .forge-filter button:hover, .forge-filter button[aria-pressed="true"], .forge-pause-strip:hover) { color: var(--review-ink); background: var(--review-inset); }
+.forge-workflow :is(.forge-process, .forge-process-slide) { background: var(--review-paper); border-color: var(--review-rule); }
+.forge-workflow .forge-process-slide[data-kind] {
+  --process-tone: var(--review-white);
+  --process-paper: var(--review-white);
+  --process-highlight: var(--review-silver);
+}
+.forge-workflow .forge-process-scene {
+  background: radial-gradient(ellipse at 35% 46%, var(--process-tone), transparent 52%),
+    radial-gradient(ellipse at 42% 89%, var(--process-highlight), transparent 35%),
+    linear-gradient(125deg, var(--review-paper), var(--review-inset) 74%);
+}
+.forge-workflow .forge-process-titles { background: none; color: var(--review-ink); }
+.forge-workflow :is(.forge-process-sheet, .forge-process-sheet-shadow) { color: var(--review-ink); border-color: var(--review-rule); box-shadow: 0 25px 58px var(--review-shade); }
+.forge-workflow .forge-process-caption { border-color: var(--review-silver); text-shadow: 0 3px 18px var(--review-white); }
+.forge-workflow .forge-process-caption::after, .forge-workflow .forge-process-clock { background: var(--review-edge); }
+.forge-workflow .forge-process-caption p:is(:first-child, :last-child), .forge-workflow .forge-process-sheet small { color: var(--review-muted); }
+.forge-workflow .forge-process-rail a { color: var(--review-ink); border-color: var(--review-silver); background: var(--review-white); box-shadow: 0 8px 18px var(--review-glow); }
+.forge-workflow .forge-process-rail a[aria-current] { color: var(--review-white); border-color: var(--review-ink); background: var(--review-ink); }
+.forge-workflow .forge-process-rail a:hover, .forge-workflow .forge-process-play:hover { border-color: var(--review-ink); }
+.forge-workflow .forge-process-play:hover { color: var(--review-ink); }
+.forge-workflow .forge-process-rings, .forge-workflow .forge-process-rings::before, .forge-workflow .forge-process-rings::after { border-color: var(--review-rule); }
+
+/* Feature tabs, gallery and example dialog */
+.forge-features .forge-tabs { background: var(--review-inset); }
+.forge-features .forge-tabs button { color: var(--review-muted); }
+.forge-features .forge-tabs button[aria-selected="true"] { color: var(--review-ink); }
+.forge-features .forge-tab-slab { background: var(--review-white); }
+.forge-features .forge-tab-progress { background: var(--review-ink); }
+.forge-features .forge-feature-description li span { color: var(--review-ink); }
+.forge-features .forge-evidence :is(button[aria-pressed="true"], button:hover) { background: var(--review-inset); border-color: var(--review-edge); }
+.forge-features .forge-evidence [aria-live] { border-color: var(--review-edge); }
+.forge-features .forge-feature-art { background: radial-gradient(ellipse at 49% 63%, var(--review-silver), var(--review-inset) 56%, var(--review-paper) 85%); border-color: var(--review-rule); }
+.forge-features :is(.forge-art-sheet, .forge-chart-card) { color: var(--review-ink); border-color: var(--review-rule); background: var(--review-white); box-shadow: 0 24px 50px var(--review-shade); }
+.forge-features .forge-art-sheet-back { background: var(--review-silver); }
+.forge-features .forge-chart-card > div { background: var(--review-paper); }
+.forge-features .forge-feature-chart i { background: var(--review-silver); }
+.forge-features .forge-feature-chart i[data-selected="true"] { background: var(--review-ink); }
+.forge-landing .forge-gallery { --reel-line: var(--review-rule); --reel-surface: var(--review-white); background: var(--reel-surface); }
+html .forge-landing :is(.forge-gallery-intro, .forge-gallery-index, .forge-deck-caption small, .forge-ribbon-index, .forge-ribbon-caption) { color: var(--review-muted); }
+.forge-landing :is(.forge-gallery-intro a:hover, .forge-ribbon-headline, .forge-ribbon-headline span:last-child) { color: var(--review-ink); }
+.forge-landing .forge-gallery-intro a { border-color: var(--review-edge); }
+.forge-landing .forge-deck-media { background: var(--review-paper); outline-color: var(--review-rule); }
+.forge-landing .forge-deck-card:is(:hover, :focus-visible) .forge-deck-media { outline-color: var(--review-edge); }
+.forge-landing .forge-deck-arrow { border-color: var(--review-white); background: var(--review-ink); color: var(--review-white); }
+.forge-landing :is(.forge-deck-hover-label, .forge-ribbon-cross span) { color: var(--review-ink); background: var(--review-white); }
+.forge-landing .forge-ribbon-index i::after { background: var(--review-edge); }
+.forge-landing .forge-deck-dialog { color: var(--review-ink); background: var(--review-white); }
+.forge-landing .forge-deck-detail-copy button[aria-pressed="true"] { background: var(--review-inset); border-color: var(--review-edge); }
+
+/* Original FAQ, closing ribbon and static footer */
+.forge-landing .forge-faq { background: var(--review-white); }
+.forge-landing .forge-faq-dots { filter: grayscale(1); opacity: .22; }
+.forge-landing .forge-faq::after {
+  background: linear-gradient(transparent 52%, var(--review-veil) 81%, var(--review-white)),
+    radial-gradient(ellipse at 50% 31%, var(--review-white), transparent 65%);
+}
+html .forge-landing .forge-faq h2, .forge-landing .forge-faq-row :is(button, button:hover, svg) { color: var(--review-ink); }
+.forge-landing .forge-faq-glass { border-color: var(--review-rule); background: var(--review-veil); box-shadow: 0 24px 82px var(--review-glow); }
+.forge-landing .forge-faq-row + .forge-faq-row { border-color: var(--review-rule); }
+.forge-landing .forge-faq-answer p, .forge-landing .forge-close-copy p { color: var(--review-muted); }
+.forge-landing .forge-closing { background: var(--review-white); }
+.forge-landing .forge-closing .forge-ribbon { filter: grayscale(1) invert(1); }
+.forge-landing .forge-closing::before {
+  background: linear-gradient(var(--review-white), transparent 25%, transparent 69%, var(--review-white)),
+    radial-gradient(ellipse at 50% 38%, var(--review-veil), transparent 70%);
+}
+.forge-landing .forge-footer {
+  --footer-ink: var(--review-white);
+  --footer-violet: var(--review-edge);
+  --footer-highlight: var(--review-silver);
+  --footer-rule: var(--review-rule);
+  --footer-accent: var(--review-ink);
+  color: var(--review-ink);
+}
+.forge-landing .forge-footer-flare { filter: grayscale(1) invert(1); opacity: .38; }
+.forge-landing .forge-footer-wordmark span { color: var(--review-ink); background: none; }
+html .forge-landing .forge-footer-links h2, .forge-landing .forge-footer-shortcuts p { color: var(--review-ink); }
+html .forge-landing .forge-footer-links a, .forge-landing .forge-footer-bottom-inner { color: var(--review-muted); }
+html .forge-landing .forge-footer-shortcuts a { background: var(--review-white); }
+html .forge-landing .forge-footer-shortcuts a:hover { background: var(--review-inset); translate: none; }
+.forge-landing .forge-footer-cta:hover b { rotate: none; }
+.forge-landing .forge-footer * { animation: none !important; transition: none !important; }
+
+/* Retain the original loading sequence on white. */
+.forge-landing .forge-opener-curtain { background: var(--review-white); }
+.forge-landing .forge-opener-stage canvas { filter: grayscale(1) invert(1); }
+.forge-landing :is(.forge-opener-controls, .forge-opener-brand svg, .forge-opener-number small, .forge-opener-label, .forge-opener-status) { color: var(--review-ink); }
+.forge-landing .forge-opener-counter circle { fill: var(--review-ink); }

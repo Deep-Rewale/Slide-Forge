@@ -1,0 +1,61 @@
+[
+  {
+    "name": "bricolage-grotesque-latin.woff2",
+    "ok": true,
+    "title": "Bricolage Grotesque 96pt ExtraBold",
+    "axes": [
+      {
+        "tag": "opsz",
+        "name": "Optical size",
+        "minValue": 12,
+        "maxValue": 96,
+        "defaultValue": 96
+      },
+      {
+        "tag": "wght",
+        "name": "Weight",
+        "minValue": 200,
+        "maxValue": 800,
+        "defaultValue": 800
+      },
+      {
+        "tag": "wdth",
+        "name": "Width",
+        "minValue": 75,
+        "maxValue": 100,
+        "defaultValue": 100
+      }
+    ],
+    "fallback": false
+  },
+  {
+    "name": "geist-latin.woff2",
+    "ok": true,
+    "title": "Geist",
+    "axes": [
+      {
+        "tag": "wght",
+        "name": "Weight",
+        "minValue": 100,
+        "maxValue": 900,
+        "defaultValue": 400
+      }
+    ],
+    "fallback": false
+  },
+  {
+    "name": "geist-mono-latin.woff2",
+    "ok": true,
+    "title": "Geist Mono",
+    "axes": [
+      {
+        "tag": "wght",
+        "name": "Weight",
+        "minValue": 100,
+        "maxValue": 900,
+        "defaultValue": 400
+      }
+    ],
+    "fallback": false
+  }
+]

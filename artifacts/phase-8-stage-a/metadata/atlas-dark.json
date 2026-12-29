@@ -1,0 +1,354 @@
+{
+  "id": "atlas-dark",
+  "title": "Operating review — controlled layout atlas",
+  "theme": "dark",
+  "mode": "controlled-atlas",
+  "presentationId": "6b1143a71cbe195cc604ebfc",
+  "planVersion": 1,
+  "sourceFormats": [
+    "csv",
+    "png"
+  ],
+  "planningMs": 176,
+  "exportMs": 449,
+  "planBytes": 6230,
+  "bytes": 284507,
+  "slides": 15,
+  "charts": 1,
+  "workbooks": 1,
+  "pictures": 1,
+  "notes": 15,
+  "tables": 1,
+  "duplicateObjectIds": [],
+  "warnings": [],
+  "types": [
+    "title",
+    "agenda",
+    "section",
+    "executive-summary",
+    "text",
+    "comparison",
+    "metric",
+    "chart",
+    "table",
+    "timeline",
+    "process",
+    "quote",
+    "image",
+    "conclusion",
+    "appendix"
+  ],
+  "slideTitles": [
+    "Title view",
+    "Agenda view",
+    "Section view",
+    "Executive summary view",
+    "Text view",
+    "Comparison view",
+    "Metric view",
+    "Chart view",
+    "Table view",
+    "Timeline view",
+    "Process view",
+    "Quote view",
+    "Image view",
+    "Conclusion view",
+    "Appendix view"
+  ],
+  "plan": {
+    "title": "Operating review — controlled layout atlas",
+    "subtitle": "Q3 results and outlook",
+    "objective": "Summarize Q3 performance for the leadership team",
+    "audience": "Leadership team",
+    "estimatedSlideCount": 15,
+    "themeHints": [],
+    "slides": [
+      {
+        "slideNumber": 1,
+        "type": "title",
+        "title": "Title view",
+        "subtitle": "Prepared for the leadership team",
+        "keyPoints": [],
+        "bodyContent": "",
+        "visualRecommendation": "",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Keep this to two minutes; the appendix holds the detail."
+      },
+      {
+        "slideNumber": 2,
+        "type": "agenda",
+        "title": "Agenda view",
+        "subtitle": "",
+        "keyPoints": [
+          "Results overview",
+          "Regional deep dive",
+          "Risks and outlook",
+          "Decisions needed"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Keep this to two minutes; the appendix holds the detail."
+      },
+      {
+        "slideNumber": 3,
+        "type": "section",
+        "title": "Section view",
+        "subtitle": "Part one of three",
+        "keyPoints": [],
+        "bodyContent": "",
+        "visualRecommendation": "",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Keep this to two minutes; the appendix holds the detail."
+      },
+      {
+        "slideNumber": 4,
+        "type": "executive-summary",
+        "title": "Executive summary view",
+        "subtitle": "",
+        "keyPoints": [
+          "Revenue grew 12% quarter over quarter",
+          "Churn improved to 3.1%",
+          "Two regions opened ahead of plan"
+        ],
+        "bodyContent": "All figures are drawn from the attached workbook and CSV extract.",
+        "visualRecommendation": "",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Keep this to two minutes; the appendix holds the detail."
+      },
+      {
+        "slideNumber": 5,
+        "type": "text",
+        "title": "Text view",
+        "subtitle": "",
+        "keyPoints": [
+          "Pipeline coverage holds at 3.2x",
+          "Hiring plan is on track"
+        ],
+        "bodyContent": "Details are tracked in the operating review.",
+        "visualRecommendation": "",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Keep this to two minutes; the appendix holds the detail."
+      },
+      {
+        "slideNumber": 6,
+        "type": "comparison",
+        "title": "Comparison view",
+        "subtitle": "",
+        "keyPoints": [
+          "North: 14% growth",
+          "North: 3.0% churn",
+          "South: 2% growth",
+          "South: 4.4% churn"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Keep this to two minutes; the appendix holds the detail."
+      },
+      {
+        "slideNumber": 7,
+        "type": "metric",
+        "title": "Metric view",
+        "subtitle": "",
+        "keyPoints": [
+          "12% revenue growth",
+          "3.1% churn rate",
+          "3.2x pipeline coverage",
+          "94% CSAT"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Keep this to two minutes; the appendix holds the detail."
+      },
+      {
+        "slideNumber": 8,
+        "type": "chart",
+        "title": "Chart view",
+        "subtitle": "",
+        "keyPoints": [
+          "North leads growth",
+          "South is nearly flat"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "",
+        "chartRecommendation": {
+          "chartType": "bar",
+          "description": "Compare revenue by region"
+        },
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143a01cbe195cc604ebf8",
+            "fileName": "atlas-figures.csv",
+            "refKey": "csv:r2",
+            "format": "csv",
+            "label": "Row 2",
+            "row": 2
+          }
+        ],
+        "speakerNotes": "Keep this to two minutes; the appendix holds the detail."
+      },
+      {
+        "slideNumber": 9,
+        "type": "table",
+        "title": "Table view",
+        "subtitle": "",
+        "keyPoints": [
+          "Exact figures by quarter"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "",
+        "chartRecommendation": null,
+        "tableRecommendation": {
+          "description": "Quarterly detail by region",
+          "columns": [
+            "Region",
+            "Q1",
+            "Q2",
+            "Q3"
+          ]
+        },
+        "sourceReferences": [
+          {
+            "fileId": "6b1143a01cbe195cc604ebf8",
+            "fileName": "atlas-figures.csv",
+            "refKey": "csv:r2",
+            "format": "csv",
+            "label": "Row 2",
+            "row": 2
+          }
+        ],
+        "speakerNotes": "Keep this to two minutes; the appendix holds the detail."
+      },
+      {
+        "slideNumber": 10,
+        "type": "timeline",
+        "title": "Timeline view",
+        "subtitle": "",
+        "keyPoints": [
+          "Kickoff in July",
+          "Beta in August",
+          "General availability in September",
+          "Review in October"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Keep this to two minutes; the appendix holds the detail."
+      },
+      {
+        "slideNumber": 11,
+        "type": "process",
+        "title": "Process view",
+        "subtitle": "",
+        "keyPoints": [
+          "Collect inputs",
+          "Draft the plan",
+          "Review with finance",
+          "Publish the deck"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Keep this to two minutes; the appendix holds the detail."
+      },
+      {
+        "slideNumber": 12,
+        "type": "quote",
+        "title": "Quote view",
+        "subtitle": "",
+        "keyPoints": [
+          "\"The regional model is working — South needs attention next quarter.\" — COO"
+        ],
+        "bodyContent": "Raised during the operating review.",
+        "visualRecommendation": "",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Keep this to two minutes; the appendix holds the detail."
+      },
+      {
+        "slideNumber": 13,
+        "type": "image",
+        "title": "Image view",
+        "subtitle": "",
+        "keyPoints": [
+          "Open, in-progress, and completed visits are shown separately."
+        ],
+        "bodyContent": "The illustrated dispatch board is a synthetic reference image.",
+        "visualRecommendation": "",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b1143a01cbe195cc604ebf9",
+            "fileName": "atlas-shift-board.png",
+            "refKey": "image:73,81,319,32",
+            "format": "image",
+            "label": "Text region 73,81 (319×32)",
+            "textRegion": {
+              "x": 73,
+              "y": 81,
+              "width": 319,
+              "height": 32
+            }
+          }
+        ],
+        "speakerNotes": "Keep this to two minutes; the appendix holds the detail."
+      },
+      {
+        "slideNumber": 14,
+        "type": "conclusion",
+        "title": "Conclusion view",
+        "subtitle": "",
+        "keyPoints": [
+          "Growth is broad-based",
+          "Focus on the south next quarter",
+          "Approve the hiring plan"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Keep this to two minutes; the appendix holds the detail."
+      },
+      {
+        "slideNumber": 15,
+        "type": "appendix",
+        "title": "Appendix view",
+        "subtitle": "",
+        "keyPoints": [
+          "Regional methodology",
+          "Metric definitions"
+        ],
+        "bodyContent": "Full detail lives in the source workbook.",
+        "visualRecommendation": "",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Keep this to two minutes; the appendix holds the detail."
+      }
+    ]
+  }
+}

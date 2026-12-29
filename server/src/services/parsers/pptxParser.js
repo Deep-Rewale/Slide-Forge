@@ -11,11 +11,13 @@
  * section per slide.
  */
 import fsp from 'node:fs/promises';
+import { posix } from 'node:path';
 import JSZip from 'jszip';
 import { XMLParser } from 'fast-xml-parser';
 import { EXTRACTION_LIMITS } from '../../config/constants.js';
 import { src } from '../sourceReferenceService.js';
 import { cleanText, clampText } from './helpers.js';
+import { IMAGE_POLICY } from '../visualAssets/policy.js';
 
 const orderedParser = new XMLParser({
   ignoreAttributes: false,
@@ -36,6 +38,7 @@ const CONTENT_TAGS = new Set(['p:sp', 'p:pic', 'p:graphicFrame', 'p:grpSp', 'p:c
 const MEDIA_TYPES = {
   png: 'image/png',
   jpg: 'image/jpeg',
+  webp: 'image/webp',
   jpeg: 'image/jpeg',
   gif: 'image/gif',
   bmp: 'image/bmp',
@@ -129,9 +132,9 @@ function readTable(tableNode) {
   return rows;
 }
 
-/** Parse `ppt/slides/_rels/slideN.xml.rels` into an Id → Target map. */
-async function readRelationships(zip, slideNumber) {
-  const entry = zip.file(`ppt/slides/_rels/slide${slideNumber}.xml.rels`);
+/** Parse an Office part's relationship file without following targets. */
+async function readRelationships(zip, part) {
+  const entry = zip.file(part);
   if (!entry) return new Map();
 
   const parsed = plainParser.parse(await entry.async('string'));
@@ -141,8 +144,23 @@ async function readRelationships(zip, slideNumber) {
   return new Map(
     list
       .filter((relationship) => relationship && relationship['@_Id'])
-      .map((relationship) => [relationship['@_Id'], relationship['@_Target']]),
+      .map((relationship) => [relationship['@_Id'], relationship]),
   );
+}
+
+async function slideOrdinals(zip) {
+  const part = zip.file('ppt/presentation.xml');
+  if (!part) return new Map();
+  const document = plainParser.parse(await part.async('string'));
+  const listed = document['p:presentation']?.['p:sldIdLst']?.['p:sldId'];
+  const slides = Array.isArray(listed) ? listed : listed ? [listed] : [];
+  const rels = await readRelationships(zip, 'ppt/_rels/presentation.xml.rels');
+  return new Map(slides.flatMap((entry, index) => {
+    const relationship = rels.get(entry['@_r:id']);
+    const target = relationship?.['@_Target'];
+    const match = !relationship?.['@_TargetMode'] && /^\/?(?:ppt\/)?slides\/slide(\d+)\.xml$/.exec(target ?? '');
+    return match ? [[Number(match[1]), index + 1]] : [];
+  }));
 }
 
 function mediaContentType(target) {
@@ -156,8 +174,9 @@ function mediaContentType(target) {
 export default {
   id: 'pptx',
 
-  async parse({ filePath, fileName }) {
+  async parse({ filePath, fileName, pictures }) {
     const zip = await JSZip.loadAsync(await fsp.readFile(filePath));
+    const ordinals = pictures ? await slideOrdinals(zip) : new Map();
 
     const slideNumbers = Object.keys(zip.files)
       .map((name) => {
@@ -191,8 +210,9 @@ export default {
       const spTree = cSld ? childOf(innerOf(cSld), 'p:spTree') : null;
       if (!spTree) continue;
 
-      const relationships = await readRelationships(zip, slideNumber);
+      const relationships = await readRelationships(zip, `ppt/slides/_rels/slide${slideNumber}.xml.rels`);
       const slideBlocks = [];
+      const embedded = [];
       let elementIndex = 0;
 
       const visitShapeTree = (children) => {
@@ -218,11 +238,22 @@ export default {
             const blipFill = childOf(innerOf(element), 'p:blipFill');
             const blip = blipFill ? childOf(innerOf(blipFill), 'a:blip') : null;
             const relationshipId = blip ? attrOf(blip, 'r:embed') : null;
-            const target = relationshipId ? relationships.get(relationshipId) : null;
+            const relationship = relationships.get(relationshipId);
+            const target = relationship?.['@_Target'];
+            const contentType = target ? mediaContentType(target) : '';
+            if (pictures && target && !relationship['@_TargetMode'] && relationship['@_Type']?.endsWith('/image')
+              && embedded.length < IMAGE_POLICY.attempts) {
+              const path = target.startsWith('/') ? target.slice(1) : posix.normalize(posix.join('ppt/slides', target));
+              if (/^ppt\/media\/[A-Za-z0-9_.-]+$/.test(path)) embedded.push({
+                part: path, contentType, locator: { kind: 'pptx', slide: ordinals.get(slideNumber) ?? slideNumber,
+                  partSlide: slideNumber, elementIndex: currentIndex },
+                alt: clampText(cleanText(attrOf(cNvPr, 'descr') || ''), 200),
+              });
+            }
 
             images.push({
               name: cNvPr ? String(attrOf(cNvPr, 'name') || '') : '',
-              contentType: target ? mediaContentType(target) : '',
+              contentType,
               source: src.pptx(slideNumber, currentIndex),
             });
             continue;
@@ -282,6 +313,13 @@ export default {
       };
 
       visitShapeTree(innerOf(spTree));
+      for (const { part, contentType, ...details } of embedded) {
+        if (!pictures.room()) break;
+        const entry = zip.file(part);
+        if (entry && entry._data.uncompressedSize <= IMAGE_POLICY.inputBytes) {
+          await pictures.add(await entry.async('nodebuffer'), contentType, details);
+        }
+      }
 
       sections.push({
         title: slideBlocks[0]?.text || `Slide ${slideNumber}`,

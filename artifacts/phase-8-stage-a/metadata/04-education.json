@@ -1,0 +1,267 @@
+{
+  "id": "04-education",
+  "title": "Why city blocks heat up",
+  "theme": "minimal",
+  "mode": "mock-planned",
+  "presentationId": "6b11438e1cbe195cc604ebe9",
+  "planVersion": 1,
+  "sourceFormats": [
+    "pdf",
+    "csv"
+  ],
+  "planningMs": 172,
+  "exportMs": 470,
+  "planBytes": 6037,
+  "bytes": 159772,
+  "slides": 7,
+  "charts": 1,
+  "workbooks": 1,
+  "pictures": 0,
+  "notes": 7,
+  "tables": 1,
+  "duplicateObjectIds": [
+    {
+      "slideNumber": 5,
+      "ids": [
+        "6"
+      ]
+    }
+  ],
+  "warnings": [],
+  "types": [
+    "title",
+    "agenda",
+    "executive-summary",
+    "chart",
+    "table",
+    "metric",
+    "conclusion"
+  ],
+  "slideTitles": [
+    "Why city blocks heat up",
+    "Agenda",
+    "Executive summary",
+    "Observed figures",
+    "Table",
+    "Observed figure 5",
+    "Conclusion"
+  ],
+  "plan": {
+    "title": "Why city blocks heat up",
+    "subtitle": "For Secondary-school science students",
+    "objective": "Explain surface temperature using a neighborhood experiment.",
+    "audience": "Secondary-school science students",
+    "estimatedSlideCount": 7,
+    "themeHints": [
+      "source-cited claims",
+      "clear structure"
+    ],
+    "slides": [
+      {
+        "slideNumber": 1,
+        "type": "title",
+        "title": "Why city blocks heat up",
+        "subtitle": "For Secondary-school science students",
+        "keyPoints": [],
+        "bodyContent": "",
+        "visualRecommendation": "Clean opening slide with the presentation title and objective.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Open the deck for Secondary-school science students and state the objective: Explain surface temperature using a neighborhood experiment."
+      },
+      {
+        "slideNumber": 2,
+        "type": "agenda",
+        "title": "Agenda",
+        "subtitle": "",
+        "keyPoints": [
+          "Urban heat is shaped by surface materials, shade, airflow, and the amount of water available for evaporation.",
+          "The class measured four nearby surfaces at noon with the same infrared thermometer to keep the comparison fair.",
+          "Dark asphalt reached 51 degrees C while the shaded pavement reached 32 degrees C. These are surface readings, not air temperatures."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Numbered agenda list of the sections to come.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11438e1cbe195cc604ebe7",
+            "fileName": "04-education-brief.pdf",
+            "refKey": "pdf:p1",
+            "format": "pdf",
+            "label": "Page 1",
+            "page": 1
+          }
+        ],
+        "speakerNotes": "Talk through: Urban heat is shaped by surface materials, shade, airflow, and the amount of water available for evaporation.; The class measured four nearby surfaces at noon with the same infrared thermometer to keep the comparison fair."
+      },
+      {
+        "slideNumber": 3,
+        "type": "executive-summary",
+        "title": "Executive summary",
+        "subtitle": "",
+        "keyPoints": [
+          "row 3: Grass | 35 | 36",
+          "row 4: Shaded pavement | 32 | 34"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Summary slide with the most important takeaways.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11438e1cbe195cc604ebe8",
+            "fileName": "04-education-figures.csv",
+            "refKey": "csv:r1",
+            "format": "csv",
+            "label": "Row 1",
+            "row": 1
+          }
+        ],
+        "speakerNotes": "Talk through: row 3: Grass | 35 | 36; row 4: Shaded pavement | 32 | 34"
+      },
+      {
+        "slideNumber": 4,
+        "type": "chart",
+        "title": "Observed figures",
+        "subtitle": "",
+        "keyPoints": [
+          "Urban heat is shaped by surface materials, shade, airflow, and the amount of water available for evaporation.",
+          "The class measured four nearby surfaces at noon with the same infrared thermometer to keep the comparison fair.",
+          "Dark asphalt reached 51 degrees C while the shaded pavement reached 32 degrees C. These are surface readings, not air temperatures."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Chart slide (bar) driven by the cited figures.",
+        "chartRecommendation": {
+          "chartType": "bar",
+          "description": "Compare the numeric values recorded in the source material."
+        },
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11438e1cbe195cc604ebe7",
+            "fileName": "04-education-brief.pdf",
+            "refKey": "pdf:p1",
+            "format": "pdf",
+            "label": "Page 1",
+            "page": 1
+          }
+        ],
+        "speakerNotes": "Talk through: Urban heat is shaped by surface materials, shade, airflow, and the amount of water available for evaporation.; The class measured four nearby surfaces at noon with the same infrared thermometer to keep the comparison fair."
+      },
+      {
+        "slideNumber": 5,
+        "type": "table",
+        "title": "Table",
+        "subtitle": "",
+        "keyPoints": [
+          "Dark asphalt 51 54",
+          "Light concrete 42 45",
+          "Grass 35 36"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Table slide rendering the cited tabular data.",
+        "chartRecommendation": null,
+        "tableRecommendation": {
+          "description": "Tabular data extracted from the source document.",
+          "columns": []
+        },
+        "sourceReferences": [
+          {
+            "fileId": "6b11438e1cbe195cc604ebe8",
+            "fileName": "04-education-figures.csv",
+            "refKey": "csv:r2",
+            "format": "csv",
+            "label": "Row 2",
+            "row": 2
+          },
+          {
+            "fileId": "6b11438e1cbe195cc604ebe8",
+            "fileName": "04-education-figures.csv",
+            "refKey": "csv:r3",
+            "format": "csv",
+            "label": "Row 3",
+            "row": 3
+          },
+          {
+            "fileId": "6b11438e1cbe195cc604ebe8",
+            "fileName": "04-education-figures.csv",
+            "refKey": "csv:r4",
+            "format": "csv",
+            "label": "Row 4",
+            "row": 4
+          },
+          {
+            "fileId": "6b11438e1cbe195cc604ebe8",
+            "fileName": "04-education-figures.csv",
+            "refKey": "csv:r1",
+            "format": "csv",
+            "label": "Row 1",
+            "row": 1
+          }
+        ],
+        "speakerNotes": "Talk through: Dark asphalt 51 54; Light concrete 42 45"
+      },
+      {
+        "slideNumber": 6,
+        "type": "metric",
+        "title": "Observed figure 5",
+        "subtitle": "",
+        "keyPoints": [
+          "Urban heat is shaped by surface materials, shade, airflow, and the amount of water available for evaporation.",
+          "The class measured four nearby surfaces at noon with the same infrared thermometer to keep the comparison fair.",
+          "Dark asphalt reached 51 degrees C while the shaded pavement reached 32 degrees C. These are surface readings, not air temperatures."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Large-number metric slide with the cited value.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11438e1cbe195cc604ebe7",
+            "fileName": "04-education-brief.pdf",
+            "refKey": "pdf:p1",
+            "format": "pdf",
+            "label": "Page 1",
+            "page": 1
+          },
+          {
+            "fileId": "6b11438e1cbe195cc604ebe8",
+            "fileName": "04-education-figures.csv",
+            "refKey": "csv:r5",
+            "format": "csv",
+            "label": "Row 5",
+            "row": 5
+          }
+        ],
+        "speakerNotes": "Talk through: Urban heat is shaped by surface materials, shade, airflow, and the amount of water available for evaporation.; The class measured four nearby surfaces at noon with the same infrared thermometer to keep the comparison fair."
+      },
+      {
+        "slideNumber": 7,
+        "type": "conclusion",
+        "title": "Conclusion",
+        "subtitle": "",
+        "keyPoints": [
+          "row 3: Grass | 35 | 36",
+          "row 4: Shaded pavement | 32 | 34"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Closing slide restating the conclusion and next steps.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11438e1cbe195cc604ebe8",
+            "fileName": "04-education-figures.csv",
+            "refKey": "csv:r1",
+            "format": "csv",
+            "label": "Row 1",
+            "row": 1
+          }
+        ],
+        "speakerNotes": "Wrap up with the conclusion and open the floor for questions."
+      }
+    ]
+  }
+}

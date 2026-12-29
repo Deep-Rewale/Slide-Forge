@@ -1,0 +1,35 @@
+{
+  "titles": [
+    "<a:t>CINEMATIC  /  01",
+    "<a:t>Alpine summer",
+    "<a:t>A season on the water",
+    "<a:t>Lake crossing.jpg",
+    "<a:t>Source: Summer brief.pdf · Page 1"
+  ],
+  "picture": true,
+  "parts": [
+    "ppt/slides/slide1.xml",
+    "ppt/slides/slide2.xml",
+    "ppt/slides/slide3.xml",
+    "ppt/slides/slide4.xml",
+    "ppt/slides/slide5.xml",
+    "ppt/embeddings/Microsoft_Excel_Worksheet1.xlsx",
+    "ppt/charts/chart1.xml"
+  ],
+  "raster": [
+    "ppt/media/sf-6b2e4f05db547cf091d0f518-bc6be9493a35367f2e41d9faaf622d60231d315c343c7d6e1416f8e9fe789b0f.jpeg",
+    "ppt/media/sf-6b2e4f05db547cf091d0f519-e0262e5ae668635760241d038356bcb662092062e26640e8491808a0f32a4523.jpeg"
+  ],
+  "chartValues": [
+    "0",
+    "1",
+    "2",
+    "126",
+    "3",
+    "179",
+    "4",
+    "235",
+    "5",
+    "298"
+  ]
+}

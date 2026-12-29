@@ -1,0 +1,198 @@
+{
+  "checks": [
+    "Cache-disabled route and rendered UI",
+    "System appearance follows browser",
+    "Keyboard file picker and empty file",
+    "File count validation",
+    "Size validation",
+    "Project list network failure and retry",
+    "Partial project failure, preserved results and retry",
+    "Compare two themes",
+    "Collapsed sidebar to mobile drawer and back",
+    "Upload progress, busy dismissal guard, failed upload retains selection",
+    "Successful retry on same project, visible planning notice and keyboard return",
+    "Project capacity check with lower browser-only test limit, no upload",
+    "Hero and intro text bounds, all widths",
+    "No uncaught exceptions"
+  ],
+  "scans": [
+    {
+      "name": "mobile-create",
+      "issues": []
+    },
+    {
+      "name": "selection",
+      "issues": []
+    },
+    {
+      "name": "upload-error",
+      "issues": []
+    },
+    {
+      "name": "planning",
+      "issues": []
+    },
+    {
+      "name": "mobile-brief",
+      "issues": []
+    }
+  ],
+  "network": {
+    "path": "/dashboard",
+    "imports": [
+      "/src/App.jsx",
+      "/src/components/routing/ProtectedRoute.jsx",
+      "/src/layouts/AppLayout.jsx",
+      "/src/pages/DashboardPage.jsx",
+      "/src/components/dashboard/Controls.jsx",
+      "/src/components/dashboard/useLibrary.js",
+      "/src/components/dashboard/Creation.jsx",
+      "/src/components/dashboard/dashboard.css",
+      "/src/components/dashboard/Library.jsx"
+    ],
+    "dashboard": 1,
+    "priorHero": 0,
+    "serviceWorker": false,
+    "fonts": [
+      "/src/assets/fonts/geist-latin.woff2",
+      "/src/assets/fonts/bricolage-grotesque-latin.woff2",
+      "/src/assets/fonts/geist-mono-latin.woff2"
+    ],
+    "oldLandingAssets": false
+  },
+  "homeFit": [
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "lines": [
+        {
+          "text": "Any file.",
+          "inside": true
+        },
+        {
+          "text": "Any presentation.",
+          "inside": true
+        },
+        {
+          "text": "From source files",
+          "inside": true
+        },
+        {
+          "text": "to editable slides.",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "scrollWidth": 1280,
+      "lines": [
+        {
+          "text": "Any file.",
+          "inside": true
+        },
+        {
+          "text": "Any presentation.",
+          "inside": true
+        },
+        {
+          "text": "From source files",
+          "inside": true
+        },
+        {
+          "text": "to editable slides.",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "lines": [
+        {
+          "text": "Any file.",
+          "inside": true
+        },
+        {
+          "text": "Any presentation.",
+          "inside": true
+        },
+        {
+          "text": "From source files",
+          "inside": true
+        },
+        {
+          "text": "to editable slides.",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "lines": [
+        {
+          "text": "Any file.",
+          "inside": true
+        },
+        {
+          "text": "Any presentation.",
+          "inside": true
+        },
+        {
+          "text": "From source files",
+          "inside": true
+        },
+        {
+          "text": "to editable slides.",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "lines": [
+        {
+          "text": "Any file.",
+          "inside": true
+        },
+        {
+          "text": "Any presentation.",
+          "inside": true
+        },
+        {
+          "text": "From source files",
+          "inside": true
+        },
+        {
+          "text": "to editable slides.",
+          "inside": true
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "lines": [
+        {
+          "text": "Any file.",
+          "inside": true
+        },
+        {
+          "text": "Any presentation.",
+          "inside": true
+        },
+        {
+          "text": "From source files",
+          "inside": true
+        },
+        {
+          "text": "to editable slides.",
+          "inside": true
+        }
+      ]
+    }
+  ],
+  "removedTestProject": true
+}

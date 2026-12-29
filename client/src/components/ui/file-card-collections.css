@@ -1,0 +1,40 @@
+/* Hallmark · SlideForge · File Card Collections · component */
+/* Keep the paper, fold and printed marks on one 56 × 72 artboard. */
+:root {
+  --file-paper: light-dark(#fff, #333539);
+  --file-edge: light-dark(#d9dade, #55585e);
+  --file-corner: light-dark(#eff0f2, #55585e);
+  --file-print: light-dark(#79818d, #d6d8de);
+  --file-rule: light-dark(#c6cbd1, #7c8086);
+  --file-shadow: light-dark(#1c243614, #0004);
+  --file-outline: light-dark(#fff9, #ffffff38);
+}
+.file-card {
+  --file-ink: light-dark(currentColor, color-mix(in srgb, currentColor 63%, var(--color-white)));
+  display: inline-block;
+  position: relative;
+  width: var(--file-size, 3.5rem);
+  aspect-ratio: 7 / 9;
+  vertical-align: middle;
+  flex: none;
+  font: 650 var(--file-label, .6875rem)/1.1 var(--font-sans);
+}
+.file-card > svg {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 1px 1px var(--file-shadow)) drop-shadow(0 5px 6px var(--file-shadow));
+}
+.file-card-paper { fill: var(--file-paper); stroke: var(--file-edge); }
+.file-card-fold { fill: var(--file-corner); filter: drop-shadow(-1px 1px 1px var(--file-shadow)); }
+.file-card-banner {
+  position: absolute;
+  right: -.75em;
+  bottom: .65em;
+  border-radius: .42em;
+  padding: .32em .6em;
+  box-shadow: 0 2px 4px var(--file-shadow), inset 0 1px 0 var(--file-outline);
+}
+@media (forced-colors: active) {
+  .file-card-banner { background: Canvas; border: 1px solid CanvasText; }
+  .file-card-banner > span { color: CanvasText; }
+}

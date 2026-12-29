@@ -3,6 +3,7 @@ import { checkDatabase, getDatabaseStatus } from '../config/db.js';
 import { LIMITS, SUPPORTED_EXTENSIONS, PLANNING_LIMITS } from '../config/constants.js';
 import { getAiStatus } from '../services/ai/aiProvider.js';
 import { checkStorage } from '../services/storageService.js';
+import { designWritesEnabled } from '../services/presentation/designIntelligence/contract.js';
 
 /** Liveness/readiness probe — intentionally unauthenticated. */
 export function getHealth(req, res) {
@@ -30,6 +31,7 @@ export function getHealth(req, res) {
         ...getAiStatus(),
         maxFilesPerPlan: PLANNING_LIMITS.maxFilesPerPlan,
         maxSlides: PLANNING_LIMITS.maxSlides,
+        ...(designWritesEnabled() && { designRecommendations: true }),
       },
     },
   });

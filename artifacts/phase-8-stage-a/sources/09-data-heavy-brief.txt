@@ -1,0 +1,3 @@
+The Q4 sample includes 16 hubs. Throughput is recorded as completed orders; minutes per order excludes planned downtime.
+On-time service and exception rate are separate measures and must not be added to volume or minutes.
+Match weekly staffing changes to demand by hub and verify whether savings persist after seasonal peaks.

@@ -1,0 +1,397 @@
+{
+  "id": "03-financial-analysis",
+  "title": "Veridian Components — margin and working capital",
+  "theme": "minimal",
+  "mode": "mock-planned",
+  "presentationId": "6b11438b1cbe195cc604ebe6",
+  "planVersion": 1,
+  "sourceFormats": [
+    "txt",
+    "xlsx"
+  ],
+  "planningMs": 22,
+  "exportMs": 446,
+  "planBytes": 9974,
+  "bytes": 189967,
+  "slides": 9,
+  "charts": 2,
+  "workbooks": 2,
+  "pictures": 0,
+  "notes": 9,
+  "tables": 0,
+  "duplicateObjectIds": [],
+  "warnings": [],
+  "types": [
+    "title",
+    "agenda",
+    "executive-summary",
+    "chart",
+    "text",
+    "metric",
+    "text",
+    "chart",
+    "conclusion"
+  ],
+  "slideTitles": [
+    "Veridian Components — margin and working capital",
+    "Agenda",
+    "Executive summary",
+    "Observed figures",
+    "Quarter Revenue USD M Gross profit USD M Gross margin % Inventory days Receivabl",
+    "Observed figure 5",
+    "Quarter Revenue USD M Gross profit USD M Gross margin % Inventory days Receivabl",
+    "Observed figures",
+    "Conclusion"
+  ],
+  "plan": {
+    "title": "Veridian Components — margin and working capital",
+    "subtitle": "For Finance leadership",
+    "objective": "Explain margin compression and the working-capital opportunity without mixing measures.",
+    "audience": "Finance leadership",
+    "estimatedSlideCount": 9,
+    "themeHints": [
+      "source-cited claims",
+      "clear structure"
+    ],
+    "slides": [
+      {
+        "slideNumber": 1,
+        "type": "title",
+        "title": "Veridian Components — margin and working capital",
+        "subtitle": "For Finance leadership",
+        "keyPoints": [],
+        "bodyContent": "",
+        "visualRecommendation": "Clean opening slide with the presentation title and objective.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [],
+        "speakerNotes": "Open the deck for Finance leadership and state the objective: Explain margin compression and the working-capital opportunity without mixing measures."
+      },
+      {
+        "slideNumber": 2,
+        "type": "agenda",
+        "title": "Agenda",
+        "subtitle": "",
+        "keyPoints": [
+          "Revenue rose to $23.1M in Q4, but gross margin declined to 28.6% as expedited freight raised cost of sales.",
+          "Inventory days fell from 61 to 54 in the second half after changes to reorder points.",
+          "Receivables remain the largest working-capital priority; review the overdue distributor balances before setting a cash target."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Numbered agenda list of the sections to come.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11438a1cbe195cc604ebe4",
+            "fileName": "03-financial-analysis-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b11438a1cbe195cc604ebe4",
+            "fileName": "03-financial-analysis-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b11438a1cbe195cc604ebe4",
+            "fileName": "03-financial-analysis-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          }
+        ],
+        "speakerNotes": "Talk through: Revenue rose to $23.1M in Q4, but gross margin declined to 28.6% as expedited freight raised cost of sales.; Inventory days fell from 61 to 54 in the second half after changes to reorder points."
+      },
+      {
+        "slideNumber": 3,
+        "type": "executive-summary",
+        "title": "Executive summary",
+        "subtitle": "",
+        "keyPoints": [
+          "row 2: Q1 | 18.4 | 5.8 | 31.5 | 63 | 46",
+          "row 3: Q2 | 19.7 | 6.1 | 31 | 61 | 47"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Summary slide with the most important takeaways.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11438a1cbe195cc604ebe5",
+            "fileName": "03-financial-analysis-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A1",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A1",
+            "sheet": "Quarterly figures",
+            "cell": "A1"
+          }
+        ],
+        "speakerNotes": "Talk through: row 2: Q1 | 18.4 | 5.8 | 31.5 | 63 | 46; row 3: Q2 | 19.7 | 6.1 | 31 | 61 | 47"
+      },
+      {
+        "slideNumber": 4,
+        "type": "chart",
+        "title": "Observed figures",
+        "subtitle": "",
+        "keyPoints": [
+          "Revenue rose to $23.1M in Q4, but gross margin declined to 28.6% as expedited freight raised cost of sales.",
+          "Inventory days fell from 61 to 54 in the second half after changes to reorder points.",
+          "Receivables remain the largest working-capital priority; review the overdue distributor balances before setting a cash target."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Chart slide (bar) driven by the cited figures.",
+        "chartRecommendation": {
+          "chartType": "bar",
+          "description": "Compare the numeric values recorded in the source material."
+        },
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11438a1cbe195cc604ebe4",
+            "fileName": "03-financial-analysis-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b11438a1cbe195cc604ebe4",
+            "fileName": "03-financial-analysis-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b11438a1cbe195cc604ebe4",
+            "fileName": "03-financial-analysis-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          }
+        ],
+        "speakerNotes": "Talk through: Revenue rose to $23.1M in Q4, but gross margin declined to 28.6% as expedited freight raised cost of sales.; Inventory days fell from 61 to 54 in the second half after changes to reorder points."
+      },
+      {
+        "slideNumber": 5,
+        "type": "text",
+        "title": "Quarter Revenue USD M Gross profit USD M Gross margin % Inventory days Receivabl",
+        "subtitle": "",
+        "keyPoints": [
+          "Quarter Revenue USD M Gross profit USD M Gross margin % Inventory days Receivable days",
+          "Q1 18.4 5.8 31.5 63 46",
+          "Q2 19.7 6.1 31 61 47"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Content slide with cited bullet points.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11438a1cbe195cc604ebe5",
+            "fileName": "03-financial-analysis-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A1",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A1",
+            "sheet": "Quarterly figures",
+            "cell": "A1"
+          },
+          {
+            "fileId": "6b11438a1cbe195cc604ebe5",
+            "fileName": "03-financial-analysis-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A2",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A2",
+            "sheet": "Quarterly figures",
+            "cell": "A2"
+          },
+          {
+            "fileId": "6b11438a1cbe195cc604ebe5",
+            "fileName": "03-financial-analysis-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A3",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A3",
+            "sheet": "Quarterly figures",
+            "cell": "A3"
+          }
+        ],
+        "speakerNotes": "Talk through: Quarter Revenue USD M Gross profit USD M Gross margin % Inventory days Receivable days; Q1 18.4 5.8 31.5 63 46"
+      },
+      {
+        "slideNumber": 6,
+        "type": "metric",
+        "title": "Observed figure 5",
+        "subtitle": "",
+        "keyPoints": [
+          "Revenue rose to $23.1M in Q4, but gross margin declined to 28.6% as expedited freight raised cost of sales.",
+          "Inventory days fell from 61 to 54 in the second half after changes to reorder points.",
+          "Receivables remain the largest working-capital priority; review the overdue distributor balances before setting a cash target."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Large-number metric slide with the cited value.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11438a1cbe195cc604ebe4",
+            "fileName": "03-financial-analysis-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b11438a1cbe195cc604ebe4",
+            "fileName": "03-financial-analysis-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b11438a1cbe195cc604ebe4",
+            "fileName": "03-financial-analysis-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          },
+          {
+            "fileId": "6b11438a1cbe195cc604ebe5",
+            "fileName": "03-financial-analysis-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A4",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A4",
+            "sheet": "Quarterly figures",
+            "cell": "A4"
+          }
+        ],
+        "speakerNotes": "Talk through: Revenue rose to $23.1M in Q4, but gross margin declined to 28.6% as expedited freight raised cost of sales.; Inventory days fell from 61 to 54 in the second half after changes to reorder points."
+      },
+      {
+        "slideNumber": 7,
+        "type": "text",
+        "title": "Quarter Revenue USD M Gross profit USD M Gross margin % Inventory days Receivabl",
+        "subtitle": "",
+        "keyPoints": [
+          "Quarter Revenue USD M Gross profit USD M Gross margin % Inventory days Receivable days",
+          "Q1 18.4 5.8 31.5 63 46",
+          "Q2 19.7 6.1 31 61 47"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Content slide with cited bullet points.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11438a1cbe195cc604ebe5",
+            "fileName": "03-financial-analysis-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A1",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A1",
+            "sheet": "Quarterly figures",
+            "cell": "A1"
+          },
+          {
+            "fileId": "6b11438a1cbe195cc604ebe5",
+            "fileName": "03-financial-analysis-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A2",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A2",
+            "sheet": "Quarterly figures",
+            "cell": "A2"
+          },
+          {
+            "fileId": "6b11438a1cbe195cc604ebe5",
+            "fileName": "03-financial-analysis-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A3",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A3",
+            "sheet": "Quarterly figures",
+            "cell": "A3"
+          }
+        ],
+        "speakerNotes": "Talk through: Quarter Revenue USD M Gross profit USD M Gross margin % Inventory days Receivable days; Q1 18.4 5.8 31.5 63 46"
+      },
+      {
+        "slideNumber": 8,
+        "type": "chart",
+        "title": "Observed figures",
+        "subtitle": "",
+        "keyPoints": [
+          "Revenue rose to $23.1M in Q4, but gross margin declined to 28.6% as expedited freight raised cost of sales.",
+          "Inventory days fell from 61 to 54 in the second half after changes to reorder points.",
+          "Receivables remain the largest working-capital priority; review the overdue distributor balances before setting a cash target."
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Chart slide (bar) driven by the cited figures.",
+        "chartRecommendation": {
+          "chartType": "bar",
+          "description": "Compare the numeric values recorded in the source material."
+        },
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11438a1cbe195cc604ebe4",
+            "fileName": "03-financial-analysis-brief.txt",
+            "refKey": "txt:l1",
+            "format": "txt",
+            "label": "Line 1",
+            "line": 1
+          },
+          {
+            "fileId": "6b11438a1cbe195cc604ebe4",
+            "fileName": "03-financial-analysis-brief.txt",
+            "refKey": "txt:l2",
+            "format": "txt",
+            "label": "Line 2",
+            "line": 2
+          },
+          {
+            "fileId": "6b11438a1cbe195cc604ebe4",
+            "fileName": "03-financial-analysis-brief.txt",
+            "refKey": "txt:l3",
+            "format": "txt",
+            "label": "Line 3",
+            "line": 3
+          }
+        ],
+        "speakerNotes": "Talk through: Revenue rose to $23.1M in Q4, but gross margin declined to 28.6% as expedited freight raised cost of sales.; Inventory days fell from 61 to 54 in the second half after changes to reorder points."
+      },
+      {
+        "slideNumber": 9,
+        "type": "conclusion",
+        "title": "Conclusion",
+        "subtitle": "",
+        "keyPoints": [
+          "row 2: Q1 | 18.4 | 5.8 | 31.5 | 63 | 46",
+          "row 3: Q2 | 19.7 | 6.1 | 31 | 61 | 47"
+        ],
+        "bodyContent": "",
+        "visualRecommendation": "Closing slide restating the conclusion and next steps.",
+        "chartRecommendation": null,
+        "tableRecommendation": null,
+        "sourceReferences": [
+          {
+            "fileId": "6b11438a1cbe195cc604ebe5",
+            "fileName": "03-financial-analysis-figures.xlsx",
+            "refKey": "xlsx:Quarterly figures!A1",
+            "format": "xlsx",
+            "label": "Sheet \"Quarterly figures\" · A1",
+            "sheet": "Quarterly figures",
+            "cell": "A1"
+          }
+        ],
+        "speakerNotes": "Wrap up with the conclusion and open the floor for questions."
+      }
+    ]
+  }
+}

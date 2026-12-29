@@ -1,0 +1,25 @@
+[
+  {
+    "name": "legacy-brief",
+    "pptxBytes": 129934,
+    "warnings": [],
+    "slides": 5
+  },
+  {
+    "name": "opt-in-fixtures",
+    "pptxBytes": 576701,
+    "warnings": [
+      {
+        "code": "MISSING_ASSET",
+        "slideNumber": 3,
+        "message": "No pinned image available. Quiet intertitle used."
+      },
+      {
+        "code": "MIXED_UNITS",
+        "slideNumber": 4,
+        "message": "Unlike units: values are listed separately, without a shared scale."
+      }
+    ],
+    "slides": 5
+  }
+]

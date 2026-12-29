@@ -1,0 +1,111 @@
+/* Hallmark · SlideForge · Projection desk · hero */
+/* Set the copy and the editor on one axis, with room below the floating navbar. */
+/* The hero actions are navigable links and all deck choices remain available. */
+.forge-hero {
+  --hero-entrance: 620ms;
+  background: var(--color-paper);
+  padding-block: clamp(4rem, 14svh, 9rem) clamp(3rem, 6vw, 6rem);
+}
+
+.forge-hero-inner {
+  width: min(60rem, calc(100% - clamp(2rem, 10vw, 10rem)));
+  margin-inline: auto;
+}
+
+.forge-hero-masthead {
+  display: grid;
+  justify-items: center;
+  gap: 1.25rem;
+  padding-block-end: clamp(2rem, 5svh, 3.25rem);
+  text-align: center;
+}
+
+.forge-hero #signal-title {
+  width: 100%;
+  font: 550 clamp(2.125rem, 1.4rem + 4.3vw, 5.25rem)/.98 var(--font-display);
+  font-variation-settings: "opsz" 72;
+  letter-spacing: -.06em;
+}
+
+.forge-hero #signal-title > span {
+  display: block;
+  overflow: clip;
+  padding: .075em .1em .12em;
+  margin-block: -.075em -.12em;
+}
+
+.forge-hero #signal-title > span > span { display: block; }
+.forge-hero-copy p {
+  color: var(--color-ink-600);
+  max-width: 46ch;
+  margin-inline: auto;
+  font-size: clamp(1rem, 1.25vw, 1.125rem);
+  line-height: 1.5;
+  text-wrap: balance;
+}
+
+.forge-hero-choices {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: 1.25rem;
+}
+
+.forge-hero-copy .forge-button {
+  min-height: 2.75rem;
+  border-radius: .55rem;
+  padding-inline: 1.125rem;
+  font-size: .9rem;
+}
+
+.forge-hero-explore {
+  gap: .5rem;
+  background: var(--color-ink-50);
+  color: var(--color-ink-700);
+}
+
+.forge-hero-explore:hover { background: var(--color-ink-100); color: var(--forge-ink); }
+.forge-hero-explore:active { background: var(--color-ink-200); color: var(--forge-ink); }
+
+@media (max-width: 700px) {
+  .forge-hero { padding-block-start: clamp(3.5rem, 10svh, 5.5rem); }
+  .forge-hero-masthead { gap: 1rem; padding-block-end: 1.75rem; }
+  .forge-hero-choices { margin-top: 1rem; }
+}
+
+@media (max-height: 520px) {
+  .forge-hero { padding-block-start: clamp(2.5rem, 12svh, 4rem); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .forge-hero[data-enter]:not(:focus-within) #signal-title > span > span {
+    animation: forge-headline-arrive var(--hero-entrance) var(--motion-ease) backwards;
+  }
+
+  .forge-hero[data-enter]:not(:focus-within) #signal-title > span:nth-child(2) > span { animation-delay: 75ms; }
+  .forge-hero[data-enter]:not(:focus-within) .forge-hero-copy p,
+  .forge-hero[data-enter]:not(:focus-within) .forge-hero-choices,
+  .forge-hero[data-enter]:not(:focus-within) .showcase-tabs {
+    animation: forge-hero-arrive 460ms var(--motion-ease) 95ms backwards;
+  }
+
+  .forge-hero[data-enter]:not(:focus-within) .forge-hero-choices { animation-delay: 145ms; }
+  .forge-hero[data-enter]:not(:focus-within) .showcase-tabs { animation-delay: 185ms; }
+  .forge-hero[data-enter]:not(:focus-within) .showcase-editor {
+    animation: forge-editor-arrive 460ms var(--motion-ease) 220ms backwards;
+  }
+
+  @keyframes forge-headline-arrive {
+    from { transform: translateY(108%); }
+    to { transform: translateY(0); }
+  }
+
+  @keyframes forge-hero-arrive {
+    from { opacity: .35; transform: translateY(.75rem); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes forge-editor-arrive { from { opacity: .35; } }
+}

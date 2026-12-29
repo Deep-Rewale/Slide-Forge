@@ -1,0 +1,65 @@
+﻿{
+    "application":  "16.0",
+    "build":  "16.0.20326.20440",
+    "width":  960,
+    "decks":  [
+                  {
+                      "name":  "product-catalogue",
+                      "count":  4,
+                      "charts":  0,
+                      "tables":  1,
+                      "pictures":  6,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "table",
+                                            "shape",
+                                            "title",
+                                            "secondary"
+                                        ]
+                  },
+                  {
+                      "name":  "document-figures-and-technical",
+                      "count":  5,
+                      "charts":  1,
+                      "tables":  0,
+                      "pictures":  7,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "shape",
+                                            "title",
+                                            "secondary",
+                                            "chart-column"
+                                        ]
+                  },
+                  {
+                      "name":  "editorial-and-cinematic",
+                      "count":  4,
+                      "charts":  0,
+                      "tables":  0,
+                      "pictures":  3,
+                      "connectors":  0,
+                      "inspectedWorkbooks":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "shape",
+                                            "title"
+                                        ]
+                  }
+              ]
+}

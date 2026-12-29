@@ -1,0 +1,366 @@
+{
+  "build": "after",
+  "errors": [],
+  "screens": [
+    {
+      "id": "light-1280",
+      "width": 1280,
+      "height": 800,
+      "video": {
+        "x": 76.796875,
+        "y": 1180.734375,
+        "width": 612.4375,
+        "height": 344.484375
+      },
+      "workflow": {
+        "x": 76.796875,
+        "y": 998.265625,
+        "width": 1126.390625,
+        "height": 676.359375
+      },
+      "features": {
+        "x": 0,
+        "y": 1674.625,
+        "width": 1280,
+        "height": 1452
+      },
+      "geometryIdentical": true,
+      "changedPixels": {
+        "navHeroAndFiles": 0,
+        "workflowOutsideVideo": 0,
+        "video": 171963,
+        "features": 0
+      }
+    },
+    {
+      "id": "light-1440",
+      "width": 1440,
+      "height": 900,
+      "video": {
+        "x": 96,
+        "y": 1270.15625,
+        "width": 680,
+        "height": 382.5
+      },
+      "workflow": {
+        "x": 96,
+        "y": 1072.109375,
+        "width": 1248,
+        "height": 742.125
+      },
+      "features": {
+        "x": 0,
+        "y": 1814.234375,
+        "width": 1440,
+        "height": 1452
+      },
+      "geometryIdentical": true,
+      "changedPixels": {
+        "navHeroAndFiles": 0,
+        "workflowOutsideVideo": 0,
+        "video": 212547,
+        "features": 0
+      }
+    },
+    {
+      "id": "dark-1280",
+      "width": 1280,
+      "height": 800,
+      "video": {
+        "x": 76.796875,
+        "y": 1180.734375,
+        "width": 612.4375,
+        "height": 344.484375
+      },
+      "workflow": {
+        "x": 76.796875,
+        "y": 998.265625,
+        "width": 1126.390625,
+        "height": 676.359375
+      },
+      "features": {
+        "x": 0,
+        "y": 1674.625,
+        "width": 1280,
+        "height": 1452
+      },
+      "geometryIdentical": true,
+      "changedPixels": {
+        "navHeroAndFiles": 0,
+        "workflowOutsideVideo": 0,
+        "video": 171963,
+        "features": 0
+      }
+    },
+    {
+      "id": "dark-1440",
+      "width": 1440,
+      "height": 900,
+      "video": {
+        "x": 96,
+        "y": 1270.15625,
+        "width": 680,
+        "height": 382.5
+      },
+      "workflow": {
+        "x": 96,
+        "y": 1072.109375,
+        "width": 1248,
+        "height": 742.125
+      },
+      "features": {
+        "x": 0,
+        "y": 1814.234375,
+        "width": 1440,
+        "height": 1452
+      },
+      "geometryIdentical": true,
+      "changedPixels": {
+        "navHeroAndFiles": 0,
+        "workflowOutsideVideo": 0,
+        "video": 212547,
+        "features": 0
+      }
+    },
+    {
+      "id": "light-1024",
+      "width": 1024,
+      "height": 840,
+      "video": {
+        "x": 40.953125,
+        "y": 1088.046875,
+        "width": 510.03125,
+        "height": 286.890625
+      },
+      "workflow": {
+        "x": 40.953125,
+        "y": 934.328125,
+        "width": 942.078125,
+        "height": 570.5625
+      },
+      "features": {
+        "x": 0,
+        "y": 1504.890625,
+        "width": 1024,
+        "height": 1452
+      },
+      "geometryIdentical": true,
+      "changedPixels": {
+        "navHeroAndFiles": 0,
+        "workflowOutsideVideo": 0,
+        "video": 119796,
+        "features": 0
+      }
+    },
+    {
+      "id": "light-768",
+      "width": 768,
+      "height": 1024,
+      "video": {
+        "x": 30.71875,
+        "y": 1526.0625,
+        "width": 379.1875,
+        "height": 213.28125
+      },
+      "workflow": {
+        "x": 30.71875,
+        "y": 1384.359375,
+        "width": 706.546875,
+        "height": 475.484375
+      },
+      "features": {
+        "x": 0,
+        "y": 1859.84375,
+        "width": 768,
+        "height": 1396
+      },
+      "geometryIdentical": true,
+      "changedPixels": {
+        "navHeroAndFiles": 0,
+        "workflowOutsideVideo": 0,
+        "video": 65578,
+        "features": 0
+      }
+    },
+    {
+      "id": "dark-1024",
+      "width": 1024,
+      "height": 840,
+      "video": {
+        "x": 40.953125,
+        "y": 1088.046875,
+        "width": 510.03125,
+        "height": 286.890625
+      },
+      "workflow": {
+        "x": 40.953125,
+        "y": 934.328125,
+        "width": 942.078125,
+        "height": 570.5625
+      },
+      "features": {
+        "x": 0,
+        "y": 1504.890625,
+        "width": 1024,
+        "height": 1452
+      },
+      "geometryIdentical": true,
+      "changedPixels": {
+        "navHeroAndFiles": 0,
+        "workflowOutsideVideo": 0,
+        "video": 119796,
+        "features": 0
+      }
+    },
+    {
+      "id": "dark-768",
+      "width": 768,
+      "height": 1024,
+      "video": {
+        "x": 30.71875,
+        "y": 1526.0625,
+        "width": 379.1875,
+        "height": 213.28125
+      },
+      "workflow": {
+        "x": 30.71875,
+        "y": 1384.359375,
+        "width": 706.546875,
+        "height": 475.484375
+      },
+      "features": {
+        "x": 0,
+        "y": 1859.84375,
+        "width": 768,
+        "height": 1396
+      },
+      "geometryIdentical": true,
+      "changedPixels": {
+        "navHeroAndFiles": 0,
+        "workflowOutsideVideo": 0,
+        "video": 65578,
+        "features": 0
+      }
+    },
+    {
+      "id": "light-320",
+      "width": 320,
+      "height": 780,
+      "video": {
+        "x": 16,
+        "y": 1411.453125,
+        "width": 288,
+        "height": 162
+      },
+      "workflow": {
+        "x": 16,
+        "y": 1212.796875,
+        "width": 288,
+        "height": 739.078125
+      },
+      "features": {
+        "x": 0,
+        "y": 1951.875,
+        "width": 320,
+        "height": 2048
+      },
+      "geometryIdentical": true,
+      "changedPixels": {
+        "navHeroAndFiles": 0,
+        "workflowOutsideVideo": 0,
+        "video": 38428,
+        "features": 0
+      }
+    },
+    {
+      "id": "dark-320",
+      "width": 320,
+      "height": 780,
+      "video": {
+        "x": 16,
+        "y": 1411.453125,
+        "width": 288,
+        "height": 162
+      },
+      "workflow": {
+        "x": 16,
+        "y": 1212.796875,
+        "width": 288,
+        "height": 739.078125
+      },
+      "features": {
+        "x": 0,
+        "y": 1951.875,
+        "width": 320,
+        "height": 2048
+      },
+      "geometryIdentical": true,
+      "changedPixels": {
+        "navHeroAndFiles": 0,
+        "workflowOutsideVideo": 0,
+        "video": 38428,
+        "features": 0
+      }
+    },
+    {
+      "id": "light-390",
+      "width": 390,
+      "height": 844,
+      "video": {
+        "x": 20,
+        "y": 1438.078125,
+        "width": 350,
+        "height": 196.875
+      },
+      "workflow": {
+        "x": 20,
+        "y": 1255.921875,
+        "width": 350,
+        "height": 737.3125
+      },
+      "features": {
+        "x": 0,
+        "y": 1993.234375,
+        "width": 390,
+        "height": 2048
+      },
+      "geometryIdentical": true,
+      "changedPixels": {
+        "navHeroAndFiles": 0,
+        "workflowOutsideVideo": 0,
+        "video": 56418,
+        "features": 0
+      }
+    },
+    {
+      "id": "dark-390",
+      "width": 390,
+      "height": 844,
+      "video": {
+        "x": 20,
+        "y": 1438.078125,
+        "width": 350,
+        "height": 196.875
+      },
+      "workflow": {
+        "x": 20,
+        "y": 1255.921875,
+        "width": 350,
+        "height": 737.3125
+      },
+      "features": {
+        "x": 0,
+        "y": 1993.234375,
+        "width": 390,
+        "height": 2048
+      },
+      "geometryIdentical": true,
+      "changedPixels": {
+        "navHeroAndFiles": 0,
+        "workflowOutsideVideo": 0,
+        "video": 56418,
+        "features": 0
+      }
+    }
+  ]
+}

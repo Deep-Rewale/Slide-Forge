@@ -1,0 +1,501 @@
+[
+  {
+    "theme": "boardroom",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "boardroom-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "boardroom-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "boardroom-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "boardroom-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "boardroom-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "boardroom-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "boardroom-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "boardroom-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "boardroom-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "boardroom-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "boardroom-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "boardroom-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "boardroom-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "boardroom-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "boardroom-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 683191,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": []
+  },
+  {
+    "theme": "swiss-grid",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "swiss-grid-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "swiss-grid-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "swiss-grid-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "swiss-grid-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "swiss-grid-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "swiss-grid-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "swiss-grid-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "swiss-grid-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "swiss-grid-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "swiss-grid-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "swiss-grid-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "swiss-grid-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "swiss-grid-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "swiss-grid-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "swiss-grid-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 494131,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": []
+  },
+  {
+    "theme": "data-intelligence",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "data-intelligence-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "data-intelligence-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "data-intelligence-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "data-intelligence-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "data-intelligence-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "data-intelligence-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "data-intelligence-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "data-intelligence-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "data-intelligence-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "data-intelligence-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "data-intelligence-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "data-intelligence-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "data-intelligence-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "data-intelligence-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "data-intelligence-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 708537,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": []
+  },
+  {
+    "theme": "cinematic",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "cinematic-title",
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": "cinematic-agenda",
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": "cinematic-section",
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "cinematic-executive-summary",
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": "cinematic-text",
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": "cinematic-comparison",
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": "cinematic-metric",
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": "cinematic-chart",
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": "cinematic-table",
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": "cinematic-timeline",
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": "cinematic-process",
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": "cinematic-quote",
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": "cinematic-image",
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": "cinematic-conclusion",
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": "cinematic-appendix",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 1488042,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": []
+  },
+  {
+    "theme": "legacy-brief",
+    "slides": [
+      {
+        "type": "title",
+        "layout": null,
+        "diagnostics": []
+      },
+      {
+        "type": "agenda",
+        "layout": null,
+        "diagnostics": []
+      },
+      {
+        "type": "section",
+        "layout": null,
+        "diagnostics": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": null,
+        "diagnostics": []
+      },
+      {
+        "type": "text",
+        "layout": null,
+        "diagnostics": []
+      },
+      {
+        "type": "comparison",
+        "layout": null,
+        "diagnostics": []
+      },
+      {
+        "type": "metric",
+        "layout": null,
+        "diagnostics": []
+      },
+      {
+        "type": "chart",
+        "layout": null,
+        "diagnostics": []
+      },
+      {
+        "type": "table",
+        "layout": null,
+        "diagnostics": []
+      },
+      {
+        "type": "timeline",
+        "layout": null,
+        "diagnostics": []
+      },
+      {
+        "type": "process",
+        "layout": null,
+        "diagnostics": []
+      },
+      {
+        "type": "quote",
+        "layout": null,
+        "diagnostics": []
+      },
+      {
+        "type": "image",
+        "layout": null,
+        "diagnostics": []
+      },
+      {
+        "type": "conclusion",
+        "layout": null,
+        "diagnostics": []
+      },
+      {
+        "type": "appendix",
+        "layout": null,
+        "diagnostics": []
+      }
+    ],
+    "bytes": 254883,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [
+      {
+        "code": "MISSING_IMAGE",
+        "slideNumber": 13,
+        "message": "No image from the source documents could be resolved for this slide; it was rendered as text."
+      }
+    ]
+  },
+  {
+    "theme": "fallback-proof",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "cinematic-reading",
+        "diagnostics": [
+          {
+            "code": "MISSING_ASSET",
+            "message": "No approved image was pinned. A text composition is used.",
+            "slot": "hero"
+          }
+        ]
+      },
+      {
+        "type": "chart",
+        "layout": "cinematic-evidence-reading",
+        "diagnostics": [
+          {
+            "code": "MIXED_UNITS",
+            "message": "Unlike units are kept separate in a ledger.",
+            "slot": "title"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "layout": "cinematic-reading",
+        "diagnostics": [
+          {
+            "code": "CONTENT_DENSITY",
+            "message": "The original copy exceeds this composition’s word budget.",
+            "slot": "title"
+          },
+          {
+            "code": "TEXT_OVERFLOW",
+            "message": "Content exceeds the readable area. See the complete text in notes.",
+            "slot": "bodyContent"
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "layout": "cinematic-section",
+        "diagnostics": []
+      }
+    ],
+    "bytes": 102660,
+    "charts": 0,
+    "workbooks": 0,
+    "warnings": [
+      {
+        "code": "MISSING_ASSET",
+        "slideNumber": 1,
+        "message": "No approved image was pinned. A text composition is used."
+      },
+      {
+        "code": "MIXED_UNITS",
+        "slideNumber": 2,
+        "message": "Unlike units are kept separate in a ledger."
+      },
+      {
+        "code": "CONTENT_DENSITY",
+        "slideNumber": 3,
+        "message": "The original copy exceeds this composition’s word budget."
+      },
+      {
+        "code": "TEXT_OVERFLOW",
+        "slideNumber": 3,
+        "message": "Content exceeds the readable area. See the complete text in notes."
+      }
+    ]
+  }
+]

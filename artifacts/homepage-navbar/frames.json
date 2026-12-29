@@ -1,0 +1,140 @@
+[
+  {
+    "engine": "chromium",
+    "width": 1440,
+    "idle": {
+      "frames": 16,
+      "median": 17,
+      "longest": 17
+    },
+    "clicks": [
+      {
+        "name": "dark",
+        "frames": 25,
+        "median": 17,
+        "longest": 50
+      },
+      {
+        "name": "light",
+        "frames": 23,
+        "median": 17,
+        "longest": 50
+      }
+    ]
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "idle": {
+      "frames": 16,
+      "median": 17,
+      "longest": 17
+    },
+    "clicks": [
+      {
+        "name": "dark",
+        "frames": 33,
+        "median": 17,
+        "longest": 17
+      },
+      {
+        "name": "light",
+        "frames": 33,
+        "median": 17,
+        "longest": 17
+      }
+    ]
+  },
+  {
+    "engine": "firefox",
+    "width": 1440,
+    "idle": {
+      "frames": 16,
+      "median": 7,
+      "longest": 7
+    },
+    "clicks": [
+      {
+        "name": "dark",
+        "frames": 27,
+        "median": 21,
+        "longest": 42
+      },
+      {
+        "name": "light",
+        "frames": 27,
+        "median": 21,
+        "longest": 42
+      }
+    ]
+  },
+  {
+    "engine": "firefox",
+    "width": 390,
+    "idle": {
+      "frames": 16,
+      "median": 7,
+      "longest": 7
+    },
+    "clicks": [
+      {
+        "name": "dark",
+        "frames": 76,
+        "median": 7,
+        "longest": 14
+      },
+      {
+        "name": "light",
+        "frames": 80,
+        "median": 7,
+        "longest": 7
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "width": 1440,
+    "idle": {
+      "frames": 16,
+      "median": 15,
+      "longest": 30
+    },
+    "clicks": [
+      {
+        "name": "dark",
+        "frames": 8,
+        "median": 77,
+        "longest": 89
+      },
+      {
+        "name": "light",
+        "frames": 10,
+        "median": 56,
+        "longest": 73
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "width": 390,
+    "idle": {
+      "frames": 16,
+      "median": 16,
+      "longest": 30
+    },
+    "clicks": [
+      {
+        "name": "dark",
+        "frames": 22,
+        "median": 25,
+        "longest": 32
+      },
+      {
+        "name": "light",
+        "frames": 24,
+        "median": 26,
+        "longest": 30
+      }
+    ]
+  }
+]

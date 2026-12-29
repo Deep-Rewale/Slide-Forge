@@ -19,6 +19,10 @@ before the existing renderer produces an authenticated PowerPoint download.
 S3-compatible storage, provider limits, and operational probes. Local verification is documented
 in the [Phase 6 audit](docs/PHASE_6_AUDIT.md); live account and deployment checks are pending.
 
+**Phase 7** adds the Quality inspector, reviewed fixes, advisory AI critique, approved headline
+refinement, checkpoint history, and revision-safe export. See the [completion report](docs/PHASE_7_COMPLETION.md)
+for local verification and the remaining production checks.
+
 ---
 
 ## Tech stack
@@ -89,7 +93,7 @@ logic; controllers contain no persistence logic; services contain no HTTP concer
 
 ### Prerequisites
 
-- Node.js 20.11+ (developed on Node 22)
+- Node.js 22 or later
 - MongoDB — a local instance on `mongodb://127.0.0.1:27017`, or a MongoDB Atlas URI
 
 > **No MongoDB? Two options that need no install:**
@@ -127,6 +131,16 @@ npm run dev:db             # same, but with an in-memory MongoDB (no install nee
 
 Open <http://localhost:5173>. The Vite dev server proxies `/api` to the backend, so cookies are
 same-origin and no CORS configuration is needed in development.
+
+With the default local MongoDB URI, `npm run dev` and `npm run dev:server` reuse a reachable
+MongoDB on port `27017`. If it is stopped and the bundled database exists, they start it and
+wait for it before starting the API. The bundled process listens only on `127.0.0.1`, stays
+running independently of the API, and keeps its data in `server/.mongodb/data`. Remote and
+custom MongoDB URIs are managed separately.
+
+If you have the bundled executable and want to create a **new** persistent local database,
+run `node server/scripts/ensure-local-mongo.mjs --init` once from the repository root. If you
+already have a database in a different data directory, start that instance instead.
 
 Individually:
 
@@ -209,6 +223,9 @@ All responses use one envelope:
 | `POST`   | `/api/presentations/:presentationId/regenerate` | yes | Re-run planning (202)          |
 | `PATCH`  | `/api/presentations/:presentationId` | yes | Update the brief or save a versioned plan and theme |
 | `DELETE` | `/api/presentations/:presentationId` | yes | Delete presentation (owner only)         |
+| `POST`   | `/api/presentations/:presentationId/quality/analyze` | yes | Queue deterministic quality analysis (202; 200 when a current report already exists) |
+| `GET`    | `/api/presentations/:presentationId/quality` | yes | Quality state + report when current (owner only) |
+| `GET`    | `/api/presentations/:presentationId/quality/status` | yes | Quality state without the report payload (cheap poll) |
 | `GET`    | `/api/files/:fileId`           | yes  | One file record (owner only)             |
 | `GET`    | `/api/files/:fileId/status`    | yes  | Processing status poll                   |
 | `GET`    | `/api/files/:fileId/content`   | yes  | Extracted document (preview-capped) for the inspector |
@@ -222,6 +239,12 @@ Error codes: `VALIDATION_ERROR`, `BAD_REQUEST`, `UNAUTHORIZED`, `FORBIDDEN`, `NO
 Uploads answer `413` above `MAX_FILE_SIZE_BYTES`, `415` for an extension/MIME mismatch or content
 that fails magic-byte verification, `400` for empty files or too many files, and `422` when a
 validated upload cannot be stored. Ownership failures are always `404`, never `403`.
+
+Quality analysis runs in the background on the shared durable-job queue: `POST …/quality/analyze`
+deduplicates to one job per presentation (a changed plan version or source revision retargets the
+waiting job), `GET …/quality` reports `queued | processing | current | stale | failed | not_analyzed`
+and returns the report only while current, and failures carry fixed user-safe messages. See
+[`docs/QUALITY_ENGINE.md`](docs/QUALITY_ENGINE.md) for the full lifecycle.
 
 Credential endpoints are rate-limited (25 attempts / 15 min) and return the same message for unknown
 emails and wrong passwords to prevent account enumeration.
@@ -576,6 +599,27 @@ speaker notes, validated private storage and authenticated downloads.
 
 **Phase 5 — implemented:** presentation workspace, live slide preview, editing, revision-aware save
 and export, single-slide AI revisions, and a browser-to-PowerPoint QA deck.
+
+**Phase 6 — implemented:** production configuration, durable workers, storage and delivery hardening,
+and regression coverage for local and S3-compatible storage.
+
+**Phase 7 — Stages A–I implemented and locally verified; review pending:** [architecture audit](docs/PHASE_7_AUDIT.md),
+[deterministic analysis, durable jobs and Quality inspector](docs/QUALITY_ENGINE.md),
+[previewed, confirmed automatic layout fixes](docs/PHASE_7_STAGE_E.md),
+[opt-in advisory AI critique](docs/PHASE_7_STAGE_F.md),
+[previewed, confirmed AI headline refinement](docs/PHASE_7_STAGE_G.md), and
+[checkpoint history and revision-safe export](docs/PHASE_7_STAGE_H.md).
+See [Phase 7 completion and remaining production checks](docs/PHASE_7_COMPLETION.md).
+
+**Phase 8 — Advanced Presentation Design and Theme Engine:** Stages A–C are approved. [Stage D](docs/PHASE_8_STAGE_D.md)
+implements eleven opt-in premium systems. The [editable review decks and comparisons](artifacts/phase-8-stage-d/README.md)
+are ready for visual review. See the [Phase 8 roadmap](docs/PHASE_8_ROADMAP.md).
+
+**Phase 9 — Native PowerPoint Animations and Transitions (planned):** investigate and implement
+supported native PPTX transitions, object animations, timing sequences, animation presets,
+and editor animation controls.
+
+**Phase 10 — Final Integration and Production Verification (planned).**
 
 ---
 

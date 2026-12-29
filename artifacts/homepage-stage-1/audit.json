@@ -1,0 +1,1315 @@
+{
+  "layouts": [
+    {
+      "key": "light-1440",
+      "nav": [
+        280,
+        20,
+        880,
+        60
+      ],
+      "title": [
+        144,
+        251,
+        461,
+        112
+      ],
+      "description": [
+        144,
+        380,
+        440,
+        90
+      ],
+      "cta": [
+        144,
+        517,
+        113,
+        36
+      ],
+      "editor": [
+        634,
+        101,
+        774,
+        527
+      ],
+      "slide": [
+        718,
+        253,
+        706,
+        397
+      ],
+      "photo": [
+        995,
+        280,
+        410,
+        346
+      ],
+      "tabs": [
+        662,
+        656,
+        719,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "dark-1440",
+      "nav": [
+        280,
+        20,
+        880,
+        60
+      ],
+      "title": [
+        144,
+        251,
+        461,
+        112
+      ],
+      "description": [
+        144,
+        380,
+        440,
+        90
+      ],
+      "cta": [
+        144,
+        517,
+        113,
+        36
+      ],
+      "editor": [
+        634,
+        101,
+        774,
+        527
+      ],
+      "slide": [
+        718,
+        253,
+        706,
+        397
+      ],
+      "photo": [
+        995,
+        280,
+        410,
+        346
+      ],
+      "tabs": [
+        662,
+        656,
+        719,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "light-1280",
+      "nav": [
+        200,
+        20,
+        880,
+        60
+      ],
+      "title": [
+        128,
+        229,
+        410,
+        99
+      ],
+      "description": [
+        128,
+        346,
+        410,
+        90
+      ],
+      "cta": [
+        128,
+        477,
+        113,
+        36
+      ],
+      "editor": [
+        564,
+        101,
+        687,
+        469
+      ],
+      "slide": [
+        638,
+        236,
+        629,
+        354
+      ],
+      "photo": [
+        884,
+        260,
+        365,
+        308
+      ],
+      "tabs": [
+        588,
+        595,
+        639,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "dark-1280",
+      "nav": [
+        200,
+        20,
+        880,
+        60
+      ],
+      "title": [
+        128,
+        229,
+        410,
+        99
+      ],
+      "description": [
+        128,
+        346,
+        410,
+        90
+      ],
+      "cta": [
+        128,
+        477,
+        113,
+        36
+      ],
+      "editor": [
+        564,
+        101,
+        687,
+        469
+      ],
+      "slide": [
+        638,
+        236,
+        629,
+        354
+      ],
+      "photo": [
+        884,
+        260,
+        365,
+        308
+      ],
+      "tabs": [
+        588,
+        595,
+        639,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "light-768",
+      "nav": [
+        31,
+        14,
+        707,
+        56
+      ],
+      "title": [
+        54,
+        126,
+        691,
+        108
+      ],
+      "description": [
+        54,
+        252,
+        440,
+        90
+      ],
+      "cta": [
+        54,
+        369,
+        119,
+        44
+      ],
+      "editor": [
+        54,
+        457,
+        691,
+        471
+      ],
+      "slide": [
+        128,
+        593,
+        632,
+        356
+      ],
+      "photo": [
+        376,
+        617,
+        367,
+        309
+      ],
+      "tabs": [
+        78,
+        954,
+        643,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "dark-768",
+      "nav": [
+        31,
+        14,
+        707,
+        56
+      ],
+      "title": [
+        54,
+        126,
+        691,
+        108
+      ],
+      "description": [
+        54,
+        252,
+        440,
+        90
+      ],
+      "cta": [
+        54,
+        369,
+        119,
+        44
+      ],
+      "editor": [
+        54,
+        457,
+        691,
+        471
+      ],
+      "slide": [
+        128,
+        593,
+        632,
+        356
+      ],
+      "photo": [
+        376,
+        617,
+        367,
+        309
+      ],
+      "tabs": [
+        78,
+        954,
+        643,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "light-390",
+      "nav": [
+        16,
+        14,
+        359,
+        56
+      ],
+      "title": [
+        23,
+        122,
+        344,
+        85
+      ],
+      "description": [
+        23,
+        223,
+        344,
+        112
+      ],
+      "cta": [
+        23,
+        359,
+        119,
+        44
+      ],
+      "editor": [
+        23,
+        443,
+        359,
+        280
+      ],
+      "slide": [
+        47,
+        505,
+        351,
+        225
+      ],
+      "photo": [
+        198,
+        521,
+        190,
+        196
+      ],
+      "tabs": [
+        23,
+        739,
+        359,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "dark-390",
+      "nav": [
+        16,
+        14,
+        359,
+        56
+      ],
+      "title": [
+        23,
+        122,
+        344,
+        85
+      ],
+      "description": [
+        23,
+        223,
+        344,
+        112
+      ],
+      "cta": [
+        23,
+        359,
+        119,
+        44
+      ],
+      "editor": [
+        23,
+        443,
+        359,
+        280
+      ],
+      "slide": [
+        47,
+        505,
+        351,
+        225
+      ],
+      "photo": [
+        198,
+        521,
+        190,
+        196
+      ],
+      "tabs": [
+        23,
+        739,
+        359,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "light-320",
+      "nav": [
+        13,
+        14,
+        294,
+        56
+      ],
+      "title": [
+        19,
+        122,
+        283,
+        70
+      ],
+      "description": [
+        19,
+        208,
+        283,
+        134
+      ],
+      "cta": [
+        19,
+        366,
+        119,
+        44
+      ],
+      "editor": [
+        19,
+        450,
+        294,
+        230
+      ],
+      "slide": [
+        39,
+        502,
+        288,
+        184
+      ],
+      "photo": [
+        162,
+        514,
+        155,
+        160
+      ],
+      "tabs": [
+        19,
+        696,
+        294,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "dark-320",
+      "nav": [
+        13,
+        14,
+        294,
+        56
+      ],
+      "title": [
+        19,
+        122,
+        283,
+        70
+      ],
+      "description": [
+        19,
+        208,
+        283,
+        134
+      ],
+      "cta": [
+        19,
+        366,
+        119,
+        44
+      ],
+      "editor": [
+        19,
+        450,
+        294,
+        230
+      ],
+      "slide": [
+        39,
+        502,
+        288,
+        184
+      ],
+      "photo": [
+        162,
+        514,
+        155,
+        160
+      ],
+      "tabs": [
+        19,
+        696,
+        294,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "light-941",
+      "nav": [
+        38,
+        20,
+        866,
+        60
+      ],
+      "title": [
+        47,
+        175,
+        333,
+        75
+      ],
+      "description": [
+        47,
+        268,
+        333,
+        112
+      ],
+      "cta": [
+        47,
+        410,
+        113,
+        36
+      ],
+      "editor": [
+        400,
+        101,
+        520,
+        355
+      ],
+      "slide": [
+        456,
+        203,
+        475,
+        267
+      ],
+      "photo": [
+        642,
+        221,
+        275,
+        232
+      ],
+      "tabs": [
+        418,
+        475,
+        484,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "dark-941",
+      "nav": [
+        38,
+        20,
+        866,
+        60
+      ],
+      "title": [
+        47,
+        175,
+        333,
+        75
+      ],
+      "description": [
+        47,
+        268,
+        333,
+        112
+      ],
+      "cta": [
+        47,
+        410,
+        113,
+        36
+      ],
+      "editor": [
+        400,
+        101,
+        520,
+        355
+      ],
+      "slide": [
+        456,
+        203,
+        475,
+        267
+      ],
+      "photo": [
+        642,
+        221,
+        275,
+        232
+      ],
+      "tabs": [
+        418,
+        475,
+        484,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "light-861",
+      "nav": [
+        34,
+        14,
+        792,
+        56
+      ],
+      "title": [
+        43,
+        174,
+        304,
+        75
+      ],
+      "description": [
+        43,
+        267,
+        304,
+        112
+      ],
+      "cta": [
+        43,
+        407,
+        113,
+        36
+      ],
+      "editor": [
+        366,
+        91,
+        476,
+        372
+      ],
+      "slide": [
+        396,
+        174,
+        467,
+        299
+      ],
+      "photo": [
+        597,
+        194,
+        252,
+        261
+      ],
+      "tabs": [
+        366,
+        480,
+        476,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "dark-861",
+      "nav": [
+        34,
+        14,
+        792,
+        56
+      ],
+      "title": [
+        43,
+        174,
+        304,
+        75
+      ],
+      "description": [
+        43,
+        267,
+        304,
+        112
+      ],
+      "cta": [
+        43,
+        407,
+        113,
+        36
+      ],
+      "editor": [
+        366,
+        91,
+        476,
+        372
+      ],
+      "slide": [
+        396,
+        174,
+        467,
+        299
+      ],
+      "photo": [
+        597,
+        194,
+        252,
+        261
+      ],
+      "tabs": [
+        366,
+        480,
+        476,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "light-481",
+      "nav": [
+        19,
+        14,
+        443,
+        56
+      ],
+      "title": [
+        34,
+        126,
+        433,
+        80
+      ],
+      "description": [
+        34,
+        224,
+        433,
+        90
+      ],
+      "cta": [
+        34,
+        341,
+        119,
+        44
+      ],
+      "editor": [
+        34,
+        429,
+        433,
+        338
+      ],
+      "slide": [
+        61,
+        505,
+        425,
+        272
+      ],
+      "photo": [
+        244,
+        523,
+        229,
+        237
+      ],
+      "tabs": [
+        34,
+        783,
+        433,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "dark-481",
+      "nav": [
+        19,
+        14,
+        443,
+        56
+      ],
+      "title": [
+        34,
+        126,
+        433,
+        80
+      ],
+      "description": [
+        34,
+        224,
+        433,
+        90
+      ],
+      "cta": [
+        34,
+        341,
+        119,
+        44
+      ],
+      "editor": [
+        34,
+        429,
+        433,
+        338
+      ],
+      "slide": [
+        61,
+        505,
+        425,
+        272
+      ],
+      "photo": [
+        244,
+        523,
+        229,
+        237
+      ],
+      "tabs": [
+        34,
+        783,
+        433,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "light-360",
+      "nav": [
+        14,
+        14,
+        331,
+        56
+      ],
+      "title": [
+        22,
+        122,
+        318,
+        78
+      ],
+      "description": [
+        22,
+        216,
+        318,
+        112
+      ],
+      "cta": [
+        22,
+        352,
+        119,
+        44
+      ],
+      "editor": [
+        22,
+        436,
+        331,
+        259
+      ],
+      "slide": [
+        43,
+        494,
+        324,
+        208
+      ],
+      "photo": [
+        183,
+        508,
+        175,
+        181
+      ],
+      "tabs": [
+        22,
+        711,
+        331,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "dark-360",
+      "nav": [
+        14,
+        14,
+        331,
+        56
+      ],
+      "title": [
+        22,
+        122,
+        318,
+        78
+      ],
+      "description": [
+        22,
+        216,
+        318,
+        112
+      ],
+      "cta": [
+        22,
+        352,
+        119,
+        44
+      ],
+      "editor": [
+        22,
+        436,
+        331,
+        259
+      ],
+      "slide": [
+        43,
+        494,
+        324,
+        208
+      ],
+      "photo": [
+        183,
+        508,
+        175,
+        181
+      ],
+      "tabs": [
+        22,
+        711,
+        331,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "light-1920",
+      "nav": [
+        520,
+        20,
+        880,
+        60
+      ],
+      "title": [
+        384,
+        250,
+        461,
+        112
+      ],
+      "description": [
+        384,
+        380,
+        440,
+        90
+      ],
+      "cta": [
+        384,
+        517,
+        113,
+        36
+      ],
+      "editor": [
+        874,
+        101,
+        774,
+        527
+      ],
+      "slide": [
+        958,
+        253,
+        706,
+        397
+      ],
+      "photo": [
+        1235,
+        280,
+        410,
+        346
+      ],
+      "tabs": [
+        902,
+        656,
+        719,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    },
+    {
+      "key": "dark-1920",
+      "nav": [
+        520,
+        20,
+        880,
+        60
+      ],
+      "title": [
+        384,
+        250,
+        461,
+        112
+      ],
+      "description": [
+        384,
+        380,
+        440,
+        90
+      ],
+      "cta": [
+        384,
+        517,
+        113,
+        36
+      ],
+      "editor": [
+        874,
+        101,
+        774,
+        527
+      ],
+      "slide": [
+        958,
+        253,
+        706,
+        397
+      ],
+      "photo": [
+        1235,
+        280,
+        410,
+        346
+      ],
+      "tabs": [
+        902,
+        656,
+        719,
+        46
+      ],
+      "overflow": [],
+      "docOverflow": 0
+    }
+  ],
+  "scans": [
+    {
+      "key": "light-1440",
+      "violations": []
+    },
+    {
+      "key": "dark-1440",
+      "violations": []
+    },
+    {
+      "key": "showcase-business-1440",
+      "violations": []
+    },
+    {
+      "key": "showcase-pitch-1440",
+      "violations": []
+    },
+    {
+      "key": "showcase-marketing-1440",
+      "violations": []
+    },
+    {
+      "key": "showcase-product-1440",
+      "violations": []
+    },
+    {
+      "key": "light-1280",
+      "violations": []
+    },
+    {
+      "key": "dark-1280",
+      "violations": []
+    },
+    {
+      "key": "light-768",
+      "violations": []
+    },
+    {
+      "key": "dark-768",
+      "violations": []
+    },
+    {
+      "key": "light-390",
+      "violations": []
+    },
+    {
+      "key": "dark-390",
+      "violations": []
+    },
+    {
+      "key": "showcase-business-390",
+      "violations": []
+    },
+    {
+      "key": "showcase-pitch-390",
+      "violations": []
+    },
+    {
+      "key": "showcase-marketing-390",
+      "violations": []
+    },
+    {
+      "key": "showcase-product-390",
+      "violations": []
+    },
+    {
+      "key": "menu-390",
+      "violations": []
+    },
+    {
+      "key": "light-320",
+      "violations": []
+    },
+    {
+      "key": "dark-320",
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "checks": [
+    {
+      "name": "showcase-business",
+      "width": 1440,
+      "tabFits": true,
+      "noCollision": true,
+      "overflow": 0,
+      "scrollY": 0
+    },
+    {
+      "name": "showcase-research",
+      "width": 1440,
+      "tabFits": true,
+      "noCollision": true,
+      "overflow": 0,
+      "scrollY": 0
+    },
+    {
+      "name": "showcase-pitch",
+      "width": 1440,
+      "tabFits": true,
+      "noCollision": true,
+      "overflow": 0,
+      "scrollY": 0
+    },
+    {
+      "name": "showcase-marketing",
+      "width": 1440,
+      "tabFits": true,
+      "noCollision": true,
+      "overflow": 0,
+      "scrollY": 0
+    },
+    {
+      "name": "showcase-product",
+      "width": 1440,
+      "tabFits": true,
+      "noCollision": true,
+      "overflow": 0,
+      "scrollY": 0
+    },
+    {
+      "width": 1440,
+      "sticky": {
+        "top": 20,
+        "bottom": 80,
+        "target": 88.109375
+      },
+      "system": "pass"
+    },
+    {
+      "width": 1280,
+      "sticky": {
+        "top": 20,
+        "bottom": 80,
+        "target": 88.265625
+      },
+      "system": "pass"
+    },
+    {
+      "width": 768,
+      "sticky": {
+        "top": 14,
+        "bottom": 70,
+        "target": 78.359375
+      },
+      "system": "pass"
+    },
+    {
+      "name": "showcase-business",
+      "width": 390,
+      "tabFits": true,
+      "noCollision": true,
+      "overflow": 0,
+      "scrollY": 0
+    },
+    {
+      "name": "showcase-research",
+      "width": 390,
+      "tabFits": true,
+      "noCollision": true,
+      "overflow": 0,
+      "scrollY": 0
+    },
+    {
+      "name": "showcase-pitch",
+      "width": 390,
+      "tabFits": true,
+      "noCollision": true,
+      "overflow": 0,
+      "scrollY": 0
+    },
+    {
+      "name": "showcase-marketing",
+      "width": 390,
+      "tabFits": true,
+      "noCollision": true,
+      "overflow": 0,
+      "scrollY": 0
+    },
+    {
+      "name": "showcase-product",
+      "width": 390,
+      "tabFits": true,
+      "noCollision": true,
+      "overflow": 0,
+      "scrollY": 0
+    },
+    {
+      "width": 390,
+      "sticky": {
+        "top": 14,
+        "bottom": 70,
+        "target": 77.921875
+      },
+      "system": "pass"
+    },
+    {
+      "width": 320,
+      "sticky": {
+        "top": 14,
+        "bottom": 70,
+        "target": 77.796875
+      },
+      "system": "pass"
+    },
+    {
+      "width": 941,
+      "sticky": {
+        "top": 20,
+        "bottom": 80,
+        "target": 87.90625
+      },
+      "system": "pass"
+    },
+    {
+      "width": 861,
+      "sticky": {
+        "top": 14,
+        "bottom": 70,
+        "target": 78.25
+      },
+      "system": "pass"
+    },
+    {
+      "width": 481,
+      "sticky": {
+        "top": 14,
+        "bottom": 70,
+        "target": 78.34375
+      },
+      "system": "pass"
+    },
+    {
+      "width": 360,
+      "sticky": {
+        "top": 14,
+        "bottom": 70,
+        "target": 77.828125
+      },
+      "system": "pass"
+    },
+    {
+      "width": 1920,
+      "sticky": {
+        "top": 20,
+        "bottom": 80,
+        "target": 88.109375
+      },
+      "system": "pass"
+    }
+  ]
+}

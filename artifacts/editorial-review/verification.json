@@ -1,0 +1,523 @@
+{
+  "layouts": [
+    {
+      "width": 1920,
+      "screen": "studio"
+    },
+    {
+      "width": 1920,
+      "screen": "atelier"
+    },
+    {
+      "width": 1920,
+      "screen": "adaptive"
+    },
+    {
+      "width": 1920,
+      "screen": "auth"
+    },
+    {
+      "width": 1920,
+      "screen": "editor"
+    },
+    {
+      "width": 1920,
+      "screen": "components"
+    },
+    {
+      "width": 1920,
+      "screen": "compare"
+    },
+    {
+      "width": 1920,
+      "screen": "recovery"
+    },
+    {
+      "width": 1920,
+      "screen": "home"
+    },
+    {
+      "width": 1440,
+      "screen": "studio"
+    },
+    {
+      "width": 1440,
+      "screen": "atelier"
+    },
+    {
+      "width": 1440,
+      "screen": "adaptive"
+    },
+    {
+      "width": 1440,
+      "screen": "auth"
+    },
+    {
+      "width": 1440,
+      "screen": "editor"
+    },
+    {
+      "width": 1440,
+      "screen": "components"
+    },
+    {
+      "width": 1440,
+      "screen": "compare"
+    },
+    {
+      "width": 1440,
+      "screen": "recovery"
+    },
+    {
+      "width": 1440,
+      "screen": "home"
+    },
+    {
+      "width": 1280,
+      "screen": "studio"
+    },
+    {
+      "width": 1280,
+      "screen": "atelier"
+    },
+    {
+      "width": 1280,
+      "screen": "adaptive"
+    },
+    {
+      "width": 1280,
+      "screen": "auth"
+    },
+    {
+      "width": 1280,
+      "screen": "editor"
+    },
+    {
+      "width": 1280,
+      "screen": "components"
+    },
+    {
+      "width": 1280,
+      "screen": "compare"
+    },
+    {
+      "width": 1280,
+      "screen": "recovery"
+    },
+    {
+      "width": 1280,
+      "screen": "home"
+    },
+    {
+      "width": 820,
+      "screen": "studio"
+    },
+    {
+      "width": 820,
+      "screen": "atelier"
+    },
+    {
+      "width": 820,
+      "screen": "adaptive"
+    },
+    {
+      "width": 820,
+      "screen": "auth"
+    },
+    {
+      "width": 820,
+      "screen": "editor"
+    },
+    {
+      "width": 820,
+      "screen": "components"
+    },
+    {
+      "width": 820,
+      "screen": "compare"
+    },
+    {
+      "width": 820,
+      "screen": "recovery"
+    },
+    {
+      "width": 820,
+      "screen": "home"
+    },
+    {
+      "width": 390,
+      "screen": "studio"
+    },
+    {
+      "width": 390,
+      "screen": "atelier"
+    },
+    {
+      "width": 390,
+      "screen": "adaptive"
+    },
+    {
+      "width": 390,
+      "screen": "auth"
+    },
+    {
+      "width": 390,
+      "screen": "editor"
+    },
+    {
+      "width": 390,
+      "screen": "components"
+    },
+    {
+      "width": 390,
+      "screen": "compare"
+    },
+    {
+      "width": 390,
+      "screen": "recovery"
+    },
+    {
+      "width": 390,
+      "screen": "home"
+    },
+    {
+      "width": 320,
+      "screen": "studio"
+    },
+    {
+      "width": 320,
+      "screen": "atelier"
+    },
+    {
+      "width": 320,
+      "screen": "adaptive"
+    },
+    {
+      "width": 320,
+      "screen": "auth"
+    },
+    {
+      "width": 320,
+      "screen": "editor"
+    },
+    {
+      "width": 320,
+      "screen": "components"
+    },
+    {
+      "width": 320,
+      "screen": "compare"
+    },
+    {
+      "width": 320,
+      "screen": "recovery"
+    },
+    {
+      "width": 320,
+      "screen": "home"
+    }
+  ],
+  "homepageParity": [
+    {
+      "width": 1440,
+      "matches": 19
+    },
+    {
+      "width": 390,
+      "matches": 19
+    }
+  ],
+  "flows": [
+    "Original homepage structure and illustration, white surfaces, black action, static footer and review registration link",
+    "Opening reaches 100; footer has no animations or video requests with motion enabled",
+    "Login, registration and Google preview stay local",
+    "Search shortcut, filter, sort, grid/list, dialog focus return, creation, activity, resume editor, direct file browsing and removal",
+    "Loading/empty/error, retry, slide selection, inspector tabs and export dialog",
+    "Mobile menu, gallery dialog, supported-format filter and FAQ with reduced motion",
+    "Persistent appearance selection and system preference"
+  ],
+  "accessibility": [
+    {
+      "screen": "baseline-1440",
+      "mode": "original",
+      "violations": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "targets": [
+            [
+              "#source-verification"
+            ],
+            [
+              "#story-refine"
+            ]
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "targets": [
+            [
+              "button[aria-label=\"Preview Quarterly sales review\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Market entry brief\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Research findings\"]"
+            ],
+            [
+              "button[aria-label=\"Preview New-hire onboarding\"]"
+            ],
+            [
+              "button[aria-label=\"Preview The next funding round\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Campaign performance\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Product launch plan\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Operations scorecard\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "screen": "homepage-1440",
+      "mode": "light",
+      "violations": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "targets": [
+            [
+              "#source-verification"
+            ],
+            [
+              "#story-refine"
+            ]
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "targets": [
+            [
+              "button[aria-label=\"Preview Quarterly sales review\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Market entry brief\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Research findings\"]"
+            ],
+            [
+              "button[aria-label=\"Preview New-hire onboarding\"]"
+            ],
+            [
+              "button[aria-label=\"Preview The next funding round\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Campaign performance\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Product launch plan\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Operations scorecard\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "screen": "studio",
+      "mode": "light",
+      "violations": []
+    },
+    {
+      "screen": "studio",
+      "mode": "dark",
+      "violations": []
+    },
+    {
+      "screen": "atelier",
+      "mode": "light",
+      "violations": []
+    },
+    {
+      "screen": "atelier",
+      "mode": "dark",
+      "violations": []
+    },
+    {
+      "screen": "adaptive",
+      "mode": "light",
+      "violations": []
+    },
+    {
+      "screen": "adaptive",
+      "mode": "dark",
+      "violations": []
+    },
+    {
+      "screen": "auth",
+      "mode": "light",
+      "violations": []
+    },
+    {
+      "screen": "auth",
+      "mode": "dark",
+      "violations": []
+    },
+    {
+      "screen": "editor",
+      "mode": "dark",
+      "violations": []
+    },
+    {
+      "screen": "editor",
+      "mode": "light",
+      "violations": []
+    },
+    {
+      "screen": "components",
+      "mode": "light",
+      "violations": []
+    },
+    {
+      "screen": "recovery",
+      "mode": "light",
+      "violations": []
+    },
+    {
+      "screen": "studio-mobile",
+      "mode": "light",
+      "violations": []
+    },
+    {
+      "screen": "atelier-mobile",
+      "mode": "light",
+      "violations": []
+    },
+    {
+      "screen": "adaptive-mobile",
+      "mode": "light",
+      "violations": []
+    },
+    {
+      "screen": "auth-mobile",
+      "mode": "light",
+      "violations": []
+    },
+    {
+      "screen": "editor-mobile",
+      "mode": "light",
+      "violations": []
+    },
+    {
+      "screen": "baseline-390",
+      "mode": "original",
+      "violations": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "targets": [
+            [
+              "#source-verification"
+            ],
+            [
+              "#story-refine"
+            ]
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "targets": [
+            [
+              "button[aria-label=\"Preview Quarterly sales review\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Market entry brief\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Research findings\"]"
+            ],
+            [
+              "button[aria-label=\"Preview New-hire onboarding\"]"
+            ],
+            [
+              "button[aria-label=\"Preview The next funding round\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Campaign performance\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Product launch plan\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Operations scorecard\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "screen": "homepage-390",
+      "mode": "light",
+      "violations": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "targets": [
+            [
+              "#source-verification"
+            ],
+            [
+              "#story-refine"
+            ]
+          ]
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "targets": [
+            [
+              "button[aria-label=\"Preview Quarterly sales review\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Market entry brief\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Research findings\"]"
+            ],
+            [
+              "button[aria-label=\"Preview New-hire onboarding\"]"
+            ],
+            [
+              "button[aria-label=\"Preview The next funding round\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Campaign performance\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Product launch plan\"]"
+            ],
+            [
+              "button[aria-label=\"Preview Operations scorecard\"]"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "requests": [
+    "http://127.0.0.1:5192",
+    "http://127.0.0.1:5191"
+  ],
+  "errorCount": 0
+}

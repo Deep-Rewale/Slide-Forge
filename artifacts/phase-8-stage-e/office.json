@@ -1,0 +1,472 @@
+﻿{
+    "application":  "16.0",
+    "build":  "16.0.20326.20440",
+    "width":  960,
+    "decks":  [
+                  {
+                      "name":  "family-atlas",
+                      "count":  24,
+                      "charts":  3,
+                      "tables":  5,
+                      "pictures":  6,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "image",
+                                            "secondary",
+                                            "table",
+                                            "chart"
+                                        ]
+                  },
+                  {
+                      "name":  "dense-original",
+                      "count":  7,
+                      "charts":  0,
+                      "tables":  1,
+                      "pictures":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "table"
+                                        ]
+                  },
+                  {
+                      "name":  "dense-continuation",
+                      "count":  11,
+                      "charts":  0,
+                      "tables":  4,
+                      "pictures":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "table"
+                                        ]
+                  },
+                  {
+                      "name":  "composition-fallbacks",
+                      "count":  4,
+                      "charts":  0,
+                      "tables":  1,
+                      "pictures":  0,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "table"
+                                        ]
+                  },
+                  {
+                      "name":  "boardroom",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "swiss-grid",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "data-intelligence",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  3,
+                      "pictures":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "cinematic",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  3,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table"
+                                        ]
+                  },
+                  {
+                      "name":  "venture",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "dispatch",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  3,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table"
+                                        ]
+                  },
+                  {
+                      "name":  "research-folio",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  2,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table"
+                                        ]
+                  },
+                  {
+                      "name":  "obsidian-systems",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "studio-pop",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  3,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table"
+                                        ]
+                  },
+                  {
+                      "name":  "atelier",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  4,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table"
+                                        ]
+                  },
+                  {
+                      "name":  "campaign-signal",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  2,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table"
+                                        ]
+                  },
+                  {
+                      "name":  "boardroom-genre",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "swiss-grid-genre",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "data-intelligence-genre",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  3,
+                      "pictures":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "cinematic-genre",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  3,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table"
+                                        ]
+                  },
+                  {
+                      "name":  "venture-genre",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "dispatch-genre",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  3,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table"
+                                        ]
+                  },
+                  {
+                      "name":  "research-folio-genre",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  3,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table",
+                                            "secondary"
+                                        ]
+                  },
+                  {
+                      "name":  "obsidian-systems-genre",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  1,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table",
+                                            "image"
+                                        ]
+                  },
+                  {
+                      "name":  "studio-pop-genre",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  4,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table",
+                                            "secondary"
+                                        ]
+                  },
+                  {
+                      "name":  "atelier-genre",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  4,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table"
+                                        ]
+                  },
+                  {
+                      "name":  "campaign-signal-genre",
+                      "count":  15,
+                      "charts":  1,
+                      "tables":  2,
+                      "pictures":  2,
+                      "textBounds":  [
+
+                                     ],
+                      "slideshow":  true,
+                      "editRoundTrip":  [
+                                            "image",
+                                            "shape",
+                                            "title",
+                                            "chart",
+                                            "table"
+                                        ]
+                  }
+              ]
+}

@@ -8,6 +8,8 @@
 6. Start the API with `npm start` at the root. Use `/api/health/live` for liveness, `/api/health/ready` for traffic readiness, and `/api/health` for the client capability envelope. Verify the ready probe returns 200, exercise registration/login and complete one upload → plan → editable export against authorized staging dependencies.
 7. Schedule the deleted-project and staged-file retention maintenance described in [STORAGE.md](STORAGE.md). Confirm the external [release gates](PHASE_6_RELEASE_GATE.md) in the selected environment before approving launch.
 
+Google authentication is disabled by default. See [Google OAuth Stage B](AUTH_GOOGLE_STAGE_B.md) for optional server configuration, callback log redaction, and rollout and rollback rules.
+
 MongoDB connections use a pool of up to 20, a 5-second selection/pool-wait limit, and journaled majority writes. Reserve connections for each process and for operational tooling. If MongoDB is unreachable at boot, the API attempts to connect up to five times; after the retry budget is exhausted, restore database access and restart the API. Normal driver reconnects after a successful boot are handled by the driver.
 
 The queue uses fields and indexes on the existing records. Treat a mixed-version rolling deployment as unsupported: first drain the previous API or schedule a maintenance window. Leave the existing `PresentationPlan` and exported files in place; old `generated/<id>.pptx` objects remain readable. Phase 6 adds generated-file keys with a per-attempt suffix.

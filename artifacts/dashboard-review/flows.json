@@ -1,0 +1,61 @@
+{
+  "tested": [
+    "Sidebar persistence",
+    "Appearance persistence",
+    "Account focus return",
+    "Search keyboard shortcut",
+    "Search keystrokes retained",
+    "Search projects by name",
+    "Sort, filter, grid and list",
+    "Live project route typography",
+    "Return restores filters and focus",
+    "Keyboard open last menu item",
+    "Menu arrow wrap",
+    "Escape returns focus",
+    "Create, cancel deletion, confirm deletion (QA project only)",
+    "All 14 gallery themes",
+    "Theme selection reaches creation",
+    "Unsupported source shows accessible error",
+    "Drag state",
+    "Upload, process, preselect in brief",
+    "No failed submit when server reports unconfigured AI",
+    "Change design from brief",
+    "Use existing project sources",
+    "Drawer returns keyboard focus",
+    "Mobile brief width",
+    "Mobile drawer navigation and list",
+    "No unexpected browser errors"
+  ],
+  "errors": [],
+  "scans": [
+    {
+      "name": "new-project",
+      "violations": []
+    },
+    {
+      "name": "themes",
+      "violations": []
+    },
+    {
+      "name": "invalid-file",
+      "violations": []
+    },
+    {
+      "name": "planning",
+      "violations": []
+    },
+    {
+      "name": "mobile-menu",
+      "violations": []
+    },
+    {
+      "name": "mobile-create",
+      "violations": []
+    },
+    {
+      "name": "mobile-brief",
+      "violations": []
+    }
+  ],
+  "audit": []
+}

@@ -1,0 +1,3541 @@
+[
+  {
+    "theme": "boardroom",
+    "slides": [
+      {
+        "title": "Capacity without a second hub",
+        "type": "title",
+        "theme": {
+          "id": "boardroom",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-boardroom-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Move the work, not the network",
+        "type": "text",
+        "theme": {
+          "id": "boardroom",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-boardroom-article",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 3",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "East depot: the constrained footprint",
+        "type": "image",
+        "theme": {
+          "id": "boardroom",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-boardroom-figure",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:488a67a5-161d-4848-8473-ceac6d0529bf/hero",
+            "kind": "image",
+            "box": {
+              "x": 0.62,
+              "y": 0.7938000000000001,
+              "w": 5.3436,
+              "h": 3.5624000000000002
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 5.3436,
+              "h": 3.5624000000000002
+            },
+            "alt": "East depot: the constrained footprint",
+            "ref": {
+              "fileId": "6b2ba019b5ed3275e9dceb18",
+              "id": "3416643f558e5d651d904f378a98d428",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: exhibit.docx · Paragraph 2",
+        "credits": [
+          {
+            "name": "sf:488a67a5-161d-4848-8473-ceac6d0529bf/credit",
+            "text": "exhibit.docx · paragraph 2"
+          }
+        ],
+        "diagnostics": []
+      },
+      {
+        "title": "Central versus East",
+        "type": "chart",
+        "theme": {
+          "id": "boardroom",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-boardroom-plot",
+          "version": 2
+        },
+        "native": [
+          {
+            "name": "sf:9b0e6abd-64f3-4f4c-8375-9d28328aec6f/chart",
+            "kind": "chart",
+            "categories": [
+              "Feb",
+              "Mar",
+              "Apr",
+              "May"
+            ],
+            "series": [
+              {
+                "name": "Central (count)",
+                "values": [
+                  84,
+                  91,
+                  105,
+                  113
+                ]
+              },
+              {
+                "name": "East (count)",
+                "values": [
+                  76,
+                  82,
+                  97,
+                  102
+                ]
+              }
+            ],
+            "chartType": "grouped-column"
+          }
+        ],
+        "citation": "Source: readout.xlsx · Readout · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "How the work moves",
+        "type": "process",
+        "theme": {
+          "id": "boardroom",
+          "version": 2
+        },
+        "layout": {
+          "id": "f-boardroom-visual",
+          "version": 2
+        },
+        "native": [
+          {
+            "name": "sf:eb1288c6-774d-4b55-8112-7c7344b673bb/edge-edge-0",
+            "kind": "shape",
+            "box": {
+              "x": 3.1183520000000002,
+              "y": 2.963,
+              "w": 0.2884959999999998,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.2884959999999998,
+            "dy": 0
+          },
+          {
+            "name": "sf:eb1288c6-774d-4b55-8112-7c7344b673bb/edge-edge-1",
+            "kind": "shape",
+            "box": {
+              "x": 6.038352,
+              "y": 2.963,
+              "w": 0.2884960000000003,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.2884960000000003,
+            "dy": 0
+          }
+        ],
+        "citation": "Source: brief.txt · Line 4",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Approve the four-week trial",
+        "type": "conclusion",
+        "theme": {
+          "id": "boardroom",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-boardroom-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 8",
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "planning": {
+      "ms": 1056,
+      "mode": "deterministic",
+      "authoredFinish": true
+    },
+    "export": {
+      "jobId": "f83e655b-5850-4141-9dfa-1a48a590cf35",
+      "presentationId": "6b2ba01db5ed3275e9dceb19",
+      "planVersion": 1,
+      "snapshotHash": "960c62d6f210798a680abffc78ef4a13324b86940dc6c506cffbf4413b999743",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2ba019b5ed3275e9dceb16",
+          "documentId": "6b2ba01a3ce74f8a2772ea40",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:06.083Z"
+        },
+        {
+          "fileId": "6b2ba019b5ed3275e9dceb17",
+          "documentId": "6b2ba01b3ce74f8a2772ea41",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:07.737Z"
+        },
+        {
+          "fileId": "6b2ba019b5ed3275e9dceb18",
+          "documentId": "6b2ba01c3ce74f8a2772ea42",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:08.505Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "e702eaf9bc353ffd0fb14d2d5f0f1cfb77792485b00ff8c251eac896e03e81c2",
+      "artifactId": "b9015348-497a-4fe2-9f6a-308cbbccee48",
+      "generatedAt": "2026-12-23T10:19:10.783Z",
+      "sha256": "bde29c423af0002a4233bf3d9fca4db093f98b408f2195309030cae4285a132e"
+    },
+    "metrics": {
+      "exportMs": 1122,
+      "bytes": 228994
+    }
+  },
+  {
+    "theme": "automatic-draft",
+    "slides": [
+      {
+        "title": "Technical architecture: The replay boundary",
+        "type": "title",
+        "theme": {
+          "id": "obsidian-systems",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-obsidian-systems-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Agenda",
+        "type": "agenda",
+        "theme": {
+          "id": "obsidian-systems",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-obsidian-systems-columns",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 1 · +2 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Executive summary",
+        "type": "executive-summary",
+        "theme": {
+          "id": "obsidian-systems",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-obsidian-systems-statement",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: readout.xlsx · Sheet \"Readout\" · A1 · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Observed figures",
+        "type": "chart",
+        "theme": {
+          "id": "obsidian-systems",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-obsidian-systems-plot",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:0f0f49c4-2c0f-4ded-8fed-ce110223f98c/chart",
+            "kind": "chart",
+            "categories": [
+              "Build 1",
+              "Build 2",
+              "Build 3",
+              "Build 4"
+            ],
+            "series": [
+              {
+                "name": "P95 completion (hours)",
+                "values": [
+                  2.4,
+                  1.8,
+                  1.2,
+                  0.8
+                ]
+              }
+            ],
+            "chartType": "column"
+          }
+        ],
+        "citation": "Source: readout.xlsx · Readout · +4 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Order events enter a durable queue. The worker records the result before acknowl",
+        "type": "text",
+        "theme": {
+          "id": "obsidian-systems",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-obsidian-systems-columns",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 3 · +2 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Observed figure 5",
+        "type": "metric",
+        "theme": {
+          "id": "obsidian-systems",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-obsidian-systems-reading",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: readout.xlsx · Sheet \"Readout\" · A3 · +3 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Conclusion",
+        "type": "conclusion",
+        "theme": {
+          "id": "obsidian-systems",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-obsidian-systems-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: readout.xlsx · Sheet \"Readout\" · A1 · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "planning": {
+      "ms": 160,
+      "mode": "mock",
+      "authoredFinish": false
+    },
+    "export": {
+      "jobId": "a9016b5d-45be-4c06-a584-734fb0366974",
+      "presentationId": "6b2ba023b5ed3275e9dceb1e",
+      "planVersion": 0,
+      "snapshotHash": "2cb60fa4127f7d1e5786463cf9c131efaa8522f4d347544ae2092f3f29dc48b6",
+      "versionId": "5e525679-19ae-4bf3-9902-861dd705b227",
+      "sourceRevisions": [
+        {
+          "fileId": "6b2ba021b5ed3275e9dceb1b",
+          "documentId": "6b2ba0213ce74f8a2772ea43",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:13.436Z"
+        },
+        {
+          "fileId": "6b2ba021b5ed3275e9dceb1c",
+          "documentId": "6b2ba0223ce74f8a2772ea44",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:14.898Z"
+        },
+        {
+          "fileId": "6b2ba021b5ed3275e9dceb1d",
+          "documentId": "6b2ba0233ce74f8a2772ea45",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:15.491Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "a458077aa5b96b8f7a7fdeb4de6be5152358fb495ee7f35a8f97ba6b289c9484",
+      "artifactId": "8f49b6ca-d892-4ee8-bf28-617816b847fc",
+      "generatedAt": "2026-12-23T10:19:16.577Z",
+      "sha256": "06063c52dd0ae36f364afb0c63c92fadaf11497a38dfcf282f3c06807e46d23f"
+    },
+    "metrics": {
+      "exportMs": 938,
+      "bytes": 150844
+    }
+  },
+  {
+    "theme": "obsidian-systems",
+    "slides": [
+      {
+        "title": "The replay boundary",
+        "type": "title",
+        "theme": {
+          "id": "obsidian-systems",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-obsidian-systems-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "A failed job cannot create a duplicate order",
+        "type": "text",
+        "theme": {
+          "id": "obsidian-systems",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-obsidian-systems-article",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 3",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Intake and delivery boundaries",
+        "type": "image",
+        "theme": {
+          "id": "obsidian-systems",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-obsidian-systems-figure",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:95ed960c-731a-43bd-952c-bd198772266d/hero",
+            "kind": "image",
+            "box": {
+              "x": 4.28,
+              "y": 0.8350000000000004,
+              "w": 5.22,
+              "h": 3.4799999999999995
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 5.22,
+              "h": 3.4799999999999995
+            },
+            "alt": "Intake and delivery boundaries",
+            "ref": {
+              "fileId": "6b2ba021b5ed3275e9dceb1d",
+              "id": "dfabf3cf6f21cfae60c3ca188aecd087",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: exhibit.docx · Paragraph 2",
+        "credits": [
+          {
+            "name": "sf:95ed960c-731a-43bd-952c-bd198772266d/credit",
+            "text": "exhibit.docx · paragraph 2"
+          }
+        ],
+        "diagnostics": []
+      },
+      {
+        "title": "The long tail fell below one hour",
+        "type": "chart",
+        "theme": {
+          "id": "obsidian-systems",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-obsidian-systems-plot",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:71df9663-ffe3-4374-9166-d474bc4987a0/chart",
+            "kind": "chart",
+            "categories": [
+              "Build 1",
+              "Build 2",
+              "Build 3",
+              "Build 4"
+            ],
+            "series": [
+              {
+                "name": "P95 completion (hours)",
+                "values": [
+                  2.4,
+                  1.8,
+                  1.2,
+                  0.8
+                ]
+              }
+            ],
+            "chartType": "line"
+          }
+        ],
+        "citation": "Source: readout.xlsx · Readout · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Acknowledge only after the result",
+        "type": "process",
+        "theme": {
+          "id": "obsidian-systems",
+          "version": 2
+        },
+        "layout": {
+          "id": "f-obsidian-systems-visual",
+          "version": 2
+        },
+        "native": [
+          {
+            "name": "sf:343fb384-cdfb-4a62-b827-0c5c2e271d62/edge-edge-0",
+            "kind": "shape",
+            "box": {
+              "x": 3.0668,
+              "y": 2.963,
+              "w": 0.29639999999999983,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.29639999999999983,
+            "dy": 0
+          },
+          {
+            "name": "sf:343fb384-cdfb-4a62-b827-0c5c2e271d62/edge-edge-1",
+            "kind": "shape",
+            "box": {
+              "x": 6.0668,
+              "y": 2.963,
+              "w": 0.29640000000000033,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.29640000000000033,
+            "dy": 0
+          }
+        ],
+        "citation": "Source: brief.txt · Line 4",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Release after replay passes",
+        "type": "conclusion",
+        "theme": {
+          "id": "obsidian-systems",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-obsidian-systems-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 8",
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "planning": {
+      "ms": 160,
+      "mode": "mock",
+      "authoredFinish": true
+    },
+    "export": {
+      "jobId": "89e76805-5595-495c-92a7-ce4cb8951b4e",
+      "presentationId": "6b2ba023b5ed3275e9dceb1e",
+      "planVersion": 1,
+      "snapshotHash": "276577c88a190da8dca88ee9220494fe7c021c42dc6edf6985d9e511a6654727",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2ba021b5ed3275e9dceb1b",
+          "documentId": "6b2ba0213ce74f8a2772ea43",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:13.436Z"
+        },
+        {
+          "fileId": "6b2ba021b5ed3275e9dceb1c",
+          "documentId": "6b2ba0223ce74f8a2772ea44",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:14.898Z"
+        },
+        {
+          "fileId": "6b2ba021b5ed3275e9dceb1d",
+          "documentId": "6b2ba0233ce74f8a2772ea45",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:15.491Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "ce2f43bdbd1faf6ebefeac6df8ec21ad933bc8c87b297c38e827bc26a6e4523e",
+      "artifactId": "c1e35700-99ab-44e9-88f3-fce9ae130634",
+      "generatedAt": "2026-12-23T10:19:19.751Z",
+      "sha256": "b68dcf2a2dfacc722be50236bfaf4dbcd37c3f75cdf50e9c821d02166fd615a3"
+    },
+    "metrics": {
+      "exportMs": 1093,
+      "bytes": 210980
+    }
+  },
+  {
+    "theme": "venture",
+    "slides": [
+      {
+        "title": "Dispatch built for small fleets",
+        "type": "title",
+        "theme": {
+          "id": "venture",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-venture-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "One dispatch desk for independent carriers",
+        "type": "text",
+        "theme": {
+          "id": "venture",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-venture-columns",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 3",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "The depot is the buying unit",
+        "type": "image",
+        "theme": {
+          "id": "venture",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-venture-figure",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:42618ebc-5bf4-4c4f-a345-59cdee10ae97/hero",
+            "kind": "image",
+            "box": {
+              "x": 0.48,
+              "y": 0.9779333333333333,
+              "w": 4.7912,
+              "h": 3.1941333333333337
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 4.7912,
+              "h": 3.1941333333333337
+            },
+            "alt": "The depot is the buying unit",
+            "ref": {
+              "fileId": "6b2ba029b5ed3275e9dceb22",
+              "id": "28205efb306d2542401bd60a095bff70",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: exhibit.docx · Paragraph 2",
+        "credits": [
+          {
+            "name": "sf:42618ebc-5bf4-4c4f-a345-59cdee10ae97/credit",
+            "text": "exhibit.docx · paragraph 2"
+          }
+        ],
+        "diagnostics": []
+      },
+      {
+        "title": "Adoption across four months",
+        "type": "chart",
+        "theme": {
+          "id": "venture",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-venture-plot",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:6e49f77b-255a-4c6c-a5f2-6f1c365cc74c/chart",
+            "kind": "chart",
+            "categories": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr"
+            ],
+            "series": [
+              {
+                "name": "Active depots (count)",
+                "values": [
+                  6,
+                  10,
+                  17,
+                  23
+                ]
+              }
+            ],
+            "chartType": "line"
+          }
+        ],
+        "citation": "Source: readout.xlsx · Readout · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "How the work moves",
+        "type": "process",
+        "theme": {
+          "id": "venture",
+          "version": 2
+        },
+        "layout": {
+          "id": "f-venture-visual",
+          "version": 2
+        },
+        "native": [
+          {
+            "name": "sf:9c3bc74c-7a4f-4e8d-85b7-f47547a8fa71/edge-edge-0",
+            "kind": "shape",
+            "box": {
+              "x": 3.058208,
+              "y": 2.963,
+              "w": 0.2977173333333331,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.2977173333333331,
+            "dy": 0
+          },
+          {
+            "name": "sf:9c3bc74c-7a4f-4e8d-85b7-f47547a8fa71/edge-edge-1",
+            "kind": "shape",
+            "box": {
+              "x": 6.071541333333332,
+              "y": 2.963,
+              "w": 0.2977173333333336,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.2977173333333336,
+            "dy": 0
+          }
+        ],
+        "citation": "Source: brief.txt · Line 4",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "The proposed seed raise",
+        "type": "metric",
+        "theme": {
+          "id": "venture",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-venture-measure",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 8",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Fund the next two regions",
+        "type": "conclusion",
+        "theme": {
+          "id": "venture",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-venture-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 8",
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "planning": {
+      "ms": 145,
+      "mode": "deterministic",
+      "authoredFinish": true
+    },
+    "export": {
+      "jobId": "cd179dc8-ce9e-4188-a9e6-86ffaac38714",
+      "presentationId": "6b2ba02bb5ed3275e9dceb23",
+      "planVersion": 1,
+      "snapshotHash": "6caf9170e493231f709a0b5ac1eb1b0b759e8e24a9b19e8702582ea7c5073246",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2ba029b5ed3275e9dceb20",
+          "documentId": "6b2ba02a3ce74f8a2772ea46",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:22.004Z"
+        },
+        {
+          "fileId": "6b2ba029b5ed3275e9dceb21",
+          "documentId": "6b2ba02b3ce74f8a2772ea47",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:23.238Z"
+        },
+        {
+          "fileId": "6b2ba029b5ed3275e9dceb22",
+          "documentId": "6b2ba02b3ce74f8a2772ea48",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:23.806Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "835fa3947399c9e10fe2cd0e08f14acc810818bc6e87717a642e588788859e6b",
+      "artifactId": "d114269e-1106-489f-9f92-121445efcc66",
+      "generatedAt": "2026-12-23T10:19:25.502Z",
+      "sha256": "fbad80e424b7f59ce1497fc7f280df3bc24bae2a878190328f3d6015eb1968b4"
+    },
+    "metrics": {
+      "exportMs": 1428,
+      "bytes": 239926
+    }
+  },
+  {
+    "theme": "dispatch",
+    "slides": [
+      {
+        "title": "After the loading dock",
+        "type": "title",
+        "theme": {
+          "id": "dispatch",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-dispatch-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "A working shoreline can still be public",
+        "type": "text",
+        "theme": {
+          "id": "dispatch",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-dispatch-article",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 3",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "The public court at evening tide",
+        "type": "image",
+        "theme": {
+          "id": "dispatch",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-dispatch-figure",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:a08bbd0e-c4f5-4405-b9e1-72184aa9dc00/hero",
+            "kind": "image",
+            "box": {
+              "x": 0.55,
+              "y": 0.646666666666667,
+              "w": 5.785,
+              "h": 3.8566666666666665
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 5.785,
+              "h": 3.8566666666666665
+            },
+            "alt": "The public court at evening tide",
+            "ref": {
+              "fileId": "6b2ba030b5ed3275e9dceb27",
+              "id": "acc0f80bd041863475ce971911e6f803",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: exhibit.docx · Paragraph 2",
+        "credits": [
+          {
+            "name": "sf:a08bbd0e-c4f5-4405-b9e1-72184aa9dc00/credit",
+            "text": "exhibit.docx · paragraph 2"
+          }
+        ],
+        "diagnostics": []
+      },
+      {
+        "title": "Access expanded into spring",
+        "type": "chart",
+        "theme": {
+          "id": "dispatch",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-dispatch-plot",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:27ef9263-e42c-4b0f-92ee-b1a78cd94710/chart",
+            "kind": "chart",
+            "categories": [
+              "Jan",
+              "Feb",
+              "Mar",
+              "Apr"
+            ],
+            "series": [
+              {
+                "name": "Open days (days)",
+                "values": [
+                  9,
+                  13,
+                  20,
+                  24
+                ]
+              }
+            ],
+            "chartType": "line"
+          }
+        ],
+        "citation": "Source: readout.xlsx · Readout · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "How the work moves",
+        "type": "process",
+        "theme": {
+          "id": "dispatch",
+          "version": 2
+        },
+        "layout": {
+          "id": "f-dispatch-visual",
+          "version": 2
+        },
+        "native": [
+          {
+            "name": "sf:87175f11-a48d-459b-ace2-9766faa6ac74/edge-edge-0",
+            "kind": "shape",
+            "box": {
+              "x": 3.08828,
+              "y": 2.963,
+              "w": 0.2931066666666665,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.2931066666666665,
+            "dy": 0
+          },
+          {
+            "name": "sf:87175f11-a48d-459b-ace2-9766faa6ac74/edge-edge-1",
+            "kind": "shape",
+            "box": {
+              "x": 6.054946666666666,
+              "y": 2.963,
+              "w": 0.293106666666667,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.293106666666667,
+            "dy": 0
+          }
+        ],
+        "citation": "Source: brief.txt · Line 4",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Keep the quay in use",
+        "type": "conclusion",
+        "theme": {
+          "id": "dispatch",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-dispatch-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 8",
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "planning": {
+      "ms": 193,
+      "mode": "deterministic",
+      "authoredFinish": true
+    },
+    "export": {
+      "jobId": "54346796-135b-46cb-843c-80bfdeb6c622",
+      "presentationId": "6b2ba033b5ed3275e9dceb28",
+      "planVersion": 1,
+      "snapshotHash": "21008d3ee521548ce95ff15a3f881f7bb756568750c3e8f0984835589b029829",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2ba030b5ed3275e9dceb25",
+          "documentId": "6b2ba0303ce74f8a2772ea49",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:28.913Z"
+        },
+        {
+          "fileId": "6b2ba030b5ed3275e9dceb26",
+          "documentId": "6b2ba0323ce74f8a2772ea4a",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:30.375Z"
+        },
+        {
+          "fileId": "6b2ba030b5ed3275e9dceb27",
+          "documentId": "6b2ba0333ce74f8a2772ea4b",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:31.300Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "ad90d4e8f897c3beb65feffabc5a18b10283d19c293cbd970c6df415690292a5",
+      "artifactId": "3454365f-a8b2-4a6f-9765-0b5981b0cf7d",
+      "generatedAt": "2026-12-23T10:19:32.631Z",
+      "sha256": "4ab6f5fd1f2187137d2946c3508283bc52ebf946112d7bbf4f3c27bdcb4677e5"
+    },
+    "metrics": {
+      "exportMs": 1090,
+      "bytes": 290183
+    }
+  },
+  {
+    "theme": "data-intelligence",
+    "slides": [
+      {
+        "title": "Margin under pressure",
+        "type": "title",
+        "theme": {
+          "id": "data-intelligence",
+          "version": 3
+        },
+        "layout": {
+          "id": "j-data-intelligence-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Revenue grew; conversion weakened",
+        "type": "text",
+        "theme": {
+          "id": "data-intelligence",
+          "version": 3
+        },
+        "layout": {
+          "id": "e-data-intelligence-article",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 3",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Margin fell below the prior year",
+        "type": "chart",
+        "theme": {
+          "id": "data-intelligence",
+          "version": 3
+        },
+        "layout": {
+          "id": "j-data-intelligence-plot",
+          "version": 2
+        },
+        "native": [
+          {
+            "name": "sf:d7859102-44a7-4507-b555-459093f37fa7/chart",
+            "kind": "chart",
+            "categories": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4"
+            ],
+            "series": [
+              {
+                "name": "Current year (%)",
+                "values": [
+                  13.4,
+                  14.8,
+                  12.7,
+                  12.2
+                ]
+              },
+              {
+                "name": "Prior year (%)",
+                "values": [
+                  12.1,
+                  12.9,
+                  13.1,
+                  13.4
+                ]
+              }
+            ],
+            "chartType": "grouped-column"
+          }
+        ],
+        "citation": "Source: readout.xlsx · Readout · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "The source record",
+        "type": "table",
+        "theme": {
+          "id": "data-intelligence",
+          "version": 3
+        },
+        "layout": {
+          "id": "e-data-intelligence-ledger",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:6b31ba44-f15b-47d9-bcf6-b6718c5b8c0b/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Current year (%)",
+                "Prior year (%)"
+              ],
+              [
+                "Q1",
+                "13.4",
+                "12.1"
+              ],
+              [
+                "Q2",
+                "14.8",
+                "12.9"
+              ],
+              [
+                "Q3",
+                "12.7",
+                "13.1"
+              ],
+              [
+                "Q4",
+                "12.2",
+                "13.4"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: readout.xlsx · Readout · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "How the work moves",
+        "type": "process",
+        "theme": {
+          "id": "data-intelligence",
+          "version": 3
+        },
+        "layout": {
+          "id": "f-data-intelligence-visual",
+          "version": 2
+        },
+        "native": [
+          {
+            "name": "sf:3639842d-4587-440b-9795-e848e5dc6007/edge-edge-0",
+            "kind": "shape",
+            "box": {
+              "x": 3.058208,
+              "y": 2.963,
+              "w": 0.2977173333333331,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.2977173333333331,
+            "dy": 0
+          },
+          {
+            "name": "sf:3639842d-4587-440b-9795-e848e5dc6007/edge-edge-1",
+            "kind": "shape",
+            "box": {
+              "x": 6.071541333333332,
+              "y": 2.963,
+              "w": 0.2977173333333336,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.2977173333333336,
+            "dy": 0
+          }
+        ],
+        "citation": "Source: brief.txt · Line 4",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "The packaging change under review",
+        "type": "image",
+        "theme": {
+          "id": "data-intelligence",
+          "version": 3
+        },
+        "layout": {
+          "id": "e-data-intelligence-figure",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:5a28991d-640e-4e8c-bd67-6fb238c929e3/hero",
+            "kind": "image",
+            "box": {
+              "x": 0.48,
+              "y": 0.9176666666666666,
+              "w": 4.972,
+              "h": 3.314666666666667
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 4.972,
+              "h": 3.314666666666667
+            },
+            "alt": "The packaging change under review",
+            "ref": {
+              "fileId": "6b2ba036b5ed3275e9dceb2c",
+              "id": "5b84f3b07fed666e44ecdbb6372ae03b",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: exhibit.docx · Paragraph 2",
+        "credits": [
+          {
+            "name": "sf:5a28991d-640e-4e8c-bd67-6fb238c929e3/credit",
+            "text": "exhibit.docx · paragraph 2"
+          }
+        ],
+        "diagnostics": []
+      },
+      {
+        "title": "Protect the freight baseline",
+        "type": "conclusion",
+        "theme": {
+          "id": "data-intelligence",
+          "version": 3
+        },
+        "layout": {
+          "id": "j-data-intelligence-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 8",
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "planning": {
+      "ms": 195,
+      "mode": "deterministic",
+      "authoredFinish": true
+    },
+    "export": {
+      "jobId": "0ebde720-acee-4d69-85ed-ca2be5ad07ab",
+      "presentationId": "6b2ba039b5ed3275e9dceb2d",
+      "planVersion": 1,
+      "snapshotHash": "1216fd366072e0362a5cea788f53ef310e4d22a03542df7ccbb89e2036599e19",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2ba036b5ed3275e9dceb2a",
+          "documentId": "6b2ba0373ce74f8a2772ea4c",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:35.162Z"
+        },
+        {
+          "fileId": "6b2ba036b5ed3275e9dceb2b",
+          "documentId": "6b2ba0383ce74f8a2772ea4d",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:36.526Z"
+        },
+        {
+          "fileId": "6b2ba036b5ed3275e9dceb2c",
+          "documentId": "6b2ba0393ce74f8a2772ea4e",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:37.352Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "c76f401161bcd96d52f1cf53bcf52886ad472939b2c834445874c7d3283f95b4",
+      "artifactId": "4ce43ca3-23ba-485a-8c9b-4ef809b1b69c",
+      "generatedAt": "2026-12-23T10:19:38.691Z",
+      "sha256": "ecedc5cdc18636ded4297f3173343d2dc30fd438a677bff0d214c66e914620b0"
+    },
+    "metrics": {
+      "exportMs": 1075,
+      "bytes": 246449
+    }
+  },
+  {
+    "theme": "studio-pop",
+    "slides": [
+      {
+        "title": "Good noise",
+        "type": "title",
+        "theme": {
+          "id": "studio-pop",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-studio-pop-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Make the poster recognizable from across the street",
+        "type": "text",
+        "theme": {
+          "id": "studio-pop",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-studio-pop-columns",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 3",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "One motif across the print system",
+        "type": "image",
+        "theme": {
+          "id": "studio-pop",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-studio-pop-figure",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:b8725f72-793d-4709-8715-7c9d0ac62a15/hero",
+            "kind": "image",
+            "box": {
+              "x": 3.644,
+              "y": 0.6163333333333334,
+              "w": 5.876,
+              "h": 3.9173333333333336
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 5.876,
+              "h": 3.9173333333333336
+            },
+            "alt": "One motif across the print system",
+            "ref": {
+              "fileId": "6b2ba03db5ed3275e9dceb31",
+              "id": "55cacf02f6dc5186b28939c3a99619bb",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: exhibit.docx · Paragraph 2",
+        "credits": [
+          {
+            "name": "sf:b8725f72-793d-4709-8715-7c9d0ac62a15/credit",
+            "text": "exhibit.docx · paragraph 2"
+          }
+        ],
+        "diagnostics": []
+      },
+      {
+        "title": "The ticket is the harder constraint",
+        "type": "chart",
+        "theme": {
+          "id": "studio-pop",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-studio-pop-plot",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:862b5fc0-e8b1-456c-a052-61aa0108348d/chart",
+            "kind": "chart",
+            "categories": [
+              "Station",
+              "Window",
+              "Flyer",
+              "Ticket"
+            ],
+            "series": [
+              {
+                "name": "Legible variants (count)",
+                "values": [
+                  8,
+                  11,
+                  9,
+                  6
+                ]
+              }
+            ],
+            "chartType": "bar"
+          }
+        ],
+        "citation": "Source: readout.xlsx · Readout · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "How the work moves",
+        "type": "process",
+        "theme": {
+          "id": "studio-pop",
+          "version": 2
+        },
+        "layout": {
+          "id": "f-studio-pop-visual",
+          "version": 2
+        },
+        "native": [
+          {
+            "name": "sf:97229e39-83c2-41f3-bc46-123f6929c119/edge-edge-0",
+            "kind": "shape",
+            "box": {
+              "x": 3.058208,
+              "y": 2.963,
+              "w": 0.2977173333333331,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.2977173333333331,
+            "dy": 0
+          },
+          {
+            "name": "sf:97229e39-83c2-41f3-bc46-123f6929c119/edge-edge-1",
+            "kind": "shape",
+            "box": {
+              "x": 6.071541333333332,
+              "y": 2.963,
+              "w": 0.2977173333333336,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.2977173333333336,
+            "dy": 0
+          }
+        ],
+        "citation": "Source: brief.txt · Line 4",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Take the identity into print",
+        "type": "conclusion",
+        "theme": {
+          "id": "studio-pop",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-studio-pop-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 8",
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "planning": {
+      "ms": 132,
+      "mode": "deterministic",
+      "authoredFinish": true
+    },
+    "export": {
+      "jobId": "3ff510a6-0209-4b2a-8a24-0665e69c0e45",
+      "presentationId": "6b2ba03fb5ed3275e9dceb32",
+      "planVersion": 1,
+      "snapshotHash": "074395bc5c5cf1d12723a7e996439fbbe25dfbd15cbaf6cadbbb4c647cbbc66a",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2ba03db5ed3275e9dceb2f",
+          "documentId": "6b2ba03d3ce74f8a2772ea4f",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:41.283Z"
+        },
+        {
+          "fileId": "6b2ba03db5ed3275e9dceb30",
+          "documentId": "6b2ba03e3ce74f8a2772ea50",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:42.598Z"
+        },
+        {
+          "fileId": "6b2ba03db5ed3275e9dceb31",
+          "documentId": "6b2ba03f3ce74f8a2772ea51",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:43.234Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "902582724ccf589910b1fef7feb032eee56f61ba44ddb287d4a4fa8bfcb51156",
+      "artifactId": "056055ad-66f6-48d2-af74-bacf52d459e3",
+      "generatedAt": "2026-12-23T10:19:44.435Z",
+      "sha256": "b7a2ee87a14eaf8fdee07c88b51897d33e8fe7c5621a4eb25f8bd9364086f53b"
+    },
+    "metrics": {
+      "exportMs": 1038,
+      "bytes": 221827
+    }
+  },
+  {
+    "theme": "research-folio",
+    "slides": [
+      {
+        "title": "Shade and summer heat",
+        "type": "title",
+        "theme": {
+          "id": "research-folio",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-research-folio-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Pair shaded and open stations",
+        "type": "text",
+        "theme": {
+          "id": "research-folio",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-research-folio-article",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 3",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Coverage varied across rounds",
+        "type": "chart",
+        "theme": {
+          "id": "research-folio",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-research-folio-plot",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:4773b189-e052-424a-abc3-98a653bdfdfb/chart",
+            "kind": "chart",
+            "categories": [
+              "Round 1",
+              "Round 2",
+              "Round 3",
+              "Round 4"
+            ],
+            "series": [
+              {
+                "name": "Paired observations (count)",
+                "values": [
+                  14,
+                  18,
+                  17,
+                  23
+                ]
+              }
+            ],
+            "chartType": "line"
+          }
+        ],
+        "citation": "Source: readout.xlsx · Readout · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "The source record",
+        "type": "table",
+        "theme": {
+          "id": "research-folio",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-research-folio-ledger",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:8a62df66-aff8-42cd-814b-768af4e1f016/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Paired observations (count)"
+              ],
+              [
+                "Round 1",
+                "14"
+              ],
+              [
+                "Round 2",
+                "18"
+              ],
+              [
+                "Round 3",
+                "17"
+              ],
+              [
+                "Round 4",
+                "23"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: readout.xlsx · Readout · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "How the work moves",
+        "type": "process",
+        "theme": {
+          "id": "research-folio",
+          "version": 2
+        },
+        "layout": {
+          "id": "f-research-folio-visual",
+          "version": 2
+        },
+        "native": [
+          {
+            "name": "sf:60896e7a-7dd3-41b3-9ba9-900f2c967183/edge-edge-0",
+            "kind": "shape",
+            "box": {
+              "x": 3.08828,
+              "y": 2.963,
+              "w": 0.2931066666666665,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.2931066666666665,
+            "dy": 0
+          },
+          {
+            "name": "sf:60896e7a-7dd3-41b3-9ba9-900f2c967183/edge-edge-1",
+            "kind": "shape",
+            "box": {
+              "x": 6.054946666666666,
+              "y": 2.963,
+              "w": 0.293106666666667,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.293106666666667,
+            "dy": 0
+          }
+        ],
+        "citation": "Source: brief.txt · Line 4",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "A transect illustration, not measured data",
+        "type": "image",
+        "theme": {
+          "id": "research-folio",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-research-folio-figure",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:dff1f0e1-ff9d-4a91-b886-a5acc4275c18/hero",
+            "kind": "image",
+            "box": {
+              "x": 0.55,
+              "y": 0.706,
+              "w": 5.607,
+              "h": 3.7380000000000004
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 5.607,
+              "h": 3.7380000000000004
+            },
+            "alt": "A transect illustration, not measured data",
+            "ref": {
+              "fileId": "6b2ba042b5ed3275e9dceb36",
+              "id": "454904d9eddea7dca5595c37c3b3bb64",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: exhibit.docx · Paragraph 2",
+        "credits": [
+          {
+            "name": "sf:dff1f0e1-ff9d-4a91-b886-a5acc4275c18/credit",
+            "text": "exhibit.docx · paragraph 2"
+          }
+        ],
+        "diagnostics": []
+      },
+      {
+        "title": "Repeat under dry conditions",
+        "type": "conclusion",
+        "theme": {
+          "id": "research-folio",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-research-folio-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 8",
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "planning": {
+      "ms": 236,
+      "mode": "deterministic",
+      "authoredFinish": true
+    },
+    "export": {
+      "jobId": "1b173b20-f672-41e4-9994-01086fa3597a",
+      "presentationId": "6b2ba045b5ed3275e9dceb37",
+      "planVersion": 1,
+      "snapshotHash": "c5b76586425c015995d71e7f3100cc406ff27675fa23045116b0985c9c87a128",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2ba042b5ed3275e9dceb34",
+          "documentId": "6b2ba0433ce74f8a2772ea52",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:47.045Z"
+        },
+        {
+          "fileId": "6b2ba042b5ed3275e9dceb35",
+          "documentId": "6b2ba0443ce74f8a2772ea53",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:48.620Z"
+        },
+        {
+          "fileId": "6b2ba042b5ed3275e9dceb36",
+          "documentId": "6b2ba0453ce74f8a2772ea54",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:49.776Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "67d9b45826c73319fd6491aed2172e4548a501f5e2e0bd8a5cf26467b8eb4c08",
+      "artifactId": "ab4d9620-e0ce-4b67-aaa8-d7252360ca91",
+      "generatedAt": "2026-12-23T10:19:51.055Z",
+      "sha256": "edfcaa01d364f7cfb94dfcac67b4fb992d9a1ec020b1ddaf0690c7a5524df4a4"
+    },
+    "metrics": {
+      "exportMs": 871,
+      "bytes": 271275
+    }
+  },
+  {
+    "theme": "cinematic",
+    "slides": [
+      {
+        "title": "Meet Halo",
+        "type": "title",
+        "theme": {
+          "id": "cinematic",
+          "version": 3
+        },
+        "layout": {
+          "id": "e-cinematic-reveal",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:0ef7be19-6707-4ee9-a6c9-ac589c0f6a30/hero",
+            "kind": "image",
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 10,
+              "h": 5.625
+            },
+            "crop": {
+              "x": 0,
+              "y": 0.5875000000000004,
+              "w": 10,
+              "h": 6.666666666666667
+            },
+            "alt": "Indigo product rendering of a circular desk light"
+          }
+        ],
+        "credits": [
+          {
+            "name": "sf:0ef7be19-6707-4ee9-a6c9-ac589c0f6a30/credit",
+            "text": "SlideForge · original illustration"
+          }
+        ],
+        "diagnostics": []
+      },
+      {
+        "title": "The Halo lamp at a low viewing angle",
+        "type": "image",
+        "theme": {
+          "id": "cinematic",
+          "version": 3
+        },
+        "layout": {
+          "id": "e-cinematic-figure",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:d7ef7cd9-7630-462c-9e0d-e629e5f72700/hero",
+            "kind": "image",
+            "box": {
+              "x": 0.5199999999999996,
+              "y": 0.6336666666666668,
+              "w": 5.824000000000001,
+              "h": 3.8826666666666667
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 5.824000000000001,
+              "h": 3.8826666666666667
+            },
+            "alt": "The Halo lamp at a low viewing angle",
+            "ref": {
+              "fileId": "6b2ba049b5ed3275e9dceb3b",
+              "id": "70fc0106e6003172be06a67055f45ac0",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: exhibit.docx · Paragraph 2",
+        "credits": [
+          {
+            "name": "sf:d7ef7cd9-7630-462c-9e0d-e629e5f72700/credit",
+            "text": "exhibit.docx · paragraph 2"
+          }
+        ],
+        "diagnostics": []
+      },
+      {
+        "title": "Move the light away from the source",
+        "type": "text",
+        "theme": {
+          "id": "cinematic",
+          "version": 3
+        },
+        "layout": {
+          "id": "e-cinematic-reading",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 3",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "The silhouette in studio light",
+        "type": "image",
+        "theme": {
+          "id": "cinematic",
+          "version": 3
+        },
+        "layout": {
+          "id": "e-cinematic-portrait",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:5aef8113-66da-4c8c-8c02-c3e4ada768c8/hero",
+            "kind": "image",
+            "box": {
+              "x": 6.6128,
+              "y": 0.58,
+              "w": 2.688,
+              "h": 4.06
+            },
+            "crop": {
+              "x": 1.6400999999999997,
+              "y": 0,
+              "w": 6.09,
+              "h": 4.06
+            },
+            "alt": "Indigo product rendering of a circular desk light"
+          }
+        ],
+        "citation": "Source: exhibit.docx · Paragraph 2",
+        "credits": [
+          {
+            "name": "sf:5aef8113-66da-4c8c-8c02-c3e4ada768c8/credit",
+            "text": "SlideForge · original illustration"
+          }
+        ],
+        "diagnostics": []
+      },
+      {
+        "title": "Runtime varies by setting",
+        "type": "chart",
+        "theme": {
+          "id": "cinematic",
+          "version": 3
+        },
+        "layout": {
+          "id": "j-cinematic-plot",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:5a0b0419-bf3e-4f51-8621-c0d7e14b68be/chart",
+            "kind": "chart",
+            "categories": [
+              "High",
+              "Mid",
+              "Low",
+              "Night"
+            ],
+            "series": [
+              {
+                "name": "Runtime (hours)",
+                "values": [
+                  4,
+                  6,
+                  9,
+                  12
+                ]
+              }
+            ],
+            "chartType": "bar"
+          }
+        ],
+        "citation": "Source: readout.xlsx · Readout · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "See Halo after dark",
+        "type": "conclusion",
+        "theme": {
+          "id": "cinematic",
+          "version": 3
+        },
+        "layout": {
+          "id": "j-cinematic-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 8",
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "planning": {
+      "ms": 106,
+      "mode": "mock",
+      "authoredFinish": true
+    },
+    "export": {
+      "jobId": "be46047e-794d-4f36-b943-d5ffc4912e29",
+      "presentationId": "6b2ba04bb5ed3275e9dceb3c",
+      "planVersion": 1,
+      "snapshotHash": "2d4542633e9fb4e80a75a719fc1fa60a1c32cd9c787d8f7952b5c8e8d9927f31",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2ba049b5ed3275e9dceb39",
+          "documentId": "6b2ba0493ce74f8a2772ea55",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:53.630Z"
+        },
+        {
+          "fileId": "6b2ba049b5ed3275e9dceb3a",
+          "documentId": "6b2ba04a3ce74f8a2772ea56",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:54.864Z"
+        },
+        {
+          "fileId": "6b2ba049b5ed3275e9dceb3b",
+          "documentId": "6b2ba04b3ce74f8a2772ea57",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:55.431Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "a276597454984584ee1c5004388b3a6827c3377bb93139f552d38f33e0297792",
+      "artifactId": "f4eec9f5-5fe5-4c7e-b0e8-3935c59dd533",
+      "generatedAt": "2026-12-23T10:19:56.459Z",
+      "sha256": "07236852e4f0b1766780d4af3f0ca57859dd1058f6980bc990b11900b25d0df4"
+    },
+    "metrics": {
+      "exportMs": 932,
+      "bytes": 1001270
+    }
+  },
+  {
+    "theme": "swiss-grid",
+    "slides": [
+      {
+        "title": "The module is a decision",
+        "type": "title",
+        "theme": {
+          "id": "swiss-grid",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-swiss-grid-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Align information, not decoration",
+        "type": "text",
+        "theme": {
+          "id": "swiss-grid",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-swiss-grid-article",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 3",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "A modular field without color cues",
+        "type": "image",
+        "theme": {
+          "id": "swiss-grid",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-swiss-grid-figure",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:f59ae051-f40a-4d5f-8aaa-33e650b8fcce/hero",
+            "kind": "image",
+            "box": {
+              "x": 0.48,
+              "y": 0.9176666666666666,
+              "w": 4.972,
+              "h": 3.314666666666667
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 4.972,
+              "h": 3.314666666666667
+            },
+            "alt": "A modular field without color cues",
+            "ref": {
+              "fileId": "6b2ba04eb5ed3275e9dceb40",
+              "id": "942f0b8729cadbc17434825b1f2954d6",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: exhibit.docx · Paragraph 2",
+        "credits": [
+          {
+            "name": "sf:f59ae051-f40a-4d5f-8aaa-33e650b8fcce/credit",
+            "text": "exhibit.docx · paragraph 2"
+          }
+        ],
+        "diagnostics": []
+      },
+      {
+        "title": "Baseline alignment improved",
+        "type": "chart",
+        "theme": {
+          "id": "swiss-grid",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-swiss-grid-plot",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:098fb87a-06ca-48ac-b4aa-1d1ad2dc9b06/chart",
+            "kind": "chart",
+            "categories": [
+              "Trial 1",
+              "Trial 2",
+              "Trial 3",
+              "Trial 4"
+            ],
+            "series": [
+              {
+                "name": "Aligned items (count)",
+                "values": [
+                  9,
+                  13,
+                  16,
+                  18
+                ]
+              }
+            ],
+            "chartType": "line"
+          }
+        ],
+        "citation": "Source: readout.xlsx · Readout · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "How the work moves",
+        "type": "process",
+        "theme": {
+          "id": "swiss-grid",
+          "version": 2
+        },
+        "layout": {
+          "id": "f-swiss-grid-visual",
+          "version": 2
+        },
+        "native": [
+          {
+            "name": "sf:f2bf194e-fa2c-42fe-b386-12ad29e21cde/edge-edge-0",
+            "kind": "shape",
+            "box": {
+              "x": 3.058208,
+              "y": 2.963,
+              "w": 0.2977173333333331,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.2977173333333331,
+            "dy": 0
+          },
+          {
+            "name": "sf:f2bf194e-fa2c-42fe-b386-12ad29e21cde/edge-edge-1",
+            "kind": "shape",
+            "box": {
+              "x": 6.071541333333332,
+              "y": 2.963,
+              "w": 0.2977173333333336,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.2977173333333336,
+            "dy": 0
+          }
+        ],
+        "citation": "Source: brief.txt · Line 4",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Keep the governing axis",
+        "type": "conclusion",
+        "theme": {
+          "id": "swiss-grid",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-swiss-grid-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 8",
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "planning": {
+      "ms": 124,
+      "mode": "deterministic",
+      "authoredFinish": true
+    },
+    "export": {
+      "jobId": "c3097699-a6fb-4417-b6cb-3036b24bf609",
+      "presentationId": "6b2ba050b5ed3275e9dceb41",
+      "planVersion": 1,
+      "snapshotHash": "83bfc96af6bbc4b44ae6fb9ff3b9d73045eeb2258950589f53ec7a82039fb855",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2ba04eb5ed3275e9dceb3e",
+          "documentId": "6b2ba04e3ce74f8a2772ea58",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:58.860Z"
+        },
+        {
+          "fileId": "6b2ba04eb5ed3275e9dceb3f",
+          "documentId": "6b2ba04f3ce74f8a2772ea59",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:19:59.957Z"
+        },
+        {
+          "fileId": "6b2ba04eb5ed3275e9dceb40",
+          "documentId": "6b2ba0503ce74f8a2772ea5a",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:00.503Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "b406a73cc9c3f38d41b4fdd0ad88586ba9bf59e2a8ac436b1485305ef8b22704",
+      "artifactId": "491132f6-e933-423f-a5a5-5ddbc5bef36a",
+      "generatedAt": "2026-12-23T10:20:01.461Z",
+      "sha256": "64e6060883014f13ce20e1e37c60df15af057ea7956a6edebd25b65f3b04313e"
+    },
+    "metrics": {
+      "exportMs": 742,
+      "bytes": 256614
+    }
+  },
+  {
+    "theme": "atelier",
+    "slides": [
+      {
+        "title": "Material in motion",
+        "type": "title",
+        "theme": {
+          "id": "atelier",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-atelier-portrait",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:4a5600f3-42f5-459f-9fbd-479e9fc3981f/hero",
+            "kind": "image",
+            "box": {
+              "x": 0.9486,
+              "y": 0.58,
+              "w": 2.586,
+              "h": 4.06
+            },
+            "crop": {
+              "x": 2.2391999999999994,
+              "y": 0,
+              "w": 6.09,
+              "h": 4.06
+            },
+            "alt": "Warm studio illustration of a fluted clay vessel"
+          }
+        ],
+        "credits": [
+          {
+            "name": "sf:4a5600f3-42f5-459f-9fbd-479e9fc3981f/credit",
+            "text": "SlideForge · original illustration"
+          }
+        ],
+        "diagnostics": []
+      },
+      {
+        "title": "A fluted clay specimen",
+        "type": "image",
+        "theme": {
+          "id": "atelier",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-atelier-figure",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:64dbdce4-7600-495a-83f6-76e7542869eb/hero",
+            "kind": "image",
+            "box": {
+              "x": 4.482800000000001,
+              "y": 0.9659333333333335,
+              "w": 4.8271999999999995,
+              "h": 3.2181333333333333
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 4.8271999999999995,
+              "h": 3.2181333333333333
+            },
+            "alt": "A fluted clay specimen",
+            "ref": {
+              "fileId": "6b2ba053b5ed3275e9dceb45",
+              "id": "9011b4ba90ffc97a58f42ada87ca2867",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: exhibit.docx · Paragraph 2",
+        "credits": [
+          {
+            "name": "sf:64dbdce4-7600-495a-83f6-76e7542869eb/credit",
+            "text": "exhibit.docx · paragraph 2"
+          }
+        ],
+        "diagnostics": []
+      },
+      {
+        "title": "Let the surface tell how it was made",
+        "type": "text",
+        "theme": {
+          "id": "atelier",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-atelier-reading",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 3",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Surface and silhouette",
+        "type": "image",
+        "theme": {
+          "id": "atelier",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-atelier-portrait",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:d331ad0e-6c33-4850-b45b-563430704890/hero",
+            "kind": "image",
+            "box": {
+              "x": 0.9486,
+              "y": 0.58,
+              "w": 2.586,
+              "h": 4.06
+            },
+            "crop": {
+              "x": 1.6910999999999998,
+              "y": 0,
+              "w": 6.09,
+              "h": 4.06
+            },
+            "alt": "Warm studio illustration of a fluted clay vessel"
+          }
+        ],
+        "citation": "Source: exhibit.docx · Paragraph 2",
+        "credits": [
+          {
+            "name": "sf:d331ad0e-6c33-4850-b45b-563430704890/credit",
+            "text": "SlideForge · original illustration"
+          }
+        ],
+        "diagnostics": []
+      },
+      {
+        "title": "Reservations favor the fluted form",
+        "type": "chart",
+        "theme": {
+          "id": "atelier",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-atelier-plot",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:5f4b1dc4-5155-4129-8bf3-d45bdc0c46f6/chart",
+            "kind": "chart",
+            "categories": [
+              "Flute",
+              "Bowl",
+              "Tray",
+              "Vase"
+            ],
+            "series": [
+              {
+                "name": "Objects reserved (count)",
+                "values": [
+                  18,
+                  12,
+                  8,
+                  6
+                ]
+              }
+            ],
+            "chartType": "bar"
+          }
+        ],
+        "citation": "Source: readout.xlsx · Readout · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Book a collection viewing",
+        "type": "conclusion",
+        "theme": {
+          "id": "atelier",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-atelier-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 8",
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "planning": {
+      "ms": 157,
+      "mode": "deterministic",
+      "authoredFinish": true
+    },
+    "export": {
+      "jobId": "9d284d24-58ef-4ef6-840e-aee7905d7a56",
+      "presentationId": "6b2ba056b5ed3275e9dceb46",
+      "planVersion": 1,
+      "snapshotHash": "7cced94ae302de2751c029666740e2560424adcc0b79ad72a980806bcb7d26b6",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2ba053b5ed3275e9dceb43",
+          "documentId": "6b2ba0533ce74f8a2772ea5b",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:03.781Z"
+        },
+        {
+          "fileId": "6b2ba053b5ed3275e9dceb44",
+          "documentId": "6b2ba0553ce74f8a2772ea5c",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:05.298Z"
+        },
+        {
+          "fileId": "6b2ba053b5ed3275e9dceb45",
+          "documentId": "6b2ba0563ce74f8a2772ea5d",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:06.164Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "58dc01b3450eea39e97782d7571cb5de7fe49e15e88163f856bcbaaf822fb825",
+      "artifactId": "7d268fca-5c81-4e5c-b79a-cc459170dd1a",
+      "generatedAt": "2026-12-23T10:20:07.454Z",
+      "sha256": "1fefa6a29b9d40b28b4139a8fe14a9e9dd0e82090179165a159c9b6ccc5ae0ec"
+    },
+    "metrics": {
+      "exportMs": 1126,
+      "bytes": 889834
+    }
+  },
+  {
+    "theme": "campaign-signal",
+    "slides": [
+      {
+        "title": "Take the early route",
+        "type": "title",
+        "theme": {
+          "id": "campaign-signal",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-campaign-signal-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "One visual cue from street to signup",
+        "type": "text",
+        "theme": {
+          "id": "campaign-signal",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-campaign-signal-article",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 3",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Daybreak campaign key artwork",
+        "type": "image",
+        "theme": {
+          "id": "campaign-signal",
+          "version": 2
+        },
+        "layout": {
+          "id": "e-campaign-signal-figure",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:ea949357-6dba-4dc6-8785-95d101233376/hero",
+            "kind": "image",
+            "box": {
+              "x": 4.4636,
+              "y": 0.9062000000000001,
+              "w": 5.0064,
+              "h": 3.3376
+            },
+            "crop": {
+              "x": 0,
+              "y": 0,
+              "w": 5.0064,
+              "h": 3.3376
+            },
+            "alt": "Daybreak campaign key artwork",
+            "ref": {
+              "fileId": "6b2ba059b5ed3275e9dceb4a",
+              "id": "fcecd84ee28006077f608c50b827e29d",
+              "revision": 1
+            }
+          }
+        ],
+        "citation": "Source: exhibit.docx · Paragraph 2",
+        "credits": [
+          {
+            "name": "sf:ea949357-6dba-4dc6-8785-95d101233376/credit",
+            "text": "exhibit.docx · paragraph 2"
+          }
+        ],
+        "diagnostics": []
+      },
+      {
+        "title": "Transit brought the most completed signups",
+        "type": "chart",
+        "theme": {
+          "id": "campaign-signal",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-campaign-signal-plot",
+          "version": 1
+        },
+        "native": [
+          {
+            "name": "sf:1743d82d-a73a-4616-9f55-e74a071773dd/chart",
+            "kind": "chart",
+            "categories": [
+              "Transit",
+              "Referral",
+              "Email",
+              "Search"
+            ],
+            "series": [
+              {
+                "name": "Completed signups (count)",
+                "values": [
+                  78,
+                  61,
+                  39,
+                  27
+                ]
+              }
+            ],
+            "chartType": "bar"
+          }
+        ],
+        "citation": "Source: readout.xlsx · Readout · +1 in notes",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "How the work moves",
+        "type": "process",
+        "theme": {
+          "id": "campaign-signal",
+          "version": 2
+        },
+        "layout": {
+          "id": "f-campaign-signal-visual",
+          "version": 2
+        },
+        "native": [
+          {
+            "name": "sf:c5e5ebe4-ad4b-4e69-8669-a1a87e29ba2e/edge-edge-0",
+            "kind": "shape",
+            "box": {
+              "x": 3.079688,
+              "y": 2.963,
+              "w": 0.2944239999999998,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.2944239999999998,
+            "dy": 0
+          },
+          {
+            "name": "sf:c5e5ebe4-ad4b-4e69-8669-a1a87e29ba2e/edge-edge-1",
+            "kind": "shape",
+            "box": {
+              "x": 6.0596879999999995,
+              "y": 2.963,
+              "w": 0.2944240000000003,
+              "h": 0.0029500000000000004
+            },
+            "dx": 0.2944240000000003,
+            "dy": 0
+          }
+        ],
+        "citation": "Source: brief.txt · Line 4",
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Run a second commuter test",
+        "type": "conclusion",
+        "theme": {
+          "id": "campaign-signal",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-campaign-signal-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "citation": "Source: brief.txt · Line 8",
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "planning": {
+      "ms": 115,
+      "mode": "deterministic",
+      "authoredFinish": true
+    },
+    "export": {
+      "jobId": "948fb0c7-1447-4ed4-85c9-e7a16356d619",
+      "presentationId": "6b2ba05cb5ed3275e9dceb4b",
+      "planVersion": 1,
+      "snapshotHash": "27ee57bf7cdc47280bb3b51609a3981d1afee5b1c1b18d5984c1d2b9a7b32e33",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2ba059b5ed3275e9dceb48",
+          "documentId": "6b2ba05a3ce74f8a2772ea5e",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:10.090Z"
+        },
+        {
+          "fileId": "6b2ba059b5ed3275e9dceb49",
+          "documentId": "6b2ba05b3ce74f8a2772ea5f",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:11.552Z"
+        },
+        {
+          "fileId": "6b2ba059b5ed3275e9dceb4a",
+          "documentId": "6b2ba05c3ce74f8a2772ea60",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:12.174Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "7f545c2c45a9d0234bd22bc032fea38f501d89ad63f265a4d2518038307c0e36",
+      "artifactId": "cb3d6929-748f-4825-8595-b29345792364",
+      "generatedAt": "2026-12-23T10:20:13.178Z",
+      "sha256": "fe27c453109210569911971d9c64dacf7ba5c7fe27805d629bb5f4de6fba30c1"
+    },
+    "metrics": {
+      "exportMs": 797,
+      "bytes": 182816
+    }
+  },
+  {
+    "theme": "professional",
+    "slides": [
+      {
+        "title": "Service at the point of need",
+        "type": "title",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "Shift walk-in staffing toward busy hours",
+        "type": "text",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "How the work moves",
+        "type": "process",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "Visits peak midweek",
+        "type": "chart",
+        "native": [
+          {
+            "name": "Chart 0",
+            "kind": "chart",
+            "categories": [
+              "Mon",
+              "Tue",
+              "Wed",
+              "Thu"
+            ],
+            "series": [
+              {
+                "name": "Walk-in visits (count)",
+                "values": [
+                  41,
+                  56,
+                  62,
+                  44
+                ]
+              }
+            ],
+            "chartType": "legacy"
+          }
+        ],
+        "credits": []
+      },
+      {
+        "title": "The source record",
+        "type": "table",
+        "native": [
+          {
+            "name": "Table 0",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Walk-in visits (count)"
+              ],
+              [
+                "Mon",
+                "41"
+              ],
+              [
+                "Tue",
+                "56"
+              ],
+              [
+                "Wed",
+                "62"
+              ],
+              [
+                "Thu",
+                "44"
+              ]
+            ]
+          }
+        ],
+        "credits": []
+      },
+      {
+        "title": "Harbor’s service point",
+        "type": "image",
+        "native": [
+          {
+            "name": "Image 0",
+            "kind": "image",
+            "legacy": true
+          }
+        ],
+        "credits": []
+      },
+      {
+        "title": "Keep the current opening hours",
+        "type": "conclusion",
+        "native": [],
+        "credits": []
+      }
+    ],
+    "planning": {
+      "ms": 46,
+      "mode": "standard",
+      "authoredFinish": true
+    },
+    "export": {
+      "jobId": "f9e1e9d7-1b25-4ea0-a085-07ce4b682156",
+      "presentationId": "6b2ba061b5ed3275e9dceb50",
+      "planVersion": 1,
+      "snapshotHash": "a98c49e191360c34d580d7e909907e64a8ddd417ddefd6807624a02a8c266f02",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2ba05fb5ed3275e9dceb4d",
+          "documentId": "6b2ba05f3ce74f8a2772ea61",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:15.313Z"
+        },
+        {
+          "fileId": "6b2ba05fb5ed3275e9dceb4e",
+          "documentId": "6b2ba0603ce74f8a2772ea62",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:16.372Z"
+        },
+        {
+          "fileId": "6b2ba05fb5ed3275e9dceb4f",
+          "documentId": "6b2ba0603ce74f8a2772ea63",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:16.925Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "artifactId": "df26c22b-e9a5-4530-816f-7178d642b9c2",
+      "generatedAt": "2026-12-23T10:20:17.993Z",
+      "sha256": "9bbe9c428b743cb953e1f05452d4387fd9f6ff3776eb251f1c43c9496cb2d20e"
+    },
+    "metrics": {
+      "exportMs": 982,
+      "bytes": 426069
+    }
+  },
+  {
+    "theme": "minimal",
+    "slides": [
+      {
+        "title": "Reading the water cycle",
+        "type": "title",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "Describe before explaining",
+        "type": "text",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "How the work moves",
+        "type": "process",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "All four groups recorded observations",
+        "type": "chart",
+        "native": [
+          {
+            "name": "Chart 0",
+            "kind": "chart",
+            "categories": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "series": [
+              {
+                "name": "Observations recorded (count)",
+                "values": [
+                  14,
+                  18,
+                  17,
+                  21
+                ]
+              }
+            ],
+            "chartType": "legacy"
+          }
+        ],
+        "credits": []
+      },
+      {
+        "title": "The source record",
+        "type": "table",
+        "native": [
+          {
+            "name": "Table 0",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Observations recorded (count)"
+              ],
+              [
+                "A",
+                "14"
+              ],
+              [
+                "B",
+                "18"
+              ],
+              [
+                "C",
+                "17"
+              ],
+              [
+                "D",
+                "21"
+              ]
+            ]
+          }
+        ],
+        "credits": []
+      },
+      {
+        "title": "Illustrative field observation",
+        "type": "image",
+        "native": [
+          {
+            "name": "Image 0",
+            "kind": "image",
+            "legacy": true
+          }
+        ],
+        "credits": []
+      },
+      {
+        "title": "Compare the two explanations",
+        "type": "conclusion",
+        "native": [],
+        "credits": []
+      }
+    ],
+    "planning": {
+      "ms": 52,
+      "mode": "standard",
+      "authoredFinish": true
+    },
+    "export": {
+      "jobId": "2b3e2c4c-cb1f-4312-9e8a-2bae12a28e27",
+      "presentationId": "6b2ba067b5ed3275e9dceb55",
+      "planVersion": 1,
+      "snapshotHash": "cd32c2cd9e2253da7dfed3cf0db464550d59abd4a6dcb87e48cc21240e7e4fa0",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2ba064b5ed3275e9dceb52",
+          "documentId": "6b2ba0643ce74f8a2772ea64",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:20.512Z"
+        },
+        {
+          "fileId": "6b2ba064b5ed3275e9dceb53",
+          "documentId": "6b2ba0663ce74f8a2772ea65",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:22.130Z"
+        },
+        {
+          "fileId": "6b2ba064b5ed3275e9dceb54",
+          "documentId": "6b2ba0673ce74f8a2772ea66",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:22.999Z"
+        }
+      ],
+      "theme": "minimal",
+      "rendererVersion": "1.0.0",
+      "artifactId": "0500efe0-0055-468d-8c50-40a978a71715",
+      "generatedAt": "2026-12-23T10:20:24.170Z",
+      "sha256": "c01cd5384a6504ccb1af7458703b2252a42b713f761902174c31668d8586f03f"
+    },
+    "metrics": {
+      "exportMs": 1055,
+      "bytes": 828336
+    }
+  },
+  {
+    "theme": "dark",
+    "slides": [
+      {
+        "title": "The 04:00 handoff",
+        "type": "title",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "Put unresolved jobs at the top of the queue",
+        "type": "text",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "How the work moves",
+        "type": "process",
+        "native": [],
+        "credits": []
+      },
+      {
+        "title": "Handoffs fell by Thursday",
+        "type": "chart",
+        "native": [
+          {
+            "name": "Chart 0",
+            "kind": "chart",
+            "categories": [
+              "Mon",
+              "Tue",
+              "Wed",
+              "Thu"
+            ],
+            "series": [
+              {
+                "name": "Jobs transferred (count)",
+                "values": [
+                  18,
+                  14,
+                  17,
+                  11
+                ]
+              }
+            ],
+            "chartType": "legacy"
+          }
+        ],
+        "credits": []
+      },
+      {
+        "title": "The source record",
+        "type": "table",
+        "native": [
+          {
+            "name": "Table 0",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Jobs transferred (count)"
+              ],
+              [
+                "Mon",
+                "18"
+              ],
+              [
+                "Tue",
+                "14"
+              ],
+              [
+                "Wed",
+                "17"
+              ],
+              [
+                "Thu",
+                "11"
+              ]
+            ]
+          }
+        ],
+        "credits": []
+      },
+      {
+        "title": "The handoff sequence",
+        "type": "image",
+        "native": [
+          {
+            "name": "Image 0",
+            "kind": "image",
+            "legacy": true
+          }
+        ],
+        "credits": []
+      },
+      {
+        "title": "Trial one shared queue",
+        "type": "conclusion",
+        "native": [],
+        "credits": []
+      }
+    ],
+    "planning": {
+      "ms": 41,
+      "mode": "standard",
+      "authoredFinish": true
+    },
+    "export": {
+      "jobId": "02cca127-84b8-47ed-be97-754005e279b3",
+      "presentationId": "6b2ba06cb5ed3275e9dceb5a",
+      "planVersion": 1,
+      "snapshotHash": "b17c2dd139703f996336537505b962510098bf642b63f9e58dd72fac83fd5288",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2ba06ab5ed3275e9dceb57",
+          "documentId": "6b2ba06a3ce74f8a2772ea67",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:26.482Z"
+        },
+        {
+          "fileId": "6b2ba06ab5ed3275e9dceb58",
+          "documentId": "6b2ba06b3ce74f8a2772ea68",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:27.590Z"
+        },
+        {
+          "fileId": "6b2ba06ab5ed3275e9dceb59",
+          "documentId": "6b2ba06c3ce74f8a2772ea69",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:28.135Z"
+        }
+      ],
+      "theme": "dark",
+      "rendererVersion": "1.0.0",
+      "artifactId": "b3568171-29ef-443d-a8fb-3f76bae9bb14",
+      "generatedAt": "2026-12-23T10:20:29.035Z",
+      "sha256": "2c2f4702725a6605b40095c2eaeba16dc2c937e808a7af6900949073e4d15093"
+    },
+    "metrics": {
+      "exportMs": 866,
+      "bytes": 167201
+    }
+  },
+  {
+    "theme": "same-content-bookends",
+    "slides": [
+      {
+        "title": "Making room for repair",
+        "type": "title",
+        "theme": {
+          "id": "boardroom",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-boardroom-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Expand the pilot",
+        "type": "conclusion",
+        "theme": {
+          "id": "boardroom",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-boardroom-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Making room for repair",
+        "type": "title",
+        "theme": {
+          "id": "obsidian-systems",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-obsidian-systems-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Expand the pilot",
+        "type": "conclusion",
+        "theme": {
+          "id": "obsidian-systems",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-obsidian-systems-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Making room for repair",
+        "type": "title",
+        "theme": {
+          "id": "venture",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-venture-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Expand the pilot",
+        "type": "conclusion",
+        "theme": {
+          "id": "venture",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-venture-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Making room for repair",
+        "type": "title",
+        "theme": {
+          "id": "dispatch",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-dispatch-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Expand the pilot",
+        "type": "conclusion",
+        "theme": {
+          "id": "dispatch",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-dispatch-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Making room for repair",
+        "type": "title",
+        "theme": {
+          "id": "data-intelligence",
+          "version": 3
+        },
+        "layout": {
+          "id": "j-data-intelligence-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Expand the pilot",
+        "type": "conclusion",
+        "theme": {
+          "id": "data-intelligence",
+          "version": 3
+        },
+        "layout": {
+          "id": "j-data-intelligence-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Making room for repair",
+        "type": "title",
+        "theme": {
+          "id": "studio-pop",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-studio-pop-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Expand the pilot",
+        "type": "conclusion",
+        "theme": {
+          "id": "studio-pop",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-studio-pop-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Making room for repair",
+        "type": "title",
+        "theme": {
+          "id": "research-folio",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-research-folio-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Expand the pilot",
+        "type": "conclusion",
+        "theme": {
+          "id": "research-folio",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-research-folio-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Making room for repair",
+        "type": "title",
+        "theme": {
+          "id": "cinematic",
+          "version": 3
+        },
+        "layout": {
+          "id": "j-cinematic-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Expand the pilot",
+        "type": "conclusion",
+        "theme": {
+          "id": "cinematic",
+          "version": 3
+        },
+        "layout": {
+          "id": "j-cinematic-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Making room for repair",
+        "type": "title",
+        "theme": {
+          "id": "swiss-grid",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-swiss-grid-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Expand the pilot",
+        "type": "conclusion",
+        "theme": {
+          "id": "swiss-grid",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-swiss-grid-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Making room for repair",
+        "type": "title",
+        "theme": {
+          "id": "atelier",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-atelier-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Expand the pilot",
+        "type": "conclusion",
+        "theme": {
+          "id": "atelier",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-atelier-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Making room for repair",
+        "type": "title",
+        "theme": {
+          "id": "campaign-signal",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-campaign-signal-opening",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      },
+      {
+        "title": "Expand the pilot",
+        "type": "conclusion",
+        "theme": {
+          "id": "campaign-signal",
+          "version": 2
+        },
+        "layout": {
+          "id": "j-campaign-signal-conclusion",
+          "version": 1
+        },
+        "native": [],
+        "credits": [],
+        "diagnostics": []
+      }
+    ],
+    "planning": null,
+    "export": {
+      "jobId": "a9ac2f5b-0a92-4cf5-8263-11ed8adce750",
+      "presentationId": "6b2ba06fb5ed3275e9dceb5d",
+      "planVersion": 1,
+      "snapshotHash": "a7b22dcaa1ac08952d74ca9fc69a7a87459494e628801bf99cd66cca8881c809",
+      "versionId": null,
+      "sourceRevisions": [
+        {
+          "fileId": "6b2ba06fb5ed3275e9dceb5c",
+          "documentId": "6b2ba06f3ce74f8a2772ea6a",
+          "processingRevision": 1,
+          "updatedAt": "2026-12-23T10:20:31.328Z"
+        }
+      ],
+      "theme": "professional",
+      "rendererVersion": "1.0.0",
+      "designConfiguration": "5765612c5fc8b21bab6cd96bff5d4cc61e0606828bb825bfefe21b18a2399f04",
+      "artifactId": "eebd3b6e-5dfd-450b-9fc0-a755077ce66b",
+      "generatedAt": "2026-12-23T10:20:32.159Z",
+      "sha256": "da9aa52db33dc812e185c641beaf4cfd97f75c60587df6dd8b9934ad7eb64a78"
+    },
+    "metrics": {
+      "exportMs": 833,
+      "bytes": 235686
+    }
+  }
+]

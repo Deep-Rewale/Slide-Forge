@@ -1,0 +1,46 @@
+{
+  "ingestMs": 6943,
+  "sources": 7,
+  "sourceBytes": 372549,
+  "assets": 10,
+  "renditionObjects": 31,
+  "renditionBytes": 866160,
+  "previewMs": [
+    181,
+    137,
+    141,
+    144,
+    63,
+    117,
+    128,
+    126,
+    140,
+    46,
+    107,
+    84
+  ],
+  "profiles": [
+    {
+      "slides": 24,
+      "picturePlacements": 32,
+      "medianResolveMs": 25.9,
+      "apiWorkerMs": 733,
+      "requestBytes": 19650,
+      "checkpointBytes": 22680,
+      "pptxBytes": 684663,
+      "distinctMedia": 10,
+      "peakProcessMiB": 671
+    },
+    {
+      "slides": 60,
+      "picturePlacements": 80,
+      "medianResolveMs": 69.8,
+      "apiWorkerMs": 1151,
+      "requestBytes": 48978,
+      "checkpointBytes": 53916,
+      "pptxBytes": 1147254,
+      "distinctMedia": 10,
+      "peakProcessMiB": 701
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slides": 5,
+  "cover": "RESEARCH FOLIO  /  01 Alpine recovery in focus Meadow restoration, 2021–2025 Valley grasslands.jpg Source: Field report.pdf · Page 1",
+  "images": [
+    "ppt/media/sf-6b2e403b0d452f4ea4141e29-d4d7433251088153ece0a95210b8f01e9132049103e2d99c40f3c415c3073f46.jpeg",
+    "ppt/media/sf-6b2e403b0d452f4ea4141e2a-f92b549fcd689eaa4a30f981fcbe44cb0ba23d344225af330d3a57d8673c7047.jpeg"
+  ],
+  "graph": "ppt/charts/chart1.xml",
+  "chartType": "lineChart",
+  "worksheet": "ppt/embeddings/Microsoft_Excel_Worksheet1.xlsx",
+  "rows": [
+    [
+      "",
+      "Hectares"
+    ],
+    [
+      "2021",
+      48
+    ],
+    [
+      "2022",
+      72
+    ],
+    [
+      "2023",
+      110
+    ],
+    [
+      "2024",
+      156
+    ],
+    [
+      "2025",
+      216
+    ]
+  ]
+}

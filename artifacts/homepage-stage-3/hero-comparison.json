@@ -1,0 +1,26 @@
+[
+  {
+    "mode": "light",
+    "width": 1440,
+    "height": 814,
+    "changedPixels": 0
+  },
+  {
+    "mode": "dark",
+    "width": 1440,
+    "height": 814,
+    "changedPixels": 0
+  },
+  {
+    "mode": "light",
+    "width": 390,
+    "height": 829,
+    "changedPixels": 0
+  },
+  {
+    "mode": "dark",
+    "width": 390,
+    "height": 829,
+    "changedPixels": 0
+  }
+]

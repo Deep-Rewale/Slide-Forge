@@ -1,0 +1,2733 @@
+[
+  {
+    "theme": "boardroom-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "boardroom-title",
+        "diagnostics": [],
+        "requested": "boardroom-title",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "agenda",
+        "layout": "e-boardroom-columns",
+        "diagnostics": [],
+        "requested": "e-boardroom-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "boardroom-section",
+        "diagnostics": [],
+        "requested": "boardroom-section",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-boardroom-rail",
+        "diagnostics": [],
+        "requested": "e-boardroom-rail",
+        "family": "rail",
+        "native": [],
+        "citation": "Source: boardroom-synthetic.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-boardroom-article",
+        "diagnostics": [],
+        "requested": "e-boardroom-article",
+        "family": "article",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-boardroom-pair",
+        "diagnostics": [],
+        "requested": "e-boardroom-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: boardroom-synthetic.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-boardroom-measure",
+        "diagnostics": [],
+        "requested": "e-boardroom-measure",
+        "family": "measure",
+        "native": [],
+        "citation": "Source: boardroom-synthetic.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-boardroom-plot",
+        "diagnostics": [],
+        "requested": "e-boardroom-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:63334f9f-3b7a-45f1-a9cf-f3494d6a50e7/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "utilization",
+                "values": [
+                  61,
+                  67,
+                  71,
+                  78
+                ]
+              }
+            ],
+            "categories": [
+              "P1",
+              "P2",
+              "P3",
+              "P4"
+            ]
+          }
+        ],
+        "citation": "Source: boardroom-synthetic.csv · Strategy · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-boardroom-ledger",
+        "diagnostics": [
+          {
+            "code": "COMPOSITION_FALLBACK",
+            "message": "Showing Full-width native ledger because Comparison and criteria ledger cannot show the saved content in its protected regions."
+          },
+          {
+            "code": "MISSING_STRUCTURE",
+            "message": "Use a criteria table with a criterion and at least two compared columns."
+          }
+        ],
+        "requested": "e-boardroom-matrix",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:1c7bb986-6618-4df5-a05a-d4dfe49a7e0f/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "utilization (%)"
+              ],
+              [
+                "P1",
+                "61"
+              ],
+              [
+                "P2",
+                "67"
+              ],
+              [
+                "P3",
+                "71"
+              ],
+              [
+                "P4",
+                "78"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: boardroom-synthetic.csv · Strategy · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-boardroom-rail",
+        "diagnostics": [],
+        "requested": "e-boardroom-rail",
+        "family": "rail",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-boardroom-columns",
+        "diagnostics": [],
+        "requested": "e-boardroom-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-boardroom-reading",
+        "diagnostics": [],
+        "requested": "e-boardroom-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-boardroom-figure",
+        "diagnostics": [],
+        "requested": "e-boardroom-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:524f76da-1bc3-4e17-b910-e574a3a26154/hero",
+            "kind": "image",
+            "asset": "strategy"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "boardroom-conclusion",
+        "diagnostics": [],
+        "requested": "boardroom-conclusion",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-boardroom-ledger",
+        "diagnostics": [],
+        "requested": "e-boardroom-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:1371d5d4-73a0-49aa-a8a5-0d17d87e96cd/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "utilization (%)"
+              ],
+              [
+                "P1",
+                "61"
+              ],
+              [
+                "P2",
+                "67"
+              ],
+              [
+                "P3",
+                "71"
+              ],
+              [
+                "P4",
+                "78"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: boardroom-synthetic.csv · Strategy · +1 in notes"
+      }
+    ],
+    "bytes": 546432,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [
+      {
+        "code": "COMPOSITION_FALLBACK",
+        "slideNumber": 9,
+        "message": "Showing Full-width native ledger because Comparison and criteria ledger cannot show the saved content in its protected regions."
+      },
+      {
+        "code": "MISSING_STRUCTURE",
+        "slideNumber": 9,
+        "message": "Use a criteria table with a criterion and at least two compared columns."
+      }
+    ],
+    "values": [
+      61,
+      67,
+      71,
+      78
+    ],
+    "source": "boardroom-synthetic.csv",
+    "themePin": {
+      "id": "boardroom",
+      "version": 2
+    }
+  },
+  {
+    "theme": "swiss-grid-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "swiss-grid-title",
+        "diagnostics": [],
+        "requested": "swiss-grid-title",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "agenda",
+        "layout": "e-swiss-grid-sequence",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "swiss-grid-section",
+        "diagnostics": [],
+        "requested": "swiss-grid-section",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-swiss-grid-rail",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-rail",
+        "family": "rail",
+        "native": [],
+        "citation": "Source: swiss-grid-synthetic.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-swiss-grid-article",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-article",
+        "family": "article",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-swiss-grid-pair",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: swiss-grid-synthetic.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-swiss-grid-reading",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-reading",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: swiss-grid-synthetic.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-swiss-grid-plot",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:7b55d8e2-da44-4a2b-bd61-1584daaded5d/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Aligned blocks",
+                "values": [
+                  12,
+                  17,
+                  19,
+                  24
+                ]
+              }
+            ],
+            "categories": [
+              "P1",
+              "P2",
+              "P3",
+              "P4"
+            ]
+          }
+        ],
+        "citation": "Source: swiss-grid-synthetic.csv · Grid study · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-swiss-grid-ledger",
+        "diagnostics": [
+          {
+            "code": "COMPOSITION_FALLBACK",
+            "message": "Showing Full-width native ledger because Comparison and criteria ledger cannot show the saved content in its protected regions."
+          },
+          {
+            "code": "MISSING_STRUCTURE",
+            "message": "Use a criteria table with a criterion and at least two compared columns."
+          }
+        ],
+        "requested": "e-swiss-grid-matrix",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:a08fb1f7-e945-48c2-81e5-b01fc08c9284/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Aligned blocks (count)"
+              ],
+              [
+                "P1",
+                "12"
+              ],
+              [
+                "P2",
+                "17"
+              ],
+              [
+                "P3",
+                "19"
+              ],
+              [
+                "P4",
+                "24"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: swiss-grid-synthetic.csv · Grid study · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-swiss-grid-sequence",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-swiss-grid-alternating",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-alternating",
+        "family": "alternating",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-swiss-grid-quote",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-quote",
+        "family": "quote",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-swiss-grid-figure",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:d0033bc6-ed03-42aa-8701-5983f7c14d99/hero",
+            "kind": "image",
+            "asset": "module"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "swiss-grid-conclusion",
+        "diagnostics": [],
+        "requested": "swiss-grid-conclusion",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-swiss-grid-ledger",
+        "diagnostics": [],
+        "requested": "e-swiss-grid-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:3cbd89ec-8be7-44b2-883c-e8992b9d28d6/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Aligned blocks (count)"
+              ],
+              [
+                "P1",
+                "12"
+              ],
+              [
+                "P2",
+                "17"
+              ],
+              [
+                "P3",
+                "19"
+              ],
+              [
+                "P4",
+                "24"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: swiss-grid-synthetic.csv · Grid study · +1 in notes"
+      }
+    ],
+    "bytes": 513818,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [
+      {
+        "code": "COMPOSITION_FALLBACK",
+        "slideNumber": 9,
+        "message": "Showing Full-width native ledger because Comparison and criteria ledger cannot show the saved content in its protected regions."
+      },
+      {
+        "code": "MISSING_STRUCTURE",
+        "slideNumber": 9,
+        "message": "Use a criteria table with a criterion and at least two compared columns."
+      }
+    ],
+    "values": [
+      12,
+      17,
+      19,
+      24
+    ],
+    "source": "swiss-grid-synthetic.csv",
+    "themePin": {
+      "id": "swiss-grid",
+      "version": 2
+    }
+  },
+  {
+    "theme": "data-intelligence-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "data-intelligence-title",
+        "diagnostics": [],
+        "requested": "data-intelligence-title",
+        "family": "D.1 signature",
+        "native": [],
+        "citation": "Source: data-intelligence-synthetic.csv · Row 2"
+      },
+      {
+        "type": "agenda",
+        "layout": "e-data-intelligence-sequence",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "data-intelligence-section",
+        "diagnostics": [],
+        "requested": "data-intelligence-section",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-data-intelligence-rail",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-rail",
+        "family": "rail",
+        "native": [],
+        "citation": "Source: data-intelligence-synthetic.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-data-intelligence-article",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-article",
+        "family": "article",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-data-intelligence-pair",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: data-intelligence-synthetic.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-data-intelligence-measure",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-measure",
+        "family": "measure",
+        "native": [],
+        "citation": "Source: data-intelligence-synthetic.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-data-intelligence-dashboard",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-dashboard",
+        "family": "dashboard",
+        "native": [
+          {
+            "name": "sf:468437e4-bcf7-489b-97e6-ffdcb994ff02/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Operating margin",
+                "values": [
+                  13,
+                  15,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "categories": [
+              "P1",
+              "P2",
+              "P3",
+              "P4"
+            ]
+          },
+          {
+            "name": "sf:468437e4-bcf7-489b-97e6-ffdcb994ff02/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Operating margin (%)"
+              ],
+              [
+                "P1",
+                "13"
+              ],
+              [
+                "P2",
+                "15"
+              ],
+              [
+                "P3",
+                "17"
+              ],
+              [
+                "P4",
+                "18"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: data-intelligence-synthetic.csv · Margin · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-data-intelligence-ledger",
+        "diagnostics": [
+          {
+            "code": "COMPOSITION_FALLBACK",
+            "message": "Showing Full-width native ledger because Comparison and criteria ledger cannot show the saved content in its protected regions."
+          },
+          {
+            "code": "MISSING_STRUCTURE",
+            "message": "Use a criteria table with a criterion and at least two compared columns."
+          }
+        ],
+        "requested": "e-data-intelligence-matrix",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:9ec46db1-069e-49ca-b7a4-8b0fa7682ba0/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Operating margin (%)"
+              ],
+              [
+                "P1",
+                "13"
+              ],
+              [
+                "P2",
+                "15"
+              ],
+              [
+                "P3",
+                "17"
+              ],
+              [
+                "P4",
+                "18"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: data-intelligence-synthetic.csv · Margin · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-data-intelligence-sequence",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-data-intelligence-sequence",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-data-intelligence-reading",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-data-intelligence-figure",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:548915ab-0491-47be-b079-66075f7b8840/hero",
+            "kind": "image",
+            "asset": "material-study"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "data-intelligence-conclusion",
+        "diagnostics": [],
+        "requested": "data-intelligence-conclusion",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-data-intelligence-ledger",
+        "diagnostics": [],
+        "requested": "e-data-intelligence-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:fd9b86d9-378d-4f69-a2a6-5ef0b4c7fdfe/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Operating margin (%)"
+              ],
+              [
+                "P1",
+                "13"
+              ],
+              [
+                "P2",
+                "15"
+              ],
+              [
+                "P3",
+                "17"
+              ],
+              [
+                "P4",
+                "18"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: data-intelligence-synthetic.csv · Margin · +1 in notes"
+      }
+    ],
+    "bytes": 786480,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [
+      {
+        "code": "COMPOSITION_FALLBACK",
+        "slideNumber": 9,
+        "message": "Showing Full-width native ledger because Comparison and criteria ledger cannot show the saved content in its protected regions."
+      },
+      {
+        "code": "MISSING_STRUCTURE",
+        "slideNumber": 9,
+        "message": "Use a criteria table with a criterion and at least two compared columns."
+      }
+    ],
+    "values": [
+      13,
+      15,
+      17,
+      18
+    ],
+    "source": "data-intelligence-synthetic.csv",
+    "themePin": {
+      "id": "data-intelligence",
+      "version": 3
+    }
+  },
+  {
+    "theme": "cinematic-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "e-cinematic-reveal",
+        "diagnostics": [],
+        "requested": "e-cinematic-reveal",
+        "family": "reveal",
+        "native": [
+          {
+            "name": "sf:83a56ea5-3494-448c-b0cb-caa9f005dda8/hero",
+            "kind": "image",
+            "asset": "halo"
+          }
+        ]
+      },
+      {
+        "type": "agenda",
+        "layout": "e-cinematic-sequence",
+        "diagnostics": [],
+        "requested": "e-cinematic-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "cinematic-section",
+        "diagnostics": [],
+        "requested": "cinematic-section",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-cinematic-register",
+        "diagnostics": [],
+        "requested": "e-cinematic-register",
+        "family": "register",
+        "native": [],
+        "citation": "Source: cinematic-synthetic.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-cinematic-reading",
+        "diagnostics": [],
+        "requested": "e-cinematic-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-cinematic-reading",
+        "diagnostics": [],
+        "requested": "e-cinematic-reading",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: cinematic-synthetic.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-cinematic-measure",
+        "diagnostics": [],
+        "requested": "e-cinematic-measure",
+        "family": "measure",
+        "native": [],
+        "citation": "Source: cinematic-synthetic.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-cinematic-plot",
+        "diagnostics": [],
+        "requested": "e-cinematic-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:8933a976-f7db-49f4-8888-9ca820fb9d3e/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Run time",
+                "values": [
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ],
+            "categories": [
+              "P1",
+              "P2",
+              "P3",
+              "P4"
+            ]
+          }
+        ],
+        "citation": "Source: cinematic-synthetic.csv · Launch · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-cinematic-ledger",
+        "diagnostics": [],
+        "requested": "e-cinematic-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:7934035d-6dc5-4c15-9831-97f8ef4c93c8/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Run time (hours)"
+              ],
+              [
+                "P1",
+                "6"
+              ],
+              [
+                "P2",
+                "7"
+              ],
+              [
+                "P3",
+                "8"
+              ],
+              [
+                "P4",
+                "9"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: cinematic-synthetic.csv · Launch · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-cinematic-sequence",
+        "diagnostics": [],
+        "requested": "e-cinematic-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-cinematic-sequence",
+        "diagnostics": [],
+        "requested": "e-cinematic-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-cinematic-quote",
+        "diagnostics": [],
+        "requested": "e-cinematic-quote",
+        "family": "quote",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-cinematic-figure",
+        "diagnostics": [],
+        "requested": "e-cinematic-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:80caa6f0-be0b-4c1b-bca4-a6f4eaccf22a/hero",
+            "kind": "image",
+            "asset": "halo"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "cinematic-conclusion",
+        "diagnostics": [],
+        "requested": "cinematic-conclusion",
+        "family": "D.1 signature",
+        "native": [
+          {
+            "name": "sf:0fa6802c-39e3-4816-9fe2-2bdb97e48143/hero",
+            "kind": "image",
+            "asset": "halo"
+          }
+        ]
+      },
+      {
+        "type": "appendix",
+        "layout": "e-cinematic-ledger",
+        "diagnostics": [],
+        "requested": "e-cinematic-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:a6e1203d-17db-4c49-bfa3-80a9f4b994b0/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Run time (hours)"
+              ],
+              [
+                "P1",
+                "6"
+              ],
+              [
+                "P2",
+                "7"
+              ],
+              [
+                "P3",
+                "8"
+              ],
+              [
+                "P4",
+                "9"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: cinematic-synthetic.csv · Launch · +1 in notes"
+      }
+    ],
+    "bytes": 1487527,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "source": "cinematic-synthetic.csv",
+    "themePin": {
+      "id": "cinematic",
+      "version": 3
+    }
+  },
+  {
+    "theme": "venture-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "venture-title",
+        "diagnostics": [],
+        "requested": "venture-title",
+        "family": "D.1 signature",
+        "native": [],
+        "citation": "Source: venture-synthetic.csv · Row 2"
+      },
+      {
+        "type": "agenda",
+        "layout": "e-venture-sequence",
+        "diagnostics": [],
+        "requested": "e-venture-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "venture-section",
+        "diagnostics": [],
+        "requested": "venture-section",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-venture-register",
+        "diagnostics": [],
+        "requested": "e-venture-register",
+        "family": "register",
+        "native": [],
+        "citation": "Source: venture-synthetic.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-venture-case",
+        "diagnostics": [],
+        "requested": "e-venture-case",
+        "family": "case",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-venture-pair",
+        "diagnostics": [],
+        "requested": "e-venture-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: venture-synthetic.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-venture-measure",
+        "diagnostics": [],
+        "requested": "e-venture-measure",
+        "family": "measure",
+        "native": [],
+        "citation": "Source: venture-synthetic.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-venture-plot",
+        "diagnostics": [],
+        "requested": "e-venture-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:3009ac1d-9863-4426-b240-ee95339f24f9/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Active sites",
+                "values": [
+                  3,
+                  5,
+                  8,
+                  12
+                ]
+              }
+            ],
+            "categories": [
+              "P1",
+              "P2",
+              "P3",
+              "P4"
+            ]
+          }
+        ],
+        "citation": "Source: venture-synthetic.csv · Seed · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-venture-ledger",
+        "diagnostics": [],
+        "requested": "e-venture-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:af3abd8b-4f9e-4089-93e1-3b6d153e97ae/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Active sites (count)"
+              ],
+              [
+                "P1",
+                "3"
+              ],
+              [
+                "P2",
+                "5"
+              ],
+              [
+                "P3",
+                "8"
+              ],
+              [
+                "P4",
+                "12"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: venture-synthetic.csv · Seed · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-venture-sequence",
+        "diagnostics": [],
+        "requested": "e-venture-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-venture-sequence",
+        "diagnostics": [],
+        "requested": "e-venture-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-venture-reading",
+        "diagnostics": [],
+        "requested": "e-venture-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-venture-figure",
+        "diagnostics": [],
+        "requested": "e-venture-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:519fe59a-eba8-4b05-9c20-265c9f71cb98/hero",
+            "kind": "image",
+            "asset": "strategy"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "venture-conclusion",
+        "diagnostics": [],
+        "requested": "venture-conclusion",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-venture-ledger",
+        "diagnostics": [],
+        "requested": "e-venture-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:442ae3d9-bfd4-4b3b-9b02-8e78ccc8eca4/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Active sites (count)"
+              ],
+              [
+                "P1",
+                "3"
+              ],
+              [
+                "P2",
+                "5"
+              ],
+              [
+                "P3",
+                "8"
+              ],
+              [
+                "P4",
+                "12"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: venture-synthetic.csv · Seed · +1 in notes"
+      }
+    ],
+    "bytes": 550487,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      3,
+      5,
+      8,
+      12
+    ],
+    "source": "venture-synthetic.csv",
+    "themePin": {
+      "id": "venture",
+      "version": 2
+    }
+  },
+  {
+    "theme": "dispatch-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "dispatch-title",
+        "diagnostics": [],
+        "requested": "dispatch-title",
+        "family": "D.1 signature",
+        "native": [
+          {
+            "name": "sf:0c266e92-abe8-4f5a-b752-dc11165d3f48/hero",
+            "kind": "image",
+            "asset": "salt-yard"
+          }
+        ]
+      },
+      {
+        "type": "agenda",
+        "layout": "e-dispatch-columns",
+        "diagnostics": [],
+        "requested": "e-dispatch-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "dispatch-section",
+        "diagnostics": [],
+        "requested": "dispatch-section",
+        "family": "D.1 signature",
+        "native": [
+          {
+            "name": "sf:dd148b62-95cc-45d9-bffd-07055e96d064/hero",
+            "kind": "image",
+            "asset": "salt-yard"
+          }
+        ]
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-dispatch-rail",
+        "diagnostics": [],
+        "requested": "e-dispatch-rail",
+        "family": "rail",
+        "native": [],
+        "citation": "Source: dispatch-synthetic.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-dispatch-case",
+        "diagnostics": [],
+        "requested": "e-dispatch-case",
+        "family": "case",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-dispatch-pair",
+        "diagnostics": [],
+        "requested": "e-dispatch-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: dispatch-synthetic.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-dispatch-reading",
+        "diagnostics": [],
+        "requested": "e-dispatch-reading",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: dispatch-synthetic.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-dispatch-plot",
+        "diagnostics": [],
+        "requested": "e-dispatch-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:12858b58-d022-4959-aa3c-256bb0d40e80/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Open days",
+                "values": [
+                  8,
+                  12,
+                  19,
+                  23
+                ]
+              }
+            ],
+            "categories": [
+              "P1",
+              "P2",
+              "P3",
+              "P4"
+            ]
+          }
+        ],
+        "citation": "Source: dispatch-synthetic.csv · Field edition · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-dispatch-ledger",
+        "diagnostics": [],
+        "requested": "e-dispatch-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:8bf99de5-5406-4536-9467-3ac2140fc763/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Open days (days)"
+              ],
+              [
+                "P1",
+                "8"
+              ],
+              [
+                "P2",
+                "12"
+              ],
+              [
+                "P3",
+                "19"
+              ],
+              [
+                "P4",
+                "23"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: dispatch-synthetic.csv · Field edition · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-dispatch-rail",
+        "diagnostics": [],
+        "requested": "e-dispatch-rail",
+        "family": "rail",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-dispatch-columns",
+        "diagnostics": [],
+        "requested": "e-dispatch-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-dispatch-quote",
+        "diagnostics": [],
+        "requested": "e-dispatch-quote",
+        "family": "quote",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-dispatch-figure",
+        "diagnostics": [],
+        "requested": "e-dispatch-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:ca2d00d7-36ea-4769-b8ee-efaac7b2cb87/hero",
+            "kind": "image",
+            "asset": "salt-yard"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "dispatch-conclusion",
+        "diagnostics": [],
+        "requested": "dispatch-conclusion",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-dispatch-ledger",
+        "diagnostics": [],
+        "requested": "e-dispatch-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:8ebc39a3-4f79-4a83-b8de-b1af94950761/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Open days (days)"
+              ],
+              [
+                "P1",
+                "8"
+              ],
+              [
+                "P2",
+                "12"
+              ],
+              [
+                "P3",
+                "19"
+              ],
+              [
+                "P4",
+                "23"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: dispatch-synthetic.csv · Field edition · +1 in notes"
+      }
+    ],
+    "bytes": 2371399,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      8,
+      12,
+      19,
+      23
+    ],
+    "source": "dispatch-synthetic.csv",
+    "themePin": {
+      "id": "dispatch",
+      "version": 2
+    }
+  },
+  {
+    "theme": "research-folio-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "research-folio-title",
+        "diagnostics": [],
+        "requested": "research-folio-title",
+        "family": "D.1 signature",
+        "native": [
+          {
+            "name": "sf:5f619fd9-c6a9-489c-98b1-96f3504f0b0f/hero",
+            "kind": "image",
+            "asset": "canopy"
+          }
+        ]
+      },
+      {
+        "type": "agenda",
+        "layout": "e-research-folio-columns",
+        "diagnostics": [],
+        "requested": "e-research-folio-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "research-folio-section",
+        "diagnostics": [],
+        "requested": "research-folio-section",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-research-folio-rail",
+        "diagnostics": [],
+        "requested": "e-research-folio-rail",
+        "family": "rail",
+        "native": [],
+        "citation": "Source: research-folio-synthetic.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-research-folio-case",
+        "diagnostics": [],
+        "requested": "e-research-folio-case",
+        "family": "case",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-research-folio-pair",
+        "diagnostics": [],
+        "requested": "e-research-folio-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: research-folio-synthetic.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-research-folio-reading",
+        "diagnostics": [],
+        "requested": "e-research-folio-reading",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: research-folio-synthetic.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-research-folio-plot",
+        "diagnostics": [],
+        "requested": "e-research-folio-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:9da2987c-07f7-4588-b9a7-587e33f3357d/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Observed plots",
+                "values": [
+                  14,
+                  17,
+                  20,
+                  24
+                ]
+              }
+            ],
+            "categories": [
+              "P1",
+              "P2",
+              "P3",
+              "P4"
+            ]
+          }
+        ],
+        "citation": "Source: research-folio-synthetic.csv · Canopy · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-research-folio-ledger",
+        "diagnostics": [
+          {
+            "code": "COMPOSITION_FALLBACK",
+            "message": "Showing Full-width native ledger because Comparison and criteria ledger cannot show the saved content in its protected regions."
+          },
+          {
+            "code": "MISSING_STRUCTURE",
+            "message": "Use a criteria table with a criterion and at least two compared columns."
+          }
+        ],
+        "requested": "e-research-folio-matrix",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:be1e97f4-d414-4fc0-be08-3bc3054d919b/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Observed plots (count)"
+              ],
+              [
+                "P1",
+                "14"
+              ],
+              [
+                "P2",
+                "17"
+              ],
+              [
+                "P3",
+                "20"
+              ],
+              [
+                "P4",
+                "24"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: research-folio-synthetic.csv · Canopy · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-research-folio-rail",
+        "diagnostics": [],
+        "requested": "e-research-folio-rail",
+        "family": "rail",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-research-folio-columns",
+        "diagnostics": [],
+        "requested": "e-research-folio-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-research-folio-quote",
+        "diagnostics": [],
+        "requested": "e-research-folio-quote",
+        "family": "quote",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-research-folio-diptych",
+        "diagnostics": [],
+        "requested": "e-research-folio-diptych",
+        "family": "diptych",
+        "native": [
+          {
+            "name": "sf:9ffe14a9-9882-4ff7-aa7c-ecb5c7ef813c/hero",
+            "kind": "image",
+            "asset": "canopy"
+          },
+          {
+            "name": "sf:9ffe14a9-9882-4ff7-aa7c-ecb5c7ef813c/hero-secondary",
+            "kind": "image",
+            "asset": "canopy"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "research-folio-conclusion",
+        "diagnostics": [],
+        "requested": "research-folio-conclusion",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-research-folio-ledger",
+        "diagnostics": [],
+        "requested": "e-research-folio-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:759a1486-c770-4e04-b4c2-35c240c38318/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Observed plots (count)"
+              ],
+              [
+                "P1",
+                "14"
+              ],
+              [
+                "P2",
+                "17"
+              ],
+              [
+                "P3",
+                "20"
+              ],
+              [
+                "P4",
+                "24"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: research-folio-synthetic.csv · Canopy · +1 in notes"
+      }
+    ],
+    "bytes": 2312954,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [
+      {
+        "code": "COMPOSITION_FALLBACK",
+        "slideNumber": 9,
+        "message": "Showing Full-width native ledger because Comparison and criteria ledger cannot show the saved content in its protected regions."
+      },
+      {
+        "code": "MISSING_STRUCTURE",
+        "slideNumber": 9,
+        "message": "Use a criteria table with a criterion and at least two compared columns."
+      }
+    ],
+    "values": [
+      14,
+      17,
+      20,
+      24
+    ],
+    "source": "research-folio-synthetic.csv",
+    "themePin": {
+      "id": "research-folio",
+      "version": 2
+    }
+  },
+  {
+    "theme": "obsidian-systems-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "obsidian-systems-title",
+        "diagnostics": [],
+        "requested": "obsidian-systems-title",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "agenda",
+        "layout": "e-obsidian-systems-columns",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "obsidian-systems-section",
+        "diagnostics": [],
+        "requested": "obsidian-systems-section",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-obsidian-systems-rail",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-rail",
+        "family": "rail",
+        "native": [],
+        "citation": "Source: obsidian-systems-synthetic.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-obsidian-systems-article",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-article",
+        "family": "article",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-obsidian-systems-pair",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: obsidian-systems-synthetic.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-obsidian-systems-reading",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-reading",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: obsidian-systems-synthetic.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-obsidian-systems-plot",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:59154713-cac2-4bec-937d-22ff02f23ce6/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Delivered events",
+                "values": [
+                  31,
+                  43,
+                  47,
+                  63
+                ]
+              }
+            ],
+            "categories": [
+              "P1",
+              "P2",
+              "P3",
+              "P4"
+            ]
+          }
+        ],
+        "citation": "Source: obsidian-systems-synthetic.csv · Architecture · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-obsidian-systems-ledger",
+        "diagnostics": [
+          {
+            "code": "COMPOSITION_FALLBACK",
+            "message": "Showing Full-width native ledger because Comparison and criteria ledger cannot show the saved content in its protected regions."
+          },
+          {
+            "code": "MISSING_STRUCTURE",
+            "message": "Use a criteria table with a criterion and at least two compared columns."
+          }
+        ],
+        "requested": "e-obsidian-systems-matrix",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:4714396a-8b37-406c-bec2-df7b76fd55ab/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Delivered events (count)"
+              ],
+              [
+                "P1",
+                "31"
+              ],
+              [
+                "P2",
+                "43"
+              ],
+              [
+                "P3",
+                "47"
+              ],
+              [
+                "P4",
+                "63"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: obsidian-systems-synthetic.csv · Architecture · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-obsidian-systems-alternating",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-alternating",
+        "family": "alternating",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-obsidian-systems-alternating",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-alternating",
+        "family": "alternating",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-obsidian-systems-reading",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-obsidian-systems-figure",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:e29712ea-0290-417c-ac8b-a122d7f56f63/hero",
+            "kind": "image",
+            "asset": "event-path"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "obsidian-systems-conclusion",
+        "diagnostics": [],
+        "requested": "obsidian-systems-conclusion",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-obsidian-systems-ledger",
+        "diagnostics": [],
+        "requested": "e-obsidian-systems-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:f9fecdc3-9330-421d-8fa8-02b2ff22f6dd/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Delivered events (count)"
+              ],
+              [
+                "P1",
+                "31"
+              ],
+              [
+                "P2",
+                "43"
+              ],
+              [
+                "P3",
+                "47"
+              ],
+              [
+                "P4",
+                "63"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: obsidian-systems-synthetic.csv · Architecture · +1 in notes"
+      }
+    ],
+    "bytes": 289832,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [
+      {
+        "code": "COMPOSITION_FALLBACK",
+        "slideNumber": 9,
+        "message": "Showing Full-width native ledger because Comparison and criteria ledger cannot show the saved content in its protected regions."
+      },
+      {
+        "code": "MISSING_STRUCTURE",
+        "slideNumber": 9,
+        "message": "Use a criteria table with a criterion and at least two compared columns."
+      }
+    ],
+    "values": [
+      31,
+      43,
+      47,
+      63
+    ],
+    "source": "obsidian-systems-synthetic.csv",
+    "themePin": {
+      "id": "obsidian-systems",
+      "version": 2
+    }
+  },
+  {
+    "theme": "studio-pop-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "studio-pop-title",
+        "diagnostics": [],
+        "requested": "studio-pop-title",
+        "family": "D.1 signature",
+        "native": [
+          {
+            "name": "sf:02e6d004-c539-494c-89f3-c4a6425ea4b5/hero",
+            "kind": "image",
+            "asset": "pop-specimen"
+          }
+        ]
+      },
+      {
+        "type": "agenda",
+        "layout": "e-studio-pop-sequence",
+        "diagnostics": [],
+        "requested": "e-studio-pop-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "studio-pop-section",
+        "diagnostics": [],
+        "requested": "studio-pop-section",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-studio-pop-register",
+        "diagnostics": [],
+        "requested": "e-studio-pop-register",
+        "family": "register",
+        "native": [],
+        "citation": "Source: studio-pop-synthetic.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-studio-pop-columns",
+        "diagnostics": [],
+        "requested": "e-studio-pop-columns",
+        "family": "columns",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-studio-pop-pair",
+        "diagnostics": [],
+        "requested": "e-studio-pop-pair",
+        "family": "pair",
+        "native": [],
+        "citation": "Source: studio-pop-synthetic.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-studio-pop-measure",
+        "diagnostics": [],
+        "requested": "e-studio-pop-measure",
+        "family": "measure",
+        "native": [],
+        "citation": "Source: studio-pop-synthetic.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-studio-pop-plot",
+        "diagnostics": [],
+        "requested": "e-studio-pop-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:bb968d5e-6c83-4440-a588-e259ec11279c/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Print variations",
+                "values": [
+                  3,
+                  5,
+                  7,
+                  9
+                ]
+              }
+            ],
+            "categories": [
+              "P1",
+              "P2",
+              "P3",
+              "P4"
+            ]
+          }
+        ],
+        "citation": "Source: studio-pop-synthetic.csv · Portfolio · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-studio-pop-ledger",
+        "diagnostics": [],
+        "requested": "e-studio-pop-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:dfac1c95-de33-417d-bb3f-9375a978c9f6/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Print variations (count)"
+              ],
+              [
+                "P1",
+                "3"
+              ],
+              [
+                "P2",
+                "5"
+              ],
+              [
+                "P3",
+                "7"
+              ],
+              [
+                "P4",
+                "9"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: studio-pop-synthetic.csv · Portfolio · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-studio-pop-sequence",
+        "diagnostics": [],
+        "requested": "e-studio-pop-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-studio-pop-alternating",
+        "diagnostics": [],
+        "requested": "e-studio-pop-alternating",
+        "family": "alternating",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-studio-pop-quote",
+        "diagnostics": [],
+        "requested": "e-studio-pop-quote",
+        "family": "quote",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-studio-pop-diptych",
+        "diagnostics": [],
+        "requested": "e-studio-pop-diptych",
+        "family": "diptych",
+        "native": [
+          {
+            "name": "sf:11436fd4-5270-4519-8e85-05860859f96c/hero",
+            "kind": "image",
+            "asset": "pop-specimen"
+          },
+          {
+            "name": "sf:11436fd4-5270-4519-8e85-05860859f96c/hero-secondary",
+            "kind": "image",
+            "asset": "pop-specimen"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "studio-pop-conclusion",
+        "diagnostics": [],
+        "requested": "studio-pop-conclusion",
+        "family": "D.1 signature",
+        "native": [
+          {
+            "name": "sf:bce93c88-5ac9-4020-9871-affec9fb4c03/hero",
+            "kind": "image",
+            "asset": "pop-specimen"
+          }
+        ]
+      },
+      {
+        "type": "appendix",
+        "layout": "e-studio-pop-ledger",
+        "diagnostics": [],
+        "requested": "e-studio-pop-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:f1b9d31c-7115-497b-8dd6-7ef843716d0e/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Print variations (count)"
+              ],
+              [
+                "P1",
+                "3"
+              ],
+              [
+                "P2",
+                "5"
+              ],
+              [
+                "P3",
+                "7"
+              ],
+              [
+                "P4",
+                "9"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: studio-pop-synthetic.csv · Portfolio · +1 in notes"
+      }
+    ],
+    "bytes": 309554,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      3,
+      5,
+      7,
+      9
+    ],
+    "source": "studio-pop-synthetic.csv",
+    "themePin": {
+      "id": "studio-pop",
+      "version": 2
+    }
+  },
+  {
+    "theme": "atelier-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "atelier-title",
+        "diagnostics": [],
+        "requested": "atelier-title",
+        "family": "D.1 signature",
+        "native": [
+          {
+            "name": "sf:fd77b2e3-29c6-4739-b7dd-a7aceb6a21c3/hero",
+            "kind": "image",
+            "asset": "terra"
+          }
+        ]
+      },
+      {
+        "type": "agenda",
+        "layout": "e-atelier-reading",
+        "diagnostics": [],
+        "requested": "e-atelier-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "atelier-section",
+        "diagnostics": [],
+        "requested": "atelier-section",
+        "family": "D.1 signature",
+        "native": [
+          {
+            "name": "sf:bca4a142-d51d-4683-9545-294c4b58ed05/hero",
+            "kind": "image",
+            "asset": "terra"
+          }
+        ]
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-atelier-article",
+        "diagnostics": [],
+        "requested": "e-atelier-article",
+        "family": "article",
+        "native": [],
+        "citation": "Source: atelier-synthetic.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-atelier-article",
+        "diagnostics": [],
+        "requested": "e-atelier-article",
+        "family": "article",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-atelier-reading",
+        "diagnostics": [],
+        "requested": "e-atelier-reading",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: atelier-synthetic.csv · Row 2"
+      },
+      {
+        "type": "metric",
+        "layout": "e-atelier-measure",
+        "diagnostics": [],
+        "requested": "e-atelier-measure",
+        "family": "measure",
+        "native": [],
+        "citation": "Source: atelier-synthetic.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-atelier-plot",
+        "diagnostics": [],
+        "requested": "e-atelier-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:98a476ae-9ad8-49ee-add5-bf525a5cf6a2/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Fired pieces",
+                "values": [
+                  5,
+                  6,
+                  8,
+                  10
+                ]
+              }
+            ],
+            "categories": [
+              "P1",
+              "P2",
+              "P3",
+              "P4"
+            ]
+          }
+        ],
+        "citation": "Source: atelier-synthetic.csv · Collection · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-atelier-ledger",
+        "diagnostics": [
+          {
+            "code": "COMPOSITION_FALLBACK",
+            "message": "Showing Full-width native ledger because Comparison and criteria ledger cannot show the saved content in its protected regions."
+          },
+          {
+            "code": "MISSING_STRUCTURE",
+            "message": "Use a criteria table with a criterion and at least two compared columns."
+          }
+        ],
+        "requested": "e-atelier-matrix",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:492a3910-79bf-450e-9acb-a33da4916d2c/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Fired pieces (count)"
+              ],
+              [
+                "P1",
+                "5"
+              ],
+              [
+                "P2",
+                "6"
+              ],
+              [
+                "P3",
+                "8"
+              ],
+              [
+                "P4",
+                "10"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: atelier-synthetic.csv · Collection · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-atelier-reading",
+        "diagnostics": [],
+        "requested": "e-atelier-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-atelier-reading",
+        "diagnostics": [],
+        "requested": "e-atelier-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-atelier-quote",
+        "diagnostics": [],
+        "requested": "e-atelier-quote",
+        "family": "quote",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-atelier-figure",
+        "diagnostics": [],
+        "requested": "e-atelier-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:486ab254-4862-4ade-94bb-1cabbef0cd15/hero",
+            "kind": "image",
+            "asset": "terra"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "atelier-conclusion",
+        "diagnostics": [],
+        "requested": "atelier-conclusion",
+        "family": "D.1 signature",
+        "native": [
+          {
+            "name": "sf:51abebf9-15b1-4af2-9513-94f59944c016/hero",
+            "kind": "image",
+            "asset": "terra"
+          }
+        ]
+      },
+      {
+        "type": "appendix",
+        "layout": "e-atelier-ledger",
+        "diagnostics": [],
+        "requested": "e-atelier-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:b7343efc-a6c3-4bf7-a62e-2be54ad8c10d/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Fired pieces (count)"
+              ],
+              [
+                "P1",
+                "5"
+              ],
+              [
+                "P2",
+                "6"
+              ],
+              [
+                "P3",
+                "8"
+              ],
+              [
+                "P4",
+                "10"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: atelier-synthetic.csv · Collection · +1 in notes"
+      }
+    ],
+    "bytes": 1692189,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [
+      {
+        "code": "COMPOSITION_FALLBACK",
+        "slideNumber": 9,
+        "message": "Showing Full-width native ledger because Comparison and criteria ledger cannot show the saved content in its protected regions."
+      },
+      {
+        "code": "MISSING_STRUCTURE",
+        "slideNumber": 9,
+        "message": "Use a criteria table with a criterion and at least two compared columns."
+      }
+    ],
+    "values": [
+      5,
+      6,
+      8,
+      10
+    ],
+    "source": "atelier-synthetic.csv",
+    "themePin": {
+      "id": "atelier",
+      "version": 2
+    }
+  },
+  {
+    "theme": "campaign-signal-genre",
+    "slides": [
+      {
+        "type": "title",
+        "layout": "campaign-signal-title",
+        "diagnostics": [],
+        "requested": "campaign-signal-title",
+        "family": "D.1 signature",
+        "native": [
+          {
+            "name": "sf:eb59147d-8d9a-4e9d-89d3-5f94712445cd/hero",
+            "kind": "image",
+            "asset": "daybreak"
+          }
+        ]
+      },
+      {
+        "type": "agenda",
+        "layout": "e-campaign-signal-sequence",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "section",
+        "layout": "campaign-signal-section",
+        "diagnostics": [],
+        "requested": "campaign-signal-section",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "executive-summary",
+        "layout": "e-campaign-signal-article",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-article",
+        "family": "article",
+        "native": [],
+        "citation": "Source: campaign-signal-synthetic.csv · Row 2"
+      },
+      {
+        "type": "text",
+        "layout": "e-campaign-signal-article",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-article",
+        "family": "article",
+        "native": []
+      },
+      {
+        "type": "comparison",
+        "layout": "e-campaign-signal-options",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-options",
+        "family": "options",
+        "native": []
+      },
+      {
+        "type": "metric",
+        "layout": "e-campaign-signal-reading",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-reading",
+        "family": "reading",
+        "native": [],
+        "citation": "Source: campaign-signal-synthetic.csv · Row 2"
+      },
+      {
+        "type": "chart",
+        "layout": "e-campaign-signal-plot",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-plot",
+        "family": "plot",
+        "native": [
+          {
+            "name": "sf:1f9d6ec4-e691-4418-b3c7-3649fc83bb02/chart",
+            "kind": "chart",
+            "series": [
+              {
+                "name": "Completed signups",
+                "values": [
+                  19,
+                  26,
+                  33,
+                  41
+                ]
+              }
+            ],
+            "categories": [
+              "P1",
+              "P2",
+              "P3",
+              "P4"
+            ]
+          }
+        ],
+        "citation": "Source: campaign-signal-synthetic.csv · Daybreak · +1 in notes"
+      },
+      {
+        "type": "table",
+        "layout": "e-campaign-signal-ledger",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:b1a7c5af-bc21-4e93-9c2d-2d0c5e1266d6/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Completed signups (count)"
+              ],
+              [
+                "P1",
+                "19"
+              ],
+              [
+                "P2",
+                "26"
+              ],
+              [
+                "P3",
+                "33"
+              ],
+              [
+                "P4",
+                "41"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: campaign-signal-synthetic.csv · Daybreak · +1 in notes"
+      },
+      {
+        "type": "timeline",
+        "layout": "e-campaign-signal-sequence",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-sequence",
+        "family": "sequence",
+        "native": []
+      },
+      {
+        "type": "process",
+        "layout": "e-campaign-signal-alternating",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-alternating",
+        "family": "alternating",
+        "native": []
+      },
+      {
+        "type": "quote",
+        "layout": "e-campaign-signal-reading",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-reading",
+        "family": "reading",
+        "native": []
+      },
+      {
+        "type": "image",
+        "layout": "e-campaign-signal-figure",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-figure",
+        "family": "figure",
+        "native": [
+          {
+            "name": "sf:0b87d3d0-58ac-493e-9733-613ef41b8791/hero",
+            "kind": "image",
+            "asset": "daybreak"
+          }
+        ]
+      },
+      {
+        "type": "conclusion",
+        "layout": "campaign-signal-conclusion",
+        "diagnostics": [],
+        "requested": "campaign-signal-conclusion",
+        "family": "D.1 signature",
+        "native": []
+      },
+      {
+        "type": "appendix",
+        "layout": "e-campaign-signal-ledger",
+        "diagnostics": [],
+        "requested": "e-campaign-signal-ledger",
+        "family": "ledger",
+        "native": [
+          {
+            "name": "sf:4cf8e2ea-712d-49e0-ab08-a740ddb7bf92/table",
+            "kind": "table",
+            "rows": [
+              [
+                "Period",
+                "Completed signups (count)"
+              ],
+              [
+                "P1",
+                "19"
+              ],
+              [
+                "P2",
+                "26"
+              ],
+              [
+                "P3",
+                "33"
+              ],
+              [
+                "P4",
+                "41"
+              ]
+            ]
+          }
+        ],
+        "citation": "Source: campaign-signal-synthetic.csv · Daybreak · +1 in notes"
+      }
+    ],
+    "bytes": 284116,
+    "charts": 1,
+    "workbooks": 1,
+    "warnings": [],
+    "values": [
+      19,
+      26,
+      33,
+      41
+    ],
+    "source": "campaign-signal-synthetic.csv",
+    "themePin": {
+      "id": "campaign-signal",
+      "version": 2
+    }
+  }
+]

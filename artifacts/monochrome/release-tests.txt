@@ -1,0 +1,20 @@
+
+> slideforge-client@0.1.0 test:stage-j
+> node --test test/stage-j-release.test.mjs
+
+TAP version 13
+# Subtest: Stage J production browser: registered user, real sources, complete review decks and large-deck measurements
+ok 1 - Stage J production browser: registered user, real sources, complete review decks and large-deck measurements
+  ---
+  duration_ms: 90311.7019
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 96541.6454

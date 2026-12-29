@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SlideForge — Presentation editor concept</title>
+  <link rel="stylesheet" href="assets/concept.css">
+  <script src="assets/concept.js" defer></script>
+</head>
+<body class="editor-shell">
+  <header class="editor-top">
+    <div class="editor-identity">
+      <a class="btn square plain" href="project.html" aria-label="Back to project"><span data-icon="back"></span></a>
+      <a class="desktop-only" href="dashboard.html" aria-label="SlideForge projects"><span class="brand-icon" data-brand></span></a>
+      <div class="editor-name">
+        <p class="label">Quarterly review / Presentation</p><h1>Quarterly revenue review</h1>
+      </div>
+    </div>
+    <div class="editor-actions">
+      <span class="chip good desktop-only"><span class="dot"></span> Saved</span>
+      <button class="btn edit-file" type="button" popovertarget="edit-actions" aria-label="File and editing actions"><span class="desktop-only">File</span><span data-icon="dots"></span></button>
+      <button class="btn primary" type="button" popovertarget="export-deck"><span data-icon="download"></span><span class="desktop-only">Export PowerPoint</span><span class="mobile-only">Export</span></button>
+    </div>
+  </header>
+  <nav class="editor-toolbar" aria-label="Editor commands">
+    <div class="editor-toolset">
+      <button class="btn primary" type="button" popovertarget="slide-actions"><span data-icon="plus"></span> Slide</button>
+      <span class="tool-divider"></span>
+      <button class="btn plain desktop-only" type="button" aria-label="Undo" disabled><span data-icon="undo"></span></button>
+      <button class="btn plain desktop-only" type="button" aria-label="Redo" disabled><span data-icon="redo"></span></button>
+      <span class="tool-divider desktop-only"></span>
+      <button class="btn plain" type="button" popovertarget="layout-options"><span data-icon="grid"></span> Layout</button>
+      <button class="btn plain toolbar-secondary" type="button" popovertarget="theme-options"><span data-icon="deck"></span> Theme</button>
+    </div>
+    <div class="editor-toolset">
+      <span class="label desktop-only">Review</span>
+      <button id="quality-toggle" class="btn quality-toggle" type="button" aria-pressed="false" aria-controls="quality-inspector"><span data-icon="checkCircle"></span> Quality <span class="chip warn">3</span></button>
+    </div>
+  </nav>
+  <main class="editor-grid">
+    <aside class="filmstrip" aria-label="Slide filmstrip">
+      <header class="film-head"><h2>Slides</h2><span class="label">05</span></header>
+      <div class="thumb-list" role="group" aria-label="Select a slide">
+        <button type="button" class="thumb" data-slide="1" aria-pressed="false"><span>01</span><span class="thumb-copy"><span class="mini-slide cover"><b>Quarterly<br>review</b></span>Quarterly review</span></button>
+        <button type="button" class="thumb" data-slide="2" aria-pressed="true"><span>02</span><span class="thumb-copy"><span class="mini-slide chart"><b>Regional<br>performance</b><i></i></span>Regional performance</span></button>
+        <button type="button" class="thumb" data-slide="3" aria-pressed="false"><span>03</span><span class="thumb-copy"><span class="mini-slide listing"><b>Regional<br>detail</b></span>Regional detail</span></button>
+        <button type="button" class="thumb" data-slide="4" aria-pressed="false"><span>04</span><span class="thumb-copy"><span class="mini-slide"><b>What to carry<br>into Q1</b></span>What to carry into Q1</span></button>
+        <button type="button" class="thumb" data-slide="5" aria-pressed="false"><span>05</span><span class="thumb-copy"><span class="mini-slide"></span>Untitled slide</span></button>
+      </div>
+    </aside>
+    <section class="canvas" aria-label="Live slide preview">
+      <div class="stage-card">
+        <header class="stage-caption"><span id="stage-caption">02 / Regional performance</span><span>Canvas / 16:9</span></header>
+        <div id="stage-slide" class="sample-slide" data-chart tabindex="-1" aria-label="Selected slide preview"></div>
+        <details class="speaker-note"><summary>Speaker notes</summary><p>Lead with the West region, then compare the other three results against the same workbook range.</p></details>
+      </div>
+    </section>
+    <aside class="edit-panel" aria-label="Inspector">
+      <section id="edit-inspector">
+        <header class="inspector-title">
+          <p class="label">Selected slide</p><h2>Edit slide</h2>
+          <div class="tab-line">
+            <button type="button" data-edit-tab="content" aria-pressed="true">Content</button>
+            <button type="button" data-edit-tab="sources" aria-pressed="false">Sources <span class="chip">1</span></button>
+            <button type="button" data-edit-tab="revise" aria-pressed="false">Revise</button>
+          </div>
+        </header>
+        <div class="inspector-body" data-edit-view="content">
+          <div class="edit-selection"><span data-icon="chart"></span><div><b id="inspector-selection">Regional sales chart</b><small>Selected element</small></div></div>
+          <section class="group">
+            <h3>Position and size</h3>
+            <div class="field-grid"><label>X position<input type="text" value="52%" readonly></label><label>Y position<input type="text" value="22%" readonly></label><label>Width<input type="text" value="41%" readonly></label><label>Height<input type="text" value="54%" readonly></label></div>
+          </section>
+          <section class="group"><h3>Chart data</h3><p class="muted">Column chart · 4 categories</p>
+            <div class="inspector-cite"><span data-icon="link"></span> Q4-regional-sales.xlsx · Regions!B2:B5</div>
+          </section>
+          <section class="group"><h3>Slide layout</h3><p class="muted">Chart with takeaway · 16:9</p></section>
+        </div>
+        <div class="inspector-body" data-edit-view="sources" hidden>
+          <h3>Verified source reference</h3><p class="muted">The chart is based on the Regions sheet.</p>
+          <a class="inspector-cite" href="project.html"><span data-icon="link"></span> Q4-regional-sales.xlsx · Regions!B2:B5</a>
+        </div>
+        <div class="inspector-body" data-edit-view="revise" hidden>
+          <h3>Revise this slide</h3><p class="muted">Describe the change you want. The live editor keeps the prior version in Undo.</p>
+        </div>
+      </section>
+      <section id="quality-inspector" hidden>
+        <header class="review-header"><div><p class="label">Saved version / 07</p><h2>Quality review</h2></div><button class="btn square plain" type="button" id="quality-close" aria-label="Close Quality review"><span data-icon="close"></span></button></header>
+        <div class="inspector-body">
+          <p><span class="chip good"><span class="dot"></span> Current</span> <span class="muted">5 slides checked</span></p>
+          <div class="review-stats"><div><b class="c">1</b> Critical</div><div><b class="w">1</b> Warning</div><div><b class="i">1</b> Info</div></div>
+          <div class="quality-filters">
+            <select id="severity-filter" aria-label="Filter by severity"><option value="">All severities</option><option value="critical">Critical</option><option value="warning">Warning</option><option value="info">Info</option></select>
+            <select id="category-filter" aria-label="Filter by category"><option value="">All categories</option><option value="content">Content</option><option value="readability">Readability</option><option value="consistency">Consistency</option></select>
+          </div>
+          <p id="quality-empty" class="empty-inline" hidden>No findings match these filters.</p>
+          <article class="finding" data-severity="critical" data-category="content"><p><span class="chip critical">Critical</span> · Content · Slide 05</p><h3>Empty slide</h3><p>No visible content. Add a takeaway or remove the slide.</p><button type="button" class="text-link" data-view-slide="5">View slide 05 →</button></article>
+          <article class="finding" data-severity="warning" data-category="readability"><p><span class="chip warn">Warning</span> · Readability · Slide 03</p><h3>Very small table text</h3><p>Show fewer columns or split the table across two slides.</p><button type="button" class="text-link" data-view-slide="3">View slide 03 →</button></article>
+          <article class="finding" data-severity="info" data-category="consistency"><p><span class="chip info">Info</span> · Consistency · Slide 04</p><h3>Inconsistent source footer</h3><p>Review the footer placement against the shared layout.</p><button type="button" class="text-link" data-view-slide="4">View slide 04 →</button></article>
+        </div>
+      </section>
+    </aside>
+  </main>
+  <footer class="editor-bottom">
+    <span id="slide-position" aria-live="polite">Slide 2 of 5</span><span class="label desktop-only">Editor concept · Sample data</span>
+    <span class="editor-zoom"><span class="chip good mobile-only">Saved</span><span class="desktop-only">Zoom</span> Fit to canvas</span>
+  </footer>
+  <div id="slide-actions" class="prototype-popover" popover><header><h2>Slide actions</h2><button class="btn square" type="button" popovertarget="slide-actions" popovertargetaction="hide" aria-label="Close"><span data-icon="close"></span></button></header><p>New, duplicate, reorder or delete the selected slide in the live editor.</p></div>
+  <div id="layout-options" class="prototype-popover" popover><header><h2>Slide layout</h2><button class="btn square" type="button" popovertarget="layout-options" popovertargetaction="hide" aria-label="Close"><span data-icon="close"></span></button></header><p>Title · Text · Chart · Table · Comparison · Timeline</p></div>
+  <div id="theme-options" class="prototype-popover" popover><header><h2>Presentation theme</h2><button class="btn square" type="button" popovertarget="theme-options" popovertargetaction="hide" aria-label="Close"><span data-icon="close"></span></button></header><p>Professional · Minimal · Dark</p></div>
+  <div id="edit-actions" class="prototype-popover" popover><header><h2>Presentation actions</h2><button class="btn square" type="button" popovertarget="edit-actions" popovertargetaction="hide" aria-label="Close"><span data-icon="close"></span></button></header><p>Save changes · Copy private link <span class="mobile-only">· Undo · Redo</span></p><p class="muted">These commands are available in the live editor.</p></div>
+  <div id="export-deck" class="prototype-popover" popover><header><h2>Export PowerPoint</h2><button class="btn square" type="button" popovertarget="export-deck" popovertargetaction="hide" aria-label="Close"><span data-icon="close"></span></button></header><p>Quarterly revenue review · 5 slides · Editable .pptx</p><p class="muted">This concept does not generate or download a presentation.</p></div>
+</body>
+</html>

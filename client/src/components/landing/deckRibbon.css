@@ -1,0 +1,235 @@
+/* Hallmark · SlideForge · Presentation examples · component */
+/* The cards and reel share the homepage's soft panel palette. */
+:root {
+  --color-deck-mist-accent: light-dark(#47796d, #94c4b7);
+  --color-deck-sand-accent: light-dark(#996242, #e1b18e);
+  --color-deck-ice-accent: light-dark(#466b9a, #a6c4e8);
+  --color-deck-stone-accent: light-dark(#755e98, #c0afe3);
+}
+
+.forge-gallery {
+  --reel-surface: var(--color-paper);
+  --reel-line: color-mix(in srgb, var(--forge-ink) 13%, transparent);
+  --reel-sticky: calc(var(--forge-header) + .5rem);
+  --reel-height: calc(100svh - var(--reel-sticky));
+  --reel-travel: min(112svh, 64rem);
+  --deck-radius: clamp(.5rem, .85vw, .75rem);
+  --deck-art-filter: none;
+  padding: var(--forge-space) 0;
+  background: var(--reel-surface);
+}
+.forge-gallery-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem 2rem;
+  padding-bottom: clamp(1rem, 2vw, 2rem);
+}
+.forge-gallery-heading h2 {
+  font: 550 clamp(2rem, 3.45vw, 3.15rem)/1.08 var(--font-display);
+  font-variation-settings: "opsz" 48;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.forge-gallery-intro {
+  justify-self: end;
+  max-width: 23rem;
+  color: var(--color-ink-600);
+  font-size: 1rem;
+  text-wrap: pretty;
+}
+.forge-gallery-intro a {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 2.75rem;
+  margin-top: .25rem;
+  font: 520 .9375rem/1.4 var(--font-sans);
+  color: var(--forge-ink);
+}
+.forge-gallery-intro a:hover { text-decoration: underline; text-underline-offset: .25em; }
+.forge-gallery-grid-frame, .forge-gallery-extra {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  justify-items: center;
+  gap: clamp(1rem, 1.5vw, 1.5rem);
+}
+.forge-gallery-grid-frame { padding-top: 1rem; }
+.forge-gallery-extra { margin-top: clamp(2rem, 4vw, 3.5rem); }
+.forge-gallery-index {
+  width: var(--forge-width);
+  padding-bottom: .75rem;
+  border-bottom: 1px solid var(--reel-line);
+  font: 520 1rem/1.4 var(--font-sans);
+}
+.forge-gallery .forge-gallery-grid {
+  display: grid;
+  width: var(--forge-width);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 2.5vw, 2.25rem) clamp(.75rem, 1.75vw, 1.5rem);
+}
+.forge-gallery-grid > li { min-width: 0; }
+.forge-gallery [data-deck-tone="mist"] {
+  --deck-paper: var(--forge-mist);
+  --deck-accent: var(--color-deck-mist-accent);
+}
+.forge-gallery [data-deck-tone="sand"] {
+  --deck-paper: var(--forge-sand);
+  --deck-accent: var(--color-deck-sand-accent);
+}
+.forge-gallery [data-deck-tone="ice"] {
+  --deck-paper: var(--forge-ice);
+  --deck-accent: var(--color-deck-ice-accent);
+}
+.forge-gallery [data-deck-tone="stone"] {
+  --deck-paper: var(--forge-stone);
+  --deck-accent: var(--color-deck-stone-accent);
+}
+.forge-gallery :is(.forge-deck-card, .forge-detail-slide) { background-color: var(--deck-paper, var(--color-ink-50)); }
+.forge-deck-card {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  width: 100%;
+  border-radius: var(--deck-radius);
+  color: var(--deck-accent, var(--forge-ink));
+  scroll-margin-block: var(--reel-sticky) 1rem;
+}
+.forge-deck-media, .forge-detail-slide {
+  display: block;
+  width: 100%;
+  position: relative;
+  overflow: clip;
+  border-radius: var(--deck-radius);
+  isolation: isolate;
+}
+.forge-slide { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.forge-gallery .forge-slide { filter: var(--deck-art-filter); }
+html[data-appearance="dark"] .forge-gallery { --deck-art-filter: invert(1); }
+@media (prefers-color-scheme: dark) {
+  html[data-appearance="system"] .forge-gallery { --deck-art-filter: invert(1); }
+}
+.forge-deck-arrow {
+  position: absolute;
+  inset: auto 6% 6% auto;
+  display: grid;
+  pointer-events: none;
+}
+.forge-deck-arrow svg {
+  grid-area: 1 / 1;
+  width: 1.125rem;
+  height: 1.125rem;
+  stroke-width: 1.75;
+}
+.forge-deck-card:active { background-color: color-mix(in srgb, var(--forge-ink) 12%, var(--deck-paper)); }
+.forge-gallery-extra .forge-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.forge-ribbon-track { position: relative; }
+.forge-ribbon-stage { display: none; }
+.forge-ribbon-glow, .forge-ribbon-cross, .forge-ribbon-headline, .forge-ribbon-caption, .forge-ribbon-rule, .forge-ribbon-canvas, .forge-ribbon-index {
+  position: absolute;
+  pointer-events: none;
+}
+.forge-ribbon-glow { inset: 0; background: var(--reel-surface); }
+.forge-ribbon-cross, .forge-ribbon-rule {
+  width: var(--forge-width);
+  left: 0;
+  right: 0;
+  margin: auto;
+  height: 1px;
+  background: var(--reel-line);
+  opacity: var(--reel-intro, 1);
+}
+.forge-ribbon-cross { top: 1rem; display: grid; place-items: center; }
+.forge-ribbon-cross span { padding-inline: .5rem; translate: 0 -50%; line-height: 1; background: var(--reel-surface); }
+.forge-ribbon-rule { bottom: 1rem; }
+.forge-ribbon-headline {
+  inset: 56% 0 auto;
+  translate: 0 -50%;
+  text-align: center;
+  opacity: var(--reel-title, 0);
+  font: 500 min(9vw, 12svh, 8rem)/1 var(--font-display);
+  letter-spacing: -.04em;
+}
+.forge-ribbon-headline span { display: block; }
+.forge-ribbon-headline span:first-child { translate: var(--reel-run) 0; }
+.forge-ribbon-headline span:last-child { translate: calc(-1 * var(--reel-run)) 0; color: var(--color-ink-600); }
+.forge-landing .forge-ribbon-caption {
+  inset: calc(50% - var(--reel-lift) + min(16vw, 24svh) + 1rem) 0 auto;
+  font: 450 .9375rem/1.4 var(--font-sans);
+  text-align: center;
+  opacity: var(--reel-intro, 1);
+  color: var(--color-ink-600);
+}
+.forge-ribbon-canvas {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  translate: 0 calc(-1 * var(--reel-intro, 1) * var(--reel-lift));
+}
+.forge-ribbon-index {
+  inset: auto 0 clamp(16px, 4vh, 36px);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: clamp(.5rem, 3vw, 2.5rem);
+  align-items: center;
+  color: var(--color-ink-600);
+  font: 450 .875rem/1.4 var(--font-sans);
+  opacity: var(--reel-chrome, 1);
+}
+.forge-ribbon-index i { height: 1px; position: relative; background: var(--reel-line); }
+.forge-ribbon-index i::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--color-brand);
+  scale: var(--reel-progress, 0) 1;
+  transform-origin: left;
+}
+
+@media (prefers-reduced-motion: no-preference) and (min-height: 530px) {
+  .forge-ribbon-track[data-ribbon="active"] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 100%;
+    height: calc(var(--reel-grid-height, var(--reel-height)) + var(--reel-travel));
+  }
+  /* Pin both layers to the same origin until the SVGs take over from WebGL. */
+  .forge-ribbon-track[data-ribbon="active"] :is(.forge-ribbon-stage, .forge-gallery-grid-frame) {
+    grid-area: 1 / 1;
+    align-self: start;
+    position: sticky;
+    top: var(--reel-sticky);
+    pointer-events: none;
+  }
+  .forge-ribbon-track[data-ribbon="active"] .forge-ribbon-stage {
+    --reel-lift: clamp(0px, 37svh - 14vw, 25svh);
+    display: block;
+    height: var(--reel-height);
+    overflow: clip;
+  }
+  .forge-ribbon-track[data-ribbon="active"] .forge-gallery-grid-frame {
+    min-height: var(--reel-height);
+    padding-block: 1.5rem;
+    opacity: var(--reel-grid, 0);
+  }
+  .forge-ribbon-track[data-grid-ready="true"] .forge-ribbon-stage { visibility: hidden; }
+  .forge-landing .forge-ribbon-track[data-grid-ready="true"] .forge-gallery-grid-frame { pointer-events: auto; }
+}
+@media (max-width: 900px), (max-aspect-ratio: 9/10) {
+  .forge-gallery .forge-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .forge-gallery-heading { display: block; }
+  .forge-gallery-intro { margin-top: .875rem; max-width: 100%; }
+  .forge-gallery { --reel-travel: 85svh; }
+  .forge-ribbon-index { font-size: .8125rem; }
+}
+@media (max-width: 480px) {
+  .forge-deck-arrow svg { width: .9375rem; height: .9375rem; }
+  .forge-ribbon-index { font-size: .75rem; }
+}
+@media (max-width: 360px) {
+  .forge-deck-arrow { display: none; }
+}

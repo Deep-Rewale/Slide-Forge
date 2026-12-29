@@ -6,12 +6,13 @@ const AUDIENCE = 'slideforge-web';
 const ISSUER = 'slideforge-api';
 
 /** Sign an access token carrying only the identity needed for auth checks. */
-export function signAccessToken(user) {
+export function signAccessToken(user, { passwordLinkSessionId } = {}) {
   return jwt.sign({ role: user.role }, env.jwt.secret, {
     subject: String(user.id ?? user._id),
     expiresIn: env.jwt.expiresIn,
     issuer: ISSUER,
     audience: AUDIENCE,
+    ...(passwordLinkSessionId && { jwtid: passwordLinkSessionId }),
   });
 }
 

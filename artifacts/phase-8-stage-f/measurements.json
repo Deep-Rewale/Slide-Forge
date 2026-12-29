@@ -1,0 +1,39 @@
+{
+  "node": "v22.18.0",
+  "platform": "win32",
+  "results": [
+    {
+      "profile": "native-charts",
+      "slides": 13,
+      "medianResolveMs": 37.5,
+      "maxWarmResolveMs": 79.9,
+      "renderAndValidateMs": 832,
+      "requestBytes": 13928,
+      "checkpointBytes": 14371,
+      "pptxBytes": 477785,
+      "peakProcessWithWorkerMiB": 197.6
+    },
+    {
+      "profile": "visualizations-24",
+      "slides": 24,
+      "medianResolveMs": 60.8,
+      "maxWarmResolveMs": 77.4,
+      "renderAndValidateMs": 1018,
+      "requestBytes": 25304,
+      "checkpointBytes": 25747,
+      "pptxBytes": 687434,
+      "peakProcessWithWorkerMiB": 203.6
+    },
+    {
+      "profile": "mixed-60",
+      "slides": 60,
+      "medianResolveMs": 173.8,
+      "maxWarmResolveMs": 213.2,
+      "renderAndValidateMs": 1173,
+      "requestBytes": 63261,
+      "checkpointBytes": 63704,
+      "pptxBytes": 1722324,
+      "peakProcessWithWorkerMiB": 248.5
+    }
+  ]
+}

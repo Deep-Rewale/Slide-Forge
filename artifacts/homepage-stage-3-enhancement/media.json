@@ -1,0 +1,94 @@
+{
+  "before": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "High",
+        "width": 1440,
+        "height": 810,
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "r_frame_rate": "30/1",
+        "bit_rate": "680234",
+        "nb_frames": "1035"
+      }
+    ],
+    "format": {
+      "duration": "34.500000",
+      "size": "2946462",
+      "bit_rate": "683237"
+    },
+    "keyframes": [
+      0,
+      1,
+      2,
+      2.8,
+      5.6,
+      6.4,
+      8.4,
+      10.6,
+      11.8,
+      12.5,
+      14,
+      14.8,
+      17.5,
+      18.7,
+      21.2,
+      23.2,
+      25.3,
+      26.8,
+      28.4,
+      29.7,
+      33.6
+    ],
+    "fastStart": true,
+    "byteRange": 12945,
+    "poster": {
+      "bytes": 93422,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "alpenglow": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "High",
+        "width": 1600,
+        "height": 900,
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "r_frame_rate": "30/1",
+        "bit_rate": "984472",
+        "nb_frames": "1035"
+      }
+    ],
+    "format": {
+      "duration": "34.500000",
+      "size": "4255577",
+      "bit_rate": "986800"
+    },
+    "keyframes": [
+      0,
+      2.066667,
+      6.4,
+      8.733333,
+      11.066667,
+      12.333333,
+      13.166667,
+      17.5,
+      21.5,
+      27.166667,
+      28.4
+    ],
+    "fastStart": true,
+    "byteRange": 10034,
+    "poster": {
+      "bytes": 92320,
+      "width": 1440,
+      "height": 810
+    }
+  }
+}

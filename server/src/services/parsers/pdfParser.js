@@ -5,14 +5,51 @@
  * the geometry is what lets us rebuild lines, infer heading levels from font
  * size and cite the page a line came from.
  *
- * Known limitation: raster images embedded in a PDF are not extracted in
- * this phase — text, headings, sections and page references are.
+ * Bounded raster XObjects are catalogued separately from the text and page references.
  */
 import fsp from 'node:fs/promises';
-import { extractTextItems, getDocumentProxy, getMeta } from 'unpdf';
+import { extractTextItems, getDocumentProxy, getMeta, getResolvedPDFJS } from 'unpdf';
 import { EXTRACTION_LIMITS } from '../../config/constants.js';
 import { src } from '../sourceReferenceService.js';
 import { cleanText, clampText, sectionsFromHeadings } from './helpers.js';
+import { preparePdfImage } from '../visualAssets/imageProcessing.js';
+import { IMAGE_POLICY } from '../visualAssets/policy.js';
+
+async function readPdfPictures(pdf, pictures) {
+  const { OPS, ImageKind } = await getResolvedPDFJS();
+  const expires = performance.now() + 15_000;
+  for (let n = 1; n <= Math.min(pdf.numPages, IMAGE_POLICY.pdfPages) && pictures.room(); n++) {
+    if (performance.now() >= expires) break;
+    const page = await pdf.getPage(n);
+    try {
+      const operators = await page.getOperatorList({ annotationMode: 0 });
+      const seen = new Set();
+      for (const [index, op] of operators.fnArray.entries()) {
+        if (!pictures.room() || performance.now() >= expires) break;
+        if (op !== OPS.paintImageXObject && op !== OPS.paintInlineImageXObject && op !== OPS.paintImageXObjectRepeat) continue;
+        const subject = operators.argsArray[index][0];
+        let image = subject;
+        if (typeof subject === 'string') {
+          if (seen.has(subject)) continue;
+          seen.add(subject);
+          const container = subject.startsWith('g_') ? page.commonObjs : page.objs;
+          // A malformed image may never resolve its PDF.js object.
+          image = await new Promise((resolve) => {
+            const timer = setTimeout(() => resolve(null), 400);
+            container.get(subject, (value) => { clearTimeout(timer); resolve(value); });
+          });
+        }
+        if (![ImageKind.RGB_24BPP, ImageKind.RGBA_32BPP].includes(image?.kind)) continue;
+        const png = await preparePdfImage(image);
+        if (png) await pictures.add(png, 'image/png', { locator: { kind: 'pdf', page: n, imageIndex: index } });
+      }
+    } catch {
+      pictures.report('Some PDF pictures could not be extracted.');
+    } finally {
+      page.cleanup();
+    }
+  }
+}
 
 /** Assemble positioned items into lines, restoring inter-word spacing. */
 function buildLines(items) {
@@ -74,11 +111,19 @@ function dominantSize(lines) {
 export default {
   id: 'pdf',
 
-  async parse({ filePath }) {
+  async parse({ filePath, pictures }) {
     const buffer = await fsp.readFile(filePath);
-    const pdf = await getDocumentProxy(new Uint8Array(buffer));
+    const pdf = await getDocumentProxy(new Uint8Array(buffer), { isEvalSupported: false, isOffscreenCanvasSupported: false,
+      isImageDecoderSupported: false, maxImageSize: IMAGE_POLICY.pdfPixels, disableFontFace: true });
 
-    const [{ totalPages, items }, meta] = await Promise.all([extractTextItems(pdf), getMeta(pdf)]);
+    let text, meta;
+    try {
+      [text, meta] = await Promise.all([extractTextItems(pdf), getMeta(pdf)]);
+      if (pictures) await readPdfPictures(pdf, pictures);
+    } finally {
+      await pdf.loadingTask.destroy();
+    }
+    const { totalPages, items } = text;
 
     const pageLines = items.map((pageItems) => buildLines(pageItems));
     const allLines = pageLines.flat();

@@ -105,7 +105,7 @@ function buildAnalysis(user, tokens) {
     lineValue(user, 'Objective:') || 'General presentation of the supplied material.';
   const parsed = sourceLines(user)
     .map(parseSourceLine)
-    .filter(Boolean);
+    .filter((line) => line && !/^IMAGE "[^"]*" \(no readable text\)$/.test(line.text));
 
   const fileIds = [
     ...new Set([...catalog.map((entry) => entry.fileId), ...parsed.map((line) => line.fileId)]),
@@ -431,7 +431,66 @@ function chosenFallback(facts) {
   return [{ statement: 'Conclusion drawn from the source material.', sourceReferences: [] }];
 }
 
+function critiqueFixture(user) {
+  const { scopes, slides } = JSON.parse(user.split('\n')[0]);
+  const slide = slides.find(({ evidence }) => Object.keys(evidence).some((id) => /-(points|body)$/.test(id)));
+  const opening = slides[0];
+  const findings = [];
+  if (scopes.includes('presentation') && slides.length > 1 && Object.keys(opening.evidence).length) {
+    findings.push({
+      category: 'narrative', topic: 'context', severity: 'info', scope: 'presentation', slideNumber: null,
+      title: 'Clarify the presentation’s framing', explanation: 'The opening could make the purpose of the sequence easier to follow.',
+      suggestion: 'State what the presentation will help the reader understand before introducing the details.',
+      confidence: 'limited', evidenceIds: [Object.keys(opening.evidence)[0]], sourceIds: [],
+    });
+  }
+  if (scopes.includes('slide') && slide) {
+    findings.push({
+      category: 'clarity', topic: 'weak-message', severity: 'warning', scope: 'slide', slideNumber: slide.slideNumber,
+      title: 'Bring the takeaway forward', explanation: 'The key points could be easier to scan with the main takeaway identified first.',
+      suggestion: 'Identify the primary takeaway before presenting the supporting detail.',
+      confidence: 'moderate', evidenceIds: [Object.keys(slide.evidence).find((id) => /-(points|body)$/.test(id))], sourceIds: [],
+    });
+  }
+  return JSON.stringify({ findings });
+}
+
 // --- Provider --------------------------------------------------------------
+
+function designThemeFixture(user) {
+  const { brief, themes } = JSON.parse(user.split('\n')[0]);
+  const context = [brief.supplied.subject, brief.supplied.objective, brief.supplied.audience, brief.observed.title].join(' ');
+  const categories = [
+    [/quarterly|financial|variance|budget/i, 'data-intelligence', 'report'],
+    [/research|methodology|academic|field survey/i, 'research-folio', 'inform'],
+    [/startup|fundrais|investor/i, 'venture', 'persuade'],
+    [/catalogue|craft|artisan|luxury/i, 'atelier', 'showcase'],
+    [/architecture|api|technical/i, 'obsidian-systems', 'teach'],
+    [/campaign|marketing/i, 'campaign-signal', 'persuade'],
+    [/portfolio|creative/i, 'studio-pop', 'showcase'],
+    [/launch|premiere/i, 'cinematic', 'showcase'],
+    [/editorial/i, 'dispatch', 'inform'],
+    [/typograph|modular/i, 'swiss-grid', 'teach'],
+  ];
+  const [, preferred, purpose] = categories.find(([pattern]) => pattern.test(context)) ?? [null, 'boardroom', 'decide'];
+  const theme = themes.some(({ id }) => id === preferred) ? preferred : null;
+  return JSON.stringify({ version: 1, theme, purpose: brief.supplied.purpose ?? purpose, reason: theme ? 'purpose' : 'abstain' });
+}
+
+function designSlidesFixture(user) {
+  const { slides, prior } = JSON.parse(user.split('\n')[0]);
+  let rhythm = prior;
+  const choices = slides.map((slide) => {
+    const [first] = slide.options;
+    const alternate = first && !slide.consistency && first.rhythm === rhythm && slide.options.find((option) =>
+      option.rhythm !== rhythm && option.visual === first.visual && Boolean(option.picture) === Boolean(first.picture) && !option.continuation);
+    const choice = alternate || first;
+    rhythm = choice?.rhythm ?? slide.currentRhythm;
+    return { slide: slide.id, candidate: choice?.id ?? null, reason: !choice ? 'abstain' : choice.continuation ? 'continuation'
+      : choice.picture ? 'imagery' : choice.visual ? 'evidence' : alternate ? 'rhythm' : 'fit' };
+  });
+  return JSON.stringify({ version: 1, choices });
+}
 
 export default {
   id: 'mock',
@@ -443,14 +502,23 @@ export default {
       model: 'mock-1',
 
       async complete({ system, user }) {
+        const schema = (String(system).match(/^# schema: ([\w-]+)/m) || [])[1] || 'unknown';
+        // Critique data does not activate the planning fixture's failure tokens.
+        if (schema === 'presentation-critique') return critiqueFixture(user);
+        if (schema === 'presentation-design-theme') return designThemeFixture(user);
+        if (schema === 'presentation-design-slides') return designSlidesFixture(user);
+        if (schema === 'headline-refinement') {
+          const { options, slideNumber } = JSON.parse(user.split('\n')[0]);
+          return JSON.stringify(options.length
+            ? { kind: 'replace-slide-title', slideNumber, optionId: options[0].optionId, reason: 'state-topic' }
+            : { kind: 'no-change' });
+        }
         const tokens = tokensIn(`${system}\n${user}`);
 
         if (tokens.has('mock:provider-error')) {
           throw ApiError.serviceUnavailable('The AI provider could not be reached.');
         }
         if (tokens.has('mock:empty')) return '';
-
-        const schema = (String(system).match(/^# schema: ([\w-]+)/m) || [])[1] || 'unknown';
 
         if (tokens.has('mock:fail-once') && !failOnceSeen.has(schema)) {
           failOnceSeen.add(schema);

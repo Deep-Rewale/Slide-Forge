@@ -1,0 +1,1430 @@
+[
+  {
+    "deck": "boardroom",
+    "slide": 1,
+    "title": "Capacity without a second hub",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "boardroom",
+    "slide": 2,
+    "title": "Move the work, not the network",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "boardroom",
+    "slide": 3,
+    "title": "East depot: the constrained footprint",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "boardroom",
+    "slide": 4,
+    "title": "Central versus East",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "boardroom",
+    "slide": 5,
+    "title": "How the work moves",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "boardroom",
+    "slide": 6,
+    "title": "Approve the four-week trial",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "automatic-draft",
+    "slide": 1,
+    "title": "Technical architecture: The replay boundary",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "automatic-draft",
+    "slide": 2,
+    "title": "Agenda",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "automatic-draft",
+    "slide": 3,
+    "title": "Executive summary",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "automatic-draft",
+    "slide": 4,
+    "title": "Observed figures",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "automatic-draft",
+    "slide": 5,
+    "title": "Order events enter a durable queue. The worker records the result before acknowl",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "automatic-draft",
+    "slide": 6,
+    "title": "Observed figure 5",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "automatic-draft",
+    "slide": 7,
+    "title": "Conclusion",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "obsidian-systems",
+    "slide": 1,
+    "title": "The replay boundary",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "obsidian-systems",
+    "slide": 2,
+    "title": "A failed job cannot create a duplicate order",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "obsidian-systems",
+    "slide": 3,
+    "title": "Intake and delivery boundaries",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "obsidian-systems",
+    "slide": 4,
+    "title": "The long tail fell below one hour",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "obsidian-systems",
+    "slide": 5,
+    "title": "Acknowledge only after the result",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "obsidian-systems",
+    "slide": 6,
+    "title": "Release after replay passes",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "venture",
+    "slide": 1,
+    "title": "Dispatch built for small fleets",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "venture",
+    "slide": 2,
+    "title": "One dispatch desk for independent carriers",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "venture",
+    "slide": 3,
+    "title": "The depot is the buying unit",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "venture",
+    "slide": 4,
+    "title": "Adoption across four months",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "venture",
+    "slide": 5,
+    "title": "How the work moves",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "venture",
+    "slide": 6,
+    "title": "The proposed seed raise",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "venture",
+    "slide": 7,
+    "title": "Fund the next two regions",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "dispatch",
+    "slide": 1,
+    "title": "After the loading dock",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "dispatch",
+    "slide": 2,
+    "title": "A working shoreline can still be public",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "dispatch",
+    "slide": 3,
+    "title": "The public court at evening tide",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "dispatch",
+    "slide": 4,
+    "title": "Access expanded into spring",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "dispatch",
+    "slide": 5,
+    "title": "How the work moves",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "dispatch",
+    "slide": 6,
+    "title": "Keep the quay in use",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "data-intelligence",
+    "slide": 1,
+    "title": "Margin under pressure",
+    "expected": [
+      "IBM Plex Sans"
+    ],
+    "actual": [
+      "IBMPlexSans-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "data-intelligence",
+    "slide": 2,
+    "title": "Revenue grew; conversion weakened",
+    "expected": [
+      "IBM Plex Sans"
+    ],
+    "actual": [
+      "IBMPlexSans-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "data-intelligence",
+    "slide": 3,
+    "title": "Margin fell below the prior year",
+    "expected": [
+      "IBM Plex Sans"
+    ],
+    "actual": [
+      "IBMPlexSans-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "data-intelligence",
+    "slide": 4,
+    "title": "The source record",
+    "expected": [
+      "IBM Plex Sans"
+    ],
+    "actual": [
+      "IBMPlexSans-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "data-intelligence",
+    "slide": 5,
+    "title": "How the work moves",
+    "expected": [
+      "IBM Plex Sans"
+    ],
+    "actual": [
+      "IBMPlexSans-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "data-intelligence",
+    "slide": 6,
+    "title": "The packaging change under review",
+    "expected": [
+      "IBM Plex Sans"
+    ],
+    "actual": [
+      "IBMPlexSans-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "data-intelligence",
+    "slide": 7,
+    "title": "Protect the freight baseline",
+    "expected": [
+      "IBM Plex Sans"
+    ],
+    "actual": [
+      "IBMPlexSans-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "studio-pop",
+    "slide": 1,
+    "title": "Good noise",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "studio-pop",
+    "slide": 2,
+    "title": "Make the poster recognizable from across the street",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "studio-pop",
+    "slide": 3,
+    "title": "One motif across the print system",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "studio-pop",
+    "slide": 4,
+    "title": "The ticket is the harder constraint",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "studio-pop",
+    "slide": 5,
+    "title": "How the work moves",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "studio-pop",
+    "slide": 6,
+    "title": "Take the identity into print",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "research-folio",
+    "slide": 1,
+    "title": "Shade and summer heat",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "research-folio",
+    "slide": 2,
+    "title": "Pair shaded and open stations",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "research-folio",
+    "slide": 3,
+    "title": "Coverage varied across rounds",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "research-folio",
+    "slide": 4,
+    "title": "The source record",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "research-folio",
+    "slide": 5,
+    "title": "How the work moves",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "research-folio",
+    "slide": 6,
+    "title": "A transect illustration, not measured data",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "research-folio",
+    "slide": 7,
+    "title": "Repeat under dry conditions",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "cinematic",
+    "slide": 1,
+    "title": "Meet Halo",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "cinematic",
+    "slide": 2,
+    "title": "The Halo lamp at a low viewing angle",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "cinematic",
+    "slide": 3,
+    "title": "Move the light away from the source",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "cinematic",
+    "slide": 4,
+    "title": "The silhouette in studio light",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "cinematic",
+    "slide": 5,
+    "title": "Runtime varies by setting",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "cinematic",
+    "slide": 6,
+    "title": "See Halo after dark",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "swiss-grid",
+    "slide": 1,
+    "title": "The module is a decision",
+    "expected": [
+      "Inter"
+    ],
+    "actual": [
+      "Inter-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "swiss-grid",
+    "slide": 2,
+    "title": "Align information, not decoration",
+    "expected": [
+      "Inter"
+    ],
+    "actual": [
+      "Inter-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "swiss-grid",
+    "slide": 3,
+    "title": "A modular field without color cues",
+    "expected": [
+      "Inter"
+    ],
+    "actual": [
+      "Inter-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "swiss-grid",
+    "slide": 4,
+    "title": "Baseline alignment improved",
+    "expected": [
+      "Inter"
+    ],
+    "actual": [
+      "Inter-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "swiss-grid",
+    "slide": 5,
+    "title": "How the work moves",
+    "expected": [
+      "Inter"
+    ],
+    "actual": [
+      "Inter-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "swiss-grid",
+    "slide": 6,
+    "title": "Keep the governing axis",
+    "expected": [
+      "Inter"
+    ],
+    "actual": [
+      "Inter-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "atelier",
+    "slide": 1,
+    "title": "Material in motion",
+    "expected": [
+      "Bodoni Moda 48pt"
+    ],
+    "actual": [
+      "BodoniModa-48pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "atelier",
+    "slide": 2,
+    "title": "A fluted clay specimen",
+    "expected": [
+      "Bodoni Moda 48pt"
+    ],
+    "actual": [
+      "BodoniModa-48pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "atelier",
+    "slide": 3,
+    "title": "Let the surface tell how it was made",
+    "expected": [
+      "Bodoni Moda 48pt"
+    ],
+    "actual": [
+      "BodoniModa-48pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "atelier",
+    "slide": 4,
+    "title": "Surface and silhouette",
+    "expected": [
+      "Bodoni Moda 48pt"
+    ],
+    "actual": [
+      "BodoniModa-48pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "atelier",
+    "slide": 5,
+    "title": "Reservations favor the fluted form",
+    "expected": [
+      "Bodoni Moda 48pt"
+    ],
+    "actual": [
+      "BodoniModa-48pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "atelier",
+    "slide": 6,
+    "title": "Book a collection viewing",
+    "expected": [
+      "Bodoni Moda 48pt"
+    ],
+    "actual": [
+      "BodoniModa-48pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "campaign-signal",
+    "slide": 1,
+    "title": "Take the early route",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "campaign-signal",
+    "slide": 2,
+    "title": "One visual cue from street to signup",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "campaign-signal",
+    "slide": 3,
+    "title": "Daybreak campaign key artwork",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "campaign-signal",
+    "slide": 4,
+    "title": "Transit brought the most completed signups",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "campaign-signal",
+    "slide": 5,
+    "title": "How the work moves",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "campaign-signal",
+    "slide": 6,
+    "title": "Run a second commuter test",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "professional",
+    "slide": 1,
+    "title": "Service at the point of need",
+    "expected": [
+      "Georgia"
+    ],
+    "actual": [
+      "Georgia"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "professional",
+    "slide": 2,
+    "title": "Shift walk-in staffing toward busy hours",
+    "expected": [
+      "Georgia"
+    ],
+    "actual": [
+      "Georgia-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "professional",
+    "slide": 3,
+    "title": "How the work moves",
+    "expected": [
+      "Georgia"
+    ],
+    "actual": [
+      "Georgia-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "professional",
+    "slide": 4,
+    "title": "Visits peak midweek",
+    "expected": [
+      "Georgia"
+    ],
+    "actual": [
+      "Georgia-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "professional",
+    "slide": 5,
+    "title": "The source record",
+    "expected": [
+      "Georgia"
+    ],
+    "actual": [
+      "Georgia-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "professional",
+    "slide": 6,
+    "title": "Harbor’s service point",
+    "expected": [
+      "Georgia"
+    ],
+    "actual": [
+      "Georgia-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "professional",
+    "slide": 7,
+    "title": "Keep the current opening hours",
+    "expected": [
+      "Georgia"
+    ],
+    "actual": [
+      "Georgia-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "minimal",
+    "slide": 1,
+    "title": "Reading the water cycle",
+    "expected": [
+      "Arial"
+    ],
+    "actual": [
+      "ArialMT"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "minimal",
+    "slide": 2,
+    "title": "Describe before explaining",
+    "expected": [
+      "Arial"
+    ],
+    "actual": [
+      "Arial-BoldMT"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "minimal",
+    "slide": 3,
+    "title": "How the work moves",
+    "expected": [
+      "Arial"
+    ],
+    "actual": [
+      "Arial-BoldMT"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "minimal",
+    "slide": 4,
+    "title": "All four groups recorded observations",
+    "expected": [
+      "Arial"
+    ],
+    "actual": [
+      "Arial-BoldMT"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "minimal",
+    "slide": 5,
+    "title": "The source record",
+    "expected": [
+      "Arial"
+    ],
+    "actual": [
+      "Arial-BoldMT"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "minimal",
+    "slide": 6,
+    "title": "Illustrative field observation",
+    "expected": [
+      "Arial"
+    ],
+    "actual": [
+      "Arial-BoldMT"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "minimal",
+    "slide": 7,
+    "title": "Compare the two explanations",
+    "expected": [
+      "Arial"
+    ],
+    "actual": [
+      "Arial-BoldMT"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "dark",
+    "slide": 1,
+    "title": "The 04:00 handoff",
+    "expected": [
+      "Trebuchet MS"
+    ],
+    "actual": [
+      "TrebuchetMS"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "dark",
+    "slide": 2,
+    "title": "Put unresolved jobs at the top of the queue",
+    "expected": [
+      "Trebuchet MS"
+    ],
+    "actual": [
+      "TrebuchetMS-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "dark",
+    "slide": 3,
+    "title": "How the work moves",
+    "expected": [
+      "Trebuchet MS"
+    ],
+    "actual": [
+      "TrebuchetMS-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "dark",
+    "slide": 4,
+    "title": "Handoffs fell by Thursday",
+    "expected": [
+      "Trebuchet MS"
+    ],
+    "actual": [
+      "TrebuchetMS-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "dark",
+    "slide": 5,
+    "title": "The source record",
+    "expected": [
+      "Trebuchet MS"
+    ],
+    "actual": [
+      "TrebuchetMS-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "dark",
+    "slide": 6,
+    "title": "The handoff sequence",
+    "expected": [
+      "Trebuchet MS"
+    ],
+    "actual": [
+      "TrebuchetMS-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "dark",
+    "slide": 7,
+    "title": "Trial one shared queue",
+    "expected": [
+      "Trebuchet MS"
+    ],
+    "actual": [
+      "TrebuchetMS-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 1,
+    "title": "Making room for repair",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 2,
+    "title": "Expand the pilot",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 3,
+    "title": "Making room for repair",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 4,
+    "title": "Expand the pilot",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 5,
+    "title": "Making room for repair",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 6,
+    "title": "Expand the pilot",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 7,
+    "title": "Making room for repair",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 8,
+    "title": "Expand the pilot",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 9,
+    "title": "Making room for repair",
+    "expected": [
+      "IBM Plex Sans"
+    ],
+    "actual": [
+      "IBMPlexSans-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 10,
+    "title": "Expand the pilot",
+    "expected": [
+      "IBM Plex Sans"
+    ],
+    "actual": [
+      "IBMPlexSans-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 11,
+    "title": "Making room for repair",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 12,
+    "title": "Expand the pilot",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 13,
+    "title": "Making room for repair",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 14,
+    "title": "Expand the pilot",
+    "expected": [
+      "Source Serif 4 28pt"
+    ],
+    "actual": [
+      "SourceSerif4Roman-28pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 15,
+    "title": "Making room for repair",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 16,
+    "title": "Expand the pilot",
+    "expected": [
+      "Space Grotesk"
+    ],
+    "actual": [
+      "SpaceGrotesk-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 17,
+    "title": "Making room for repair",
+    "expected": [
+      "Inter"
+    ],
+    "actual": [
+      "Inter-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 18,
+    "title": "Expand the pilot",
+    "expected": [
+      "Inter"
+    ],
+    "actual": [
+      "Inter-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 19,
+    "title": "Making room for repair",
+    "expected": [
+      "Bodoni Moda 48pt"
+    ],
+    "actual": [
+      "BodoniModa-48pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 20,
+    "title": "Expand the pilot",
+    "expected": [
+      "Bodoni Moda 48pt"
+    ],
+    "actual": [
+      "BodoniModa-48pt"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 21,
+    "title": "Making room for repair",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  },
+  {
+    "deck": "same-content-bookends",
+    "slide": 22,
+    "title": "Expand the pilot",
+    "expected": [
+      "Manrope"
+    ],
+    "actual": [
+      "Manrope-Bold"
+    ],
+    "status": "matched"
+  }
+]

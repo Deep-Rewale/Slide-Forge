@@ -3,8 +3,8 @@ import api, { uploadApi } from './api.js';
 /** File endpoints. Every call resolves to domain data or throws ApiError. */
 
 /** Files of a project, newest first. */
-export async function list(projectId) {
-  const response = await api.get(`/projects/${projectId}/files`);
+export async function list(projectId, options) {
+  const response = await api.get(`/projects/${projectId}/files`, options);
   return response.data.data.files;
 }
 
@@ -15,8 +15,8 @@ export async function get(fileId) {
 }
 
 /** Cheap polling payload: status, error and parser for one file. */
-export async function status(fileId) {
-  const response = await api.get(`/files/${fileId}/status`);
+export async function status(fileId, options) {
+  const response = await api.get(`/files/${fileId}/status`, options);
   return response.data.data.status;
 }
 

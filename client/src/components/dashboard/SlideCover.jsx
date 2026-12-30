@@ -10,12 +10,12 @@ import { previewLayout } from '../presentation/previewLayout.js';
 import { PicturePreviewContext } from '../presentation/SourcePicture.jsx';
 import '../presentation/workspace.css';
 
-// Read-only first slide, using the editor's own layout, assets and typefaces.
-export default function SlideCover({ deck, fallback }) {
+// Read-only saved slide, using the editor's own layout, assets and typefaces.
+export default function SlideCover({ deck, fallback, index = 0 }) {
   const { plan, id, visualStyle } = deck;
-  const slide = plan.slides[0];
+  const slide = plan.slides[index];
   const theme = resolveTheme(visualStyle);
-  const asset = useSlideAsset(id, slide, 0);
+  const asset = useSlideAsset(id, slide, index);
   const fetchPictures = useCallback(() => getPictureCatalog(id), [id]);
   const catalog = useAsync(fetchPictures, { immediate: Boolean(slide.design?.pictures) });
   const { scene, error } = useMemo(() => {

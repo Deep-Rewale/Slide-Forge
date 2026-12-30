@@ -1,0 +1,64 @@
+{
+  "light": {
+    "matched": true,
+    "sharedStyles": {
+      "workspace": {
+        "colorScheme": "light",
+        "backgroundColor": "rgb(247, 247, 245)",
+        "color": "rgb(13, 13, 13)",
+        "fontFamily": "Geist, ui-sans-serif, system-ui, sans-serif"
+      },
+      "header": {
+        "backgroundColor": "rgb(255, 255, 255)",
+        "height": "76px"
+      },
+      "heading": {
+        "fontFamily": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+        "fontSize": "39.33px",
+        "fontWeight": "610",
+        "lineHeight": "42.4764px"
+      },
+      "action": {
+        "backgroundColor": "rgb(13, 13, 13)",
+        "color": "rgb(255, 255, 255)",
+        "borderRadius": "999px",
+        "fontFamily": "Geist, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "580",
+        "height": "44px"
+      }
+    },
+    "transparentPreviewAndDetails": true
+  },
+  "dark": {
+    "matched": true,
+    "sharedStyles": {
+      "workspace": {
+        "colorScheme": "dark",
+        "backgroundColor": "rgb(13, 13, 13)",
+        "color": "rgb(247, 247, 245)",
+        "fontFamily": "Geist, ui-sans-serif, system-ui, sans-serif"
+      },
+      "header": {
+        "backgroundColor": "rgb(24, 24, 24)",
+        "height": "76px"
+      },
+      "heading": {
+        "fontFamily": "\"Bricolage Grotesque\", Geist, system-ui, sans-serif",
+        "fontSize": "39.33px",
+        "fontWeight": "610",
+        "lineHeight": "42.4764px"
+      },
+      "action": {
+        "backgroundColor": "rgb(247, 247, 245)",
+        "color": "rgb(13, 13, 13)",
+        "borderRadius": "999px",
+        "fontFamily": "Geist, ui-sans-serif, system-ui, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": "580",
+        "height": "44px"
+      }
+    },
+    "transparentPreviewAndDetails": true
+  }
+}

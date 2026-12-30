@@ -135,16 +135,11 @@ export default function DashboardPage() {
         galleryState={inGallery ? undefined : galleryState} onClose={() => setThemePreview(null)} />
     </Suspense>}
     {dialog?.type === 'create' && <CreatePresentation projects={library.all} start={dialog} limits={limits.data}
-      onProject={library.query.execute} onClose={close} onCreated={(id) => {
-       close(); library.refresh(id); library.query.execute();
+      onProject={library.query.execute} onClose={close} onCreated={(presentation) => {
+        close();
         setThemePreview(null);
-        const next = { view: 'presentations', term: '', presentations: {}, limit: Math.max(limit, library.all.findIndex((p) => p._id === id) + 1) };
-        if (inGallery) {
-          const libraryState = { ...state, ...next };
-          setState(libraryState);
-          navigate('/dashboard', { state: { library: libraryState } });
-        } else update(next);
-      }} />}
+        navigate(`/presentations/${presentation.id}?view=outline`, { state: { projectId: presentation.project } });
+       }} />}
     {['project', 'delete'].includes(dialog?.type) && <ProjectDialog target={dialog.target} onClose={close} onSaved={() => {
       close();
       if (dialog.target?.id) library.refresh(dialog.target.project._id);

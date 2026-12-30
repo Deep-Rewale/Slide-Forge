@@ -1,0 +1,52 @@
+/* Hallmark · SlideForge · route loading */
+/* Keep meaningful page structure visible while a protected workspace loads. */
+.sf-workspace-pending {
+  min-height: 100dvh;
+  color: var(--color-ink-950);
+  background: var(--workspace-paper);
+}
+.sf-workspace-pending > header {
+  min-height: var(--db-bar, 4.75rem);
+  display: flex;
+  align-items: center;
+  padding-inline: clamp(1rem, 4vw, 4rem);
+  background: var(--db-panel, var(--color-panel));
+  border-bottom: 1px solid var(--db-line, var(--color-ink-100));
+}
+.sf-top-loader {
+  position: fixed;
+  z-index: 110;
+  inset: 0 0 auto;
+  height: .1875rem;
+  overflow: clip;
+  pointer-events: none;
+}
+.sf-top-loader .top-loader-bar {
+  display: block;
+  width: 33%;
+  height: 100%;
+  background: var(--db-ink, var(--color-ink-950));
+  animation: sf-top-traverse 1.05s ease-in-out infinite;
+}
+@keyframes sf-top-traverse {
+  from { transform: translate3d(-100%, 0, 0); }
+  to { transform: translate3d(310%, 0, 0); }
+}
+.sf-pending-content, .sf-pending-note { width: min(100%, 70rem); margin-inline: auto; padding: 2.25rem 1rem; }
+.sf-pending-content .db-skeleton {
+  background: var(--db-hover, var(--color-ink-100));
+  border-radius: var(--db-radius, .65rem);
+}
+.sf-workspace-pending header a:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 4px; }
+.sf-pending-title { width: min(60%, 24rem); height: 2.3rem; margin-block-end: 1.5rem; }
+.sf-pending-layout { display: grid; grid-template-columns: minmax(0, 2.6fr) minmax(0, 1fr); gap: 1rem; }
+.sf-pending-primary { height: clamp(13rem, 38vh, 23rem); }
+.sf-pending-secondary { height: 9rem; }
+.sf-pending-content[data-editor] .sf-pending-primary { aspect-ratio: 16 / 9; height: auto; }
+@media (max-width: 45rem) {
+  .sf-pending-layout { grid-template-columns: minmax(0, 1fr); }
+  .sf-pending-secondary { height: 4rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sf-top-loader .top-loader-bar { animation: none; width: 100%; }
+}

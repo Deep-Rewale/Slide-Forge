@@ -194,6 +194,7 @@ export function toPublicPresentation(presentation, { files = [], includeAnalysis
       stale,
       artifact: publicExportArtifact(presentation.exportArtifact),
       jobId: presentation.exportJob?.jobId ?? null,
+      queuedAt: presentation.exportJob?.queuedAt ?? null,
       meta: presentation.generationMeta || null,
     },
     createdAt: presentation.createdAt,
@@ -502,7 +503,7 @@ export async function generatePresentation(userId, presentationId, { planVersion
         work: newWork(),
         generationError: null,
         generationWarnings: [],
-        exportJob,
+        exportJob: { ...exportJob, queuedAt: new Date() },
       },
     },
     { returnDocument: 'after' },
@@ -549,6 +550,7 @@ export async function getGenerationStatus(userId, presentationId) {
     stale,
     artifact: publicExportArtifact(presentation.exportArtifact),
     jobId: presentation.exportJob?.jobId ?? null,
+    queuedAt: presentation.exportJob?.queuedAt ?? null,
   };
 }
 

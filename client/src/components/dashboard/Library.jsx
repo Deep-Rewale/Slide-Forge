@@ -1,10 +1,12 @@
 import { Component, lazy, Suspense, useId, useRef, useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { Link } from 'react-router-dom';
+import { useAuth } from '../../hooks/useAuth.js';
 import * as files from '../../services/file.service.js';
 import * as projects from '../../services/project.service.js';
 import { download } from '../../services/presentation.service.js';
 import formatDate from '../../utils/formatDate.js';
+import { seedExportPreview } from '../export/exportPreview.js';
 import Alert from '../ui/Alert.jsx';
 import Button from '../ui/Button.jsx';
 import { ActionMenu, Icon, IconButton } from './Controls.jsx';
@@ -122,6 +124,7 @@ function ProjectPreview({ project, presentations, children, reduced, activePrevi
 }
 
 export function LibraryEntry({ item, presentations, layout, reduced, open, remember, activePreview, setActivePreview, onDetails }) {
+  const { user } = useAuth();
   const metadata = useId();
   const [transfer, setTransfer] = useState(null);
   const project = item.project || item;
@@ -146,6 +149,13 @@ export function LibraryEntry({ item, presentations, layout, reduced, open, remem
   }
   const actions = [
     item.plan && { label: 'Open editor', icon: 'edit', to: editor },
+    (item.plan || item.status === 'analyzing' || item.status === 'failed') &&
+      { label: item.plan ? 'Review outline' : 'View planning status', icon: 'slides', to: `${editor}?view=outline` },
+    item.plan && item.status !== 'analyzing' && {
+      label: item.status === 'generating' ? 'View generation status' : item.generation?.hasFile ? 'View PowerPoint' : 'Review & generate PowerPoint',
+      icon: 'export', to: `${editor}?view=export`,
+      run: () => seedExportPreview(user, { ...item, project: project._id }),
+    },
     !item.plan && item.status === 'failed' && { label: 'Version history', icon: 'clock', to: editor },
     onDetails ? { label: 'Presentation details', icon: 'slides', run: onDetails } :
       { label: 'Open project', icon: 'projects', to: path },
@@ -159,7 +169,7 @@ export function LibraryEntry({ item, presentations, layout, reduced, open, remem
     const CardLink = opensDetails ? 'button' : Link;
     const destination = opensDetails
       ? { type: 'button', onClick: event => onDetails(event.currentTarget) }
-      : { to: item.plan ? editor : path, onClick: remember };
+      : { to: item.plan ? editor : deck && busy ? `${editor}?view=outline` : path, onClick: remember };
     return <CardLink className="db-card-link" {...destination} aria-label={onDetails ? undefined : `Open ${name}`}
       aria-describedby={previewId ? `${metadata} ${previewId}` : metadata} title={deck ? name : undefined}>
       <div className="db-card-art" aria-hidden="true">

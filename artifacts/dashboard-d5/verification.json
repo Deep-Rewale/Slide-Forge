@@ -1,0 +1,77 @@
+{
+  "normal": {
+    "timeToReadyMs": 2383,
+    "generateRequests": 1,
+    "nativePowerPoint": {
+      "filename": "quarterly-review.pptx",
+      "bytes": 126509,
+      "slides": 6,
+      "charts": 1,
+      "notes": 6,
+      "nativeTextAndTables": true
+    },
+    "retainedWorkspaceHeader": true,
+    "keyboardNavigation": true
+  },
+  "slow": {
+    "queued": true,
+    "confirmedExport": true,
+    "requestedOnce": true,
+    "elapsedAfterRefresh": true,
+    "recoveredWithoutResubmitting": true,
+    "animation": {
+      "frames": 44,
+      "longTasks": [],
+      "shiftPx": 0
+    },
+    "durationMs": 9608
+  },
+  "recovery": {
+    "failed": true,
+    "retries": 1,
+    "result": "generated"
+  },
+  "layout": [
+    {
+      "width": 390,
+      "height": 820,
+      "mode": "dark",
+      "reduced": false,
+      "touch": true,
+      "name": "phone-dark",
+      "horizontalOverflow": 0,
+      "violations": [],
+      "verifiedTouchTapAndSwipe": true
+    },
+    {
+      "width": 320,
+      "height": 650,
+      "mode": "light",
+      "reduced": true,
+      "name": "small-phone-light",
+      "horizontalOverflow": 0,
+      "violations": [],
+      "verifiedTouchTapAndSwipe": false
+    },
+    {
+      "width": 820,
+      "height": 930,
+      "mode": "system",
+      "reduced": true,
+      "name": "tablet-system",
+      "horizontalOverflow": 0,
+      "violations": [],
+      "verifiedTouchTapAndSwipe": false
+    },
+    {
+      "width": 1380,
+      "height": 930,
+      "mode": "light",
+      "reduced": false,
+      "name": "desktop-light",
+      "horizontalOverflow": 0,
+      "violations": [],
+      "verifiedTouchTapAndSwipe": false
+    }
+  ]
+}

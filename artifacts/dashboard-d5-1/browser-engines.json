@@ -1,0 +1,41 @@
+[
+  {
+    "name": "chromium",
+    "generation": true,
+    "keyboardButtons": true,
+    "pptx": {
+      "filename": "quarterly-review.pptx",
+      "bytes": 126509,
+      "slides": 6,
+      "charts": 1,
+      "notes": 6,
+      "nativeTextAndTables": true
+    }
+  },
+  {
+    "name": "firefox",
+    "generation": true,
+    "keyboardButtons": true,
+    "pptx": {
+      "filename": "quarterly-review.pptx",
+      "bytes": 126509,
+      "slides": 6,
+      "charts": 1,
+      "notes": 6,
+      "nativeTextAndTables": true
+    }
+  },
+  {
+    "name": "webkit",
+    "generation": true,
+    "keyboardButtons": true,
+    "pptx": {
+      "filename": "quarterly-review.pptx",
+      "bytes": 126509,
+      "slides": 6,
+      "charts": 1,
+      "notes": 6,
+      "nativeTextAndTables": true
+    }
+  }
+]

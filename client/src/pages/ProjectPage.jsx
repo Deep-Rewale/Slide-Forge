@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { useReducedMotion } from 'framer-motion';
 import useAsync from '../hooks/useAsync.js';
 import useDocumentTitle from '../hooks/useDocumentTitle.js';
@@ -23,6 +23,7 @@ import { DEFAULT_UPLOAD_LIMITS } from '../components/files/UploadDropzone.jsx';
 import DocumentInspector from '../components/files/DocumentInspector.jsx';
 import PlanningForm from '../components/planning/PlanningForm.jsx';
 import PresentationCard from '../components/planning/PresentationCard.jsx';
+import { SourceProcessing, sourceInProgress } from '../components/planning/ProcessingVisuals.jsx';
 import './sourceStudio.css';
 
 const ACTIVE_STATUSES = new Set(['uploaded', 'processing']);
@@ -74,11 +75,19 @@ function ProjectWorkspace({ projectId }) {
   const capacity = limitsQuery.data?.upload?.maxFilesPerProject;
   const projectSlots = capacity != null && filesQuery.data ? Math.max(0, capacity - files.length) : null;
   const [actionError, setActionError] = useState(null);
+  const [sourceStatusError, setSourceStatusError] = useState(null);
+  const [retryingSource, setRetryingSource] = useState(null);
+  const sourceRetry = useRef(null);
+  const [trackedExtraction, setTrackedExtraction] = useState([]);
   const [pendingDeleteId, setPendingDeleteId] = useState(null);
   const [deleting, setDeleting] = useState(false);
   const [inspecting, setInspecting] = useState(null);
-  const [area, setArea] = useState('sources');
-  const [presentationsVisited, setPresentationsVisited] = useState(false);
+  const location = useLocation();
+  const requestedDetails = new URLSearchParams(location.search).get('details');
+  const requestedSource = new URLSearchParams(location.search).get('source');
+  const openedSource = useRef(null);
+  const [area, setArea] = useState(requestedDetails ? 'presentations' : 'sources');
+  const [presentationsVisited, setPresentationsVisited] = useState(Boolean(requestedDetails));
   const [term, setTerm] = useState('');
   const previewTitle = useRef(null);
   const inspectTrigger = useRef(null);
@@ -88,7 +97,7 @@ function ProjectWorkspace({ projectId }) {
   const [presentations, setPresentations] = useState([]);
   const [planningOpen, setPlanningOpen] = useState(false);
   const [planningFiles, setPlanningFiles] = useState([]);
-  const [detailId, setDetailId] = useState(null);
+  const [detailId, setDetailId] = useState(requestedDetails);
   const [deleteDeck, setDeleteDeck] = useState(null);
   const details = presentations.find(item => item.id === detailId);
 
@@ -120,7 +129,7 @@ function ProjectWorkspace({ projectId }) {
   }, [area, planningOpen]);
   useEffect(() => {
     if (detailId) detailTitle.current?.focus();
-  }, [detailId]);
+  }, [details?.id]);
 
   function inspectFile(file, trigger) {
     inspectTrigger.current = trigger;
@@ -141,6 +150,14 @@ function ProjectWorkspace({ projectId }) {
       title.scrollIntoView({ block, behavior: 'instant' });
     }
   }, [inspecting]);
+
+  useEffect(() => {
+    if (!requestedSource || openedSource.current === requestedSource) return;
+    const source = files.find(file => file.id === requestedSource && file.processingStatus === 'processed');
+    if (!source) return;
+    openedSource.current = requestedSource;
+    setInspecting(source);
+  }, [files, requestedSource]);
 
   useEffect(() => {
     if (area !== 'sources' || !inspecting) return;
@@ -199,8 +216,7 @@ function ProjectWorkspace({ projectId }) {
 
   function handlePlanCreated(presentation) {
     setPlanningOpen(false);
-    setPresentations((current) => [presentation, ...current]);
-    openDetails(presentation.id, planButton.current);
+    navigate(`/presentations/${presentation.id}?view=outline`, { state: { projectId } });
   }
 
   function handlePlanChanged(presentation) {
@@ -224,20 +240,25 @@ function ProjectWorkspace({ projectId }) {
 
     let cancelled = false;
     let timer;
+    const controller = new AbortController();
     const poll = async () => {
       try {
         const updates = await Promise.all(
-          activeKey.split(',').map((id) => fileService.status(id).then((status) => ({ id, status }))),
+          activeKey.split(',').map(async id => {
+            const status = await fileService.status(id, { signal: controller.signal, timeout: 15_000 });
+            return { id, status };
+          }),
         );
         if (cancelled) return;
+        setSourceStatusError(null);
         setFiles((current) =>
           current.map((file) => {
             const update = updates.find((item) => item.id === file.id);
             return update ? { ...file, ...update.status } : file;
           }),
         );
-      } catch {
-        // A transient poll failure just retries next tick.
+      } catch (error) {
+        if (!cancelled) setSourceStatusError(error.message);
       } finally {
         if (!cancelled) timer = setTimeout(poll, POLL_INTERVAL_MS);
       }
@@ -246,6 +267,7 @@ function ProjectWorkspace({ projectId }) {
 
     return () => {
       cancelled = true;
+      controller.abort();
       clearTimeout(timer);
     };
   }, [activeKey]);
@@ -265,13 +287,26 @@ function ProjectWorkspace({ projectId }) {
 
   // --- Actions -------------------------------------------------------------
   async function handleRetry(file) {
+    if (sourceRetry.current) return;
+    sourceRetry.current = file.id;
+    setRetryingSource(file.id);
     setActionError(null);
     try {
-      await fileService.reprocess(file.id);
-      await filesQuery.execute();
+      const next = await fileService.reprocess(file.id);
+      setFiles(current => current.map(item => item.id === file.id ? { ...item, ...next } : item));
+      setTrackedExtraction(current => current.includes(file.id) ? current : [...current, file.id]);
     } catch (error) {
       setActionError(error.message);
+      if (!error.status || error.status === 409) await refreshSourceStatus();
+    } finally {
+      sourceRetry.current = null;
+      setRetryingSource(null);
     }
+  }
+
+  async function refreshSourceStatus() {
+    const fresh = await filesQuery.execute();
+    if (fresh) setSourceStatusError(null);
   }
 
   async function handleDelete(file) {
@@ -319,6 +354,9 @@ function ProjectWorkspace({ projectId }) {
   const picker = <SourceDrop limits={limitsQuery.data?.upload} disabled={queue.running} compact label="Upload files" instructionsBelow
     onFiles={(picked, error) => queue.add(picked, error, maxBatch)} />;
   const savedUploads = queue.rows.some(row => row.status === 'saved');
+  const extractionFiles = files.filter(file => sourceInProgress(file) || trackedExtraction.includes(file.id) ||
+    queue.rows.some(row => row.savedId === file.id));
+  const showExtraction = extractionFiles.some(file => sourceInProgress(file) || trackedExtraction.includes(file.id) || file.processingStatus === 'failed');
   return (
     <WorkspaceShell view="projects" projectId={projectId} projects={projectsQuery.data ?? []} contentRef={content}
       onView={view => navigate('/dashboard', { state: { library: { view } } })}
@@ -378,6 +416,8 @@ function ProjectWorkspace({ projectId }) {
           </div>}
       </section>
 
+      {!queue.running && showExtraction && <SourceProcessing files={extractionFiles} fresh={area === 'sources'}
+        onRetry={handleRetry} retrying={retryingSource} statusError={sourceStatusError} onRefresh={refreshSourceStatus} />}
       {/* File list */}
       <section className="source-library" aria-labelledby="source-library-title">
         <div className="source-panel-head">
@@ -448,7 +488,9 @@ function ProjectWorkspace({ projectId }) {
               files={files}
               initialFileIds={planningFiles}
               active={area === 'presentations'}
-              aiLimits={limitsQuery.data?.ai}
+               aiLimits={limitsQuery.data?.ai}
+               onRetrySource={handleRetry} retryingSource={retryingSource}
+               sourceStatusError={sourceStatusError} onRefreshSources={refreshSourceStatus}
               onCreated={handlePlanCreated}
               onCancel={() => { setPlanningOpen(false); planButton.current?.focus(); }}
             />

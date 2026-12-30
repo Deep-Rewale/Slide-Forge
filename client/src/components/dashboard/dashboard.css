@@ -2,7 +2,7 @@
 /* The slide renderer owns --deck-*. Keep interface tokens scoped to the dashboard. */
 [data-dashboard] {
   color-scheme: light;
-  --db-paper: light-dark(#f7f7f5, #0d0d0d);
+  --db-paper: var(--workspace-paper);
   --db-panel: light-dark(#fff, #181818);
   --db-ink: light-dark(#0d0d0d, #f7f7f5);
   --db-dim: light-dark(#646464, #a1a1a1);

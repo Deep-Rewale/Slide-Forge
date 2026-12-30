@@ -1,12 +1,14 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { useAuth } from '../../hooks/useAuth.js';
 import * as presentationService from '../../services/presentation.service.js';
+import { seedExportPreview } from '../export/exportPreview.js';
 import Alert from '../ui/Alert.jsx';
 import Badge from '../ui/Badge.jsx';
 import Button, { ButtonLink } from '../ui/Button.jsx';
 import Card from '../ui/Card.jsx';
-import Spinner from '../ui/Spinner.jsx';
 import PlanOutline from './PlanOutline.jsx';
+import { PlanningActivity } from './ProcessingVisuals.jsx';
 
 const STATUS_META = {
   draft: { label: 'Draft', tone: 'neutral' },
@@ -133,13 +135,15 @@ function GenerationDetails({ generation }) {
  * and the Phase 4 PowerPoint flow — Generate → Generating → Download.
  */
 export default function PresentationCard({ presentation, onChanged, onDeleted, initiallyExpanded = true }) {
+  const { user } = useAuth();
   const [actionError, setActionError] = useState(null);
   const [busy, setBusy] = useState(false);
   const [downloading, setDownloading] = useState(false);
   const [expanded, setExpanded] = useState(initiallyExpanded);
 
-  const meta = statusMeta(presentation.status);
   const generation = presentation.generation || {};
+  const meta = presentation.status === 'generating' && generation.state === 'queued'
+    ? { ...STATUS_META.generating, label: 'Export queued' } : statusMeta(presentation.status);
   const hasFile = Boolean(generation.hasFile);
   const slideCount = generation.meta?.validation?.slideCount ?? presentation.slideCount;
   const generationFailed = presentation.status === 'failed' && Boolean(presentation.plan);
@@ -164,13 +168,6 @@ export default function PresentationCard({ presentation, onChanged, onDeleted, i
   async function handleRegenerate() {
     await run(async () => {
       const updated = await presentationService.regenerate(presentation.id, {});
-      onChanged(updated);
-    });
-  }
-
-  async function handleGenerate() {
-    await run(async () => {
-      const updated = await presentationService.generate(presentation.id, presentation.planVersion);
       onChanged(updated);
     });
   }
@@ -225,7 +222,6 @@ export default function PresentationCard({ presentation, onChanged, onDeleted, i
             <span className="inline-flex" aria-live="polite">
               <span key={presentation.status} className="motion-status inline-flex">
                 <Badge tone={meta.tone}>
-                  {meta.busy ? <Spinner size="sm" /> : null}
                   {meta.label}
                 </Badge>
               </span>
@@ -248,17 +244,12 @@ export default function PresentationCard({ presentation, onChanged, onDeleted, i
               {presentation.plan ? 'Preview & Edit' : 'Version history'}
             </ButtonLink>
           ) : null}
-          {canGenerate ? (
-            <Button
-              size="sm"
-              variant="primary"
-              loading={busy}
-              disabled={meta.busy}
-              onClick={handleGenerate}
-            >
-              {generation.stale ? 'Regenerate PowerPoint' : 'Generate PowerPoint'}
-            </Button>
-          ) : null}
+          {(canGenerate || hasFile || presentation.status === 'generating') &&
+            <ButtonLink size="sm" variant={hasFile ? 'secondary' : 'primary'}
+              to={`/presentations/${presentation.id}?view=export`} state={{ projectId: presentation.project }}
+              onClick={() => seedExportPreview(user, presentation)}>
+              {hasFile ? 'View PowerPoint' : presentation.status === 'generating' ? 'View generation status' : 'Review & generate PowerPoint'}
+            </ButtonLink>}
           {hasFile ? (
             <Button size="sm" variant="primary" loading={downloading} onClick={handleDownload}>
               Download PowerPoint
@@ -297,29 +288,7 @@ export default function PresentationCard({ presentation, onChanged, onDeleted, i
 
       {/* Status body */}
       <div className="mt-3">
-        {presentation.status === 'analyzing' ? (
-          <div className="studio-job-notice motion-status">
-            <Spinner size="sm" />
-            <div>
-              <p className="text-sm font-medium text-ink-800">Analyzing source documents…</p>
-              <p className="text-xs text-ink-500">
-                Extracting facts, metrics and relationships, then planning the outline.
-              </p>
-            </div>
-          </div>
-        ) : null}
-
-        {presentation.status === 'generating' ? (
-          <div className="studio-job-notice motion-status">
-            <Spinner size="sm" />
-            <div>
-              <p className="text-sm font-medium text-ink-800">Generating PowerPoint…</p>
-              <p className="text-xs text-ink-500">
-                Rendering slides, charts and tables into an editable .pptx file.
-              </p>
-            </div>
-          </div>
-        ) : null}
+        {presentation.status === 'analyzing' && <PlanningActivity presentation={presentation} />}
 
         {presentation.status === 'failed' && !presentation.plan ? (
           <Alert tone="error" title="Planning failed">

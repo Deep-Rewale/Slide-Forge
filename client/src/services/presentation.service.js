@@ -40,8 +40,8 @@ export async function createPlan(projectId, payload) {
 }
 
 /** One presentation with its plan, analysis and AI metadata. */
-export async function get(presentationId) {
-  const response = await api.get(`/presentations/${presentationId}`);
+export async function get(presentationId, options) {
+  const response = await api.get(`/presentations/${presentationId}`, options);
   return response.data.data.presentation;
 }
 
@@ -70,8 +70,8 @@ export async function remove(presentationId) {
  * returns immediately with the presentation in the `generating` state.
  * Poll `get` or `status` until it settles.
  */
-export async function generate(presentationId, planVersion) {
-  const response = await api.post(`/presentations/${presentationId}/generate`, { planVersion });
+export async function generate(presentationId, planVersion, options) {
+  const response = await api.post(`/presentations/${presentationId}/generate`, { planVersion }, options);
   return response.data.data.presentation;
 }
 
@@ -80,8 +80,8 @@ export async function generate(presentationId, planVersion) {
  * rendererVersion, generatedAt, fileSize, hasFile, meta }`.
  * Cheap to poll while a render is running.
  */
-export async function status(presentationId) {
-  const response = await api.get(`/presentations/${presentationId}/status`);
+export async function status(presentationId, options) {
+  const response = await api.get(`/presentations/${presentationId}/status`, options);
   return response.data.data.status;
 }
 
@@ -90,10 +90,11 @@ export async function status(presentationId) {
  * with the request) so failures surface as errors instead of a broken
  * browser tab, then handed to the browser via a temporary object URL.
  */
-export async function download(presentationId, planVersion, jobId) {
+export async function download(presentationId, planVersion, jobId, onDownloadProgress) {
   const response = await api.get(`/presentations/${presentationId}/download`, {
     responseType: 'blob',
     params: { planVersion, jobId },
+    onDownloadProgress,
     transformResponse: [(data) => data],
   });
   const blob = response.data;

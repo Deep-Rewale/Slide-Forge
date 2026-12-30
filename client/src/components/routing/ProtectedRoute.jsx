@@ -8,11 +8,11 @@ import FullScreenLoader from '../ui/FullScreenLoader.jsx';
  * the login page; guests are redirected with the intended destination saved
  * in navigation state.
  */
-export default function ProtectedRoute({ children }) {
+export default function ProtectedRoute({ children, pending }) {
   const { status } = useAuth();
   const location = useLocation();
 
-  if (status === 'loading') return <FullScreenLoader workspace label="Checking your session…" />;
+  if (status === 'loading') return pending ?? <FullScreenLoader workspace label="Checking your session…" />;
 
   if (status === 'guest') {
     const query = new URLSearchParams(location.search);

@@ -1,0 +1,248 @@
+/* Hallmark · SlideForge · PowerPoint export workspace */
+.sf-export {
+  --export-transfer: color-mix(in srgb, var(--color-brand-ink) 28%, transparent);
+  --export-columns: minmax(0, 2.2fr) minmax(16rem, 1fr);
+  display: grid;
+  gap: var(--db-gap);
+  min-width: 0;
+}
+.sf-export-header, .sf-export-layout {
+  display: grid;
+  grid-template-columns: var(--export-columns);
+  gap: var(--db-gap);
+}
+.sf-export-header { align-items: end; }
+.sf-export-header h1 { overflow-wrap: anywhere; }
+.sf-export-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  margin-block-end: 1.05rem;
+  color: var(--db-dim);
+  font-size: .8rem;
+}
+.sf-export-breadcrumb [aria-current] { color: var(--db-ink); }
+.sf-export-return { color: var(--db-dim); }
+.sf-export :is(.sf-export-breadcrumb a, .sf-export-return):hover {
+  color: var(--db-ink);
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.sf-export :is(a, button, summary, .sf-export-deck):focus-visible {
+  outline: 2px solid var(--db-ink);
+  outline-offset: .2rem;
+}
+.sf-export-steps {
+  --export-node: 2.125rem;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  text-align: center;
+  list-style: none;
+}
+.sf-export-steps li {
+  position: relative;
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: .5rem;
+  color: var(--db-dim);
+  font-size: .78rem;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.sf-export-steps li[aria-current] { color: var(--db-ink); }
+.sf-export-node {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: var(--export-node);
+  height: var(--export-node);
+  border: 1px solid var(--db-line);
+  border-radius: var(--db-radius);
+  background: var(--db-panel);
+}
+.sf-export-node > span { display: grid; grid-area: 1 / 1; place-items: center; }
+.sf-export-steps li[data-done] .sf-export-node { background: var(--db-ink); color: var(--db-panel); border-color: var(--db-ink); }
+.sf-export-steps li[aria-current]:not([data-done]) .sf-export-node { border-color: var(--db-ink); }
+.sf-export-track {
+  position: absolute;
+  inset: calc(var(--export-node) / 2 - 1px) 50% auto -50%;
+  height: 2px;
+  background: var(--db-line);
+}
+.sf-export-track > span {
+  display: block;
+  height: 100%;
+  background: var(--db-ink);
+  transform-origin: left center;
+}
+.sf-export-layout { align-items: start; }
+.sf-export-preview { min-width: 0; }
+.sf-export-deck {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-block: 2.65rem 1rem;
+  border-radius: var(--db-radius);
+  /* Leave room for the stack to fan out, and keep throws clear of the details. */
+  clip-path: inset(-4.25rem -1rem -1rem round var(--db-radius));
+}
+.sf-export-layer {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+  pointer-events: none;
+  border: 1px solid var(--db-stroke);
+  border-radius: var(--db-radius);
+  background: var(--db-hover);
+  box-shadow: var(--db-shadow);
+  transform-origin: top center;
+}
+.sf-export-layer[data-depth="1"] { background: var(--db-panel); }
+.sf-export-layer[data-front] { pointer-events: auto; border-color: var(--db-line); background: var(--db-panel); }
+.sf-export-layer .deck-slide { height: 100%; box-shadow: none; }
+.sf-export-deck[data-interactive] .sf-export-layer[data-front] { cursor: grab; touch-action: pan-y; }
+.sf-export-deck[data-interactive] .sf-export-layer[data-front]:active { cursor: grabbing; }
+.sf-export-placeholder {
+  display: grid;
+  height: 100%;
+  place-items: center;
+  padding: 1rem;
+  text-align: center;
+  color: var(--db-dim);
+}
+.sf-export-preview-controls {
+  min-height: 2.75rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .75rem;
+}
+.sf-export-preview-controls strong {
+  display: block;
+  overflow-wrap: anywhere;
+  font-weight: 580;
+}
+.sf-export-preview-controls span { color: var(--db-dim); font: 500 .77rem var(--font-mono); }
+.sf-export-arrows { display: flex; gap: .25rem; }
+.sf-export-arrows button {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border-radius: var(--db-pill);
+  background: var(--db-hover);
+  touch-action: manipulation;
+}
+.sf-export-arrows button:enabled:hover { background: var(--db-selected); }
+.sf-export-arrows button:first-child svg { rotate: 180deg; }
+.sf-export-sidebar, .sf-export-summary { display: grid; align-content: start; gap: 1.25rem; min-width: 0; }
+.sf-export-status h2 { display: flex; align-items: baseline; gap: .5rem; overflow-wrap: anywhere; }
+.sf-export-status p { margin-block-start: .45rem; color: var(--db-dim); }
+.sf-export-ready-mark { width: 1.125rem; height: 1.125rem; flex: none; align-self: start; margin-block-start: .28rem; }
+.sf-export-clock {
+  display: flex;
+  min-height: 2.75rem;
+  width: min(100%, 16rem);
+  gap: .75rem;
+  align-items: center;
+  color: var(--db-dim);
+  font-size: .8rem;
+}
+.sf-export-clock p { display: flex; align-items: baseline; gap: .5rem; }
+.sf-export-clock time { color: var(--db-ink); font: 520 1.2rem/1.2 var(--font-mono); font-variant-numeric: tabular-nums; }
+.sf-export-activity {
+  display: block;
+  width: 3.5rem;
+  height: 2px;
+  overflow: clip;
+  border-radius: var(--db-pill);
+  background: var(--db-line);
+}
+.sf-export-activity > span {
+  display: block;
+  width: 45%;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--db-dim);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sf-export-activity > span { animation: sf-export-processing 1.45s ease-in-out infinite; }
+  @keyframes sf-export-processing {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(225%); }
+  }
+}
+.sf-export-facts {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: .35rem 1rem;
+}
+.sf-export-facts dt { color: var(--db-dim); }
+.sf-export-facts dd { text-align: end; overflow-wrap: anywhere; }
+.sf-export-actions { display: grid; justify-items: start; gap: .55rem; }
+.sf-export-actions > button { max-width: 100%; min-height: 2.75rem; height: auto; padding-block: .55rem; text-align: center; }
+.sf-export-secondary {
+  display: flex;
+  min-height: 2.75rem;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem 1rem;
+}
+.sf-export-return { padding-block: .4rem; }
+.sf-export-summary [role="alert"] button { margin-block-start: .55rem; }
+.sf-export-sidebar :is(.sf-export-quality, .d4-review-sources) {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: .36rem;
+  padding: 1rem 0 0;
+  border: 0;
+  border-block-start: 1px solid var(--db-line);
+  border-radius: 0;
+  background: none;
+  min-width: 0;
+}
+.sf-export-sidebar :is(.sf-export-quality, .d4-review-sources) h2 {
+  font-size: 1.1rem;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+}
+.sf-export-sidebar :is(.sf-export-quality, .d4-review-sources) p { margin: 0; color: var(--db-dim); }
+.sf-export-quality a { text-decoration: underline; text-underline-offset: .18em; }
+.sf-export :is(.sf-export-quality, .sf-export-warnings) summary { color: var(--db-dim); cursor: pointer; }
+.sf-export-quality ul {
+  list-style: disc;
+  padding-inline-start: 1.1rem;
+  margin-block-start: .35rem;
+  overflow-wrap: anywhere;
+}
+.sf-export-sidebar .d4-review-sources ul { display: grid; gap: 0; width: 100%; margin: 0; }
+.sf-export-sidebar .d4-review-sources li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  padding: .4rem 0;
+  border: 0;
+  background: none;
+}
+.sf-export-sidebar .d4-review-sources li + li { border-block-start: 1px solid var(--db-line); border-radius: 0; }
+.sf-export-sidebar .d3-file-glyph { --d3-glyph-ink: var(--db-dim); }
+.sf-download-button { position: relative; overflow: clip; isolation: isolate; }
+.sf-download-button > :not(.sf-download-fill) { position: relative; }
+.sf-download-fill {
+  position: absolute;
+  inset: 0;
+  background: var(--export-transfer);
+  transform-origin: left center;
+}
+.sf-download-text { display: inline-flex; white-space: pre; }
+.sf-download-percent { font: .75rem var(--font-mono); }
+.sf-download-button[aria-disabled] { cursor: wait; }
+@media (max-width: 46rem) {
+  .sf-export { --export-columns: minmax(0, 1fr); gap: 1.6rem; }
+  .sf-export-header { gap: 1.05rem; }
+  .sf-export-steps { width: min(100%, 25rem); }
+}

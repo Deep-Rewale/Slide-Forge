@@ -96,6 +96,9 @@ export function CreatePresentation({ start, projects, limits, onProject, onCreat
   const [refresh, setRefresh] = useState(0);
   const [checking, setChecking] = useState(Boolean(initialProject));
   const [readError, setReadError] = useState('');
+  const [sourceRetryError, setSourceRetryError] = useState('');
+  const [retryingSource, setRetryingSource] = useState(null);
+  const sourceRetry = useRef(null);
   const [newProject, setNewProject] = useState(null);
   const stepHeading = useRef(null);
   const reduced = useReducedMotion();
@@ -114,9 +117,10 @@ export function CreatePresentation({ start, projects, limits, onProject, onCreat
     let stopped = false;
     let polling = false;
     let timer;
+    const controller = new AbortController();
     async function read() {
       try {
-        const latest = await fileService.list(projectId);
+        const latest = await fileService.list(projectId, { signal: controller.signal, timeout: 15_000 });
         if (stopped) return;
         setFiles(latest);
         setReadError('');
@@ -139,7 +143,7 @@ export function CreatePresentation({ start, projects, limits, onProject, onCreat
       }
     }
     read();
-    return () => { stopped = true; clearTimeout(timer); };
+    return () => { stopped = true; controller.abort(); clearTimeout(timer); };
   }, [projectId, refresh, queue.running]);
 
   function pick(selection, problem) {
@@ -149,6 +153,24 @@ export function CreatePresentation({ start, projects, limits, onProject, onCreat
 
   function toggle(id) {
     setSelections(current => ({ ...current, [projectId]: toggleSource(current[projectId] || emptySelection, id, maxPlanFiles) }));
+  }
+
+  async function retrySource(file) {
+    if (sourceRetry.current) return;
+    sourceRetry.current = file.id;
+    setRetryingSource(file.id);
+    setSourceRetryError('');
+    try {
+      const next = await fileService.reprocess(file.id);
+      setFiles(current => current.map(item => item.id === next.id ? next : item));
+      setRefresh(value => value + 1);
+    } catch (error) {
+      setSourceRetryError(error.message);
+      setRefresh(value => value + 1);
+    } finally {
+      sourceRetry.current = null;
+      setRetryingSource(null);
+    }
   }
 
   function send(id) {
@@ -187,7 +209,7 @@ export function CreatePresentation({ start, projects, limits, onProject, onCreat
   }, [planning]);
 
   const panelTransition = { duration: reduced ? 0 : .28, ease: [.2, .75, .25, 1] };
-  return <Dialog title={planning ? 'Plan presentation' : 'New presentation'} className="d3-dialog" wide busy={queue.running} onClose={onClose}>
+  return <Dialog title={planning ? 'Plan presentation' : 'New presentation'} className={`d3-dialog${planning ? ' d41-config' : ''}`} wide busy={queue.running} onClose={onClose}>
     <div className="d3-route" role="group" ref={stepHeading} tabIndex={-1} aria-label={planning ? 'Presentation brief' : 'Choose source files'}>
       <ol aria-label="Creation steps">
         <li aria-current={planning ? undefined : 'step'}><span>1</span> Sources</li>
@@ -208,6 +230,7 @@ export function CreatePresentation({ start, projects, limits, onProject, onCreat
                 setProjectId(next);
                 setFiles([]);
                 setReadError('');
+                setSourceRetryError('');
                 setChecking(Boolean(next));
                 queue.clearSaved();
                 queue.clearError();
@@ -241,12 +264,14 @@ export function CreatePresentation({ start, projects, limits, onProject, onCreat
         </footer>
       </form>
     </motion.div>
-    {briefVisited && <motion.div hidden={!planning} initial={reduced ? false : { opacity: 0, y: 5 }}
+    {briefVisited && <motion.div className="d41-brief-pane" hidden={!planning} initial={reduced ? false : { opacity: 0, y: 5 }}
       animate={{ opacity: planning ? 1 : 0, y: planning ? 0 : 5 }} transition={panelTransition}>
       <Suspense fallback={<div role="status"><span className="sr-only">Loading brief</span><Skeleton height="12rem" /></div>}>
         <PlanningForm projectId={projectId} files={files} selectedIds={selected} onToggleSource={toggle}
           initialTheme={start.theme} inDashboard active={planning} aiLimits={limits?.ai}
-          onCreated={() => onCreated(projectId)} onCancel={() => setPlanning(false)} />
+          sourceStatusError={readError} onRefreshSources={() => setRefresh(value => value + 1)}
+          onRetrySource={retrySource} retryingSource={retryingSource} sourceRetryError={sourceRetryError}
+          onCreated={onCreated} onCancel={() => setPlanning(false)} />
       </Suspense>
     </motion.div>}
   </Dialog>;

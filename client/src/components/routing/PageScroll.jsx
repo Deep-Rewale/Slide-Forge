@@ -4,7 +4,8 @@ import { useLocation } from 'react-router-dom';
 export const documentScrollKeys = new Set([' ', 'PageUp', 'PageDown', 'Home', 'End', 'ArrowUp', 'ArrowDown']);
 
 export default function PageScroll() {
-  const { pathname, hash } = useLocation();
+  const { pathname, hash, search } = useLocation();
+  const workspaceView = pathname.startsWith('/presentations/') ? new URLSearchParams(search).get('view') : null;
   const scroller = useRef(null);
 
   useEffect(() => {
@@ -60,7 +61,7 @@ export default function PageScroll() {
     scroller.current?.reset();
     if (hash) return;
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
-  }, [pathname, hash]);
+  }, [pathname, hash, workspaceView]);
 
   return null;
 }

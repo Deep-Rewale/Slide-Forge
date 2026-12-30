@@ -1,5 +1,7 @@
-import { lazy, Suspense, useId, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useId, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import * as presentationService from '../../services/presentation.service.js';
+import { get as getProject } from '../../services/project.service.js';
 import { galleryThemes } from '../presentation/themeCatalog.js';
 import Alert from '../ui/Alert.jsx';
 import Button from '../ui/Button.jsx';
@@ -7,6 +9,7 @@ import { Dialog, Icon } from '../dashboard/Controls.jsx';
 import { ThemeImage } from '../dashboard/ThemeCards.jsx';
 import { Skeleton } from '../dashboard/lightswind/Skeleton.jsx';
 import SourceChoices, { toggleSource } from './SourceChoices.jsx';
+import { SourceProcessing, sourceInProgress } from './ProcessingVisuals.jsx';
 
 const ThemeGallery = lazy(() => import('../dashboard/ThemePicker.jsx'));
 const ThemeViewer = lazy(() => import('../dashboard/ThemePicker.jsx').then(module => ({ default: module.ThemeViewer })));
@@ -18,6 +21,7 @@ const THEME_PURPOSES = ['inform', 'decide', 'persuade', 'teach', 'showcase', 're
 export default function PlanningForm({
   projectId, files, aiLimits, onCreated, onCancel, initialTheme, initialFileIds = [], selectedIds,
   onToggleSource, inDashboard = false, active = true,
+  onRetrySource, retryingSource, sourceStatusError, sourceRetryError, onRefreshSources,
 }) {
   const maxFiles = aiLimits?.maxFilesPerPlan ?? 10;
   const [localSelection, setLocalSelection] = useState(() => new Set(initialFileIds.slice(0, maxFiles)));
@@ -30,6 +34,8 @@ export default function PlanningForm({
   const [submitting, setSubmitting] = useState(false);
   const request = useRef(false);
   const [error, setError] = useState(null);
+  const [recovery, setRecovery] = useState(null);
+  const [checkingRecovery, setCheckingRecovery] = useState(false);
   const [design, setDesign] = useState(initialTheme?.version ? 'preferred' : 'standard');
   const [standardTheme, setStandardTheme] = useState(initialTheme && !initialTheme.version ? initialTheme.id : 'professional');
   const [premiumTheme, setPremiumTheme] = useState(initialTheme?.version ? initialTheme.id : 'boardroom');
@@ -46,6 +52,14 @@ export default function PlanningForm({
   const selectedTheme = designMode === 'automatic' ? null : designMode === 'preferred' ? premiumTheme : standardTheme;
   const cover = galleryThemes.find(theme => theme.id === selectedTheme);
   const ready = files.filter(file => selected.has(file.id) && file.processingStatus === 'processed');
+  const chosen = files.filter(file => selected.has(file.id));
+  const visitedExtraction = useRef(new Set());
+  const extractionOpen = chosen.some(file => sourceInProgress(file) || file.processingStatus === 'failed');
+  useEffect(() => {
+    if (extractionOpen) files.filter(file => savedSelection.has(file.id))
+      .forEach(file => visitedExtraction.current.add(file.id));
+  }, [extractionOpen, files, savedSelection]);
+  const showExtraction = extractionOpen || chosen.some(file => visitedExtraction.current.has(file.id));
   const waiting = ready.length !== selected.size;
   const canSelect = theme => premiumEnabled || !theme.version;
 
@@ -77,15 +91,34 @@ export default function PlanningForm({
     else setLocalSelection(toggleSource(selected, fileId, maxFiles));
   }
 
+  async function checkPlanning() {
+    if (!recovery || checkingRecovery) return;
+    setCheckingRecovery(true);
+    try {
+      const project = await getProject(recovery.projectId);
+      const matches = (project.presentations ?? []).filter(item =>
+        item.title === (recovery.title || project.name) &&
+        item.sourceFiles?.length === recovery.fileIds.length &&
+        recovery.fileIds.every(id => item.sourceFiles.some(file => (file.id ?? file) === id)) &&
+        Date.parse(item.createdAt) >= recovery.startedAt - 15_000);
+      setRecovery({ ...recovery, matches });
+    } catch (caught) {
+      setError(caught.message);
+    } finally {
+      setCheckingRecovery(false);
+    }
+  }
+
   async function handleSubmit(event) {
     event.preventDefault();
-    if (unavailable || request.current || !ready.length || waiting) return;
+    if (unavailable || request.current || recovery || !ready.length || waiting || sourceStatusError) return;
     setError(null);
     request.current = true;
     setSubmitting(true);
+    const attempt = { projectId, fileIds: ready.map(file => file.id), title: title.trim(), startedAt: Date.now() };
     try {
       const presentation = await presentationService.createPlan(projectId, {
-        fileIds: ready.map(file => file.id),
+        fileIds: attempt.fileIds,
         ...(title.trim() ? { title: title.trim() } : {}),
         ...(objective.trim() ? { objective: objective.trim() } : {}),
         ...(audience.trim() ? { audience: audience.trim() } : {}),
@@ -99,6 +132,7 @@ export default function PlanningForm({
       onCreated(presentation);
     } catch (caught) {
       setError(caught.message);
+      if (!caught.status || [502, 504].includes(caught.status)) setRecovery(attempt);
       setSubmitting(false);
       request.current = false;
     }
@@ -106,11 +140,28 @@ export default function PlanningForm({
 
   return <>
     <form onSubmit={handleSubmit} className="d3-planning" aria-busy={submitting}>
+      <div className="d41-brief-scroll">
       {unavailable && <Alert tone="info" id={availabilityNote}>
         Planning is unavailable until an AI provider is configured. Your files are saved in the project.
       </Alert>}
       {error && <Alert tone="error" title="Could not start planning">{error}</Alert>}
+      {sourceRetryError && <Alert tone="error" title="Could not retry extraction">{sourceRetryError}</Alert>}
+      {recovery && <Alert tone="info" title="Check whether planning started">
+        <p>The request could not be confirmed. Your brief is still here.</p>
+        {recovery.matches ? recovery.matches.length > 0 ? <ul>{recovery.matches.map(item => <li key={item.id}>
+          <Link className="underline" to={`/presentations/${item.id}?view=outline`}>Open {item.title}</Link>
+        </li>)}</ul> : <p>No matching presentation was found. <Button size="sm" variant="secondary" onClick={() => {
+          setRecovery(null);
+          setError(null);
+        }}>Return to brief</Button></p> : <Button size="sm" variant="secondary" loading={checkingRecovery}
+          onClick={checkPlanning}>Check project presentations</Button>}
+      </Alert>}
 
+      {active && showExtraction && <SourceProcessing files={chosen} compact onRetry={onRetrySource}
+        retrying={retryingSource} statusError={sourceStatusError} onRefresh={onRefreshSources} />}
+      {sourceStatusError && !showExtraction && <Alert tone="error" title="Could not check source status">
+        {sourceStatusError} <Button size="sm" variant="secondary" onClick={onRefreshSources}>Check status</Button>
+      </Alert>}
       <div className="d3-planning-grid">
         <div className="d3-brief">
           <fieldset disabled={submitting}>
@@ -178,12 +229,13 @@ export default function PlanningForm({
         </fieldset>
       </div>
 
+      </div>
       <footer className="d3-actions">
         <Button type="button" variant="ghost" onClick={onCancel} disabled={submitting}>{inDashboard ? 'Back to files' : 'Cancel'}</Button>
         <div>
           <p className="d3-hint" role="status">{waiting ? 'Wait for selected files to process, or deselect them.' :
             ready.length ? `${ready.length} ${ready.length === 1 ? 'source' : 'sources'} ready` : 'Select a processed source to continue.'}</p>
-          <Button type="submit" loading={submitting} disabled={unavailable || !ready.length || waiting}
+          <Button type="submit" loading={submitting} disabled={unavailable || recovery || !ready.length || waiting || Boolean(sourceStatusError)}
             aria-describedby={unavailable ? availabilityNote : undefined}>{submitting ? 'Starting…' : 'Plan presentation'}</Button>
         </div>
       </footer>

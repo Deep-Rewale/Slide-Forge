@@ -55,7 +55,11 @@ export function Dialog({ title, onClose, busy, children, wide = false, drawer = 
     onClose();
   }
   return <dialog ref={ref} aria-labelledby={id} className={`db-dialog${wide ? ' db-wide' : ''}${drawer ? ' db-drawer' : ''}${className ? ` ${className}` : ''}`}
-    onCancel={(event) => { event.preventDefault(); close(); }}>
+    onCancel={(event) => {
+      if (event.target !== event.currentTarget || event.defaultPrevented) return;
+      event.preventDefault();
+      close();
+    }}>
     <header><h2 id={id}>{title}</h2><IconButton label="Close" icon="close" onClick={close} disabled={busy} /></header>
     {children}
   </dialog>;

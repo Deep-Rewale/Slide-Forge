@@ -74,6 +74,7 @@ html[data-appearance="dark"] { color-scheme: dark; }
   --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   --color-paper: light-dark(#fff, #0d0d0d);
+  --workspace-paper: light-dark(#f7f7f5, #0d0d0d);
   --color-panel: light-dark(#fff, #181818);
   --color-raised: light-dark(#fff, #222);
   --color-brand: light-dark(#0d0d0d, #f7f7f5);

@@ -1,0 +1,92 @@
+{
+  "normal": {
+    "timeToReadyMs": 1370,
+    "generateRequests": 1,
+    "nativePowerPoint": {
+      "filename": "quarterly-review.pptx",
+      "bytes": 126509,
+      "slides": 6,
+      "charts": 1,
+      "notes": 6,
+      "nativeTextAndTables": true
+    },
+    "retainedWorkspaceHeader": true,
+    "keyboardNavigation": true
+  },
+  "slow": {
+    "queued": true,
+    "confirmedExport": true,
+    "requestedOnce": true,
+    "stablePreviewAndHeader": true,
+    "animation": {
+      "frames": 71,
+      "sampledMs": 1168,
+      "longTasks": [],
+      "sheetTravelPx": 16,
+      "frontShiftPx": 0,
+      "shiftPx": 0
+    },
+    "renderingViolations": [],
+    "durationMs": 8939
+  },
+  "recovery": {
+    "failed": true,
+    "retries": 1,
+    "result": "generated"
+  },
+  "layout": [
+    {
+      "width": 390,
+      "height": 820,
+      "mode": "dark",
+      "reduced": false,
+      "touch": true,
+      "name": "phone-dark",
+      "columns": 1,
+      "aspectRatio": "16:9",
+      "horizontalOverflow": 0,
+      "violations": [],
+      "previewPositionUnchanged": true,
+      "verifiedTouchTapAndSwipe": true
+    },
+    {
+      "width": 320,
+      "height": 650,
+      "mode": "light",
+      "reduced": true,
+      "name": "small-phone-light",
+      "columns": 1,
+      "aspectRatio": "16:9",
+      "horizontalOverflow": 0,
+      "violations": [],
+      "previewPositionUnchanged": true,
+      "verifiedTouchTapAndSwipe": false
+    },
+    {
+      "width": 820,
+      "height": 930,
+      "mode": "system",
+      "reduced": true,
+      "name": "tablet-system",
+      "columns": 2,
+      "aspectRatio": "16:9",
+      "horizontalOverflow": 0,
+      "violations": [],
+      "previewPositionUnchanged": true,
+      "verifiedTouchTapAndSwipe": false
+    },
+    {
+      "width": 1380,
+      "height": 930,
+      "mode": "light",
+      "reduced": false,
+      "name": "desktop-light",
+      "columns": 2,
+      "aspectRatio": "16:9",
+      "horizontalOverflow": 0,
+      "violations": [],
+      "previewPositionUnchanged": true,
+      "verifiedTouchTapAndSwipe": false
+    }
+  ]
+}

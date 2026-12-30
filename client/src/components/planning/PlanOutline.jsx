@@ -1,131 +1,108 @@
-import Badge from '../ui/Badge.jsx';
+import { motion, Reorder, useDragControls, useReducedMotion } from 'framer-motion';
+import { Link } from 'react-router-dom';
+import { FileText, GripVertical, LayoutTemplate, PencilLine, TriangleAlert } from 'lucide-react';
 import { slideTypeLabel } from '../../utils/slideType.js';
+import './processing.css';
 
-/** `Page 3` / `Sheet "Revenue" · B4` chip for one verified source reference. */
-function ReferenceChip({ reference }) {
-  return (
-    <span
-      title={`${reference.fileName || 'Source'} — ${reference.refKey}`}
-      className="inline-flex max-w-full items-center gap-1.5 rounded-full border border-ink-100 bg-ink-50 px-2 py-0.5 font-mono text-[10px] text-ink-500"
-    >
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="h-3 w-3 shrink-0">
-        <path d="M12 7v5l3 2" strokeLinecap="round" strokeLinejoin="round" />
-        <circle cx="12" cy="12" r="9" />
-      </svg>
-      <span className="truncate">{reference.label || reference.refKey}</span>
-      {reference.fileName ? <span className="min-w-0 truncate text-ink-400">· {reference.fileName}</span> : null}
-    </span>
-  );
-}
-
-/** One slide row of the outline: AI content + its verified source trail. */
-function OutlineSlide({ slide }) {
+function OutlineSlide({ slide, position, standalone, editable, slideId, disabled, onMove, editor, projectId, reduced }) {
+  const drag = useDragControls();
   const uncertain = /\[Uncertain:[^\]]*\]/.test(slide.speakerNotes || '');
-
-  return (
-    <li className="studio-outline-slide flex gap-3 px-4 py-3.5">
-      <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-sm bg-raised text-[11px] font-bold text-brand">
-        {slide.slideNumber}
-      </span>
-
-      <div className="min-w-0 flex-1">
-        <div className="flex flex-wrap items-center gap-2">
-          <Badge tone="dark">{slideTypeLabel(slide.type)}</Badge>
-          {uncertain ? <Badge tone="ember">Uncertain claim</Badge> : null}
-        </div>
-
-        <p className="mt-1.5 text-sm font-semibold text-ink-950">{slide.title}</p>
-        {slide.subtitle ? <p className="text-sm text-ink-500">{slide.subtitle}</p> : null}
-
-        {slide.keyPoints?.length ? (
-          <ul className="mt-2 space-y-1">
-            {slide.keyPoints.map((point, index) => (
-              <li
-                key={index}
-                className="relative pl-4 text-sm leading-relaxed text-ink-700 before:absolute before:left-0 before:top-2 before:h-1 before:w-1 before:rounded-full before:bg-ink-300"
-              >
-                {point}
-              </li>
-            ))}
-          </ul>
-        ) : null}
-
-        {slide.bodyContent ? (
-          <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-ink-700">
-            {slide.bodyContent}
-          </p>
-        ) : null}
-
-        {slide.chartRecommendation ? (
-          <p className="mt-2 rounded-lg border border-ink-100 bg-ink-50 px-3 py-2 text-xs text-ink-600">
-            <span className="font-semibold text-ink-800">Chart · {slide.chartRecommendation.chartType}</span>{' '}
-            — {slide.chartRecommendation.description}
-          </p>
-        ) : null}
-
-        {slide.tableRecommendation ? (
-          <p className="mt-2 rounded-lg border border-ink-100 bg-ink-50 px-3 py-2 text-xs text-ink-600">
-            <span className="font-semibold text-ink-800">Table</span> — {slide.tableRecommendation.description}
-          </p>
-        ) : null}
-
-        {/* Source trail: every claim on this slide cites a verified reference. */}
-        {slide.sourceReferences?.length ? (
-          <div className="mt-2.5 flex flex-wrap gap-1.5">
-            {slide.sourceReferences.map((reference) => (
-              <ReferenceChip key={`${reference.fileId}-${reference.refKey}`} reference={reference} />
-            ))}
-          </div>
-        ) : (
-          <p className="mt-2.5 text-xs text-ink-400">No source references on this slide.</p>
-        )}
+  const references = slide.sourceReferences ?? [];
+  const SlideHeading = standalone ? 'h3' : 'h4';
+  const Row = editable ? Reorder.Item : 'li';
+  const title = slide.title || 'Untitled slide';
+  const summary = slide.subtitle || slide.bodyContent || slide.keyPoints?.[0];
+  const canExpandSummary = summary?.length > 90;
+  const showFullBody = slide.bodyContent && (slide.bodyContent !== summary || canExpandSummary);
+  const hasDetails = Boolean(canExpandSummary || slide.keyPoints?.length || showFullBody ||
+    slide.chartRecommendation || slide.tableRecommendation || slide.visualRecommendation);
+  return <Row className="d4-outline-row" {...(editable ? {
+    value: slideId, tabIndex: -1, dragListener: false, dragControls: drag, drag: disabled ? false : 'y',
+    dragMomentum: false, dragElastic: .08, layout: reduced ? false : 'position',
+    transition: { layout: { duration: reduced ? 0 : .2 } },
+  } : {})}>
+    <div className="d41-slide-index">
+      {editable && <button type="button" className="db-icon d41-grip" disabled={disabled}
+        aria-label={`Reorder slide ${position}: ${title}`} title="Drag to reorder or use the arrow keys"
+        onPointerDown={event => { if (event.button === 0 && !disabled) drag.start(event, { distanceThreshold: 5 }); }}
+        onKeyDown={event => {
+          if (!['ArrowUp', 'ArrowDown'].includes(event.key)) return;
+          event.preventDefault();
+          event.stopPropagation();
+          onMove(slideId, event.key === 'ArrowUp' ? -1 : 1);
+        }}><GripVertical size={18} aria-hidden="true" /></button>}
+      <span className="d4-slide-number" aria-label={`Slide ${position}`}>{String(position).padStart(2, '0')}</span>
+    </div>
+    <div className="d4-slide-copy">
+      <div className="d4-slide-layout">
+        <LayoutTemplate size={14} aria-hidden="true" />{slideTypeLabel(slide.type)}
+        {uncertain && <span><TriangleAlert size={14} aria-hidden="true" />Uncertain claim</span>}
       </div>
-    </li>
-  );
+      <SlideHeading>{title}</SlideHeading>
+      {summary && <p className="d4-slide-subtitle" data-clamped={canExpandSummary || undefined}>{summary}</p>}
+      {hasDetails && <details className="d41-slide-details">
+        <summary>Slide content</summary>
+        {slide.subtitle && canExpandSummary && <p className="d4-slide-description">{slide.subtitle}</p>}
+        {slide.keyPoints?.length > 0 && <ul className="d4-key-points">
+          {slide.keyPoints.map((point, index) => <li key={index}>{point}</li>)}
+        </ul>}
+        {showFullBody && <p className="d4-slide-description">{slide.bodyContent}</p>}
+        {slide.chartRecommendation && <p className="d4-slide-suggestion">
+          <strong>Suggested chart: {slide.chartRecommendation.chartType}</strong> {slide.chartRecommendation.description}
+        </p>}
+        {slide.tableRecommendation && <p className="d4-slide-suggestion">
+          <strong>Suggested table:</strong> {slide.tableRecommendation.description}
+        </p>}
+        {slide.visualRecommendation && <p className="d4-slide-suggestion">{slide.visualRecommendation}</p>}
+      </details>}
+      {references.length ? <ul className="d4-references" aria-label="Supporting source references">
+        {references.map((reference, index) => <li key={`${reference.fileId}-${reference.refKey}-${index}`}
+          title={`${reference.fileName || 'Source'} — ${reference.refKey}`}>
+          {projectId && reference.fileId ? <Link to={`/projects/${projectId}?source=${encodeURIComponent(reference.fileId)}`}>
+            <FileText size={14} aria-hidden="true" />
+            <span>{reference.fileName || 'Source'} <span>{reference.label || reference.refKey}</span></span>
+          </Link> : <><FileText size={14} aria-hidden="true" />
+            <span>{reference.fileName || 'Source'} <span>{reference.label || reference.refKey}</span></span></>}
+        </li>)}
+      </ul> : <p className="d4-no-references">No source references on this slide.</p>}
+    </div>
+    {editor && <Link className="d41-edit-slide" to={`${editor}?slide=${slide.slideNumber}`}
+      state={{ projectId }} aria-label={`Edit slide ${position}: ${title}`}><PencilLine size={15} aria-hidden="true" /> Edit</Link>}
+  </Row>;
 }
 
-/**
- * The AI-generated outline: slides with type badges, key points, visual
- * recommendations, the verified source reference per slide, and explicit
- * uncertainty markers where a claim could not be traced.
- */
-export default function PlanOutline({ plan }) {
+export default function PlanOutline({ plan, standalone = false, order, onReorder, onMove, disabled, editor, projectId, status, actions }) {
+  const reduced = useReducedMotion();
   if (!plan?.slides?.length) return null;
-
-  return (
-    <section className="studio-outline" aria-label="Slide outline">
-      <div className="studio-outline-header">
-        <p className="studio-label mb-1.5">Slide outline</p>
-        <div className="flex flex-wrap items-center gap-2">
-          <h3 className="text-sm font-semibold text-ink-950">{plan.title}</h3>
-          <Badge tone="neutral">{plan.slides.length} slides</Badge>
-        </div>
-        {plan.objective || plan.audience ? (
-          <p className="mt-1 text-xs text-ink-500">
-            {plan.objective}
-            {plan.objective && plan.audience ? ' · ' : ''}
-            {plan.audience ? `For ${plan.audience}` : ''}
-          </p>
-        ) : null}
-        {plan.themeHints?.length ? (
-          <div className="mt-2 flex flex-wrap gap-1.5">
-            {plan.themeHints.map((hint) => (
-              <span
-                key={hint}
-                className="rounded-full border border-ember-100 bg-ember-50 px-2 py-0.5 text-[10px] font-medium text-ember-700"
-              >
-                {hint}
-              </span>
-            ))}
-          </div>
-        ) : null}
+  const OutlineHeading = standalone ? 'h2' : 'h3';
+  const editable = Boolean(onReorder);
+  const rows = order ?? plan.slides.map((_, index) => index);
+  const List = editable ? Reorder.Group : 'ol';
+  return <motion.section className="d4-outline" aria-label="Slide outline"
+    initial={reduced ? false : { opacity: .8 }} animate={{ opacity: 1 }}
+    transition={{ duration: reduced ? 0 : .24, ease: [.2, .75, .25, 1] }}>
+    <header className="d4-outline-header">
+      <div className="d41-outline-header-row">
+        <OutlineHeading>{standalone ? 'Slide sequence' : plan.title}</OutlineHeading>
+        <span className="d41-slide-count">{plan.slides.length} {plan.slides.length === 1 ? 'slide' : 'slides'}</span>
+        {actions}
       </div>
-
-      <ol className="studio-outline-list">
-        {plan.slides.map((slide) => (
-          <OutlineSlide key={slide.slideNumber} slide={slide} />
-        ))}
-      </ol>
-    </section>
-  );
+      {editable && <p>Drag the grips or use ↑ and ↓ on a focused grip to reorder.</p>}
+      {(plan.audience || plan.objective || Boolean(plan.themeHints?.length)) && <details className="d41-slide-details">
+        <summary>Presentation brief</summary>
+        {plan.audience && <p>For {plan.audience}</p>}
+        {plan.objective && <p>{plan.objective}</p>}
+        {!!plan.themeHints?.length && <ul className="d4-theme-hints" aria-label="Theme suggestions">
+          {plan.themeHints.map((hint, index) => <li key={`${hint}:${index}`}>{hint}</li>)}
+        </ul>}
+      </details>}
+    </header>
+    {editable && <span className="sr-only" role="status">{status}</span>}
+    <List className="d4-outline-list" {...(editable ? {
+      as: 'ol', axis: 'y', values: rows, onReorder: disabled ? () => {} : onReorder,
+    } : {})}>
+      {rows.map((id, index) => <OutlineSlide key={id} slide={plan.slides[id]} position={index + 1}
+        {...{ standalone, editable, disabled, onMove, editor, projectId, reduced }} slideId={id} />)}
+    </List>
+  </motion.section>;
 }

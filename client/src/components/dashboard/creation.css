@@ -326,6 +326,28 @@
 }
 .d3-actions > div { margin-inline-start: auto; display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: .6rem; }
 .d3-inline-actions { margin-top: .75rem; }
+.db-dialog.d41-config[open] {
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr);
+  overflow: clip;
+}
+.d41-brief-pane:not([hidden]) { display: grid; min-height: 0; min-width: 0; }
+.d41-config .d3-planning {
+  grid-template-rows: minmax(0, 1fr) auto;
+  min-height: 0;
+  gap: 0;
+}
+.d41-brief-scroll { display: grid; align-content: start; gap: .85rem; min-width: 0; }
+.d41-config .d41-brief-scroll {
+  overflow: auto;
+  padding: .35rem .25rem .85rem;
+  scroll-padding-block: .5rem;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+}
+.d41-config .d3-source-choices .d3-source-options { max-height: none; overflow: visible; }
+.d41-config .d3-planning-grid { gap: clamp(1rem, 3vw, 1.65rem); }
+.d41-config .d3-actions { background: var(--db-panel); }
 .d3-dialog [tabindex="-1"]:focus-visible, .d3-pipeline h3:focus-visible { outline: 2px solid var(--db-ink); outline-offset: 2px; }
 
 @media (max-width: 47.5rem) {
@@ -336,6 +358,8 @@
   .d3-transfer-actions .db-icon { width: 2.75rem; }
   .d3-transfer-actions .motion-press { min-width: 2.75rem; }
   .d3-transfer-actions .motion-press svg { display: none; }
+  .d41-config .d3-actions { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: end; }
+  .d41-config .d3-actions > div { display: grid; justify-items: end; text-align: end; gap: .3rem; }
 }
 @media (max-width: 23rem) {
   .d3-brief-fields { grid-template-columns: minmax(0, 1fr); }

@@ -1,0 +1,62 @@
+{
+  "normal": {
+    "timeToOutlineMs": 988,
+    "recordId": "6b35468bad3be3d38099be2a"
+  },
+  "slow": [
+    {
+      "id": "6b354698ad3be3d38099be2f",
+      "mode": "light",
+      "extractionTiming": {
+        "frames": 52,
+        "frameWindowMs": 859,
+        "longTasksMs": [],
+        "shiftPx": 0
+      },
+      "planningTiming": {
+        "frames": 52,
+        "frameWindowMs": 854,
+        "longTasksMs": [],
+        "shiftPx": 0
+      },
+      "navigation": [
+        "top-loader"
+      ]
+    },
+    {
+      "id": "6b3546b3ad3be3d38099be34",
+      "mode": "dark",
+      "extractionTiming": {
+        "frames": 52,
+        "frameWindowMs": 860,
+        "longTasksMs": [],
+        "shiftPx": 0
+      },
+      "planningTiming": {
+        "frames": 52,
+        "frameWindowMs": 852,
+        "longTasksMs": [],
+        "shiftPx": 0
+      },
+      "navigation": [
+        "top-loader"
+      ]
+    }
+  ],
+  "viewports": [
+    {
+      "label": "mobile",
+      "overflow": 0,
+      "reduced": true
+    },
+    {
+      "label": "tablet",
+      "overflow": 0,
+      "reduced": false
+    }
+  ],
+  "artificialDelayInFixtureOnly": {
+    "extractMs": 3600,
+    "planMs": 6350
+  }
+}

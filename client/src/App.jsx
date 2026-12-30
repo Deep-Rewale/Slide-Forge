@@ -5,6 +5,7 @@ import AppLayout from './layouts/AppLayout.jsx';
 import ProtectedRoute from './components/routing/ProtectedRoute.jsx';
 import PageScroll from './components/routing/PageScroll.jsx';
 import FullScreenLoader from './components/ui/FullScreenLoader.jsx';
+import WorkspacePending, { PresentationPending } from './components/routing/WorkspacePending.jsx';
 import { AppearanceProvider } from './components/ui/Appearance.jsx';
 
 // Route-level code splitting: each page ships as its own chunk.
@@ -30,31 +31,24 @@ export default function App() {
             <Route path="/register" element={<RegisterPage />} />
           </Route>
 
-          <Route
-            path="/dashboard"
-            element={
-              <ProtectedRoute>
-                <AppLayout />
-              </ProtectedRoute>
-            }
-          >
-            <Route index element={<DashboardPage />} />
-            <Route path="themes" element={<DashboardPage />} />
-          </Route>
-
-          <Route
-            path="/projects/:projectId"
-            element={
-              <ProtectedRoute>
-                <AppLayout />
-              </ProtectedRoute>
-            }
-          >
-            <Route index element={<ProjectPage />} />
+          <Route element={<ProtectedRoute pending={<WorkspacePending label="Checking your session…" />}>
+            <AppLayout />
+          </ProtectedRoute>}>
+            <Route path="/dashboard" element={<Suspense fallback={<WorkspacePending label="Loading dashboard…" />}>
+              <DashboardPage />
+            </Suspense>} />
+            <Route path="/dashboard/themes" element={<Suspense fallback={<WorkspacePending label="Loading theme gallery…" />}>
+              <DashboardPage />
+            </Suspense>} />
+            <Route path="/projects/:projectId" element={<Suspense fallback={<WorkspacePending label="Loading Source Studio…" />}>
+              <ProjectPage />
+            </Suspense>} />
           </Route>
           <Route
             path="/presentations/:presentationId"
-            element={<ProtectedRoute><PresentationWorkspacePage /></ProtectedRoute>}
+            element={<ProtectedRoute pending={<WorkspacePending label="Checking your session…" />}>
+              <Suspense fallback={<PresentationPending />}><PresentationWorkspacePage /></Suspense>
+            </ProtectedRoute>}
           />
         </Routes>
       </Suspense>

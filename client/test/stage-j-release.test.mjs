@@ -166,12 +166,27 @@ test('Stage J production browser: registered user, real sources, complete review
     async function fillUpload(project, files, ui) {
       if (ui) {
         await page.getByRole('button', { name: 'Upload files', exact: true }).waitFor();
-        const response = page.waitForResponse((item) => item.url().endsWith('/files/upload'));
-        await page.locator('input[type=file]').setInputFiles(files.map(([name, mimeType, buffer]) => ({ name, mimeType, buffer })));
-        const uploaded = await response;
-        const result = await uploaded.json();
-        assert.equal(uploaded.status(), 201, JSON.stringify(result.error));
-        return result.data.files;
+        const responses = [];
+        const collect = (response) => {
+          if (response.request().method() === 'POST' && response.url().endsWith('/files/upload')) responses.push(response);
+        };
+        page.on('response', collect);
+        try {
+          await page.locator('input[type=file]').setInputFiles(files.map(([name, mimeType, buffer]) => ({ name, mimeType, buffer })));
+          await button('Start upload').click();
+          const queue = page.getByRole('list', { name: 'Selected files' });
+          for (const [name] of files) {
+            await queue.getByRole('listitem').filter({ hasText: name }).getByText('Uploaded', { exact: true }).waitFor();
+          }
+          assert.equal(responses.length, files.length);
+          return (await Promise.all(responses.map(async (uploaded) => {
+            const result = await uploaded.json();
+            assert.equal(uploaded.status(), 201, JSON.stringify(result.error));
+            return result.data.files;
+          }))).flat();
+        } finally {
+          page.off('response', collect);
+        }
       }
       const request = new FormData();
       for (const [name, type, bytes] of files) request.append('files', new Blob([bytes], { type }), name);
@@ -311,7 +326,36 @@ test('Stage J production browser: registered user, real sources, complete review
       const current = (await api('PATCH', route, { planVersion: initial.planVersion, presentationPlan: authored })).presentation;
       assert.equal(current.plan.slides.length, authored.slides.length);
       await capture(brief.theme, route, current, assets, planning);
+      if (!index) {
+        const exportHeading = page.getByRole('heading', { name: 'Your presentation is ready.' });
+        await page.goto(`${route}?view=export`);
+        await exportHeading.waitFor();
+        await button('Next slide').click();
+        const selection = page.getByText(`Slide 2 of ${authored.slides.length}`, { exact: true });
+        await selection.waitFor();
+        await page.getByRole('link', { name: 'Return to project' }).click();
+        await page.locator('.source-heading').waitFor();
+
+        const refreshPath = `**/api${route}`;
+        const recheck = Promise.withResolvers();
+        await page.route(refreshPath, async (request) => {
+          await recheck.promise;
+          await request.continue();
+        }, { times: 1 });
+        try {
+          await page.goBack();
+          await exportHeading.waitFor();
+          await selection.waitFor();
+          assert.equal(await page.locator('.sf-pending-content').count(), 0);
+          assert(await button('Download PowerPoint').isDisabled());
+        } finally {
+          recheck.resolve();
+        }
+        await page.locator('.sf-download-button:enabled').waitFor();
+      }
       if (!index && output) {
+        await page.getByRole('link', { name: 'Preview & Edit' }).click();
+        await canvas.waitFor();
         await thumbs.first().click();
         await button('Design').click();
         await page.getByLabel('Compatible layout').waitFor();

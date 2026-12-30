@@ -1,77 +1,91 @@
-import { useMemo, useState } from 'react';
+import { lazy, Suspense, useId, useRef, useState } from 'react';
 import * as presentationService from '../../services/presentation.service.js';
+import { galleryThemes } from '../presentation/themeCatalog.js';
 import Alert from '../ui/Alert.jsx';
-import Badge from '../ui/Badge.jsx';
 import Button from '../ui/Button.jsx';
-import { labelFor, kindOf } from '../../utils/fileKind.js';
-import { statusMeta } from '../../utils/fileStatus.js';
-import ThemeGallery, { galleryThemes } from '../presentation/ThemeGallery.jsx';
+import { Dialog, Icon } from '../dashboard/Controls.jsx';
+import { ThemeImage } from '../dashboard/ThemeCards.jsx';
+import { Skeleton } from '../dashboard/lightswind/Skeleton.jsx';
+import SourceChoices, { toggleSource } from './SourceChoices.jsx';
 
+const ThemeGallery = lazy(() => import('../dashboard/ThemePicker.jsx'));
+const ThemeViewer = lazy(() => import('../dashboard/ThemePicker.jsx').then(module => ({ default: module.ThemeViewer })));
 const SLIDE_MIN = 3;
 const SLIDE_MAX = 30;
 const SLIDE_DEFAULT = 10;
+const THEME_PURPOSES = ['inform', 'decide', 'persuade', 'teach', 'showcase', 'report', 'explore'];
 
-/**
- * The planning brief: pick processed source files, optionally set an
- * objective, audience and approximate slide count, then start planning.
- * The server re-validates everything — this form only fails fast.
- */
-export default function PlanningForm({ projectId, files, aiLimits, onCreated, onCancel, initialTheme, initialFileIds = [], inDashboard = false }) {
-  const processed = useMemo(
-    () => files.filter((file) => file.processingStatus === 'processed'),
-    [files],
-  );
-  const maxFiles = aiLimits?.maxFilesPerPlan || 10;
-
-  const [selectedIds, setSelectedIds] = useState(() =>
-    new Set(processed.filter(({ id }) => initialFileIds.includes(id)).slice(0, maxFiles).map(({ id }) => id)));
+export default function PlanningForm({
+  projectId, files, aiLimits, onCreated, onCancel, initialTheme, initialFileIds = [], selectedIds,
+  onToggleSource, inDashboard = false, active = true,
+}) {
+  const maxFiles = aiLimits?.maxFilesPerPlan ?? 10;
+  const [localSelection, setLocalSelection] = useState(() => new Set(initialFileIds.slice(0, maxFiles)));
+  const savedSelection = selectedIds || localSelection;
+  const selected = new Set(files.filter(file => savedSelection.has(file.id)).map(file => file.id));
   const [title, setTitle] = useState('');
   const [objective, setObjective] = useState('');
   const [audience, setAudience] = useState('');
   const [slideCount, setSlideCount] = useState(SLIDE_DEFAULT);
   const [submitting, setSubmitting] = useState(false);
+  const request = useRef(false);
   const [error, setError] = useState(null);
   const [design, setDesign] = useState(initialTheme?.version ? 'preferred' : 'standard');
   const [standardTheme, setStandardTheme] = useState(initialTheme && !initialTheme.version ? initialTheme.id : 'professional');
   const [premiumTheme, setPremiumTheme] = useState(initialTheme?.version ? initialTheme.id : 'boardroom');
   const [gallery, setGallery] = useState(false);
+  const [preview, setPreview] = useState(null);
+  const themeTrigger = useRef(null);
   const [purpose, setPurpose] = useState('');
   const [density, setDensity] = useState('balanced');
   const [visualPreference, setVisualPreference] = useState('balanced');
+  const availabilityNote = useId();
   const premiumEnabled = Boolean(aiLimits?.designRecommendations);
   const unavailable = aiLimits?.configured === false;
   const designMode = premiumEnabled ? design : 'standard';
   const selectedTheme = designMode === 'automatic' ? null : designMode === 'preferred' ? premiumTheme : standardTheme;
+  const cover = galleryThemes.find(theme => theme.id === selectedTheme);
+  const ready = files.filter(file => selected.has(file.id) && file.processingStatus === 'processed');
+  const waiting = ready.length !== selected.size;
+  const canSelect = theme => premiumEnabled || !theme.version;
 
-  const atCap = selectedIds.size >= maxFiles;
+  function selectTheme(theme) {
+    if (!canSelect(theme)) return;
+    if (theme.version) {
+      setPremiumTheme(theme.id);
+      setDesign('preferred');
+    } else {
+      setStandardTheme(theme.id);
+      setDesign('standard');
+    }
+    setPreview(null);
+    if (gallery) closeGallery();
+  }
+
+  function closeGallery() {
+    setGallery(false);
+    requestAnimationFrame(() => themeTrigger.current?.focus({ preventScroll: true }));
+  }
+
+  function openPreview(theme, role, trigger) {
+    setPreview({ theme, role, trigger });
+  }
 
   function toggleFile(fileId) {
     setError(null);
-    setSelectedIds((current) => {
-      const next = new Set(current);
-      if (next.has(fileId)) {
-        next.delete(fileId);
-      } else if (next.size < maxFiles) {
-        next.add(fileId);
-      }
-      return next;
-    });
+    if (onToggleSource) onToggleSource(fileId);
+    else setLocalSelection(toggleSource(selected, fileId, maxFiles));
   }
 
   async function handleSubmit(event) {
     event.preventDefault();
-    if (unavailable || submitting) return;
+    if (unavailable || request.current || !ready.length || waiting) return;
     setError(null);
-
-    if (selectedIds.size === 0) {
-      setError('Select at least one processed source file.');
-      return;
-    }
-
+    request.current = true;
     setSubmitting(true);
     try {
       const presentation = await presentationService.createPlan(projectId, {
-        fileIds: [...selectedIds],
+        fileIds: ready.map(file => file.id),
         ...(title.trim() ? { title: title.trim() } : {}),
         ...(objective.trim() ? { objective: objective.trim() } : {}),
         ...(audience.trim() ? { audience: audience.trim() } : {}),
@@ -86,184 +100,103 @@ export default function PlanningForm({ projectId, files, aiLimits, onCreated, on
     } catch (caught) {
       setError(caught.message);
       setSubmitting(false);
+      request.current = false;
     }
   }
 
-  if (processed.length === 0) {
-    return (
-      <Alert tone="info" title="No processed files yet">
-        Upload files and wait for them to finish processing — only processed documents can be
-        used as planning sources.
-      </Alert>
-    );
-  }
+  return <>
+    <form onSubmit={handleSubmit} className="d3-planning" aria-busy={submitting}>
+      {unavailable && <Alert tone="info" id={availabilityNote}>
+        Planning is unavailable until an AI provider is configured. Your files are saved in the project.
+      </Alert>}
+      {error && <Alert tone="error" title="Could not start planning">{error}</Alert>}
 
-  return (
-    <form onSubmit={handleSubmit} className="studio-planning-form" aria-busy={submitting}>
-      {unavailable && (
-        <p role="status" id="dashboard-planning-status" className="studio-planning-full text-sm text-ink-600">
-          Planning is unavailable until an AI provider is configured. Your files are saved in the project.
-        </p>
-      )}
-      {error ? (
-        <Alert tone="error" title="Planning request rejected" className="studio-planning-full">
-          {error}
-        </Alert>
-      ) : null}
+      <div className="d3-planning-grid">
+        <div className="d3-brief">
+          <fieldset disabled={submitting}>
+            <legend>Presentation brief</legend>
+            <div className="d3-brief-fields">
+              <label className="db-field d3-span"><span>Presentation title <small>Optional</small></span>
+                <input value={title} maxLength={200} onChange={event => setTitle(event.target.value)} placeholder="e.g. Quarterly service review" />
+              </label>
+              <label className="db-field"><span>Audience <small>Optional</small></span>
+                <input value={audience} maxLength={300} onChange={event => setAudience(event.target.value)} placeholder="e.g. Regional managers" />
+              </label>
+              <label className="db-field">Approximate slides
+                <input type="number" value={slideCount} min={SLIDE_MIN} max={Math.min(SLIDE_MAX, aiLimits?.maxSlides ?? SLIDE_MAX)}
+                  onChange={event => setSlideCount(event.target.value)} />
+              </label>
+              <label className="db-field d3-span"><span>Objective and instructions <small>Optional</small></span>
+                <textarea value={objective} rows={3} maxLength={500} onChange={event => setObjective(event.target.value)}
+                  placeholder="Describe what the presentation should achieve and what to emphasize." />
+              </label>
+            </div>
+          </fieldset>
+          {designMode !== 'standard' && <details open className="d3-design-options">
+            <summary>Design preferences</summary>
+            <fieldset aria-label="Design preferences" className="d3-brief-fields" disabled={submitting}>
+              <label className="db-field">Preferred visual density
+                <select value={density} onChange={event => setDensity(event.target.value)}>
+                  <option value="balanced">Balanced</option><option value="concise">Spacious</option><option value="detailed">Compact</option>
+                </select>
+              </label>
+              <label className="db-field">Composition preference
+                <select value={visualPreference} onChange={event => setVisualPreference(event.target.value)}>
+                  <option value="balanced">Balanced</option><option value="imagery">Image-led</option><option value="typographic">Content-led</option>
+                </select>
+              </label>
+              <label className="db-field d3-span">Design purpose
+                <select value={purpose} onChange={event => setPurpose(event.target.value)}>
+                  <option value="">No preference</option>
+                  {THEME_PURPOSES.map(value => <option key={value} value={value}>{value[0].toUpperCase() + value.slice(1)}</option>)}
+                </select>
+              </label>
+            </fieldset>
+          </details>}
+          <SourceChoices files={files} selected={selected} onToggle={toggleFile} max={maxFiles} disabled={submitting} compact />
+        </div>
 
-      {/* Source file selection */}
-      <fieldset className="studio-planning-sources">
-        <legend className="mb-2 flex items-center gap-2 text-sm font-semibold text-ink-900">
-          Source documents
-          <span className="text-xs font-normal text-ink-400">
-            {selectedIds.size} of {maxFiles} selected
-          </span>
-        </legend>
-        <ul className="divide-y divide-ink-100 overflow-auto rounded-lg border border-ink-100">
-          {files.map((file) => {
-            const processedFile = file.processingStatus === 'processed';
-            const selected = selectedIds.has(file.id);
-            const disabled = !processedFile || (!selected && atCap);
-            return (
-              <li key={file.id}>
-                <label
-                  className={[
-                    'flex cursor-pointer items-center gap-3 px-3.5 py-2.5',
-                    disabled ? 'cursor-not-allowed opacity-60' : 'hover:bg-ink-50',
-                    selected ? 'bg-ember-50' : '',
-                  ].join(' ')}
-                >
-                  <input
-                    type="checkbox"
-                    className="h-4 w-4 rounded border-ink-300 text-ember-700 accent-ember-700"
-                    checked={selected}
-                    disabled={disabled}
-                    onChange={() => toggleFile(file.id)}
-                  />
-                  <span className="min-w-0 flex-1">
-                    <span className="block truncate text-sm font-medium text-ink-900">
-                      {file.originalName}
-                    </span>
-                    <span className="text-xs text-ink-500">{labelFor(kindOf(file.originalName))}</span>
-                  </span>
-                  <Badge tone={statusMeta(file.processingStatus).tone}>
-                    {statusMeta(file.processingStatus).label}
-                  </Badge>
-                </label>
-              </li>
-            );
-          })}
-        </ul>
-        {atCap ? (
-          <p className="mt-1.5 text-xs text-ink-400">
-            At most {maxFiles} source files per plan — deselect one to add another.
-          </p>
-        ) : null}
-      </fieldset>
-
-      {/* Brief */}
-      <fieldset className="studio-planning-brief grid gap-4 sm:grid-cols-2">
-        <legend className="mb-2 text-sm font-semibold text-ink-900">Presentation brief</legend>
-        <label className="block sm:col-span-2">
-          <span className="mb-1.5 block text-sm font-medium text-ink-700">
-            Presentation title <span className="text-ink-400">(optional)</span>
-          </span>
-          <input
-            type="text"
-            value={title}
-            maxLength={200}
-            onChange={(event) => setTitle(event.target.value)}
-            placeholder="e.g. Q4 Regional Review"
-            className="motion-input w-full rounded-lg border border-ink-200 px-3.5 py-2.5 text-sm text-ink-900 placeholder:text-ink-300"
-          />
-        </label>
-
-        <label className="block sm:col-span-2">
-          <span className="mb-1.5 block text-sm font-medium text-ink-700">
-            Objective <span className="text-ink-400">(optional)</span>
-          </span>
-          <textarea
-            value={objective}
-            rows={2}
-            maxLength={500}
-            onChange={(event) => setObjective(event.target.value)}
-            placeholder="What should this deck achieve?"
-            className="motion-input w-full rounded-lg border border-ink-200 px-3.5 py-2.5 text-sm text-ink-900 placeholder:text-ink-300"
-          />
-        </label>
-
-        <label className="block">
-          <span className="mb-1.5 block text-sm font-medium text-ink-700">
-            Audience <span className="text-ink-400">(optional)</span>
-          </span>
-          <input
-            type="text"
-            value={audience}
-            maxLength={300}
-            onChange={(event) => setAudience(event.target.value)}
-            placeholder="e.g. Sales leadership"
-            className="motion-input w-full rounded-lg border border-ink-200 px-3.5 py-2.5 text-sm text-ink-900 placeholder:text-ink-300"
-          />
-        </label>
-
-        <label className="block">
-          <span className="mb-1.5 block text-sm font-medium text-ink-700">Approximate slides</span>
-          <input
-            type="number"
-            value={slideCount}
-            min={SLIDE_MIN}
-            max={Math.min(SLIDE_MAX, aiLimits?.maxSlides || SLIDE_MAX)}
-            onChange={(event) => setSlideCount(event.target.value)}
-            className="motion-input w-full rounded-lg border border-ink-200 px-3.5 py-2.5 text-sm text-ink-900"
-          />
-        </label>
-        <fieldset className="sf-design-planning" disabled={submitting}>
-          <legend className="px-1 text-sm font-semibold text-ink-900">Presentation design</legend>
-          <div className="sf-design-controls">
-            <label>Design mode
-              <select value={designMode} onChange={(event) => setDesign(event.target.value)}>
-                <option value="standard">Standard design</option>
-                {premiumEnabled && <option value="automatic">Premium · Automatic AI design</option>}
-                {premiumEnabled && <option value="preferred">Premium · Manual theme</option>}
-              </select>
-            </label>
-            {designMode !== 'standard' && <>
-              <label>Preferred visual density<select value={density} onChange={(event) => setDensity(event.target.value)}>
-                <option value="balanced">Balanced</option><option value="concise">Spacious</option><option value="detailed">Compact</option>
-              </select></label>
-              <label>Composition preference<select value={visualPreference} onChange={(event) => setVisualPreference(event.target.value)}>
-                <option value="balanced">Balanced</option><option value="imagery">Image-led</option><option value="typographic">Content-led</option>
-              </select></label>
-              <label>Design purpose<select value={purpose} onChange={(event) => setPurpose(event.target.value)}>
-                <option value="">No preference</option>
-                {['inform', 'decide', 'persuade', 'teach', 'showcase', 'report', 'explore'].map((value) =>
-                  <option key={value} value={value}>{value[0].toUpperCase() + value.slice(1)}</option>)}
-              </select></label>
-            </>}
-          </div>
-          <div className="sf-gallery-actions">
-            <Button size="sm" variant="secondary" onClick={() => setGallery(true)}>Browse theme gallery</Button>
-            <p>{selectedTheme ? `Selected: ${galleryThemes.find(({ id }) => id === selectedTheme).name}`
-              : 'SlideForge selects a compatible premium theme and layout for your brief.'}</p>
-          </div>
+        <fieldset className="d3-theme-panel" disabled={submitting}>
+          <legend>Presentation design</legend>
+          {cover ? <div className="d3-current-theme">
+            <button type="button" className="db-theme-art" aria-label={`Preview ${cover.name}`} aria-haspopup="dialog"
+              onClick={event => openPreview(cover, 'cover', event.currentTarget)}>
+              <ThemeImage key={cover.id} theme={cover.id} role="cover" eager />
+            </button>
+            <div className="d3-current-theme-name"><strong>{cover.name}</strong><span>{cover.tier}</span></div>
+          </div> : <p className="d3-auto-theme"><Icon name="theme" size={22} />SlideForge selects a theme that fits your brief.</p>}
+          {premiumEnabled && <label className="db-field">Design mode
+            <select value={designMode} onChange={event => setDesign(event.target.value)}>
+              <option value="standard">Standard design</option>
+              <option value="automatic">Premium automatic design</option>
+              <option value="preferred">Premium manual theme</option>
+            </select>
+          </label>}
+          <Button ref={themeTrigger} size="sm" variant="secondary" aria-haspopup="dialog" onClick={() => setGallery(true)}>
+            Browse theme gallery
+          </Button>
         </fieldset>
-      </fieldset>
-      {gallery && <ThemeGallery selected={selectedTheme} canSelect={(theme) => premiumEnabled || !theme.version}
-        onClose={() => setGallery(false)} onSelect={(theme) => {
-          if (theme.version) { setPremiumTheme(theme.id); setDesign('preferred'); }
-          else { setStandardTheme(theme.id); setDesign('standard'); }
-          setGallery(false);
-        }} />}
-
-      <div className="studio-planning-full studio-planning-actions flex flex-wrap items-center gap-3">
-        <Button type="submit" loading={submitting} disabled={unavailable}
-          aria-describedby={unavailable ? 'dashboard-planning-status' : undefined}>
-          {submitting ? 'Starting…' : 'Plan presentation'}
-        </Button>
-        <Button type="button" variant="ghost" onClick={onCancel} disabled={submitting}>
-          {inDashboard ? 'Back to files' : 'Cancel'}
-        </Button>
       </div>
+
+      <footer className="d3-actions">
+        <Button type="button" variant="ghost" onClick={onCancel} disabled={submitting}>{inDashboard ? 'Back to files' : 'Cancel'}</Button>
+        <div>
+          <p className="d3-hint" role="status">{waiting ? 'Wait for selected files to process, or deselect them.' :
+            ready.length ? `${ready.length} ${ready.length === 1 ? 'source' : 'sources'} ready` : 'Select a processed source to continue.'}</p>
+          <Button type="submit" loading={submitting} disabled={unavailable || !ready.length || waiting}
+            aria-describedby={unavailable ? availabilityNote : undefined}>{submitting ? 'Starting…' : 'Plan presentation'}</Button>
+        </div>
+      </footer>
     </form>
-  );
+    {active && gallery && <Dialog title="Theme gallery" wide className="d3-theme-dialog" onClose={closeGallery}>
+      <Suspense fallback={<div role="status"><span className="sr-only">Loading gallery</span><Skeleton height="15rem" /></div>}>
+        <ThemeGallery embedded selected={selectedTheme} {...{ canSelect, onPreview: openPreview, onSelect: selectTheme }} />
+      </Suspense>
+    </Dialog>}
+    {active && preview && <Suspense fallback={<Dialog title={preview.theme.name} onClose={() => setPreview(null)}>
+      <div role="status"><span className="sr-only">Loading preview</span><Skeleton height="12rem" /></div>
+    </Dialog>}>
+      <ThemeViewer preview={preview} canSelect={canSelect} onSelect={selectTheme} onClose={() => setPreview(null)} />
+    </Suspense>}
+  </>;
 }

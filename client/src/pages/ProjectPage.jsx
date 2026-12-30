@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { useParams } from 'react-router-dom';
+import { Link, useNavigate, useParams } from 'react-router-dom';
+import { useReducedMotion } from 'framer-motion';
 import useAsync from '../hooks/useAsync.js';
 import useDocumentTitle from '../hooks/useDocumentTitle.js';
 import api from '../services/api.js';
@@ -7,18 +8,22 @@ import * as projectService from '../services/project.service.js';
 import * as fileService from '../services/file.service.js';
 import * as presentationService from '../services/presentation.service.js';
 import Alert from '../components/ui/Alert.jsx';
-import Badge from '../components/ui/Badge.jsx';
 import Button from '../components/ui/Button.jsx';
 import Card from '../components/ui/Card.jsx';
-import EmptyState from '../components/ui/EmptyState.jsx';
-import Spinner from '../components/ui/Spinner.jsx';
 import StudioIcon from '../components/ui/StudioIcon.jsx';
 import TabHighlight from '../components/ui/TabHighlight.jsx';
-import UploadDropzone from '../components/files/UploadDropzone.jsx';
+import WorkspaceShell from '../components/dashboard/WorkspaceShell.jsx';
+import { ProjectDialog, SourceDrop } from '../components/dashboard/Creation.jsx';
+import UploadPipeline from '../components/dashboard/lightswind/UploadPipeline.jsx';
+import { LibraryEntry, LibrarySkeleton } from '../components/dashboard/Library.jsx';
+import { Skeleton } from '../components/dashboard/lightswind/Skeleton.jsx';
 import FileRow from '../components/files/FileRow.jsx';
+import useUploadQueue from '../components/files/useUploadQueue.js';
+import { DEFAULT_UPLOAD_LIMITS } from '../components/files/UploadDropzone.jsx';
 import DocumentInspector from '../components/files/DocumentInspector.jsx';
 import PlanningForm from '../components/planning/PlanningForm.jsx';
 import PresentationCard from '../components/planning/PresentationCard.jsx';
+import './sourceStudio.css';
 
 const ACTIVE_STATUSES = new Set(['uploaded', 'processing']);
 const POLL_INTERVAL_MS = 900;
@@ -29,6 +34,15 @@ export default function ProjectPage() {
 }
 
 function ProjectWorkspace({ projectId }) {
+  const navigate = useNavigate();
+  const reduced = useReducedMotion();
+  const content = useRef(null);
+  const planButton = useRef(null);
+  const planningTitle = useRef(null);
+  const detailTitle = useRef(null);
+  const detailTrigger = useRef(null);
+  const fileLibraryTitle = useRef(null);
+  const presentationLibraryTitle = useRef(null);
   // Stable callbacks: useAsync re-runs when its function identity changes,
   // so an inline arrow here would fetch on every render.
   const fetchProject = useCallback(() => projectService.get(projectId), [projectId]);
@@ -41,6 +55,7 @@ function ProjectWorkspace({ projectId }) {
 
   const projectQuery = useAsync(fetchProject);
   const project = projectQuery.data;
+  const projectsQuery = useAsync(projectService.list);
   useDocumentTitle(project?.name || 'Project');
 
   const filesQuery = useAsync(fetchFiles);
@@ -54,13 +69,17 @@ function ProjectWorkspace({ projectId }) {
   // Upload limits come from the server so client checks can never drift.
   const limitsQuery = useAsync(fetchLimits);
 
-  const [uploadState, setUploadState] = useState({ active: false, progress: 0, label: '' });
-  const [uploadError, setUploadError] = useState(null);
+  const queue = useUploadQueue();
+  const maxBatch = limitsQuery.data?.upload?.maxFilesPerUpload ?? DEFAULT_UPLOAD_LIMITS.maxFilesPerUpload;
+  const capacity = limitsQuery.data?.upload?.maxFilesPerProject;
+  const projectSlots = capacity != null && filesQuery.data ? Math.max(0, capacity - files.length) : null;
   const [actionError, setActionError] = useState(null);
   const [pendingDeleteId, setPendingDeleteId] = useState(null);
   const [deleting, setDeleting] = useState(false);
   const [inspecting, setInspecting] = useState(null);
   const [area, setArea] = useState('sources');
+  const [presentationsVisited, setPresentationsVisited] = useState(false);
+  const [term, setTerm] = useState('');
   const previewTitle = useRef(null);
   const inspectTrigger = useRef(null);
 
@@ -68,29 +87,71 @@ function ProjectWorkspace({ projectId }) {
   // Seed from the project payload, then keep in sync with planning events.
   const [presentations, setPresentations] = useState([]);
   const [planningOpen, setPlanningOpen] = useState(false);
+  const [planningFiles, setPlanningFiles] = useState([]);
+  const [detailId, setDetailId] = useState(null);
+  const [deleteDeck, setDeleteDeck] = useState(null);
+  const details = presentations.find(item => item.id === detailId);
+
+  function selectArea(next) {
+    setArea(next);
+    if (next === 'presentations') setPresentationsVisited(true);
+    setTerm('');
+  }
 
   function startPlanning() {
-    setArea('presentations');
+    selectArea('presentations');
+    if (planningOpen) return;
+    setPlanningFiles(queue.rows.filter(row => row.status === 'saved' && files.some(file =>
+      file.id === row.savedId && file.processingStatus !== 'failed')).map(row => row.savedId));
     setPlanningOpen(true);
   }
+  function openDetails(id, trigger) {
+    detailTrigger.current = trigger;
+    setDetailId(id);
+    if (id === detailId) detailTitle.current?.focus();
+  }
+  function closeDetails() {
+    setDetailId(null);
+    const origin = detailTrigger.current;
+    (origin?.isConnected ? origin : presentationLibraryTitle.current)?.focus();
+  }
+  useEffect(() => {
+    if (planningOpen && area === 'presentations') planningTitle.current?.focus();
+  }, [area, planningOpen]);
+  useEffect(() => {
+    if (detailId) detailTitle.current?.focus();
+  }, [detailId]);
 
   function inspectFile(file, trigger) {
     inspectTrigger.current = trigger;
     setInspecting(file);
   }
 
-  function closeInspector() {
+  const closeInspector = useCallback(() => {
     setInspecting(null);
-    // The file shelf is hidden while inspecting on narrow screens.
-    requestAnimationFrame(() => inspectTrigger.current?.focus());
-  }
+    const origin = inspectTrigger.current;
+    (origin?.isConnected ? origin : fileLibraryTitle.current)?.focus();
+  }, []);
 
   useEffect(() => {
-    if (inspecting && window.matchMedia('(max-width: 767px)').matches) {
-      previewTitle.current?.focus({ preventScroll: true });
-      previewTitle.current?.scrollIntoView({ block: 'start', behavior: 'instant' });
+    if (inspecting) {
+      const title = previewTitle.current;
+      const block = getComputedStyle(title).getPropertyValue('--source-inspector-scroll').trim() || 'nearest';
+      title.focus({ preventScroll: true });
+      title.scrollIntoView({ block, behavior: 'instant' });
     }
   }, [inspecting]);
+
+  useEffect(() => {
+    if (area !== 'sources' || !inspecting) return;
+    function dismissInspector(event) {
+      if (event.key === 'Escape' && !event.defaultPrevented && !document.querySelector('dialog[open]')) {
+        closeInspector();
+      }
+    }
+    window.addEventListener('keydown', dismissInspector);
+    return () => window.removeEventListener('keydown', dismissInspector);
+  }, [area, inspecting, closeInspector]);
 
   useEffect(() => {
     if (projectQuery.data?.presentations) setPresentations(projectQuery.data.presentations);
@@ -139,6 +200,7 @@ function ProjectWorkspace({ projectId }) {
   function handlePlanCreated(presentation) {
     setPlanningOpen(false);
     setPresentations((current) => [presentation, ...current]);
+    openDetails(presentation.id, planButton.current);
   }
 
   function handlePlanChanged(presentation) {
@@ -149,6 +211,8 @@ function ProjectWorkspace({ projectId }) {
 
   function handlePlanDeleted(presentationId) {
     setPresentations((current) => current.filter((item) => item.id !== presentationId));
+    setDetailId(current => current === presentationId ? null : current);
+    requestAnimationFrame(() => presentationLibraryTitle.current?.focus());
   }
 
   // --- Status polling ------------------------------------------------------
@@ -186,36 +250,18 @@ function ProjectWorkspace({ projectId }) {
     };
   }, [activeKey]);
 
-  // --- Upload --------------------------------------------------------------
-  const handleUpload = useCallback(
-    async (picked, clientError) => {
-      setActionError(null);
-      if (clientError) {
-        setUploadError(clientError);
-        return;
-      }
-      if (!picked?.length) return;
-
-      setUploadError(null);
-      setUploadState({
-        active: true,
-        progress: 0,
-        label: picked.length === 1 ? picked[0].name : `${picked.length} files`,
-      });
-
-      try {
-        await fileService.upload(projectId, picked, (progress) =>
-          setUploadState((current) => ({ ...current, progress })),
-        );
-        await filesQuery.execute();
-      } catch (error) {
-        setUploadError(error.message);
-      } finally {
-        setUploadState({ active: false, progress: 0, label: '' });
-      }
-    },
-    [projectId, filesQuery],
-  );
+  function sendSources(id) {
+    if (projectSlots != null && projectSlots < (id == null ? queue.pending.length : 1)) {
+      queue.addError('This project has no room for the selected files. Remove a file or select fewer files.');
+      return;
+    }
+    return queue.upload({
+      resolveProject: () => projectId,
+      knownFiles: files,
+      onSaved: file => setFiles(current => [file, ...current.filter(item => item.id !== file.id)]),
+      onSync: latest => setFiles(latest),
+    }, id);
+  }
 
   // --- Actions -------------------------------------------------------------
   async function handleRetry(file) {
@@ -229,6 +275,7 @@ function ProjectWorkspace({ projectId }) {
   }
 
   async function handleDelete(file) {
+    if (deleting) return;
     if (!file) {
       setPendingDeleteId(null);
       return;
@@ -246,6 +293,7 @@ function ProjectWorkspace({ projectId }) {
       setPendingDeleteId(null);
       if (inspecting?.id === file.id) setInspecting(null);
       await filesQuery.execute();
+      fileLibraryTitle.current?.focus({ preventScroll: true });
     } catch (error) {
       setActionError(error.message);
     } finally {
@@ -257,113 +305,90 @@ function ProjectWorkspace({ projectId }) {
   const processedCount = files.filter((file) => file.processingStatus === 'processed').length;
   const activeCount = files.filter((file) => ACTIVE_STATUSES.has(file.processingStatus)).length;
 
+  const query = term.trim().toLowerCase();
+  const visibleFiles = area === 'sources' ? files.filter(file => file.originalName.toLowerCase().includes(query)) : files;
+  const visibleDecks = area === 'presentations' ? presentations.filter(deck => deck.title.toLowerCase().includes(query)) : presentations;
+  const planAction = <Button ref={planButton} aria-label="Plan a presentation" aria-expanded={planningOpen && area === 'presentations'} disabled={!processedCount} onClick={() => {
+    if (planningOpen && area === 'presentations') planningTitle.current?.focus();
+    else startPlanning();
+  }}>
+    <StudioIcon name="plus" size={18} /><span>Plan<span> a presentation</span></span>
+  </Button>;
+  const pictureDeck = inspecting && presentations.find(deck =>
+    deck.sourceFiles?.some(file => (file.id ?? file) === inspecting.id));
+  const picker = <SourceDrop limits={limitsQuery.data?.upload} disabled={queue.running} compact label="Upload files" instructionsBelow
+    onFiles={(picked, error) => queue.add(picked, error, maxBatch)} />;
+  const savedUploads = queue.rows.some(row => row.status === 'saved');
   return (
-    <div className="studio-page studio-project">
-      <div className="studio-heading">
-        <div className="min-w-0">
-          <p className="studio-label"><StudioIcon name="projects" size={15} /> Project workspace</p>
-          <h1>
-            {projectQuery.isLoading ? 'Project…' : project?.name || 'Project'}
-          </h1>
-          {project?.description ? (
-            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-500">{project.description}</p>
-          ) : null}
-        </div>
-        <div className="flex flex-wrap items-center gap-3">
-          {filesQuery.isLoading ? (
-            <Spinner size="sm" />
-          ) : (
-            <span className="text-sm text-ink-400">
-              {files.length} {files.length === 1 ? 'file' : 'files'}
-              {processedCount ? ` • ${processedCount} processed` : ''}
-            </span>
-          )}
-          <Button className="studio-primary-action" disabled={!processedCount || planningOpen} onClick={startPlanning}>
-            <StudioIcon name="spark" size={16} /> Plan a presentation
-          </Button>
-        </div>
-      </div>
+    <WorkspaceShell view="projects" projectId={projectId} projects={projectsQuery.data ?? []} contentRef={content}
+      onView={view => navigate('/dashboard', { state: { library: { view } } })}
+      onGallery={() => navigate('/dashboard/themes')}
+      search={{ label: area === 'sources' ? 'Search source files' : 'Search project presentations', value: term, onChange: setTerm, onClear: () => setTerm('') }}
+      action={planAction} modalOpen={!!deleteDeck} overlays={deleteDeck && <ProjectDialog target={deleteDeck}
+        onClose={() => setDeleteDeck(null)} onSaved={() => { handlePlanDeleted(deleteDeck.id); setDeleteDeck(null); }} />}>
+      <div className="source-studio">
+      <nav aria-label="Project breadcrumb" className="source-breadcrumb">
+        <Link to="/dashboard" state={{ library: { view: 'projects' } }}>Projects</Link><StudioIcon name="chevron" size={13} />
+        <span aria-current="page">Source Studio</span>
+      </nav>
+      <header className="source-heading">
+        <h1>{project?.name || 'Project'}</h1>
+        {project?.description && <p>{project.description}</p>}
+        {filesQuery.isLoading && !filesQuery.data ? <Skeleton className="source-count-loading" /> : filesQuery.data &&
+          <ul aria-label="Source summary" className="source-counts">
+            <li><strong>{files.length}</strong> {files.length === 1 ? 'source file' : 'source files'}</li>
+            <li><strong>{processedCount}</strong> processed</li>
+            {!!activeCount && <li><strong>{activeCount}</strong> processing</li>}
+          </ul>}
+      </header>
 
       {projectQuery.isError && <Alert tone="error" className="mb-3" title="Could not load the project">
         {projectQuery.error.message} <Button size="sm" variant="ghost" onClick={() => projectQuery.execute()}>Try again</Button>
       </Alert>}
       {actionError && <Alert tone="error" className="mb-3" title="Action failed">{actionError}</Alert>}
-      <nav className="studio-workspace-tabs studio-segmented" aria-label="Project area">
-        <button type="button" aria-pressed={area === 'sources'} onClick={() => setArea('sources')}>
+      <nav className="source-tabs studio-segmented" aria-label="Project area">
+        <button type="button" aria-pressed={area === 'sources'} onClick={() => selectArea('sources')}>
           {area === 'sources' && <TabHighlight group="project-area" />}
-          <StudioIcon name="file" size={16} /> Source files <span className="studio-tab-count">{files.length}</span>
+          <StudioIcon name="file" size={16} /> Source files {filesQuery.data && <span className="studio-tab-count">{files.length}</span>}
         </button>
-        <button type="button" aria-pressed={area === 'presentations'} onClick={() => setArea('presentations')}>
+        <button type="button" aria-pressed={area === 'presentations'} onClick={() => selectArea('presentations')}>
           {area === 'presentations' && <TabHighlight group="project-area" />}
-          <StudioIcon name="slides" size={16} /> Presentations <span className="studio-tab-count">{presentations.length}</span>
+          <StudioIcon name="slides" size={16} /> Presentations {project && <span className="studio-tab-count">{presentations.length}</span>}
         </button>
       </nav>
 
-      <div className="studio-sources-layout" data-preview={Boolean(inspecting)} hidden={area !== 'sources'}>
-      <div className="studio-source-bin">
-      <section className="studio-ingest">
-        <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <h2 className="studio-module-title mt-1">Add source files</h2>
-            <p className="mt-1 text-sm text-ink-500">
-              PDF, Word, Excel, CSV, PowerPoint, text and images — extracted and verified against
-              their source.
-            </p>
-          </div>
-          {activeCount ? (
-            <Badge tone="ember">
-              {activeCount} {activeCount === 1 ? 'file' : 'files'} processing
-            </Badge>
-          ) : null}
-        </div>
+      <div className="source-columns" hidden={area !== 'sources'}>
+      <div className="source-collection">
+      <section className="source-ingest" aria-labelledby="source-add">
+        <h2 id="source-add">Add source files</h2>
+        <p className="source-support">Bring in the material you want to cite in your presentation.</p>
 
-        {uploadError ? (
-          <Alert tone="error" className="mb-4" title="Upload rejected">
-            {uploadError}
-          </Alert>
-        ) : null}
-
-        <UploadDropzone
-          limits={limitsQuery.data?.upload}
-          disabled={uploadState.active}
-          onFiles={handleUpload}
-        >
-          {uploadState.active ? (
-            <div className="mt-3 w-full max-w-md" aria-live="polite">
-              <div className="flex items-center justify-between text-xs font-medium text-ink-600">
-                <span className="truncate" title={uploadState.label}>
-                  Uploading {uploadState.label}
-                </span>
-                <span>{Math.round(uploadState.progress * 100)}%</span>
+        {!queue.rows.length && queue.error && <Alert tone="error" className="mb-4" title="Upload rejected">{queue.error}</Alert>}
+        <UploadPipeline queue={queue} picker={picker} limit={maxBatch} projectSlots={projectSlots}
+          compact idle={!queue.rows.length} busy={projectSlots === 0} onRetry={sendSources} />
+        {!!queue.rows.length &&
+          <div className="d3-actions d3-inline-actions">
+            {queue.running ? <Button size="sm" variant="secondary" disabled={!queue.canCancel} onClick={queue.cancel}>Cancel upload</Button> : <>
+              {savedUploads && <Button size="sm" variant="ghost" onClick={queue.clearSaved}>Clear completed</Button>}
+              <div>
+                {savedUploads && <Button size="sm" variant="secondary" onClick={startPlanning}>Plan with these files</Button>}
+                {!!queue.pending.length && <Button size="sm" onClick={() => sendSources()}>Start upload</Button>}
               </div>
-              <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-ink-100">
-                <div
-                   role="progressbar"
-                   aria-label="File upload"
-                   aria-valuenow={Math.round(uploadState.progress * 100)}
-                   className="h-full rounded-full bg-ember-600 transition-[width] duration-(--motion-state) ease-(--motion-ease)"
-                  style={{ width: `${Math.max(4, Math.round(uploadState.progress * 100))}%` }}
-                />
-              </div>
-            </div>
-          ) : null}
-        </UploadDropzone>
+            </>}
+          </div>}
       </section>
 
       {/* File list */}
-      <section className="studio-file-list">
-        <div className="mb-3 flex items-center justify-between">
-          <h2 className="text-base font-semibold text-ink-950">Source library <span className="studio-tab-count">{files.length}</span></h2>
+      <section className="source-library" aria-labelledby="source-library-title">
+        <div className="source-panel-head">
+          <h2 id="source-library-title" ref={fileLibraryTitle} tabIndex={-1}>Source library {filesQuery.data && <span className="studio-tab-count">{files.length}</span>}</h2>
           {activeCount ? <span className="text-xs text-ink-400">Updating…</span> : null}
         </div>
 
         {filesQuery.isLoading && !files.length ? (
-          <Card className="p-5">
-            <div className="animate-pulse space-y-3">
-              <div className="h-4 w-1/3 rounded bg-ink-100" />
-              <div className="h-4 w-1/2 rounded bg-ink-100" />
-            </div>
-          </Card>
+          <div role="status" className="source-loading"><span className="sr-only">Loading source files</span>
+            <Skeleton className="source-row-loading" /><Skeleton className="source-row-loading" />
+          </div>
         ) : filesQuery.isError ? (
           <Card className="flex flex-col items-center gap-4 p-8 text-center">
             <Alert tone="error" className="max-w-lg">
@@ -373,21 +398,15 @@ function ProjectWorkspace({ projectId }) {
               Try again
             </Button>
           </Card>
-        ) : files.length === 0 ? (
-          <EmptyState
-            icon={
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="h-10 w-10">
-                <path d="M14 3v5h5" strokeLinejoin="round" />
-                <path d="M19 8v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5Z" strokeLinejoin="round" />
-              </svg>
-            }
-            title="No files yet"
-            description="Drop a PDF, document, spreadsheet or image above to extract its structure. Each file's text, tables and source references will be listed here."
-          />
+        ) : visibleFiles.length === 0 ? (
+          <div className="source-notice" role="status">
+            <strong>{query ? 'No matching files' : 'No files yet'}</strong>
+            <p>{query ? 'Try a different name or clear your search.' : 'Upload a file to see it here.'}</p>
+          </div>
         ) : (
           <div>
-            <ul className="divide-y divide-ink-100">
-              {files.map((file) => (
+            <ul className="source-file-rows">
+              {visibleFiles.map((file) => (
                 <FileRow
                   key={file.id}
                   file={file}
@@ -404,76 +423,61 @@ function ProjectWorkspace({ projectId }) {
         )}
       </section>
       </div>
-      <section className="studio-evidence" aria-labelledby="evidence-title">
-        <header className="studio-evidence-label">
-          <h2 id="evidence-title" ref={previewTitle} tabIndex={-1}><StudioIcon name="file" size={16} /> Source evidence</h2>
-          <span className="studio-label">Read-only</span>
+      <section className="source-evidence" aria-labelledby="evidence-title">
+        <header className="source-panel-head source-evidence-head">
+          <h2 id="evidence-title" ref={previewTitle} tabIndex={-1}>Source evidence</h2>
+          <span>Read-only</span>
         </header>
-        {inspecting ? <DocumentInspector key={inspecting.id} file={inspecting} onClose={closeInspector} />
-          : <div className="studio-evidence-empty">
-            <svg viewBox="0 0 160 110" fill="none" aria-hidden="true">
-              <path d="M12 24h78v58H12zM24 14h78v58H24zM36 4h70l17 17v57H36zM106 4v19h17M48 30h42m-42 12h57m-57 12h29" stroke="currentColor" />
-              <path d="M71 83h55m-7-7 7 7-7 7M125 83h20" stroke="currentColor" strokeDasharray="3 3" />
-            </svg>
-            <h3>Open a source to inspect it</h3>
-            <p>Extracted text, tables, images and references appear here when you inspect a processed file.</p>
+        {inspecting ? <DocumentInspector key={inspecting.id} file={inspecting} onClose={closeInspector} presentationId={pictureDeck?.id} />
+          : <div className="source-evidence-empty">
+            <span className="source-document-icon"><StudioIcon name="file" size={28} /></span>
+            <h3>Select a source to inspect</h3>
+            <p>Choose Inspect on a processed file to see its text, tables, images, and references.</p>
           </div>}
       </section>
       </div>
 
-      <section className="studio-plans" hidden={area !== 'presentations'}>
-        <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <h2 className="studio-module-title mt-1">Presentation plan</h2>
-            <p className="mt-1 text-sm text-ink-500">
-              Select processed source files and let the AI draft a sourced slide outline.
-            </p>
-          </div>
-        </div>
+      <section className="source-presentations db-library db-presentations" hidden={area !== 'presentations'} aria-labelledby="source-presentations-title">
+        <h2 id="source-presentations-title" ref={presentationLibraryTitle} tabIndex={-1}>Project presentations</h2>
 
         {planningOpen ? (
-          <Card className="studio-planning-card motion-enter mb-4 p-5">
+          <Card className="source-planning motion-enter">
+            <h3 ref={planningTitle} tabIndex={-1}>Presentation plan</h3>
             <PlanningForm
               projectId={projectId}
               files={files}
+              initialFileIds={planningFiles}
+              active={area === 'presentations'}
               aiLimits={limitsQuery.data?.ai}
               onCreated={handlePlanCreated}
-              onCancel={() => setPlanningOpen(false)}
+              onCancel={() => { setPlanningOpen(false); planButton.current?.focus(); }}
             />
           </Card>
         ) : null}
 
-        {presentations.length === 0 && !planningOpen ? (
-          <EmptyState
-            icon={
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="h-10 w-10">
-                <path d="M4 5h16v11H4z" strokeLinejoin="round" />
-                <path d="M12 16v3M9 21h6" strokeLinecap="round" />
-              </svg>
-            }
-            title="No presentations yet"
-            description={
-              processedCount === 0
-                ? 'Process at least one source file, then plan a presentation from its content.'
-                : 'Plan a presentation from your processed source files — every slide keeps its source references.'
-            }
-            action={!processedCount && <Button variant="secondary" size="sm" onClick={() => setArea('sources')}>Open source files</Button>}
-          />
-        ) : (
-          <div className="space-y-4">
-            {presentations.map((presentation, index) => (
-              <PresentationCard
-                key={presentation.id}
-                presentation={presentation}
-                initiallyExpanded={index === 0}
-                onChanged={handlePlanChanged}
-                onDeleted={handlePlanDeleted}
-              />
-            ))}
+        {area === 'presentations' && projectQuery.isLoading && !project &&
+          <LibrarySkeleton kind="presentations" layout="grid" count={3} />}
+        {presentationsVisited && !!visibleDecks.length &&
+          <ul className="db-entries" data-layout="grid">
+            {visibleDecks.map(item => <LibraryEntry key={item.id} item={{ ...item, project }} layout="grid" reduced={reduced}
+              open={({ target }) => setDeleteDeck(target)} onDetails={trigger => openDetails(item.id, trigger)} />)}
+          </ul>}
+        {project && !visibleDecks.length && !planningOpen && <div className="source-notice" role="status">
+          <StudioIcon name="slides" size={22} />
+          <strong>{query ? 'No matching presentations' : 'No presentations yet'}</strong>
+          <p>{query ? 'Try a different title or clear your search.' : 'Plan a presentation from your processed source files.'}</p>
+          {!processedCount && !query && <Button variant="secondary" size="sm" onClick={() => selectArea('sources')}>Open source files</Button>}
+        </div>}
+        {details && <section className="source-deck-details" aria-labelledby="source-deck-title">
+          <div className="source-panel-head">
+            <h3 id="source-deck-title" ref={detailTitle} tabIndex={-1}>Presentation details</h3>
+            <Button variant="ghost" size="sm" onClick={closeDetails}>Close details</Button>
           </div>
-        )}
+          <PresentationCard key={details.id} presentation={details} onChanged={handlePlanChanged} onDeleted={handlePlanDeleted} />
+        </section>}
       </section>
 
-    </div>
+      </div>
+    </WorkspaceShell>
   );
 }

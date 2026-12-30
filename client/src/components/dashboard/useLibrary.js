@@ -57,7 +57,7 @@ export default function useLibrary(limit) {
     .map((deck) => ({ ...deck, project })));
   const missing = loaded.filter(({ _id }) => records[_id]?.error);
   return {
-    query, all, decks, missing, refresh,
+    query, all, decks, missing, refresh, records,
     loading: pending || loaded.some(({ _id }) => !records[_id]),
     remaining: Math.max(0, all.length - limit),
     pageSize,

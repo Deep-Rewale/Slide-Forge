@@ -1,45 +1,37 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { motion, useReducedMotion } from 'framer-motion';
 import * as fileService from '../../services/file.service.js';
 import * as projectService from '../../services/project.service.js';
 import * as presentationService from '../../services/presentation.service.js';
 import formatBytes from '../../utils/formatBytes.js';
-import { statusMeta } from '../../utils/fileStatus.js';
 import Button from '../ui/Button.jsx';
 import Alert from '../ui/Alert.jsx';
-import UploadDropzone from '../files/UploadDropzone.jsx';
-import { Dialog, Icon, IconButton } from './Controls.jsx';
+import UploadDropzone, { DEFAULT_UPLOAD_LIMITS } from '../files/UploadDropzone.jsx';
+import useUploadQueue from '../files/useUploadQueue.js';
+import SourceChoices, { toggleSource } from '../planning/SourceChoices.jsx';
+import { Dialog, Icon } from './Controls.jsx';
+import UploadPipeline from './lightswind/UploadPipeline.jsx';
+import { Skeleton } from './lightswind/Skeleton.jsx';
+import './creation.css';
 
 const PlanningForm = lazy(() => import('../planning/PlanningForm.jsx'));
 
-// The upload illustration echoes the fanned sheets on the homepage.
-function Sheets() {
-  return <svg className="db-sheets" viewBox="0 0 154 89" aria-hidden="true" fill="none">
-    <g transform="rotate(-16 58 77)">
-      <rect x="30" y="10" width="51" height="65" rx="4" fill="white" stroke="#b3b3b3" />
-      <path d="M38 21h17" stroke="#222" strokeWidth="3" />
-      <path d="M38 29h30M38 34h30M38 39h24M38 49h31M38 54h26M38 59h29" stroke="#bbb" strokeWidth="2" />
-    </g>
-    <g transform="rotate(14 94 76)">
-      <rect x="72" y="8" width="53" height="66" rx="4" fill="white" stroke="#b3b3b3" />
-      <path d="M80 17h36M80 22h18" stroke="#777" strokeWidth="2" />
-      <path d="M100 55V40m7 15V34m7 21V28" stroke="#333" strokeWidth="4" />
-    </g>
-    <rect x="37" y="31" width="80" height="46" rx="4" fill="#111" stroke="#eee" />
-    <circle cx="96" cy="44" r="5" fill="white" />
-    {Array.from({ length: 15 }, (_, i) => <path key={i} stroke="#fff" strokeWidth=".7"
-      d={`M39 ${59+i}Q57 ${28+i*3} 77 ${53+i*1.4}T115 ${53+i*1.5}`} />)}
-  </svg>;
-}
-
-export function SourceDrop({ limits, onFiles, compact = false, disabled = false }) {
-  return <UploadDropzone limits={limits} onFiles={onFiles} disabled={disabled}
-    renderPrompt={({ dragging, extensions, limits: rules }) => <>
-    {compact ? <Icon name="upload" /> : <Sheets />}
-    <strong>{dragging ? 'Drop to select files' : <>Drop files here or <u>browse</u></>}</strong>
-    <small>{extensions}{compact ? <br /> : ' · '}{formatBytes(rules.maxFileSizeBytes)} each
-      {compact && ` · Up to ${rules.maxFilesPerUpload} files`}</small>
-  </>} />;
+// Aceternity File Upload's grid and lifting tile, with the existing drop
+// target and validation shared by the rest of SlideForge.
+// https://ui.aceternity.com/components/file-upload
+export function SourceDrop({ limits, onFiles, compact = false, disabled = false, label = 'Upload source files', instructionsBelow = false }) {
+  const rules = ({ extensions, limits }) => <>{extensions}<br />
+    {formatBytes(limits.maxFileSizeBytes)} per file · Up to {limits.maxFilesPerUpload} files</>;
+  return <UploadDropzone limits={limits} onFiles={onFiles} disabled={disabled} label={label}
+    renderPrompt={prompt => <>
+      <span className="db-upload-tile" aria-hidden="true"><span><Icon name="upload" size={compact ? 20 : 24} /></span></span>
+      <strong>{prompt.dragging ? 'Drop to select files' : instructionsBelow ? label : <>Drop files here or <u>browse</u></>}</strong>
+      {!instructionsBelow && <small id={prompt.instructions}>{rules(prompt)}</small>}
+    </>}
+    renderInstructions={instructionsBelow ? prompt => <p id={prompt.instructions} className="source-upload-rules">
+      Drag files here or browse to select them.<br />{rules(prompt)}
+    </p> : undefined} />;
 }
 
 function ProjectFields({ name, setName, disabled, description = false }) {
@@ -90,146 +82,172 @@ export function ProjectDialog({ target, onClose, onSaved }) {
 }
 
 const waiting = (file) => ['uploaded', 'processing'].includes(file.processingStatus);
+const emptySelection = new Set();
 
 export function CreatePresentation({ start, projects, limits, onProject, onCreated, onClose }) {
-  const [projectId, setProjectId] = useState(start.projectId || (start.existing ? projects[0]?._id : '') || '');
+  const initialProject = start.projectId || (start.existing ? projects[0]?._id : '') || '';
+  const [projectId, setProjectId] = useState(initialProject);
   const [name, setName] = useState(start.files?.[0]?.name.replace(/\.[^.]+$/, '').slice(0, 100) || '');
-  const [chosen, setChosen] = useState(start.files || []);
-  const [uploaded, setUploaded] = useState([]);
-  const [error, setError] = useState(start.error || '');
-  const [progress, setProgress] = useState(null);
+  const queue = useUploadQueue({ initialFiles: start.files, initialError: start.error });
+  const [selections, setSelections] = useState({});
   const [planning, setPlanning] = useState(false);
+  const [briefVisited, setBriefVisited] = useState(false);
   const [files, setFiles] = useState([]);
   const [refresh, setRefresh] = useState(0);
-  const [checking, setChecking] = useState(false);
+  const [checking, setChecking] = useState(Boolean(initialProject));
   const [readError, setReadError] = useState('');
   const [newProject, setNewProject] = useState(null);
-  const active = progress !== null;
-  const dialogBody = useRef(null);
-  const ready = files.some((file) => file.processingStatus === 'processed');
+  const stepHeading = useRef(null);
+  const reduced = useReducedMotion();
+  const maxPlanFiles = limits?.ai?.maxFilesPerPlan ?? 10;
+  const maxBatch = limits?.upload?.maxFilesPerUpload ?? DEFAULT_UPLOAD_LIMITS.maxFilesPerUpload;
+  const selected = selections[projectId] || emptySelection;
   const capacity = limits?.upload?.maxFilesPerProject;
-  const overCapacity = !checking && chosen.length > 0 && capacity != null && files.length + chosen.length > capacity;
-  const pending = files.some(waiting);
-  const processingSelection = files.some((file) => uploaded.includes(file.id) && waiting(file));
+  const projectSlots = capacity != null && !checking && !readError ? Math.max(0, capacity - files.length) : null;
+  const overCapacity = projectSlots != null && queue.pending.length > projectSlots;
+  const canConfigure = files.some(file => file.processingStatus === 'processed' || waiting(file));
   const options = newProject && !projects.some((p) => p._id === newProject._id) ? [newProject, ...projects] : projects;
+  const projectName = options.find(project => project._id === projectId)?.name;
 
   useEffect(() => {
-    if (!projectId || planning) return;
+    if (!projectId || queue.running) return;
     let stopped = false;
+    let polling = false;
     let timer;
-    setChecking(true);
-    setReadError('');
     async function read() {
       try {
         const latest = await fileService.list(projectId);
         if (stopped) return;
         setFiles(latest);
-        if (latest.some(waiting)) timer = setTimeout(read, 1200);
+        setReadError('');
+        setSelections(current => {
+          const ids = current[projectId];
+          if (!ids) return current;
+          const live = new Set(latest.map(file => file.id));
+          const next = new Set([...ids].filter(id => live.has(id)));
+          return next.size === ids.size ? current : { ...current, [projectId]: next };
+        });
+        polling = latest.some(waiting);
+        if (polling) timer = setTimeout(read, 1200);
       } catch (err) {
-        if (!stopped) setReadError(err.message);
+        if (!stopped) {
+          setReadError(err.message);
+          if (polling) timer = setTimeout(read, 4000);
+        }
       } finally {
         if (!stopped) setChecking(false);
       }
     }
     read();
     return () => { stopped = true; clearTimeout(timer); };
-  }, [projectId, refresh, planning]);
+  }, [projectId, refresh, queue.running]);
 
   function pick(selection, problem) {
-    if (problem) return setError(problem);
-    if (chosen.length + selection.length > (limits?.upload?.maxFilesPerUpload ?? 10)) {
-      return setError(`Select up to ${limits?.upload?.maxFilesPerUpload ?? 10} files at once.`);
-    }
-    setError('');
-    setChosen([...chosen, ...selection]);
-    if (!name && !projectId) setName(selection[0].name.replace(/\.[^.]+$/, '').slice(0, 100));
+    queue.add(selection, problem, maxBatch);
+    if (!name && !projectId && selection?.length) setName(selection[0].name.replace(/\.[^.]+$/, '').slice(0, 100));
   }
 
-  async function next(event) {
-    event.preventDefault();
-    if (active || checking || overCapacity) return;
-    if (!chosen.length) {
-      if (ready && !processingSelection) setPlanning(true);
-      return;
-    }
-    if (!projectId && name.trim().length < 2) return setError('Enter at least two characters for the project name.');
-    setError('');
-    setProgress(0);
-    try {
-      let destination = projectId;
-      if (!destination) {
+  function toggle(id) {
+    setSelections(current => ({ ...current, [projectId]: toggleSource(current[projectId] || emptySelection, id, maxPlanFiles) }));
+  }
+
+  function send(id) {
+    if (checking || readError || (id == null ? overCapacity : projectSlots === 0)) return;
+    if (!projectId && name.trim().length < 2) return queue.addError('Enter at least two characters for the project name.');
+    return queue.upload({
+      knownFiles: files,
+      resolveProject: async () => {
+        if (projectId) return projectId;
         const project = await projectService.create({ name: name.trim() });
-        destination = project._id;
         setNewProject(project);
-        setProjectId(destination);
+        setProjectId(project._id);
         onProject();
-      }
-      const received = await fileService.upload(destination, chosen, setProgress);
-      setChosen([]);
-      setUploaded((ids) => [...ids, ...received.map(({ id }) => id)]);
-      setRefresh((value) => value + 1);
-    } catch (err) {
-      setError(err.message);
-    } finally {
-      setProgress(null);
-    }
+        return project._id;
+      },
+      onSaved: (file, destination) => {
+        setFiles(current => [file, ...current.filter(item => item.id !== file.id)]);
+        setSelections(current => {
+          const ids = current[destination] || emptySelection;
+          if (ids.has(file.id) || ids.size >= maxPlanFiles) return current;
+          return { ...current, [destination]: new Set([...ids, file.id]) };
+        });
+      },
+      onSync: latest => setFiles(latest),
+    }, id);
+  }
+
+  function configure() {
+    setBriefVisited(true);
+    setPlanning(true);
   }
 
   useEffect(() => {
-    dialogBody.current?.focus({ preventScroll: true });
-    dialogBody.current?.closest('dialog').scrollTo(0, 0);
+    stepHeading.current?.closest('dialog').scrollTo(0, 0);
+    stepHeading.current?.focus({ preventScroll: true });
   }, [planning]);
 
-  return <Dialog title={planning ? 'Plan presentation' : 'New presentation'} busy={active} wide={planning} onClose={onClose}>
-    {planning ? <div ref={dialogBody} tabIndex={-1}>
-      <Suspense fallback={<p role="status">Loading brief…</p>}>
-        <PlanningForm projectId={projectId} files={files} initialFileIds={uploaded} initialTheme={start.theme} inDashboard
-          aiLimits={limits?.ai} onCreated={() => onCreated(projectId)} onCancel={() => setPlanning(false)} />
+  const panelTransition = { duration: reduced ? 0 : .28, ease: [.2, .75, .25, 1] };
+  return <Dialog title={planning ? 'Plan presentation' : 'New presentation'} className="d3-dialog" wide busy={queue.running} onClose={onClose}>
+    <div className="d3-route" role="group" ref={stepHeading} tabIndex={-1} aria-label={planning ? 'Presentation brief' : 'Choose source files'}>
+      <ol aria-label="Creation steps">
+        <li aria-current={planning ? undefined : 'step'}><span>1</span> Sources</li>
+        <li aria-current={planning ? 'step' : undefined}><span>2</span> Brief &amp; theme</li>
+      </ol>
+      {start.theme && !planning && <p>Theme: <strong>{start.theme.name}</strong></p>}
+      {planning && projectName && <p>{projectName}</p>}
+    </div>
+    <motion.div hidden={planning} initial={false} animate={{ opacity: planning ? 0 : 1, y: planning ? 5 : 0 }} transition={panelTransition}>
+      <form className="d3-source-form" onSubmit={event => { event.preventDefault(); send(); }}>
+        <div className="d3-source-stage">
+          <section className="d3-project-select" aria-label="Project and saved sources">
+            <h3>Project</h3>
+            {!!options.length && <label className="db-field">Save to
+              <select aria-label="Project" value={projectId} disabled={queue.running} onChange={event => {
+                const next = event.target.value;
+                if (next === projectId) return;
+                setProjectId(next);
+                setFiles([]);
+                setReadError('');
+                setChecking(Boolean(next));
+                queue.clearSaved();
+                queue.clearError();
+              }}>
+                <option value="">Create a new project</option>
+                {options.map(project => <option key={project._id} value={project._id}>{project.name}</option>)}
+              </select>
+            </label>}
+            {!projectId && <ProjectFields name={name} setName={setName} disabled={queue.running} />}
+            {checking && <div className="d3-file-skeletons" role="status">
+              <span className="sr-only">Loading project files</span><Skeleton height="3rem" /><Skeleton height="3rem" />
+            </div>}
+            {readError && <Alert tone="error">{readError} <Button size="sm" variant="ghost" onClick={() => setRefresh(n => n + 1)}>Reload files</Button></Alert>}
+            {projectId && !checking && <SourceChoices files={files} selected={selected} max={maxPlanFiles} onToggle={toggle}
+              disabled={queue.running} />}
+            {projectId && !queue.running && <Link className="d3-manage-link" to={`/projects/${projectId}`}>Manage project files <Icon name="external" size={14} /></Link>}
+          </section>
+          <UploadPipeline queue={queue} limit={maxBatch} projectSlots={projectSlots} onRetry={send}
+            busy={checking || Boolean(readError) || projectSlots === 0}
+            picker={<SourceDrop limits={limits?.upload} label="Choose files" instructionsBelow compact disabled={queue.running} onFiles={pick} />} />
+        </div>
+        {overCapacity && <Alert tone="error">This project can hold up to {capacity} files. Remove queued files or choose another project.</Alert>}
+        <footer className="d3-actions">
+          {queue.running ? <Button variant="secondary" disabled={!queue.canCancel} onClick={queue.cancel}>Cancel upload</Button> :
+            <Button variant="ghost" onClick={onClose}>Cancel</Button>}
+          <div>
+            {queue.pending.length > 0 && <Button type="submit" variant={canConfigure ? 'secondary' : 'primary'}
+              disabled={queue.running || checking || Boolean(readError) || overCapacity}>Upload files</Button>}
+            {canConfigure && <Button disabled={queue.running} onClick={configure}>Continue to brief</Button>}
+          </div>
+        </footer>
+      </form>
+    </motion.div>
+    {briefVisited && <motion.div hidden={!planning} initial={reduced ? false : { opacity: 0, y: 5 }}
+      animate={{ opacity: planning ? 1 : 0, y: planning ? 0 : 5 }} transition={panelTransition}>
+      <Suspense fallback={<div role="status"><span className="sr-only">Loading brief</span><Skeleton height="12rem" /></div>}>
+        <PlanningForm projectId={projectId} files={files} selectedIds={selected} onToggleSource={toggle}
+          initialTheme={start.theme} inDashboard active={planning} aiLimits={limits?.ai}
+          onCreated={() => onCreated(projectId)} onCancel={() => setPlanning(false)} />
       </Suspense>
-    </div> : <form className="db-form" onSubmit={next}>
-      {start.theme && <p>Theme: <strong>{start.theme.name}</strong></p>}
-      {!!options.length && <label className="db-field">Project
-        <select ref={projectId ? dialogBody : null} value={projectId} disabled={active} onChange={(event) => {
-          setProjectId(event.target.value);
-          setFiles([]); setUploaded([]); setReadError(''); setError(''); setChecking(false);
-        }}>
-          <option value="">Create a new project</option>
-          {options.map((project) => <option key={project._id} value={project._id}>{project.name}</option>)}
-        </select>
-      </label>}
-      {!projectId && <ProjectFields name={name} setName={setName} disabled={active} />}
-      <SourceDrop limits={limits?.upload} compact disabled={active} onFiles={pick} />
-      {!!chosen.length && <ul className="db-files" aria-label="Selected files">
-        {chosen.map((file, index) => <li key={index}>
-          <Icon name="file" /><span>{file.name}</span><small>{formatBytes(file.size)}</small>
-          <IconButton label={`Remove ${file.name}`} icon="close" disabled={active}
-            onClick={() => { setError(''); setChosen(chosen.filter((_, i) => index !== i)); }} />
-        </li>)}
-      </ul>}
-      {active && <label className="db-field" role="status">Uploading {Math.round(progress * 100)}%
-        <progress value={progress} max="1" /></label>}
-      {error && <Alert tone="error">{error}</Alert>}
-      {overCapacity && <Alert tone="error">This project can hold up to {capacity} files.
-        Remove files from your selection or choose another project.</Alert>}
-      {projectId && <div className="db-sources">
-        {!active && !chosen.length && !readError && <div role="status">{checking ? 'Checking project files…' : pending ? 'Processing project files…'
-          : ready ? 'Choose your sources in the next step.' : 'Upload a file to start planning.'}</div>}
-        {readError && <Alert tone="error">{readError} <button type="button" onClick={() => setRefresh((n) => n + 1)}>Try again</button></Alert>}
-        {!!files.length && <ul className="db-files" aria-label="Project files">
-          {files.map((file) => <li key={file.id}>
-            <Icon name="file" /><span>{file.originalName}
-              {file.processingStatus === 'failed' && <small className="db-danger">{file.processingError || 'Could not process this file.'}</small>}
-            </span>
-            <small>{statusMeta(file.processingStatus).label}</small>
-          </li>)}
-        </ul>}
-        {!active && <Link to={`/projects/${projectId}`}>Manage project files <Icon name="external" size={14} /></Link>}
-      </div>}
-      <footer>
-        <Button variant="ghost" onClick={onClose} disabled={active}>Cancel</Button>
-        <Button type="submit" loading={active} disabled={checking || overCapacity || (!chosen.length && (!ready || processingSelection))}
-        >{active ? 'Uploading…' : chosen.length ? 'Upload files' : 'Continue to brief'}</Button>
-      </footer>
-    </form>}
+    </motion.div>}
   </Dialog>;
 }

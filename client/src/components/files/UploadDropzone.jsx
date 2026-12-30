@@ -1,8 +1,8 @@
 import { useId, useRef, useState } from 'react';
 import formatBytes from '../../utils/formatBytes.js';
 
-const FALLBACK_LIMITS = {
-  maxFileSizeBytes: 25 * 1024 * 1024,
+export const DEFAULT_UPLOAD_LIMITS = {
+  maxFileSizeBytes: 20 * 1024 * 1024,
   maxFilesPerUpload: 10,
   supportedExtensions: ['pdf', 'docx', 'xlsx', 'csv', 'pptx', 'txt', 'png', 'jpg', 'jpeg', 'webp'],
 };
@@ -14,16 +14,17 @@ const FALLBACK_LIMITS = {
  * get instant feedback; the server remains the authority and its error
  * messages are shown as-is when a request is rejected.
  */
-export default function UploadDropzone({ limits, disabled = false, onFiles, children, renderPrompt }) {
+export default function UploadDropzone({ limits, disabled = false, onFiles, children, renderPrompt, renderInstructions, label }) {
   const inputRef = useRef(null);
   const instructions = useId();
   const [dragging, setDragging] = useState(false);
   const dragDepth = useRef(0);
 
-  const effective = limits || FALLBACK_LIMITS;
-  const extensions = (effective.supportedExtensions || FALLBACK_LIMITS.supportedExtensions)
+  const effective = limits || DEFAULT_UPLOAD_LIMITS;
+  const extensions = (effective.supportedExtensions || DEFAULT_UPLOAD_LIMITS.supportedExtensions)
     .map((extension) => extension.toUpperCase())
     .join(', ');
+  const prompt = { dragging: !disabled && dragging, extensions, limits: effective, instructions };
 
   function validate(fileList) {
     const files = Array.from(fileList || []);
@@ -37,7 +38,7 @@ export default function UploadDropzone({ limits, disabled = false, onFiles, chil
     }
 
     const allowed = new Set(
-      (effective.supportedExtensions || FALLBACK_LIMITS.supportedExtensions).map((extension) =>
+      (effective.supportedExtensions || DEFAULT_UPLOAD_LIMITS.supportedExtensions).map((extension) =>
         extension.toLowerCase(),
       ),
     );
@@ -90,7 +91,8 @@ export default function UploadDropzone({ limits, disabled = false, onFiles, chil
       <div
         role="button"
         tabIndex={disabled ? -1 : 0}
-        aria-describedby={renderPrompt ? undefined : instructions}
+        aria-label={label}
+        aria-describedby={label || !renderPrompt ? instructions : undefined}
         aria-disabled={disabled}
         data-dragging={!disabled && dragging}
         onClick={() => !disabled && inputRef.current?.click()}
@@ -118,7 +120,7 @@ export default function UploadDropzone({ limits, disabled = false, onFiles, chil
           disabled ? 'pointer-events-none opacity-60' : '',
         ].join(' ')}
       >
-        {renderPrompt ? renderPrompt({ dragging, extensions, limits: effective }) : <>
+        {renderPrompt ? renderPrompt(prompt) : <>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="motion-drop-icon" aria-hidden="true">
           <path d="M12 16V4m0 0 4 4m-4-4L8 8" strokeLinecap="round" strokeLinejoin="round" />
           <path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" strokeLinecap="round" />
@@ -128,7 +130,7 @@ export default function UploadDropzone({ limits, disabled = false, onFiles, chil
         </p>
         </>}
       </div>
-      {!renderPrompt && <p id={instructions} className="mt-3 text-xs leading-relaxed text-ink-500">
+      {renderInstructions ? renderInstructions(prompt) : !renderPrompt && <p id={instructions} className="mt-3 text-xs leading-relaxed text-ink-500">
         Drop files or browse for {extensions}. Up to {formatBytes(effective.maxFileSizeBytes)} each,{' '}
         {effective.maxFilesPerUpload} files per upload.
       </p>}

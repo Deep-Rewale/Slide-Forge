@@ -39,6 +39,7 @@ export default function App() {
             }
           >
             <Route index element={<DashboardPage />} />
+            <Route path="themes" element={<DashboardPage />} />
           </Route>
 
           <Route

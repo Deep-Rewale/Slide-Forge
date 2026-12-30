@@ -31,7 +31,7 @@ export function IconButton({ label, icon, ...props }) {
   return <button type="button" className="db-icon" aria-label={label} data-tip={label} {...props}><Icon name={icon} /></button>;
 }
 
-export function Dialog({ title, onClose, busy, children, wide = false, drawer = false }) {
+export function Dialog({ title, onClose, busy, children, wide = false, drawer = false, className = '' }) {
   const id = useId();
   const ref = useRef(null);
   useLayoutEffect(() => {
@@ -41,9 +41,20 @@ export function Dialog({ title, onClose, busy, children, wide = false, drawer = 
     return () => node.close();
   }, []);
   function close() {
-    if (!busy && !ref.current.querySelector('form[aria-busy="true"]')) onClose();
+    const node = ref.current;
+    if (busy || node.querySelector('form[aria-busy="true"]') || node.hasAttribute('data-drawer-closing')) return;
+    if (drawer) {
+      node.dataset.drawerClosing = '';
+      const exit = node.getAnimations().find(animation => animation.animationName === 'db-drawer-out');
+      if (exit) {
+        const finish = () => { if (node.isConnected) onClose(); };
+        exit.finished.then(finish, finish);
+        return;
+      }
+    }
+    onClose();
   }
-  return <dialog ref={ref} aria-labelledby={id} className={`db-dialog${wide ? ' db-wide' : ''}${drawer ? ' db-drawer' : ''}`}
+  return <dialog ref={ref} aria-labelledby={id} className={`db-dialog${wide ? ' db-wide' : ''}${drawer ? ' db-drawer' : ''}${className ? ` ${className}` : ''}`}
     onCancel={(event) => { event.preventDefault(); close(); }}>
     <header><h2 id={id}>{title}</h2><IconButton label="Close" icon="close" onClick={close} disabled={busy} /></header>
     {children}
@@ -103,7 +114,7 @@ export function ActionMenu({ name, actions }) {
       {actions.map(({ label, icon, to, run, danger }) => {
         const Item = to ? Link : 'button';
         return <Item key={label} role="menuitem" tabIndex={-1} to={to} className={danger ? 'db-danger' : undefined}
-          onClick={() => { dismiss(); run?.(); }}><Icon name={icon} size={16} />{label}</Item>;
+           onClick={() => { dismiss(); run?.(trigger.current); }}><Icon name={icon} size={16} />{label}</Item>;
       })}
     </div>}
   </div>;

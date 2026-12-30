@@ -1,7 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link, NavLink, Outlet, useNavigate, useParams } from 'react-router-dom';
-import Logo from '../components/ui/Logo.jsx';
-import Appearance from '../components/ui/Appearance.jsx';
+import { Outlet, useNavigate } from 'react-router-dom';
 import StudioIcon from '../components/ui/StudioIcon.jsx';
 import { useAuth } from '../hooks/useAuth.js';
 import { useGoogleAvailability, useOAuthResult } from '../hooks/useGoogleAuth.js';
@@ -9,11 +7,10 @@ import AccountAvatar from '../components/auth/AccountAvatar.jsx';
 import GoogleConnectionDialog from '../components/auth/GoogleConnectionDialog.jsx';
 import Alert from '../components/ui/Alert.jsx';
 
-/** Studio chrome for the project register and source workspace. */
+/** Shared session controls for the dashboard and Source Studio. */
 export default function AppLayout() {
   const { user, logout } = useAuth();
   const navigate = useNavigate();
-  const { projectId } = useParams();
   const available = useGoogleAvailability();
   const [googleResult, setGoogleResult] = useOAuthResult('googleLink');
   const [menuOpen, setMenuOpen] = useState(false);
@@ -63,21 +60,23 @@ export default function AppLayout() {
             if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setMenuOpen(false);
           }} onKeyDown={(event) => {
             if (event.key !== 'Escape' || !menuOpen) return;
+            event.preventDefault();
             setMenuOpen(false);
             accountButton.current?.focus();
           }}>
             <button
               ref={accountButton}
               type="button"
-              onClick={() => setMenuOpen((open) => !open)}
+              onClick={event => {
+                event.currentTarget.focus({ preventScroll: true });
+                setMenuOpen(open => !open);
+              }}
               aria-expanded={menuOpen}
               aria-controls={menuOpen ? 'studio-account-menu' : undefined}
               className="studio-account-button motion-press"
             >
               <AccountAvatar name={user?.name} avatar={user?.avatar} />
-              {projectId ? <span className="max-sm:sr-only max-w-[9rem] truncate text-sm font-medium text-ink-700">
-                <span className="sr-only">Account: </span>{user?.name}
-              </span> : <span className="db-account-label font-medium">Account</span>}
+              <span className="db-account-label font-medium">Account</span>
               <StudioIcon name="chevronDown" size={14} />
             </button>
 
@@ -107,37 +106,5 @@ export default function AppLayout() {
     <GoogleConnectionDialog key={user.id} callbackResult={googleResult} onClose={closeConnection} />
   );
 
-  // The dashboard places the same session controls in its responsive navigation.
-  if (!projectId) return <Outlet context={{ user, accountControl, connection }} />;
-
-  return (
-    <div className="studio-shell">
-      <aside className="studio-rail" aria-label="Workspace navigation">
-        <Logo to="/dashboard" className="studio-rail-mark" />
-        <nav aria-label="Application">
-          <NavLink to="/dashboard" end aria-label="Projects" title="Projects"><StudioIcon name="grid" /></NavLink>
-          <NavLink to={`/projects/${projectId}`} end aria-label="Current project" title="Current project">
-            <StudioIcon name="projects" />
-          </NavLink>
-        </nav>
-        <Link className="studio-rail-footer" to="/" aria-label="Product overview" title="Product overview">
-          <StudioIcon name="external" />
-        </Link>
-      </aside>
-      <div className="studio-shell-body">
-        <header className="studio-topbar">
-          <div className="studio-crumbs">
-            <Logo to="/dashboard" size="sm" className="studio-mobile-logo" />
-            <Link to="/dashboard">Projects</Link>
-            <StudioIcon name="chevron" size={13} />
-            <strong>Source studio</strong>
-          </div>
-          <Appearance />
-          {accountControl}
-        </header>
-        <main className="studio-main"><Outlet context={{ user }} /></main>
-      </div>
-      {connection}
-    </div>
-  );
+  return <Outlet context={{ user, accountControl, connection }} />;
 }

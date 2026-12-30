@@ -43,15 +43,17 @@ export async function remove(fileId) {
  *
  * @param {string} projectId target project
  * @param {File[]} files     browser File objects from an input or drop
- * @param {(fraction: number) => void} [onProgress] 0..1 of total bytes
+ * @param {(fraction: number | null) => void} [onProgress] 0..1, or null if the total is unknown
+ * @param {AbortSignal} [signal] Stops the browser transfer; it cannot undo a saved file.
  */
-export async function upload(projectId, files, onProgress) {
+export async function upload(projectId, files, onProgress, signal) {
   const form = new FormData();
   for (const file of files) form.append('files', file);
 
   const response = await uploadApi.post(`/projects/${projectId}/files/upload`, form, {
+    signal,
     onUploadProgress: (event) => {
-      if (onProgress && event.total) onProgress(Math.min(1, event.loaded / event.total));
+      onProgress?.(event.total ? Math.min(1, event.loaded / event.total) : null);
     },
   });
   return response.data.data.files;

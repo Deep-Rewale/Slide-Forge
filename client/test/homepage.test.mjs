@@ -998,6 +998,127 @@ test('appearance follows the selected mode across routes while only the gallery 
   assert.equal(await surface(), 'rgb(255, 255, 255)');
 });
 
+test('the dashboard sidebar reflows the workspace and restores focus when the mobile drawer closes', async (t) => {
+  const { page } = await openPage(t, { signedIn: true, reducedMotion: 'no-preference' });
+  await page.addInitScript(() => localStorage.setItem('slideforge.dashboard.navigation', 'collapsed'));
+  await page.goto(`${base}/dashboard`);
+  const sidebar = page.getByRole('complementary', { name: 'Workspace navigation' });
+  const toggle = sidebar.getByRole('button', { name: 'Expand sidebar' });
+  await toggle.waitFor();
+  const workspace = page.locator('.db-workspace');
+  const left = (await workspace.boundingBox()).x;
+  await toggle.hover();
+  const pin = sidebar.getByRole('button', { name: 'Pin sidebar open' });
+  await pin.waitFor();
+  const widths = await workspace.evaluate((element) => {
+    const root = element.parentElement;
+    const animation = root.getAnimations().find((item) => item.transitionProperty === 'grid-template-columns');
+    if (!animation) return null;
+    animation.pause();
+    animation.currentTime = 150;
+    const workspace = element.getBoundingClientRect().left;
+    const sidebar = root.querySelector('.db-sidebar').getBoundingClientRect().right;
+    animation.finish();
+    return { workspace, sidebar };
+  });
+  assert.ok(widths && widths.workspace > left && widths.workspace < (await workspace.boundingBox()).x);
+  assert.equal(widths.workspace, widths.sidebar);
+  assert.equal(await page.evaluate(() => localStorage.getItem('slideforge.dashboard.navigation')), 'collapsed');
+  await page.keyboard.press('Escape');
+  await toggle.waitFor();
+  await page.waitForFunction((x) => document.querySelector('.db-workspace').getBoundingClientRect().left === x, left);
+  await toggle.press('Enter');
+  await sidebar.getByRole('button', { name: 'Collapse sidebar' }).waitFor();
+  assert.equal(await page.evaluate(() => localStorage.getItem('slideforge.dashboard.navigation')), 'expanded');
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  const trigger = page.getByRole('button', { name: 'Open navigation' });
+  const drawer = page.getByRole('dialog', { name: 'SlideForge' });
+  await trigger.press('Enter');
+  await drawer.waitFor();
+  assert.equal(await drawer.evaluate(el => getComputedStyle(el).animationName), 'db-drawer-in');
+  await page.keyboard.press('Escape');
+  await drawer.waitFor({ state: 'hidden' });
+  assert.ok(await trigger.evaluate(el => document.activeElement === el));
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await trigger.press('Enter');
+  assert.equal(await drawer.evaluate(el => getComputedStyle(el).animationName), 'none');
+  await drawer.getByRole('button', { name: 'Projects', exact: true }).click();
+  await drawer.waitFor({ state: 'hidden' });
+  assert.ok(await page.getByRole('main').evaluate(el => document.activeElement === el));
+});
+
+test('dashboard search, project loading, and file selection keep their existing behavior', async (t) => {
+  const { page } = await openPage(t, { signedIn: true });
+  let release;
+  const delay = new Promise(resolve => { release = resolve; });
+  await page.route('**/api/projects', async (route) => { await delay; await route.fallback(); });
+  await page.goto(`${base}/dashboard`);
+  try {
+    const loading = page.getByRole('status').filter({ hasText: 'Loading projects' });
+    await loading.waitFor();
+    assert.equal(await loading.locator('.db-skeleton').count(), 9);
+  } finally {
+    release();
+  }
+
+  const project = page.getByRole('link', { name: 'Open Quarterly review project' });
+  await project.waitFor();
+  const search = page.getByRole('searchbox', { name: 'Search projects and presentations' });
+  await page.keyboard.press('Control+k');
+  assert.ok(await search.evaluate(el => el === document.activeElement));
+  await search.fill('nothing matches');
+  await page.getByText('No matching projects').waitFor();
+  await page.getByRole('button', { name: 'Clear search' }).click();
+  await project.waitFor();
+  await page.getByRole('combobox', { name: 'Projects status' }).selectOption('archived');
+  await page.getByText('No archived projects').waitFor();
+  await page.getByRole('button', { name: 'Clear filters' }).click();
+  await project.waitFor();
+
+  const upload = page.getByRole('button', { name: 'Upload source files' });
+  const files = await page.evaluateHandle(() => {
+    const transfer = new DataTransfer();
+    transfer.items.add(new File(['Source content'], 'Review notes.txt', { type: 'text/plain' }));
+    return transfer;
+  });
+  await upload.dispatchEvent('drop', { dataTransfer: files });
+  const dialog = page.getByRole('dialog', { name: 'New presentation' });
+  await dialog.getByRole('list', { name: 'Selected files' }).getByText('Review notes.txt').waitFor();
+  assert.equal(await dialog.getByLabel('Project name').inputValue(), 'Review notes');
+  await dialog.locator('input[type=file]').setInputFiles({ name: 'invalid.exe', mimeType: 'text/plain', buffer: Buffer.from('invalid') });
+  await dialog.getByRole('alert').filter({ hasText: 'not a supported format' }).waitFor();
+});
+
+test('dashboard theme gallery preserves browsing, preview focus and theme selection', async (t) => {
+  const { page } = await openPage(t, { signedIn: true });
+  await page.goto(`${base}/dashboard`);
+  await page.getByRole('link', { name: 'View all themes' }).click();
+  await page.waitForURL('**/dashboard/themes');
+  await page.getByText('14 themes found', { exact: true }).waitFor();
+  const gallery = page.getByRole('region', { name: 'Theme gallery' });
+  assert.equal(await gallery.getByRole('article').count(), 14);
+  await gallery.getByRole('combobox', { name: 'Collection' }).selectOption('Standard');
+  await gallery.getByText('3 themes found', { exact: true }).waitFor();
+  const preview = gallery.getByRole('button', { name: 'Preview Minimal' });
+  await preview.click();
+  const dialog = page.getByRole('dialog', { name: 'Minimal' });
+  const stage = dialog.getByLabel('Slide viewer. Use the arrow keys to change slides.');
+  await stage.press('ArrowRight');
+  await dialog.getByRole('status').getByText('Text layout').waitFor();
+  await dialog.getByRole('button', { name: 'Slide 4: Image layout' }).click();
+  await dialog.getByRole('status').getByText('Image layout').waitFor();
+  await page.keyboard.press('Escape');
+  await dialog.waitFor({ state: 'hidden' });
+  assert.ok(await preview.evaluate(node => node === document.activeElement));
+  await preview.press('Enter');
+  await dialog.getByRole('button', { name: 'Use this theme' }).click();
+  const creation = page.getByRole('dialog', { name: 'New presentation' });
+  await creation.getByText('Minimal', { exact: true }).waitFor();
+  await creation.getByRole('button', { name: 'Cancel' }).click();
+  assert.ok(await dialog.getByRole('button', { name: 'Use this theme' }).evaluate(node => node === document.activeElement));
+});
+
 test('authenticated CTAs and direct product pages do not load any landing assets', async (t) => {
   const signed = await openPage(t, { signedIn: true });
   await showHome(signed.page);

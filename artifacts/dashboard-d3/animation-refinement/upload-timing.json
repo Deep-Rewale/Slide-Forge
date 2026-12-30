@@ -1,0 +1,125 @@
+{
+  "results": [
+    {
+      "mode": "light",
+      "scenario": "normal",
+      "bytes": [
+        1607
+      ],
+      "requests": 1,
+      "settled": [
+        {
+          "file": "Service report.pdf",
+          "savedMs": 436,
+          "intermediateEvents": 0,
+          "checkpoints": []
+        }
+      ]
+    },
+    {
+      "mode": "dark",
+      "scenario": "normal",
+      "bytes": [
+        1607,
+        9834
+      ],
+      "requests": 2,
+      "settled": [
+        {
+          "file": "Service report.pdf",
+          "savedMs": 111,
+          "intermediateEvents": 0,
+          "checkpoints": []
+        },
+        {
+          "file": "Review notes.docx",
+          "savedMs": 196,
+          "intermediateEvents": 0,
+          "checkpoints": []
+        }
+      ]
+    },
+    {
+      "mode": "light",
+      "scenario": "larger-local",
+      "bytes": [
+        1803623
+      ],
+      "requests": 1,
+      "settled": [
+        {
+          "file": "Maintenance field evidence.txt",
+          "savedMs": 117,
+          "intermediateEvents": 0,
+          "checkpoints": []
+        }
+      ]
+    },
+    {
+      "mode": "light",
+      "scenario": "throttled",
+      "bytes": [
+        1803623,
+        1607
+      ],
+      "requests": 2,
+      "settled": [
+        {
+          "file": "Maintenance field evidence.txt",
+          "savedMs": 7523,
+          "intermediateEvents": 22,
+          "checkpoints": [
+            1,
+            6,
+            10,
+            15,
+            19
+          ]
+        },
+        {
+          "file": "Service report.pdf",
+          "savedMs": 7585,
+          "intermediateEvents": 0,
+          "checkpoints": []
+        }
+      ]
+    },
+    {
+      "mode": "dark",
+      "scenario": "throttled",
+      "bytes": [
+        1803623,
+        1607
+      ],
+      "requests": 2,
+      "settled": [
+        {
+          "file": "Maintenance field evidence.txt",
+          "savedMs": 7624,
+          "intermediateEvents": 22,
+          "checkpoints": [
+            1,
+            6,
+            10,
+            15,
+            18
+          ]
+        },
+        {
+          "file": "Service report.pdf",
+          "savedMs": 7716,
+          "intermediateEvents": 0,
+          "checkpoints": []
+        }
+      ]
+    }
+  ],
+  "throttleBytesPerSecond": 245760,
+  "reducedMotion": {
+    "state": "saved",
+    "percent": "100",
+    "fill": "0s",
+    "sweep": "none",
+    "head": "none"
+  }
+}

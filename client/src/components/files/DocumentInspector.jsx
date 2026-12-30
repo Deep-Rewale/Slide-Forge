@@ -1,14 +1,15 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useState } from 'react';
 import useAsync from '../../hooks/useAsync.js';
 import * as fileService from '../../services/file.service.js';
+import { getPictureCatalog } from '../../services/presentation.service.js';
 import Alert from '../ui/Alert.jsx';
-import Badge from '../ui/Badge.jsx';
 import Button from '../ui/Button.jsx';
-import Spinner from '../ui/Spinner.jsx';
 import TabHighlight from '../ui/TabHighlight.jsx';
+import { IconButton } from '../dashboard/Controls.jsx';
+import { Skeleton } from '../dashboard/lightswind/Skeleton.jsx';
+import SourcePicture, { PicturePreviewContext } from '../presentation/SourcePicture.jsx';
 import formatBytes from '../../utils/formatBytes.js';
 import { labelFor, kindOf } from '../../utils/fileKind.js';
-import { statusMeta } from '../../utils/fileStatus.js';
 
 const TABS = [
   { id: 'text', label: 'Text' },
@@ -78,16 +79,17 @@ function TableGrid({ table, maxRows = 12 }) {
   const width = Math.max(table.header?.length || 0, ...rows.map((row) => row.length), 1);
 
   return (
-    <div className="overflow-x-auto">
-      <table className="w-full min-w-max border-collapse text-left text-xs">
+    <div className="source-table-scroll" tabIndex={0} role="region" aria-label={table.name || 'Extracted table'}>
+      <table className="w-full border-collapse text-left text-xs">
         <thead>
           <tr>
             {(table.header || []).map((cell, index) => (
               <th
                 key={index}
+                scope="col"
                 className="border-b border-ink-200 bg-ink-50 px-3 py-2 font-semibold text-ink-700"
               >
-                {cell || <span className="text-ink-300">—</span>}
+                {cell === '' || cell == null ? <span className="text-ink-300">—</span> : String(cell)}
               </th>
             ))}
           </tr>
@@ -97,7 +99,7 @@ function TableGrid({ table, maxRows = 12 }) {
             <tr key={rowIndex} className="border-b border-ink-100">
               {Array.from({ length: width }, (_, colIndex) => (
                 <td key={colIndex} className="px-3 py-2 text-ink-600">
-                  {row[colIndex] || <span className="text-ink-300">—</span>}
+                  {row[colIndex] === '' || row[colIndex] == null ? <span className="text-ink-300">—</span> : String(row[colIndex])}
                 </td>
               ))}
             </tr>
@@ -117,7 +119,7 @@ function TablesTab({ doc }) {
       {doc.tables.map((table, index) => (
         <div key={index}>
           <div className="mb-2 flex flex-wrap items-center gap-2">
-            <h4 className="text-sm font-semibold text-ink-900">{table.name || `Table ${index + 1}`}</h4>
+            <h3 className="text-sm font-semibold text-ink-900">{table.name || `Table ${index + 1}`}</h3>
             <span className="text-xs text-ink-400">
               {table.rowCount} rows × {table.columnCount} columns
             </span>
@@ -142,7 +144,7 @@ function SheetsTab({ doc }) {
       {doc.sheets.map((sheet) => (
         <div key={sheet.name}>
           <div className="mb-2 flex flex-wrap items-center gap-2">
-            <h4 className="text-sm font-semibold text-ink-900">{sheet.name}</h4>
+            <h3 className="text-sm font-semibold text-ink-900">{sheet.name}</h3>
             <span className="text-xs text-ink-400">
               {sheet.rowCount} rows × {sheet.columnCount} columns
             </span>
@@ -165,17 +167,38 @@ function SheetsTab({ doc }) {
   );
 }
 
-function ImagesTab({ doc }) {
-  if (!doc.images.length) {
-    return <p className="text-sm text-ink-500">No images were found in this file.</p>;
-  }
+function ImagesTab({ doc, file, presentationId }) {
+  const fetchPictures = useCallback(async () => {
+    if (!presentationId) return [];
+    const catalog = await getPictureCatalog(presentationId);
+    const assets = catalog.assets.filter(asset => asset.ref.fileId === file.id);
+    const latest = Math.max(...assets.map(({ ref }) => ref.revision));
+    return assets.filter(({ ref }) => ref.revision === latest);
+  }, [file.id, presentationId]);
+  const pictures = useAsync(fetchPictures);
   return (
     <div className="space-y-4">
+      {presentationId && pictures.isLoading && <p role="status" className="text-sm text-ink-500">Loading image previews…</p>}
+      {pictures.isError && <Alert tone="error">Could not load image previews.
+        <Button size="sm" variant="ghost" onClick={() => pictures.execute()}>Try again</Button>
+      </Alert>}
+      {!!pictures.data?.length && <PicturePreviewContext.Provider value={{ id: presentationId }}>
+        {pictures.data.map((asset, index) => <figure key={asset.ref.id} className="source-picture">
+          <SourcePicture asset={asset} />
+          <figcaption>{asset.caption || asset.alt || (asset.locator?.page ? `Page ${asset.locator.page}` :
+            asset.locator?.slide ? `Slide ${asset.locator.slide}` : `Image ${index + 1}`)} · {asset.width} × {asset.height} px</figcaption>
+        </figure>)}
+      </PicturePreviewContext.Provider>}
+      {!pictures.isLoading && !pictures.isError && !pictures.data?.length && <p className="text-sm text-ink-500">
+        {doc.images.length ? 'Only image details are available for this source.' :
+          presentationId ? 'No image previews or details are available for this source.' :
+            'There are no image details in this extraction. Image previews are available when a presentation uses this source.'}
+      </p>}
       {doc.images.map((image, index) => (
         <div key={index} className="rounded-lg border border-ink-100 p-4">
           <div className="flex flex-wrap items-center gap-2">
-            <h4 className="text-sm font-semibold text-ink-900">{image.name || `Image ${index + 1}`}</h4>
-            {image.contentType ? <Badge tone="neutral">{image.contentType}</Badge> : null}
+            <h3 className="text-sm font-semibold text-ink-900">{image.name || `Image ${index + 1}`}</h3>
+            {image.contentType && <span className="text-xs text-ink-500">{image.contentType}</span>}
             <SourceChip source={image.source} />
           </div>
           <dl className="mt-3 grid grid-cols-2 gap-x-6 gap-y-2 text-xs @md:grid-cols-3">
@@ -222,10 +245,7 @@ function SourcesTab({ doc }) {
   }
   return (
     <div className="space-y-4">
-      <p className="text-sm leading-relaxed text-ink-500">
-        Every extracted element cites where it came from — this is the trail the presentation phase
-        uses to verify each claim.
-      </p>
+      <p className="text-sm leading-relaxed text-ink-500">Each reference identifies where the evidence appeared in the original file.</p>
       <ul className="divide-y divide-ink-100 rounded-lg border border-ink-100">
         {doc.sourceReferences.map((reference, index) => (
           <li key={index} className="flex items-center justify-between gap-3 px-3.5 py-2.5 transition-colors hover:bg-ember-50">
@@ -247,7 +267,7 @@ function DetailsTab({ doc, file }) {
   return (
     <div className="space-y-6">
       <section>
-        <h4 className="mb-2 text-sm font-semibold text-ink-900">Extraction totals</h4>
+        <h3 className="mb-2 text-sm font-semibold text-ink-900">Extraction totals</h3>
           <dl className="grid grid-cols-2 gap-x-6 gap-y-2.5 text-xs @md:grid-cols-3">
           {[
             ['Text blocks', stats.textBlockCount],
@@ -274,7 +294,7 @@ function DetailsTab({ doc, file }) {
 
       {metadataEntries.length ? (
         <section>
-          <h4 className="mb-2 text-sm font-semibold text-ink-900">File metadata</h4>
+          <h3 className="mb-2 text-sm font-semibold text-ink-900">File metadata</h3>
           <dl className="grid grid-cols-1 gap-x-6 gap-y-2.5 text-xs @2xl:grid-cols-2">
             {metadataEntries.map(([key, value]) => (
               <div key={key} className="flex min-w-0 gap-3">
@@ -289,7 +309,7 @@ function DetailsTab({ doc, file }) {
       ) : null}
 
       <section>
-        <h4 className="mb-2 text-sm font-semibold text-ink-900">File</h4>
+        <h3 className="mb-2 text-sm font-semibold text-ink-900">File</h3>
         <dl className="grid grid-cols-1 gap-x-6 gap-y-2.5 text-xs @2xl:grid-cols-2">
           {[
             ['Name', file.originalName],
@@ -312,7 +332,7 @@ function DetailsTab({ doc, file }) {
  * Side panel showing the extracted document: text, tables, sheets, images,
  * source references and metadata — read-only, no presentation editing.
  */
-export default function DocumentInspector({ file, onClose }) {
+export default function DocumentInspector({ file, onClose, presentationId }) {
   const [tab, setTab] = useState('text');
 
   // Stable callback: useAsync re-runs when its function identity changes,
@@ -320,52 +340,23 @@ export default function DocumentInspector({ file, onClose }) {
   const fetchContent = useCallback(() => fileService.content(file.id), [file.id]);
   const contentQuery = useAsync(fetchContent);
 
-  // A different file means a different document: reset to the first tab.
-  useEffect(() => {
-    setTab('text');
-  }, [file.id]);
-
-  useEffect(() => {
-    function handleKeyDown(event) {
-      if (event.key === 'Escape') onClose();
-    }
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [onClose]);
-
   const doc = contentQuery.data?.document;
   const loadedFile = contentQuery.data?.file;
 
   return (
     <section className="studio-document motion-document min-w-0" aria-label="Document inspector">
         {/* Header */}
-        <header className="flex items-start justify-between gap-4 border-b border-ink-100 px-5 py-4 sm:px-6">
+        <header className="source-inspector-header">
           <div className="min-w-0">
-            <p className="truncate font-display text-base font-semibold text-ink-950" title={file.originalName}>
+            <p className="source-inspector-name">
               {file.originalName}
             </p>
             <p className="mt-1 text-xs text-ink-500">
               {labelFor(kindOf(file.originalName))} • {formatBytes(file.size)}
-              {doc ? ` • ${doc.stats.wordCount ?? 0} words` : ''}
+              {doc?.stats?.wordCount != null ? ` · ${doc.stats.wordCount} words` : ''}
             </p>
           </div>
-          <div className="flex shrink-0 items-center gap-2">
-            {doc ? (
-              <Badge tone={statusMeta(file.processingStatus).tone}>
-                {statusMeta(file.processingStatus).label}
-              </Badge>
-            ) : null}
-            <button
-              type="button"
-              onClick={onClose}
-              aria-label="Close"
-              className="rounded-lg p-2 text-ink-400 transition-colors hover:bg-ink-50 hover:text-ink-700"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="h-4 w-4">
-                <path d="M6 6l12 12M18 6 6 18" strokeLinecap="round" />
-              </svg>
-            </button>
-          </div>
+          <IconButton icon="close" label="Close inspector" onClick={onClose} />
         </header>
 
         {/* Tabs */}
@@ -384,10 +375,13 @@ export default function DocumentInspector({ file, onClose }) {
         </nav>
 
         {/* Body */}
-        <div className="studio-document-page" key={tab}>
+        <div className="studio-document-page" key={tab} tabIndex={0} role="region" aria-label={`${TABS.find(item => item.id === tab).label} evidence`}>
           {contentQuery.isLoading ? (
-            <div className="flex h-48 items-center justify-center gap-2 text-sm text-ink-500">
-              <Spinner size="sm" /> Loading extracted content…
+            <div className="space-y-3" role="status">
+              <span className="sr-only">Loading extracted content</span>
+              <Skeleton width="65%" height="1rem" />
+              <Skeleton height="1rem" />
+              <Skeleton width="80%" height="1rem" />
             </div>
           ) : contentQuery.isError ? (
             <Alert tone="error" title="Could not load content">
@@ -399,7 +393,7 @@ export default function DocumentInspector({ file, onClose }) {
               {tab === 'text' ? <TextBlocks document={doc} /> : null}
               {tab === 'tables' ? <TablesTab doc={doc} /> : null}
               {tab === 'sheets' ? <SheetsTab doc={doc} /> : null}
-              {tab === 'images' ? <ImagesTab doc={doc} /> : null}
+              {tab === 'images' ? <ImagesTab doc={doc} file={file} presentationId={presentationId} /> : null}
               {tab === 'sources' ? <SourcesTab doc={doc} /> : null}
               {tab === 'details' ? <DetailsTab doc={doc} file={loadedFile || file} /> : null}
             </div>
@@ -407,7 +401,7 @@ export default function DocumentInspector({ file, onClose }) {
         </div>
 
         {/* Footer */}
-        <footer className="flex items-center justify-between gap-3 border-t border-ink-100 px-5 py-3 sm:px-6">
+        <footer className="source-inspector-footer">
           <p className="text-xs text-ink-400">
             {doc?.preview ? `Preview of ${doc.fileName || file.originalName}` : ''}
           </p>
